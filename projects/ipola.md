@@ -9,6 +9,7 @@
 | 負責人或團隊 | XK；具名產品與使用者驗收負責人待確認 |
 | 儲存庫 | [codex-iPoLa](https://github.com/xk2022/codex-iPoLa) |
 | 主要任務入口 | [後端決策、QA 與未完成項](https://github.com/xk2022/codex-iPoLa/blob/main/docs/backend-decisions.md) |
+| 待辦回報入口 | 沿用上列主要任務來源；尚未指定主要任務時以[本卡待確認段](#下一里程碑與待確認事項)為暫時入口。接手及狀態改變時依[回報規範](https://github.com/xk2022/codex/blob/main/REPORTING.md)向執行總管回報；本卡只維護來源與必要摘要 |
 | 狀態依據日期 | 2026-10-15 功能提交；2026-10-18 工程規範提交；QA 文件另載原驗證日期 |
 | 索引查核日期 | 2026-11-13 |
 | 查核 main | `261ed669f48dbd50c484ff252ac5ce61d2201847` |

@@ -9,6 +9,7 @@
 | 負責人或團隊 | XK；收尾確認窗口待確認 |
 | 儲存庫／資料 | [原始資料夾](https://drive.google.com/drive/folders/1N2asSSZLTHeVNHNvv07FDXy3JNWSs59R)、[終止交付資料](https://drive.google.com/drive/folders/1MdadUSGTc13wRhPgZCVQMKrhFAL6Vzgl)；產品 Repo 尚未確認 |
 | 主要任務入口 | [下一里程碑與待確認事項](#下一里程碑與待確認事項) |
+| 待辦回報入口 | 沿用上列主要任務來源；尚未指定主要任務時以[本卡待確認段](#下一里程碑與待確認事項)為暫時入口。接手及狀態改變時依[回報規範](https://github.com/xk2022/codex/blob/main/REPORTING.md)向執行總管回報；本卡只維護來源與必要摘要 |
 | 狀態依據日期 | 2025-11-26 終止文件；2025-11-27 終止交付郵件 |
 | 索引查核日期 | 2026-11-13 |
 | 候選下一里程碑 | 取得可核對的正式移交、結清與客戶確認紀錄 |

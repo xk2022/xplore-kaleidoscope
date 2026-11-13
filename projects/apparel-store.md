@@ -10,6 +10,7 @@
 | 負責人或團隊 | 朋友店家負責賣方、收款、出貨與開票；XK System 提供網站建置與維護方案。店家正式名稱及申請資格待提供／確認 |
 | 儲存庫／資料 | [xk2022/codex-xk-apparel-store](https://github.com/xk2022/codex-xk-apparel-store)；public 已獲授權，原碼在 main、靜態成品在 gh-pages |
 | 主要任務入口 | [產品 APP-01／#1](https://github.com/xk2022/codex-xk-apparel-store/issues/1) 為本輪唯一主要任務，已 closed／completed；codex #5 已完成協調移交並關閉 |
+| 待辦回報入口 | 沿用上列主要任務來源；尚未指定主要任務時以[本卡待確認段](#下一里程碑與待確認事項)為暫時入口。接手及狀態改變時依[回報規範](https://github.com/xk2022/codex/blob/main/REPORTING.md)向執行總管回報；本卡只維護來源與必要摘要 |
 | 狀態依據日期 | 2026-11-13 使用者公開授權、GitHub 提交／CI 及發布查核 |
 | 索引查核日期 | 2026-11-13 |
 | 候選下一里程碑 | 客戶檢視公開原型並回饋，再安排真實瀏覽器視覺／手機觸控及客戶風格驗收 |

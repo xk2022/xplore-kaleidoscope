@@ -9,6 +9,7 @@
 | 負責人或團隊 | XK；具名產品與使用者驗收負責人待確認 |
 | 儲存庫 | [codex-xk-rotaract](https://github.com/xk2022/codex-xk-rotaract) |
 | 主要任務入口 | [需求總表](https://github.com/xk2022/codex-xk-rotaract/blob/main/docs/REQUIREMENTS_MASTER.md)、[工程待辦](https://github.com/xk2022/codex-xk-rotaract/blob/main/docs/ENGINEERING_BACKLOG.md) |
+| 待辦回報入口 | 沿用上列主要任務來源；尚未指定主要任務時以[本卡待確認段](#下一里程碑與待確認事項)為暫時入口。接手及狀態改變時依[回報規範](https://github.com/xk2022/codex/blob/main/REPORTING.md)向執行總管回報；本卡只維護來源與必要摘要 |
 | 狀態依據日期 | 2026-10-20 需求總表；2026-10-21 整併紀錄（Asia/Taipei） |
 | 索引查核日期 | 2026-11-13 |
 | 查核 main | `b3b34539edc3ddf18a813b6cd950ec4d5caa4604` |
