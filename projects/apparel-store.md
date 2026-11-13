@@ -6,14 +6,14 @@
 | --- | --- |
 | 人生分類 | 生存與發展／事業與工作 |
 | 用途 | 由 XK System 協助朋友店家建立自有服飾商城 |
-| 可證實狀態 | APP-01／E2 已授權，本機原型、原碼與文件完成；GitHub 同步與託管受阻，尚無正式交易或客戶驗收 |
+| 可證實狀態 | APP-01／E2 本輪原碼與線上試作交付完成；main CI 與 gh-pages 成品驗證完成；Pages 已發布並完成 HTTP 核驗，尚無正式交易或客戶驗收 |
 | 負責人或團隊 | 朋友店家負責賣方、收款、出貨與開票；XK System 提供網站建置與維護方案。店家正式名稱及申請資格待提供／確認 |
-| 儲存庫／資料 | [xk2022/codex-xk-apparel-store](https://github.com/xk2022/codex-xk-apparel-store)；目前 public，公開／私人待使用者確認，原碼尚未推送 |
-| 主要任務入口 | [APP-01／codex #5](https://github.com/xk2022/codex/issues/5) 暫存主要協調任務；為避免公開產品細節，尚未建立產品 Issue，待可見性確認後移交 |
-| 狀態依據日期 | 2026-11-13 使用者交辦、本機驗收紀錄與 GitHub 可見性查核 |
+| 儲存庫／資料 | [xk2022/codex-xk-apparel-store](https://github.com/xk2022/codex-xk-apparel-store)；public 已獲授權，原碼在 main、靜態成品在 gh-pages |
+| 主要任務入口 | [產品 APP-01／#1](https://github.com/xk2022/codex-xk-apparel-store/issues/1) 為本輪唯一主要任務，已 closed／completed；codex #5 已完成協調移交並關閉 |
+| 狀態依據日期 | 2026-11-13 使用者公開授權、GitHub 提交／CI 及發布查核 |
 | 索引查核日期 | 2026-11-13 |
-| 候選下一里程碑 | 確認產品 Repo 可見性後交付原碼，讓客戶審閱離線原型；託管待工具恢復 |
-| 時程與授權 | APP-01／E2 假資料原型已獲「開始執行」授權；[既有日曆](https://www.google.com/calendar/event?eid=aWtya3F0b29zMWFxZmNjaDV2MmJoM3FhcW8gc3lzdGVtLnhrMjAyMkBt) 原估 2026-11-13 11:00–12:30 Asia/Taipei，非實際耗時；採購、商家申請與正式交易未啟動 |
+| 候選下一里程碑 | 客戶檢視公開原型並回饋，再安排真實瀏覽器視覺／手機觸控及客戶風格驗收 |
+| 時程與授權 | APP-01／E2 原型與原碼公開上傳均已授權；沿用[既有日曆](https://www.google.com/calendar/event?eid=aWtya3F0b29zMWFxZmNjaDV2MmJoM3FhcW8gc3lzdGVtLnhrMjAyMkBt) 原估 2026-11-13 11:00–12:30 Asia/Taipei，非實際耗時，原事件已更新〔已完成〕；採購、商家申請與正式交易未啟動 |
 
 ## 已確認需求
 
@@ -67,12 +67,13 @@
 - 下一步定庫存保留、預購延遲、一次運費計算與取消／退款規則；尚未決定的細節保留待確認，不直接啟用真實交易。
 - 其他尚待確認：品牌與素材、第一批 SKU／流量估算、是否串實體店庫存、預購供應限制，以及建置與每月維護預算。
 - E1：以已確認的自建方向完成第一版功能、商家開通清單、技術與成本方案。
-- E2／APP-01：已授權，本機可點擊原型、原碼、資料模型與驗收文件、離線審閱版已完成；驗證與交付以 [主要協調任務](https://github.com/xk2022/codex/issues/5) 為準。GitHub 同步受公開／私人選擇未定阻擋；Sites 回報 `sites_git_client_upgrade_required`，尚無託管網址。未做真實瀏覽器視覺／觸控 QA，客戶驗收待回饋。
+- E2／APP-01：公開原碼、main CI、gh-pages 靜態成品與原型文件已交付；GitHub Pages 已發布，公開網址及靜態資產已完成 HTTP 核驗。[本輪唯一產品任務 #1](https://github.com/xk2022/codex-xk-apparel-store/issues/1) 已 closed／completed；下一里程碑為客戶回饋，真實瀏覽器視覺／觸控與客戶風格驗收仍待下一階段。
 - E3：E1／E2 確認後另排真實介接與交易驗收；目前不採購、不開通收款、不部署正式商城。
 
 ## 資訊來源與追蹤
 
 - 2026-11-13 本次會話：使用者確認台灣／超商需求、自建與商品配額方向、朋友店家營運主體，以及「混單、允許訪客購買、商家開通準備暫無」，後續明確選擇預購到齊整單寄出、一次運費。此為直接答覆摘要，未補造對話網址。
 - [GitHub Pages 官方限制](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)：GitHub 管理原碼與審閱，正式商城另選適用執行環境。
-- [產品 Repo](https://github.com/xk2022/codex-xk-apparel-store) 已由使用者建立；GitHub API 查核為 public，原碼尚未推送。主要任務暫留 [APP-01／codex #5](https://github.com/xk2022/codex/issues/5)，可見性確認後再移交產品 Issue；[跨案待辦](https://github.com/xk2022/codex/blob/main/WORKBOARD.md) 只引用入口，不另建重複待辦。
-- 2026-11-13 本機 `docs/ACCEPTANCE.md` 與執行總管實跑：TypeScript／build 與 25／25 測試通過（模型、happy-dom 互動、離線產物），含 file URL 離線腳本操作；此證據不代表真實瀏覽器或外部交易驗收。
+- [產品 Repo](https://github.com/xk2022/codex-xk-apparel-store) 的 public 原碼已明確獲使用者授權；[原碼 PR #2](https://github.com/xk2022/codex-xk-apparel-store/pull/2) 合併後 main 為 `9ddcf3cbaa2dcc32b7d7eae2da366b874307467e`；gh-pages 成品為 `302f9580fa6b74f153964d8834274510f5f638cc`；[對應 main push CI](https://github.com/xk2022/codex-xk-apparel-store/actions/runs/43359111154) 成功。後續以[產品 #1](https://github.com/xk2022/codex-xk-apparel-store/issues/1) 為唯一主要任務，中心只保留歷史協調移交與連結。
+- [公開預覽](https://xk2022.github.io/codex-xk-apparel-store/) 於 2026-11-13 03:29 UTC／11:29 Asia/Taipei 回傳 HTTP 200；17 個公開 HTML／CSS／JS／map／JPEG 檔均為 HTTP 200 且與建置成品逐 byte 一致。[Pages 發布工作](https://github.com/xk2022/codex-xk-apparel-store/actions/runs/43359061053) 成功，對應上述 gh-pages 提交。
+- 2026-11-13 [產品驗收紀錄](https://github.com/xk2022/codex-xk-apparel-store/blob/9ddcf3cbaa2dcc32b7d7eae2da366b874307467e/docs/ACCEPTANCE.md)：TypeScript／build 與 25／25 測試通過（模型、happy-dom 互動、離線產物），含 file URL 離線腳本操作；此證據不代表真實瀏覽器或外部交易驗收。
