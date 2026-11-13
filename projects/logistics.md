@@ -9,6 +9,7 @@
 | 負責人或團隊 | XK；具名業務確認與維運負責人待確認 |
 | 儲存庫／資料 | [新版 codex-xk-logistic](https://github.com/xk2022/codex-xk-logistic)、[舊 xk-truck-platform](https://github.com/xk2022/xk-truck-platform)、[隆通原始文件](https://drive.google.com/drive/folders/16SEZL_Bdt9FePcj1Pu3P8yNE8aN1Wz9c) |
 | 主要任務入口 | [D01～D10 與驗收條件](https://github.com/xk2022/codex-xk-logistic/blob/main/docs/06-decisions-and-acceptance.md) |
+| 待辦回報入口 | 沿用上列主要任務來源；尚未指定主要任務時以[本卡待確認段](#下一里程碑與待確認事項)為暫時入口。接手及狀態改變時依[回報規範](https://github.com/xk2022/codex/blob/main/REPORTING.md)向執行總管回報；本卡只維護來源與必要摘要 |
 | 狀態依據日期 | 2026-10-15 新版規格；2026-10-18 工程規範提交 |
 | 索引查核日期 | 2026-11-13 |
 | 查核新版 main | `5ddd29d6b60a4a4464531a60a78ec802a969e0e8` |
