@@ -1,24 +1,61 @@
-# XploreKaleidoscope｜公司專案
+# AI Digital Company
 
-此儲存庫存放公司層級文件、專案索引與決策紀錄，作為跨專案資訊的入口。
+整合型 AI 網路公司｜創業藍圖與技術開發總部
 
-## 存放內容
+Building Digital Solutions with Web, Java & AI.
 
-- 公司層級文件：公司方向、營運流程與跨專案協作資訊。
-- [專案索引](projects/README.md)：各專案的用途、狀態，以及對應儲存庫與文件的連結；新增時使用 [專案範本](projects/TEMPLATE.md)。
-- [決策紀錄](decisions/README.md)：重要決策的背景、結論、日期與後續事項；新增時使用 [決策範本](decisions/TEMPLATE.md)。
+## Company Vision
 
-## 儲存庫分工
+以網站建置、Java 企業系統及 AI 技術整合為核心，協助企業進行數位轉型，逐步發展成整合型 AI 網路公司。
 
-- 本儲存庫：管理公司層級文件、專案索引與決策。
-- [xk2022/codex](https://github.com/xk2022/codex)：管理共用 AI 團隊規則。
-- 各產品儲存庫：保留產品程式、測試、建置設定與產品專屬文件。
+## Core Business
 
-此處以連結維護跨儲存庫索引，避免複製共用規則或產品程式，造成版本分歧。
+1. Website Development
+2. Java Enterprise Solutions
+3. System Architecture & Integration
+4. AI Business Solutions
+5. AI Agent & Workflow Automation
+6. AI SaaS Products
 
-## 維護原則
+## Business Roadmap
 
-- 文件以清楚、可追溯、方便查找為原則。
-- 專案索引應指向對應儲存庫與主要文件。
-- 決策紀錄應交代背景、結論與日期；決策變更時保留脈絡。
-- AI 協作請參閱本儲存庫的 [AGENTS.md](AGENTS.md)，並查閱共用 AI 團隊規則。
+- Phase 1：專業技術服務變現
+- Phase 2：AI 服務標準化
+- Phase 3：自有 AI 產品開發
+- Phase 4：整合型 AI 網路企業
+
+## First 90 Days
+
+Primary Goal: Monthly Revenue NT$100,000
+
+- Establish company brand and website
+- Develop service packages
+- Acquire initial customers
+- Build AI-assisted development workflows
+- Launch AI Business Assistant MVP
+- Establish recurring revenue model
+
+## Technology Stack
+
+- Java / Spring Boot
+- React / Next.js
+- PostgreSQL / MySQL
+- OpenAI API
+- Claude
+- n8n
+- Docker / GitHub
+
+## Repository Structure
+
+- docs/ — Business planning and documentation
+- projects/ — Product and client projects
+- ai-agents/ — AI agent definitions
+- automation/ — Workflow automation
+- architecture/ — System architecture
+- assets/ — Branding and visual resources
+
+## Business Target
+
+First Milestone: NT$100,000 Monthly Revenue
+
+This repository serves as the central knowledge base and development hub for building an AI-driven digital business.
