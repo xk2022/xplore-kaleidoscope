@@ -207,7 +207,7 @@ Track the following monthly:
 
 Revenue is not profit.
 
-Operating Profit = Revenue - Operating Expenses - Project Costs
+`Operating Profit = Revenue - Operating Expenses - Project Costs`
 
 Also maintain a separate cash flow forecast to account for deposits, milestone payments, taxes and delayed customer payments.
 
@@ -283,3 +283,4 @@ Commercialize XK AI Business Assistant and develop international customer acquis
 **Xplore Kaleidoscope**
 
 Explore Possibilities. Create Digital Value.
+

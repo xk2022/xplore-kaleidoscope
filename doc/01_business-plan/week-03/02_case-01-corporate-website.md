@@ -5,17 +5,17 @@
 >
 > Building Digital Solutions with Web, Java & AI.
 
-# 1. 專案概述（Project Overview）
+## 1. 專案概述（Project Overview）
 
-## 1.1 專案名稱
+### 1.1 專案名稱
 
 XK Corporate Website Showcase
 
-## 1.2 專案類型
+### 1.2 專案類型
 
 Corporate Website / Business Website
 
-## 1.3 專案定位
+### 1.3 專案定位
 
 本專案為 Xplore Kaleidoscope（以下簡稱 XK）自行規劃及開發的企業網站展示案例。
 
@@ -23,7 +23,7 @@ Corporate Website / Business Website
 
 本專案同時作為 XK 官方網站的技術實作參考，優先建立可重複使用的 Design System、Layout 及 UI Components。
 
-## 1.4 專案目的
+### 1.4 專案目的
 
 - 展示 Next.js 企業網站開發能力。
 - 展示 React Component Architecture。
@@ -36,7 +36,7 @@ Corporate Website / Business Website
 - 建立可部署至 Vercel 的實際網站。
 - 作為 XK Website Development 商業服務的展示案例。
 
-## 1.5 專案性質
+### 1.5 專案性質
 
 本案例為 XK 自行開發的 Demonstration Project。
 
@@ -44,9 +44,9 @@ Corporate Website / Business Website
 
 ---
 
-# 2. 商業需求情境（Business Scenario）
+## 2. 商業需求情境（Business Scenario）
 
-## 2.1 目標客戶
+### 2.1 目標客戶
 
 本案例主要模擬以下客戶的企業網站需求：
 
@@ -57,7 +57,7 @@ Corporate Website / Business Website
 - 海外 SMEs
 - 需要網站改版的企業
 
-## 2.2 Business Challenges
+### 2.2 Business Challenges
 
 | 問題                  | 說明                     |
 | --------------------- | ------------------------ |
@@ -69,7 +69,7 @@ Corporate Website / Business Website
 | No Lead Generation    | 缺乏有效的詢價及聯繫流程 |
 | Difficult Maintenance | 網站架構不易維護及擴充   |
 
-## 2.3 Proposed Solution
+### 2.3 Proposed Solution
 
 使用 Next.js 建立現代化企業網站，提供：
 
@@ -82,7 +82,7 @@ Corporate Website / Business Website
 - SEO 基礎架構
 - 可維護的元件化架構
 
-## 2.4 Expected Business Value
+### 2.4 Expected Business Value
 
 本展示案例希望讓潛在客戶了解 XK 可以提供：
 
@@ -100,11 +100,11 @@ Corporate Website / Business Website
 
 ---
 
-# 3. Technology Stack
+## 3. Technology Stack
 
 本專案沿用 XK 已確認的技術架構，不替換既定技術。
 
-## 3.1 Frontend
+### 3.1 Frontend
 
 | Technology   | Purpose         |
 | ------------ | --------------- |
@@ -115,7 +115,7 @@ Corporate Website / Business Website
 | shadcn/ui    | UI Components   |
 | Lucide Icons | Icon System     |
 
-## 3.2 Deployment
+### 3.2 Deployment
 
 | Technology | Purpose                |
 | ---------- | ---------------------- |
@@ -123,7 +123,7 @@ Corporate Website / Business Website
 | GitHub     | Source Code Management |
 | Git        | Version Control        |
 
-## 3.3 Backend Integration
+### 3.3 Backend Integration
 
 第一階段以前端展示及網站核心功能為主。
 
@@ -140,7 +140,7 @@ Corporate Website / Business Website
 
 `POST /api/v1/contact`
 
-## 3.4 Architecture Principles
+### 3.4 Architecture Principles
 
 - Component-based Architecture
 - Type-safe Development
@@ -152,9 +152,9 @@ Corporate Website / Business Website
 
 ---
 
-# 4. Website Information Architecture
+## 4. Website Information Architecture
 
-## 4.1 Sitemap
+### 4.1 Sitemap
 
 ```text
 /
@@ -174,7 +174,7 @@ Corporate Website / Business Website
 └── privacy/
 ```
 
-## 4.2 Page Objectives
+### 4.2 Page Objectives
 
 | Page            | Objective                    |
 | --------------- | ---------------------------- |
@@ -187,7 +187,7 @@ Corporate Website / Business Website
 | Contact         | 取得潛在客戶需求             |
 | Privacy         | 隱私權政策                   |
 
-## 4.3 Navigation
+### 4.3 Navigation
 
 主要導覽：
 
@@ -202,11 +202,11 @@ Contact 應作為明顯的主要行動入口。
 
 ---
 
-# 5. Homepage Functional Specification
+## 5. Homepage Functional Specification
 
 首頁是本案例最重要的展示頁面。
 
-## 5.1 Homepage Structure
+### 5.1 Homepage Structure
 
 ```text
 Homepage
@@ -237,7 +237,7 @@ Homepage
 └── Footer
 ```
 
-## 5.2 Hero Section
+### 5.2 Hero Section
 
 **Headline**
 
@@ -259,7 +259,7 @@ Explore Our Services
 
 View Our Work
 
-## 5.3 Introduction Section
+### 5.3 Introduction Section
 
 **Section Title**
 
@@ -269,7 +269,7 @@ Digital Solutions for Business Growth
 
 Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整合及 AI 應用，協助企業改善營運流程，建立符合未來需求的數位基礎。
 
-## 5.4 Services Section
+### 5.4 Services Section
 
 展示六項核心服務：
 
@@ -282,7 +282,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 | Maintenance Services              | 網站、後端及 AI 系統維護         |
 | AI SaaS Products                  | XK 自有 AI SaaS 產品             |
 
-## 5.5 Why Choose XK
+### 5.5 Why Choose XK
 
 建議展示以下特色：
 
@@ -294,7 +294,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 所有經驗及能力描述必須符合實際創辦人技術背景，不應虛構公司規模或團隊人數。
 
-## 5.6 Featured Portfolio
+### 5.6 Featured Portfolio
 
 首頁展示三個 Week 03 案例：
 
@@ -310,7 +310,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 - Project Category
 - View Details
 
-## 5.7 Technology Stack
+### 5.7 Technology Stack
 
 展示：
 
@@ -343,9 +343,9 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 ---
 
-# 6. UI / UX Design Specification
+## 6. UI / UX Design Specification
 
-## 6.1 Design Direction
+### 6.1 Design Direction
 
 本專案採用 XK 已確認的品牌視覺方向：
 
@@ -356,7 +356,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 - International Brand Identity
 - Consistent Typography
 
-## 6.2 Layout Principles
+### 6.2 Layout Principles
 
 - Desktop-first design planning，並確保 Mobile 使用體驗。
 - 使用一致的內容寬度。
@@ -365,7 +365,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 - 避免過度複雜的動畫。
 - 使用一致的按鈕及卡片樣式。
 
-## 6.3 Responsive Breakpoints
+### 6.3 Responsive Breakpoints
 
 沿用 Tailwind CSS 預設斷點。
 
@@ -377,7 +377,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 | Desktop       | ≥ 1024px | 完整導覽及多欄 |
 | Large Desktop | ≥ 1280px | 寬版內容配置   |
 
-## 6.4 Accessibility
+### 6.4 Accessibility
 
 基本要求：
 
@@ -391,11 +391,11 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 ---
 
-# 7. Design System Specification
+## 7. Design System Specification
 
 本專案建立可重複使用的 XK Design System。
 
-## 7.1 Color Tokens
+### 7.1 Color Tokens
 
 色彩值應集中管理，不在各元件中隨意定義。
 
@@ -417,7 +417,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 實際 HEX 色碼以 XK color-palette.md 正式版本為準。
 
-## 7.2 Typography Tokens
+### 7.2 Typography Tokens
 
 | Element | Specification  |
 | ------- | -------------- |
@@ -430,7 +430,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 字體及字級以 XK typography.md 正式版本為準。
 
-## 7.3 Spacing
+### 7.3 Spacing
 
 使用一致的間距系統。
 
@@ -444,7 +444,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 優先使用 Tailwind CSS spacing utilities。
 
-## 7.4 Component Variants
+### 7.4 Component Variants
 
 共用元件應提供一致的外觀及互動狀態：
 
@@ -458,9 +458,9 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 ---
 
-# 8. Component Specification
+## 8. Component Specification
 
-## 8.1 Layout Components
+### 8.1 Layout Components
 
 | Component  | Responsibility       |
 | ---------- | -------------------- |
@@ -470,7 +470,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 | Container  | 控制內容最大寬度     |
 | Section    | 統一區塊間距         |
 
-## 8.2 UI Components
+### 8.2 UI Components
 
 | Component      | Responsibility |
 | -------------- | -------------- |
@@ -483,7 +483,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 | Textarea       | 多行輸入       |
 | Select         | 選項選擇       |
 
-## 8.3 Business Components
+### 8.3 Business Components
 
 | Component      | Responsibility     |
 | -------------- | ------------------ |
@@ -493,7 +493,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 | ContactForm    | 聯絡表單           |
 | CTASection     | 商業轉換區塊       |
 
-## 8.4 Component Design Principles
+### 8.4 Component Design Principles
 
 - 單一職責。
 - 優先重複使用。
@@ -504,9 +504,9 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 
 ---
 
-# 9. Contact Form Specification
+## 9. Contact Form Specification
 
-## 9.1 Form Fields
+### 9.1 Form Fields
 
 | Field           | Type     | Required |
 | --------------- | -------- | -------- |
@@ -518,7 +518,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 | Message         | Textarea | Yes      |
 | Privacy Consent | Checkbox | Yes      |
 
-## 9.2 Service Options
+### 9.2 Service Options
 
 - Website Development
 - Java Enterprise Solutions
@@ -527,7 +527,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 - Maintenance Services
 - Other
 
-## 9.3 Validation
+### 9.3 Validation
 
 基本驗證：
 
@@ -538,7 +538,7 @@ Xplore Kaleidoscope 專注於企業網站建置、Java 系統開發、系統整�
 - Message 不可空白。
 - 必須同意隱私權政策。
 
-## 9.4 Submission Flow
+### 9.4 Submission Flow
 
 ```text
 User
@@ -568,7 +568,7 @@ Success / Error Response
 Frontend Feedback
 ```
 
-## 9.5 API Specification
+### 9.5 API Specification
 
 **Endpoint**
 
@@ -612,7 +612,7 @@ Frontend Feedback
 
 以上為 API 初步契約範例，正式欄位及錯誤格式應由 Frontend 與 Spring Boot Backend 一致定義。
 
-## 9.6 Security Requirements
+### 9.6 Security Requirements
 
 - 前後端均進行輸入驗證。
 - 不信任瀏覽器端傳入的資料。
@@ -625,9 +625,9 @@ Frontend Feedback
 
 ---
 
-# 10. SEO Specification
+## 10. SEO Specification
 
-## 10.1 Metadata
+### 10.1 Metadata
 
 每個主要頁面設定：
 
@@ -637,7 +637,7 @@ Frontend Feedback
 - Open Graph Metadata
 - Social Sharing Image
 
-## 10.2 Technical SEO
+### 10.2 Technical SEO
 
 - 使用 Semantic HTML。
 - 建立 sitemap.xml。
@@ -649,7 +649,7 @@ Frontend Feedback
 - 建立內部連結。
 - 設定適當的 Open Graph 資訊。
 
-## 10.3 Structured Data
+### 10.3 Structured Data
 
 視實際內容加入適當的 Schema.org 結構化資料。
 
@@ -662,7 +662,7 @@ Frontend Feedback
 
 不得加入不真實的評價或營運數據。
 
-## 10.4 Performance
+### 10.4 Performance
 
 注意：
 
@@ -675,13 +675,13 @@ Frontend Feedback
 
 ---
 
-# 11. Project Directory Structure
+## 11. Project Directory Structure
 
 建議本展示案例的專案位置：
 
 `frontend/website/`
 
-## 11.1 Directory Structure
+### 11.1 Directory Structure
 
 ```text
 frontend/
@@ -770,11 +770,11 @@ frontend/
 
 ---
 
-# 12. Development Milestones
+## 12. Development Milestones
 
 採用 MVP First 開發方式。
 
-## Milestone 1 — Project Initialization
+### Milestone 1 — Project Initialization
 
 工作內容：
 
@@ -793,7 +793,7 @@ frontend/
 - Tailwind CSS 正常運作。
 - shadcn/ui 可以正常使用。
 
-## Milestone 2 — Brand Design System
+### Milestone 2 — Brand Design System
 
 工作內容：
 
@@ -811,7 +811,7 @@ frontend/
 - 元件可重複使用。
 - Desktop / Mobile 呈現正常。
 
-## Milestone 3 — Layout Components
+### Milestone 3 — Layout Components
 
 工作內容：
 
@@ -827,7 +827,7 @@ frontend/
 - Navigation 可正常使用。
 - Mobile Menu 操作正常。
 
-## Milestone 4 — Homepage
+### Milestone 4 — Homepage
 
 工作內容：
 
@@ -846,7 +846,7 @@ frontend/
 - Portfolio 連結正常。
 - CTA 可以導向正確頁面。
 
-## Milestone 5 — Inner Pages
+### Milestone 5 — Inner Pages
 
 工作內容：
 
@@ -864,7 +864,7 @@ frontend/
 - 導覽連結正確。
 - 各頁面 Metadata 完整。
 
-## Milestone 6 — Contact Integration
+### Milestone 6 — Contact Integration
 
 工作內容：
 
@@ -882,7 +882,7 @@ frontend/
 - 不會重複送出。
 - 個人資料處理符合隱私要求。
 
-## Milestone 7 — SEO & Deployment
+### Milestone 7 — SEO & Deployment
 
 工作內容：
 
@@ -902,11 +902,11 @@ frontend/
 
 ---
 
-# 13. Development Commands
+## 13. Development Commands
 
 以下指令以專案根目錄 `frontend/website/` 為執行位置。
 
-## 13.1 Initialize Next.js
+### 13.1 Initialize Next.js
 
 ```bash
 npx create-next-app@latest frontend/website
@@ -919,7 +919,7 @@ npx create-next-app@latest frontend/website
 - Tailwind CSS：Yes
 - src/ directory：Yes
 - App Router：Yes
-- Import alias：@/\*
+- Import alias：`@/*`
 
 如果已經位於 frontend/ 目錄，則改用：
 
@@ -927,7 +927,7 @@ npx create-next-app@latest frontend/website
 npx create-next-app@latest website
 ```
 
-## 13.2 Install Dependencies
+### 13.2 Install Dependencies
 
 ```bash
 cd frontend/website
@@ -941,7 +941,7 @@ npm install
 npm install lucide-react
 ```
 
-## 13.3 Initialize shadcn/ui
+### 13.3 Initialize shadcn/ui
 
 ```bash
 npx shadcn@latest init
@@ -955,7 +955,7 @@ npx shadcn@latest init
 npx shadcn@latest add button card input textarea select
 ```
 
-## 13.4 Development
+### 13.4 Development
 
 ```bash
 npm run dev
@@ -965,19 +965,19 @@ npm run dev
 
 `http://localhost:3000`
 
-## 13.5 Production Build
+### 13.5 Production Build
 
 ```bash
 npm run build
 ```
 
-## 13.6 Production Start
+### 13.6 Production Start
 
 ```bash
 npm run start
 ```
 
-## 13.7 Code Quality
+### 13.7 Code Quality
 
 ```bash
 npx eslint .
@@ -988,7 +988,7 @@ npx tsc --noEmit
 
 ---
 
-# 14. Environment Variables
+## 14. Environment Variables
 
 前端環境變數範例：
 
@@ -1010,15 +1010,15 @@ NEXT_PUBLIC_API_BASE_URL=https://api.example.com
 
 - .env.local 不得提交 Git。
 - 不可在前端環境變數中存放 Secret。
-- NEXT*PUBLIC* 開頭的變數會公開至瀏覽器。
+- `NEXT_PUBLIC_` 開頭的變數會公開至瀏覽器。
 - 正式 API 網址應依實際部署環境設定。
 - API Secret 必須保留在 Spring Boot Backend。
 
 ---
 
-# 15. Git Workflow
+## 15. Git Workflow
 
-## 15.1 Branch Strategy
+### 15.1 Branch Strategy
 
 初期採用簡單的 Git Branch Workflow。
 
@@ -1036,7 +1036,7 @@ main
 
 一人開發初期可以直接以 main 搭配短期 Feature Branch，避免不必要的流程負擔。
 
-## 15.2 Commit Convention
+### 15.2 Commit Convention
 
 建議採用 Conventional Commits。
 
@@ -1060,7 +1060,7 @@ git commit -m "feat: implement responsive header and footer"
 git commit -m "feat: build corporate homepage"
 ```
 
-## 15.3 Pull Request
+### 15.3 Pull Request
 
 即使是一人開發，也建議使用清楚的 Commit History。
 
@@ -1075,9 +1075,9 @@ git commit -m "feat: build corporate homepage"
 
 ---
 
-# 16. Testing Strategy
+## 16. Testing Strategy
 
-## 16.1 Functional Testing
+### 16.1 Functional Testing
 
 | Feature      | Test                  |
 | ------------ | --------------------- |
@@ -1090,7 +1090,7 @@ git commit -m "feat: build corporate homepage"
 | Contact Form | 表單驗證正常          |
 | CTA          | 正確導向目標頁面      |
 
-## 16.2 Responsive Testing
+### 16.2 Responsive Testing
 
 至少測試：
 
@@ -1100,7 +1100,7 @@ git commit -m "feat: build corporate homepage"
 - Desktop：1280px
 - Large Desktop：1440px
 
-## 16.3 SEO Testing
+### 16.3 SEO Testing
 
 確認：
 
@@ -1113,7 +1113,7 @@ git commit -m "feat: build corporate homepage"
 - Heading Structure
 - Image Alt
 
-## 16.4 Performance Testing
+### 16.4 Performance Testing
 
 以 Lighthouse 作為初期檢測工具。
 
@@ -1128,7 +1128,7 @@ git commit -m "feat: build corporate homepage"
 
 ---
 
-# 17. Security & Privacy
+## 17. Security & Privacy
 
 本展示網站可能會接收潛在客戶的聯繫資訊，因此必須注意：
 
@@ -1146,7 +1146,7 @@ git commit -m "feat: build corporate homepage"
 
 ---
 
-# 18. Estimated Development Effort
+## 18. Estimated Development Effort
 
 本專案預估開發工時：
 
@@ -1168,9 +1168,9 @@ git commit -m "feat: build corporate homepage"
 
 ---
 
-# 19. Acceptance Criteria
+## 19. Acceptance Criteria
 
-## 19.1 Project Setup
+### 19.1 Project Setup
 
 - [ ] Next.js 專案建立完成。
 - [ ] TypeScript 設定完成。
@@ -1179,7 +1179,7 @@ git commit -m "feat: build corporate homepage"
 - [ ] Lucide Icons 安裝完成。
 - [ ] Git 管理正常。
 
-## 19.2 Design System
+### 19.2 Design System
 
 - [ ] XK Brand Colors 整合完成。
 - [ ] Typography 設定完成。
@@ -1187,7 +1187,7 @@ git commit -m "feat: build corporate homepage"
 - [ ] 共用 UI Components 建立完成。
 - [ ] Responsive Layout 完成。
 
-## 19.3 Website Pages
+### 19.3 Website Pages
 
 - [ ] Homepage。
 - [ ] About。
@@ -1198,7 +1198,7 @@ git commit -m "feat: build corporate homepage"
 - [ ] Contact。
 - [ ] Privacy。
 
-## 19.4 Core Functions
+### 19.4 Core Functions
 
 - [ ] Header Navigation。
 - [ ] Mobile Navigation。
@@ -1209,7 +1209,7 @@ git commit -m "feat: build corporate homepage"
 - [ ] SEO Metadata。
 - [ ] Responsive Design。
 
-## 19.5 Deployment
+### 19.5 Deployment
 
 - [ ] GitHub Repository 更新。
 - [ ] Vercel Deployment。
@@ -1222,11 +1222,11 @@ git commit -m "feat: build corporate homepage"
 
 ---
 
-# 20. Future Enhancements
+## 20. Future Enhancements
 
 第一階段完成後，再依照商業需求逐步擴充。
 
-## Phase 2
+### Phase 2
 
 - English Website
 - Blog
@@ -1234,14 +1234,14 @@ git commit -m "feat: build corporate homepage"
 - Advanced SEO
 - Analytics
 
-## Phase 3
+### Phase 3
 
 - AI Chatbot
 - Customer Portal
 - Online Booking
 - Advanced Contact Management
 
-## Phase 4
+### Phase 4
 
 - XK AI Business Assistant Integration
 - SaaS Product Portal
@@ -1252,7 +1252,7 @@ git commit -m "feat: build corporate homepage"
 
 ---
 
-# 21. Conclusion
+## 21. Conclusion
 
 XK Corporate Website Showcase 是 Xplore Kaleidoscope Week 03 的第一個核心展示案例。
 

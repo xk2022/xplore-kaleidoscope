@@ -1,6 +1,8 @@
-ASK:如果我要把你上一篇說明記錄下來，並在github上完成所需內容。你認為應該要怎麼命名repo
+# GitHub Repository 命名與專案架構
 
-ANS:
+**ASK: 如果我要把你上一篇說明記錄下來，並在github上完成所需內容。你認為應該要怎麼命名repo**
+
+**ANS:**
 
 我建議不要只用 `AI-Company` 或 `My-Startup` 這種名稱。
 
@@ -8,7 +10,9 @@ ANS:
 
 ## 一、我最推薦的 Repository 名稱
 
-首選推薦# ai-digital-company
+### 首選推薦
+
+`ai-digital-company`
 
 GitHub Repository Name
 
@@ -31,8 +35,6 @@ AI Digital Company — Business Blueprint & Development Hub
 ## 二、建議 GitHub 專案架構
 
 我建議先建立一個 Monorepo，將公司營運文件與技術開發放在同一個 Repository。
-
-text
 
 ```text
 ai-digital-company/
@@ -120,6 +122,7 @@ ai-digital-company/
 
 寫作
 
+```markdown
 # AI Digital Company
 
 **整合型 AI 網路公司｜創業藍圖與技術開發總部**
@@ -181,6 +184,7 @@ ai-digital-company/
 **First Milestone: NT$100,000 Monthly Revenue**
 
 This repository serves as the central knowledge base and development hub for building an AI-driven digital business.
+```
 
 ## 五、GitHub 建立時的建議設定
 
@@ -205,7 +209,7 @@ This repository serves as the central knowledge base and development hub for bui
 
 GitHub Digital Headquarters
 
-# ai-digital-company
+### ai-digital-company
 
 你的 AI 網路公司的數位營運總部
 

@@ -1,12 +1,14 @@
 # Xplore Kaleidoscope｜第 1 週商業企劃書
 
-Week 01 — Business Foundation本週主題：公司定位、品牌名稱、服務分類、價格規劃
+Week 01 — Business Foundation
+
+本週主題：公司定位、品牌名稱、服務分類、價格規劃
 
 本週的核心任務，是把 Xplore Kaleidoscope 從個人技術專業，正式轉化為具有市場定位、服務項目、報價標準及營收模式的整合型 AI 網路公司。
 
 第一階段營收目標
 
-# NT$100,000
+**NT$100,000**
 
 每月營收目標
 
@@ -28,15 +30,15 @@ Week 01 — Business Foundation本週主題：公司定位、品牌名稱、服�
 
 ### 1.2 公司使命與願景
 
-Mission｜企業使命
+#### Mission｜企業使命
 
 整合網站技術、企業系統工程與人工智慧，協助企業解決數位營運問題，創造具體商業價值。
 
-Vision｜企業願景
+#### Vision｜企業願景
 
 成為提供網站建置、企業系統整合、AI 智慧應用與 SaaS 產品的整合型數位科技公司。
 
-Core Values｜核心價值
+#### Core Values｜核心價值
 
 - Explore：探索科技可能性。
 - Integrate：整合不同技術與系統。
@@ -63,29 +65,29 @@ XK 的市場定位是：
 
 初期將服務分成五大類。
 
-1.  Website Development
+### 1. Website Development
 
 企業網站、品牌官網、Landing Page、Web Application、RWD 與 SEO 基礎建置。
 
 初期主要營收
 
-2.  Java Enterprise Solutions
+### 2. Java Enterprise Solutions
 
 Java、Spring Boot、REST API、企業後端系統、資料庫設計及系統重構。
 
 高價值專業服務
 
-3.  System Architecture & Integration
+### 3. System Architecture & Integration
 
 系統分析、技術規劃、API 串接、資料整合及系統架構顧問。
 
-4.  AI Business Solutions
+### 4. AI Business Solutions
 
 AI Chatbot、企業知識庫、RAG、AI Agent 及工作流程自動化。
 
 未來成長主力
 
-5.  AI SaaS Products
+### 5. AI SaaS Products
 
 XK AI Business Assistant、企業 AI 助理及訂閱型軟體產品。
 
@@ -224,8 +226,6 @@ XK AI Business Assistant、企業 AI 助理及訂閱型軟體產品。
 
 本週應完成並保存以下文件：
 
-text
-
 ```text
 docs/
 └── business-plan/
@@ -243,29 +243,29 @@ docs/
 
 第一週完成進度
 
-## 0/9
+**0/9**
 
-[ ]確認中文及英文品牌名稱
+- [ ] 確認中文及英文品牌名稱
 
-[ ]完成公司使命與願景
+- [ ] 完成公司使命與願景
 
-[ ]完成目標市場定位
+- [ ] 完成目標市場定位
 
-[ ]確定五大核心服務分類
+- [ ] 確定五大核心服務分類
 
-[ ]建立第一版服務報價表
+- [ ] 建立第一版服務報價表
 
-[ ]建立 NT$100,000 月營收模型
+- [ ] 建立 NT$100,000 月營收模型
 
-[ ]完成目標客戶輪廓
+- [ ] 完成目標客戶輪廓
 
-[ ]建立第一批潛在客戶名單
+- [ ] 建立第一批潛在客戶名單
 
-[ ]完成商業企劃書並提交 GitHub
+- [ ] 完成商業企劃書並提交 GitHub
 
 複製驗收清單
 
-## 8\. 本週最終決策
+## 8. 本週最終決策
 
 Xplore Kaleidoscope 第一階段不追求成為大型 AI 公司，而是先成為具備完整網站、Java、系統整合及 AI 導入能力的專業數位科技服務商。
 

@@ -173,6 +173,7 @@ These targets are initial assumptions and should be reviewed using actual conver
 
 ### Sales Funnel
 
+```text
 Prospect Identification
 → Initial Contact
 → Qualification
@@ -183,6 +184,7 @@ Prospect Identification
 → Project Delivery
 → Maintenance
 → Referral
+```
 
 ## 8. Weekly Customer Development KPI
 
@@ -205,16 +207,16 @@ Focus on companies with outdated websites, poor mobile experiences, or limited d
 
 Opening message:
 
-Hello,
-
-I came across your company and noticed an opportunity to improve its online presence and digital experience.
-
-I provide website development and digital integration services through Xplore Kaleidoscope.
-
-If your company is considering a website upgrade or new digital platform, I would be happy to discuss possible solutions.
-
-Best regards,
-Xplore Kaleidoscope
+> Hello,
+>
+> I came across your company and noticed an opportunity to improve its online presence and digital experience.
+>
+> I provide website development and digital integration services through Xplore Kaleidoscope.
+>
+> If your company is considering a website upgrade or new digital platform, I would be happy to discuss possible solutions.
+>
+> Best regards,\
+> Xplore Kaleidoscope
 
 ### Java Enterprise Development
 
@@ -222,16 +224,16 @@ Focus on businesses requiring backend development, system maintenance, or API in
 
 Opening message:
 
-Hello,
-
-Xplore Kaleidoscope provides Java and Spring Boot development, enterprise backend engineering, and system integration services.
-
-We help businesses improve existing systems and implement reliable software solutions.
-
-I would be glad to explore whether our technical capabilities could support your current projects.
-
-Best regards,
-Xplore Kaleidoscope
+> Hello,
+>
+> Xplore Kaleidoscope provides Java and Spring Boot development, enterprise backend engineering, and system integration services.
+>
+> We help businesses improve existing systems and implement reliable software solutions.
+>
+> I would be glad to explore whether our technical capabilities could support your current projects.
+>
+> Best regards,\
+> Xplore Kaleidoscope
 
 ### AI Business Solutions
 
@@ -239,14 +241,14 @@ Focus on businesses with repetitive information searches, document management ch
 
 Opening message:
 
-Hello,
-
-Xplore Kaleidoscope helps businesses explore practical AI applications, including enterprise knowledge assistants, document search, and workflow automation.
-
-If your team is exploring ways to improve internal productivity with AI, I would be happy to exchange ideas.
-
-Best regards,
-Xplore Kaleidoscope
+> Hello,
+>
+> Xplore Kaleidoscope helps businesses explore practical AI applications, including enterprise knowledge assistants, document search, and workflow automation.
+>
+> If your team is exploring ways to improve internal productivity with AI, I would be happy to exchange ideas.
+>
+> Best regards,\
+> Xplore Kaleidoscope
 
 ## 10. Discovery Meeting Framework
 
@@ -436,3 +438,4 @@ Do not assume that technical interest automatically means purchase intent.
 **Xplore Kaleidoscope**
 
 Explore Possibilities. Create Digital Value.
+

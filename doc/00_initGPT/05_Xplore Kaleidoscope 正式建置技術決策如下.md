@@ -1,15 +1,17 @@
-ASK:
+**ASK:**
 
-Xplore Kaleidoscope 正式建置技術決策如下：
-部署：Vercel + Cloud VPS
-前端：Next.js + Tailwind CSS + shadcn/ui
-Java AI：Spring AI
-Logo：幾何萬花筒 + XK 字母
+# Xplore Kaleidoscope 正式建置技術決策如下：
+
+- 部署：Vercel + Cloud VPS
+- 前端：Next.js + Tailwind CSS + shadcn/ui
+- Java AI：Spring AI
+- Logo：幾何萬花筒 + XK 字母
+
 請依此決策開始產生完整可執行的 GitHub 專案初始檔案、官網程式碼與 Spring Boot 專案骨架。
 
-ANS:
+**ANS:**
 
-# Xplore Kaleidoscope — GitHub 完整建置專案 v1.0
+## Xplore Kaleidoscope — GitHub 完整建置專案 v1.0
 
 技術架構已確認 開始進入實作階段
 
@@ -28,17 +30,17 @@ Xplore Kaleidoscope Digital Platform
 
 ## 1. 正式技術架構
 
-## XPLORE KALEIDOSCOPE
+### XPLORE KALEIDOSCOPE
 
 DIGITAL TECHNOLOGY & AI
 
-xplorekaleidoscope.com
+`xplorekaleidoscope.com`
 
-Vercel
+**Vercel**
 
-Next.js Corporate Website
+**Next.js Corporate Website**
 
-Frontend Layer
+**Frontend Layer**
 
 - Next.js App Router
 - TypeScript
@@ -46,9 +48,9 @@ Frontend Layer
 - shadcn/ui
 - next-intl
 
-HTTPS / REST API
+**HTTPS / REST API**
 
-Cloud VPS
+**Cloud VPS**
 
 - Docker
 - Nginx
@@ -56,19 +58,19 @@ Cloud VPS
 - Spring Security
 - Spring AI
 
-PostgreSQL
+**PostgreSQL**
 
 Business Data
 
-pgvector
+**pgvector**
 
 Knowledge Embeddings
 
-LLM API
+**LLM API**
 
 AI Inference
 
-Object Storage
+**Object Storage**
 
 Documents
 
@@ -83,11 +85,9 @@ Documents
 
 版本基準： 使用 Java 21 LTS、Spring Boot 3.x 相容版本及 Spring AI 相容版本；Next.js、Tailwind、shadcn/ui 使用初始化時的相容穩定版本。不要混用不相容的 Spring AI 與 Spring Boot 版本。
 
-# 2. GitHub Repository 最終目錄
+## 2. GitHub Repository 最終目錄
 
 採用 Monorepo，讓品牌、官網、後端、產品及部署文件都在同一個 Repository 管理。
-
-text
 
 ```text
 xplore-kaleidoscope/
@@ -158,8 +158,6 @@ xplore-kaleidoscope/
 
 建立 `brand/logo/xk-symbol.svg`：
 
-xml
-
 ```xml
 
 <svg xmlns="http://www.w3.org/2000/svg"
@@ -191,8 +189,6 @@ xml
 ```
 
 建立 `brand/logo/xk-logo.svg`：
-
-xml
 
 ```xml
 
@@ -226,8 +222,6 @@ xml
 ## 4. 根目錄初始設定
 
 `.gitignore`
-
-gitignore
 
 ```gitignore
 
@@ -268,8 +262,6 @@ credentials.json
 
 `.editorconfig`
 
-ini
-
 ```ini
 
 root = true
@@ -289,8 +281,6 @@ trim_trailing_whitespace = false
 ```
 
 根目錄 `.env.example`
-
-bash
 
 ```bash
 
@@ -312,13 +302,11 @@ NEXT_PUBLIC_API_URL=https://api.xplorekaleidoscope.com
 
 注意：`NEXT_PUBLIC_` 變數會公開到瀏覽器，只能放公開資訊，絕對不能放 AI API Key 或資料庫密碼。
 
-# 5. Next.js 官網完整 MVP
+## 5. Next.js 官網完整 MVP
 
-## 5.1 Sitemap
+### 5.1 Sitemap
 
 正式採用：
-
-text
 
 ```text
 /zh-TW
@@ -345,11 +333,9 @@ text
 
 首頁先完成，其他頁面採取可持續擴充的架構。
 
-## 5.2 初始化 Next.js
+### 5.2 初始化 Next.js
 
 在 Repository 根目錄：
-
-bash
 
 ```bash
 npx create-next-app@latest website/xk-website \
@@ -367,9 +353,7 @@ npx shadcn@latest add button card
 npm install lucide-react next-intl
 ```
 
-## 5.3 專案目錄
-
-text
+### 5.3 專案目錄
 
 ```text
 website/xk-website/
@@ -410,11 +394,9 @@ website/xk-website/
 └── package.json
 ```
 
-## 5.4 品牌主視覺
+### 5.4 品牌主視覺
 
 `src/app/globals.css`
-
-css
 
 ```css
 @import "tailwindcss";
@@ -468,11 +450,9 @@ body {
 }
 ```
 
-## 5.5 Next.js 設定
+### 5.5 Next.js 設定
 
 `src/i18n/routing.ts`
-
-typescript
 
 ```typescript
 import { defineRouting } from "next-intl/routing";
@@ -485,8 +465,6 @@ export const routing = defineRouting({
 ```
 
 `src/middleware.ts`
-
-typescript
 
 ```typescript
 import createMiddleware from "next-intl/middleware";
@@ -501,8 +479,6 @@ export const config = {
 
 `next.config.ts`
 
-typescript
-
 ```typescript
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
@@ -514,11 +490,9 @@ const nextConfig: NextConfig = {};
 export default withNextIntl(nextConfig);
 ```
 
-## 5.6 中英文內容
+### 5.6 中英文內容
 
 `messages/zh-TW.json`
-
-json
 
 ```json
 {
@@ -540,8 +514,6 @@ json
 
 `messages/en.json`
 
-json
-
 ```json
 {
   "Home": {
@@ -560,11 +532,9 @@ json
 }
 ```
 
-## 5.7 首頁 Layout
+### 5.7 首頁 Layout
 
 `src/app/[locale]/layout.tsx`
-
-tsx
 
 ```tsx
 import { NextIntlClientProvider } from "next-intl";
@@ -600,11 +570,9 @@ export default async function LocaleLayout({
 }
 ```
 
-## 5.8 官網首頁元件
+### 5.8 官網首頁元件
 
 `src/components/layout/Header.tsx`
-
-tsx
 
 ```tsx
 import Link from "next/link";
@@ -636,8 +604,6 @@ export default function Header({ locale }: { locale: string }) {
 ```
 
 `src/components/home/Hero.tsx`
-
-tsx
 
 ```tsx
 import { useTranslations } from "next-intl";
@@ -683,8 +649,6 @@ export default function Hero() {
 
 `src/components/home/About.tsx`
 
-tsx
-
 ```tsx
 import { useTranslations } from "next-intl";
 
@@ -712,8 +676,6 @@ export default function About() {
 ```
 
 `src/components/home/Services.tsx`
-
-tsx
 
 ```tsx
 const services = [
@@ -785,8 +747,6 @@ export default function Services() {
 
 `src/components/home/Product.tsx`
 
-tsx
-
 ```tsx
 import { useTranslations } from "next-intl";
 
@@ -828,8 +788,6 @@ export default function Product() {
 
 `src/components/home/Contact.tsx`
 
-tsx
-
 ```tsx
 import { useTranslations } from "next-intl";
 
@@ -860,8 +818,6 @@ export default function Contact() {
 
 `src/components/layout/Footer.tsx`
 
-tsx
-
 ```tsx
 export default function Footer() {
   return (
@@ -884,8 +840,6 @@ export default function Footer() {
 ```
 
 `src/app/[locale]/page.tsx`
-
-tsx
 
 ```tsx
 import Header from "@/components/layout/Header";
@@ -919,11 +873,9 @@ export default async function HomePage({
 }
 ```
 
-## 5.9 補齊 next-intl 設定
+### 5.9 補齊 next-intl 設定
 
 新增 `src/i18n/request.ts`：
-
-typescript
 
 ```typescript
 import { getRequestConfig } from "next-intl/server";
@@ -945,8 +897,6 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
 並在 `next.config.ts` 指定 request config：
 
-typescript
-
 ```typescript
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
@@ -958,9 +908,7 @@ const nextConfig: NextConfig = {};
 export default withNextIntl(nextConfig);
 ```
 
-## 5.10 執行官網
-
-bash
+### 5.10 執行官網
 
 ```bash
 cd website/xk-website
@@ -976,7 +924,7 @@ npm run dev
 
 這個首頁是可運行的第一版品牌展示站。聯絡功能目前使用 Email，不假裝已有後端表單儲存服務；正式接入 Spring Boot 後，再加入需求表單、驗證及防垃圾訊息。
 
-# 6. Spring Boot + Spring AI 後端
+## 6. Spring Boot + Spring AI 後端
 
 產品目錄：
 
@@ -994,11 +942,9 @@ npm run dev
 
 這裡先做成 Modular Monolith，不先拆微服務，避免一人開發時增加部署、監控及維護負擔。
 
-## 6.1 Maven 專案
+### 6.1 Maven 專案
 
 `pom.xml`
-
-xml
 
 ```xml
 
@@ -1109,9 +1055,7 @@ xml
 
 這是固定版本的基礎範例，不是聲稱它是 2026 最新版。正式執行前要確認所選 Spring Boot、Spring AI、Java 與 Maven 依賴的相容性；若採用較新 Spring AI 版本，應同步更新 BOM。
 
-## 6.2 Java Package Structure
-
-text
+### 6.2 Java Package Structure
 
 ```text
 com.xk.ai
@@ -1159,11 +1103,9 @@ com.xk.ai
 └── audit/
 ```
 
-## 6.3 Spring Boot 主程式
+### 6.3 Spring Boot 主程式
 
 `XkAiApplication.java`
-
-java
 
 ```java
 
@@ -1184,9 +1126,7 @@ public class XkAiApplication {
 }
 ```
 
-## 6.4 application.yml
-
-yaml
+### 6.4 `application.yml`
 
 ```yaml
 server:
@@ -1230,11 +1170,9 @@ management:
       show-details: never
 ```
 
-## 6.5 AI Chat API
+### 6.5 AI Chat API
 
 `ai/service/AiChatService.java`
-
-java
 
 ```java
 
@@ -1262,8 +1200,6 @@ public class AiChatService {
 ```
 
 `ai/controller/AiChatController.java`
-
-java
 
 ```java
 
@@ -1304,11 +1240,9 @@ public class AiChatController {
 }
 ```
 
-## 6.6 Health API
+### 6.6 Health API
 
 `common/controller/HealthController.java`
-
-java
 
 ```java
 
@@ -1333,11 +1267,9 @@ public class HealthController {
 
 這個 Health API 是應用程式回應檢查，不代表資料庫、AI 模型及其他依賴都已通過健康檢查。正式部署應再加入真正的 readiness/liveness 與依賴健康檢查。
 
-# 7. PostgreSQL + pgvector 開發環境
+## 7. PostgreSQL + pgvector 開發環境
 
 建立 `docker-compose.yml`：
-
-yaml
 
 ```yaml
 services:
@@ -1365,13 +1297,11 @@ volumes:
 
 注意：這份 Compose 適合本機開發；正式 VPS 部署不應直接公開 PostgreSQL，也應使用獨立的強密碼及備份策略。
 
-## 7.1 Flyway Database Migration
+### 7.1 Flyway Database Migration
 
 建立：
 
 `backend/src/main/resources/db/migration/V1__init_schema.sql`
-
-sql
 
 ```sql
 
@@ -1464,13 +1394,11 @@ CREATE INDEX idx_messages_conversation
 
 這裡先建立基本關聯結構。正式 RAG 功能還需要向量欄位、向量索引、文件處理狀態及檢索權限設計。向量維度必須依選定的 Embedding 模型確定，不能隨意固定。
 
-# 8. Docker 部署設定
+## 8. Docker 部署設定
 
-## 8.1 Spring Boot Dockerfile
+### 8.1 Spring Boot Dockerfile
 
 `backend/Dockerfile`
-
-dockerfile
 
 ```dockerfile
 
@@ -1500,11 +1428,9 @@ EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]
 ```
 
-## 8.2 Nginx Reverse Proxy
+### 8.2 Nginx Reverse Proxy
 
 `infrastructure/nginx/api.conf`
-
-nginx
 
 ```nginx
 
@@ -1542,29 +1468,29 @@ server {
 
 正式上線時，TLS 憑證應先由 ACME 工具取得，並設定自動續期。不要在憑證尚未存在時直接啟動這份 HTTPS 設定。
 
-## 8.3 VPS 部署拓樸
+### 8.3 VPS 部署拓樸
 
-Internet / DNS
+**Internet / DNS**
 
-xplorekaleidoscope.com
+`xplorekaleidoscope.com`
 
-Vercel
+**Vercel**
 
-Corporate Website
+**Corporate Website**
 
-Cloud VPS
+**Cloud VPS**
 
-API Infrastructure
+**API Infrastructure**
 
-Nginx + HTTPS
+**Nginx + HTTPS**
 
-api.xplorekaleidoscope.com
+`api.xplorekaleidoscope.com`
 
-Docker Services
+**Docker Services**
 
-Spring Boot
+**Spring Boot**
 
-PostgreSQL
+**PostgreSQL**
 
 部署安全原則：
 
@@ -1579,7 +1505,7 @@ PostgreSQL
 
 目前 AI Chat API 是開發用原型，尚未完成登入驗證、租戶授權、請求限流、成本限制與稽核，不可直接作為公開商業服務部署。
 
-# 9. 第一個產品的開發 Roadmap
+## 9. 第一個產品的開發 Roadmap
 
 產品名稱：XK AI Business Assistant。
 
@@ -1587,12 +1513,15 @@ PostgreSQL
 
 讓企業能夠上傳內部文件，透過 AI 正確回答問題，並附上答案來源。
 
-## XK AI Business Assistant MVP
+### XK AI Business Assistant MVP
 
 產品功能分階段開發
 
 1. M1 — AI Chat
-   第一優先- Spring AI ChatClient
+
+   **第一優先**
+
+   - Spring AI ChatClient
    - AI 對話 API
    - 前端聊天介面
    - 模型錯誤處理
@@ -1619,11 +1548,9 @@ PostgreSQL
 
 第一個 MVP 不要一開始就做 AI Agent、複雜工作流程、CRM、ERP 整合。先讓文件問答的準確度、來源引用及企業資料隔離做好。
 
-# 10. GitHub README 與開發啟動程序
+## 10. GitHub README 與開發啟動程序
 
 根目錄 `README.md`：
-
-markdown
 
 ````markdown
 # Xplore Kaleidoscope
@@ -1719,11 +1646,9 @@ First Milestone: NT$100,000 Monthly Revenue.
 Explore Possibilities. Create Digital Value.
 ````
 
-## 10.1 GitHub 初始化指令
+### 10.1 GitHub 初始化指令
 
 完成檔案建立後：
-
-bash
 
 ```bash
 git init
@@ -1742,7 +1667,7 @@ git push -u origin main
 
 `YOUR_GITHUB_USERNAME` 請替換成自己的 GitHub 帳號。
 
-## 10.2 建議建立 GitHub Labels
+### 10.2 建議建立 GitHub Labels
 
 | Label         | 用途      |
 | ------------- | --------- |
@@ -1756,7 +1681,7 @@ git push -u origin main
 | `bug`         | 問題修正  |
 | `enhancement` | 功能擴充  |
 
-# 11. 實際執行順序與驗收標準
+## 11. 實際執行順序與驗收標準
 
 考量你是一人全職創業，我建議分成四個可驗收的開發里程碑。
 
@@ -1767,71 +1692,71 @@ git push -u origin main
 | M3     | Spring Boot API   | Health、AI Chat 可測試   |
 | M4     | AI Assistant MVP  | 文件上傳、RAG、來源引用  |
 
-## 開發驗收清單
+### 開發驗收清單
 
 XK Development Tracker
 
 0/20
 
-品牌與 GitHub
+#### 品牌與 GitHub
 
-[ ]建立 xplore-kaleidoscope Repository
+- [ ] 建立 xplore-kaleidoscope Repository
 
-[ ]完成品牌 SVG 與色彩規範
+- [ ] 完成品牌 SVG 與色彩規範
 
-[ ]完成 README.md 與 .gitignore
+- [ ] 完成 README.md 與 .gitignore
 
-[ ]建立 GitHub Projects 與 Issues
+- [ ] 建立 GitHub Projects 與 Issues
 
-Next.js 官網
+#### Next.js 官網
 
-[ ]Next.js 專案初始化
+- [ ] Next.js 專案初始化
 
-[ ]完成中英文路由
+- [ ] 完成中英文路由
 
-[ ]完成首頁 Hero 與 Services
+- [ ] 完成首頁 Hero 與 Services
 
-[ ]完成 AI Product 區塊
+- [ ] 完成 AI Product 區塊
 
-[ ]完成 Vercel 部署
+- [ ] 完成 Vercel 部署
 
-Java / Spring AI
+#### Java / Spring AI
 
-[ ]Java 21 環境建立
+- [ ] Java 21 環境建立
 
-[ ]Spring Boot 啟動成功
+- [ ] Spring Boot 啟動成功
 
-[ ]PostgreSQL 啟動成功
+- [ ] PostgreSQL 啟動成功
 
-[ ]Flyway Migration 成功
+- [ ] Flyway Migration 成功
 
-[ ]Health API 通過測試
+- [ ] Health API 通過測試
 
-[ ]AI Chat API 通過測試
+- [ ] AI Chat API 通過測試
 
-AI 產品
+#### AI 產品
 
-[ ]文件上傳與儲存
+- [ ] 文件上傳與儲存
 
-[ ]文件切割與 Embedding
+- [ ] 文件切割與 Embedding
 
-[ ]pgvector 檢索
+- [ ] pgvector 檢索
 
-[ ]RAG 回答及來源引用
+- [ ] RAG 回答及來源引用
 
-[ ]Tenant 資料隔離與權限驗證
+- [ ] Tenant 資料隔離與權限驗證
 
 匯出開發進度
 
-# 12. 接下來最重要的三個商業考量
+## 12. 接下來最重要的三個商業考量
 
 技術建置不能與營收脫節。
 
 我建議你的第一階段維持兩條工作線：
 
-Revenue Track
+**Revenue Track**
 
-# NT$100K
+**NT$100K**
 
 每月營收目標
 
@@ -1840,9 +1765,9 @@ Revenue Track
 - AI 導入顧問
 - 維護月費
 
-Product Track
+**Product Track**
 
-# XK AI
+**XK AI**
 
 自有產品研發
 
@@ -1876,7 +1801,9 @@ Product Track
 
 ### 我建議下一個工程任務
 
-Next Engineering Milestone# XK AI Business Assistant v0.1
+**Next Engineering Milestone**
+
+#### XK AI Business Assistant v0.1
 
 優先完成真正可操作的 AI 產品，而不只是空的專案架構。
 
@@ -1889,6 +1816,7 @@ Next Engineering Milestone# XK AI Business Assistant v0.1
 5. Next.js AI Chat Dashboard。
 6. 使用者登入與企業租戶隔離。
 7. Docker Compose 一鍵啟動開發環境。
-   開始開發 XK AI Assistant v0.1
+
+開始開發 XK AI Assistant v0.1
 
 Xplore Kaleidoscope 的第一個目標，不是做出很多技術，而是建立一個能接案、能交付、能產生營收，並且逐步擁有自己 AI 產品的科技公司。
