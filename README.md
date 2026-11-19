@@ -35,6 +35,16 @@ The first 90 days establish the service offering and a testable product. NT$100,
 - Pilot XK AI Business Assistant on two documents with passage citations and an explicit “待確認” response for missing evidence
 - Establish recurring revenue model
 
+Week 04：Website & Java System Portfolio
+
+Week 05：Backend Project Initialization & Development
+
+Week 06：Database & API Integration
+
+Week 07：AI Integration & RAG
+
+Week 08：XK AI Business Assistant MVP
+
 ## Technology Stack
 
 - Java / Spring Boot
