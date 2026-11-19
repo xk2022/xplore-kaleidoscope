@@ -1,5 +1,7 @@
 # Portfolio Strategy — XK 技術作品展示策略
 
+Java 企業系統類採用 Rotaract 作為第一個展示案例，功能與驗收證據依 [Case 02 規格](03_case-02-java-enterprise-system.md) 對照。 [2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
+
 > **Xplore Kaleidoscope (XK)**  
 > Explore Possibilities. Create Digital Value.
 >
@@ -712,7 +714,7 @@ R06 AI SaaS Products
 
 ## 11. Development Principles
 
-Portfolio 開發應符合 XK 一人全職經營的實際產能。
+Portfolio 開發應符合 XK 與正職並行的一人經營的實際產能。
 
 ### 11.1 MVP First
 

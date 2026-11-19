@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — 官方網站資訊架構與網站地圖
 
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - **文件名稱：** 官方網站資訊架構與網站地圖（Website Sitemap & Information Architecture）
 - **品牌名稱：** Xplore Kaleidoscope
 - **品牌簡稱：** XK
@@ -766,9 +768,11 @@ Copyright © Xplore Kaleidoscope. All Rights Reserved.
 
 建議官網專案：
 
-`frontend/website/`
+[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
 
 目錄結構：
+
+原規劃的目錄示意；官網已獨立管理。
 
 ```text
 frontend/
@@ -914,7 +918,7 @@ frontend/
 
 ## 18. 網站開發優先順序
 
-以一人全職創業的實際產能為考量，網站初期不追求大量頁面，而是先建立能夠取得客戶的有效網站。
+以正職並行的一人創業的實際產能為考量，網站初期不追求大量頁面，而是先建立能夠取得客戶的有效網站。
 
 ### P0 — 官網初版
 
@@ -974,7 +978,7 @@ frontend/
 - Metadata 設定完成。
 - Sitemap 設定完成。
 - Robots 設定完成。
-- Vercel 部署成功。
+- 官網部署成功。
 
 ### 商業功能
 

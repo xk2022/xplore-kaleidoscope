@@ -677,9 +677,11 @@ Frontend Feedback
 
 ## 11. Project Directory Structure
 
+Case 01 為獨立示範。以下目錄用於示範專案，正式官網另由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。
+
 建議本展示案例的專案位置：
 
-`frontend/website/`
+`frontend/corporate-website-demo/`
 
 ### 11.1 Directory Structure
 
@@ -904,12 +906,12 @@ frontend/
 
 ## 13. Development Commands
 
-以下指令以專案根目錄 `frontend/website/` 為執行位置。
+以下指令以專案根目錄 `frontend/corporate-website-demo/` 為執行位置。
 
 ### 13.1 Initialize Next.js
 
 ```bash
-npx create-next-app@latest frontend/website
+npx create-next-app@latest frontend/corporate-website-demo
 ```
 
 初始化時選擇：
@@ -930,7 +932,7 @@ npx create-next-app@latest website
 ### 13.2 Install Dependencies
 
 ```bash
-cd frontend/website
+cd frontend/corporate-website-demo
 
 npm install
 ```

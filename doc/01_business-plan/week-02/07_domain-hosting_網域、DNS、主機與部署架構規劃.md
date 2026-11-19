@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — 網域、DNS、主機與部署架構規劃
 
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - 文件名稱： 網域、DNS、主機與部署架構規劃（Domain & Hosting Strategy）
 - 品牌名稱： Xplore Kaleidoscope
 - 品牌簡稱： XK
@@ -12,7 +14,7 @@
 
 本文件定義 Xplore Kaleidoscope 官方網站、後端 API、資料庫及相關服務的網域與主機部署架構。
 
-建立一套符合一人全職創業初期需求的基礎設施，兼顧：
+建立一套符合正職並行的一人創業初期需求的基礎設施，兼顧：
 
 - 部署成本。
 - 系統穩定性。
@@ -30,7 +32,7 @@
 | 項目 | 正式決策 |
 | --- | --- |
 | 品牌網域 | xplorekaleidoscope.com |
-| Repository | xplore-kaleidoscope |
+| 官網 Repository | xk2022/xk-website |
 | 前端框架 | Next.js |
 | 前端語言 | TypeScript |
 | UI | Tailwind CSS / shadcn/ui |
@@ -262,13 +264,13 @@ Vercel
 
 GitHub Repository：
 
-xplore-kaleidoscope
+xk2022/xk-website
 
 Next.js 專案位置：
 
-`frontend/website/`
+[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
 
-### 6.2 Vercel 專案設定
+### 6.2 Vercel 備選方案設定
 
 建立 Vercel Project：
 
@@ -281,7 +283,7 @@ xplore-kaleidoscope-website
 | 設定 | 值 |
 | --- | --- |
 | Framework Preset | Next.js |
-| Root Directory | frontend/website |
+| Root Directory | `.` |
 | Build Command | npm run build |
 | Install Command | npm install |
 | Output Directory | Next.js 預設 |
@@ -939,6 +941,8 @@ Spring Boot Actuator 應限制敏感端點的公開存取。
 
 ### 16.1 Repository 結構
 
+原規劃的目錄示意；官網已獨立管理。
+
 ```text
 xplore-kaleidoscope/
 │
@@ -1135,7 +1139,7 @@ Production
 
 ## 20. 結論
 
-Xplore Kaleidoscope 初期採用 Vercel + Cloud VPS 的分離式部署架構。
+Xplore Kaleidoscope 原部署提案採用 Vercel + Cloud VPS 的分離式部署架構。
 
 前端由 Vercel 負責 Next.js 網站部署，後端由 Cloud VPS 負責 Spring Boot API、資料庫及相關服務。
 

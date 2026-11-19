@@ -94,6 +94,8 @@ Prioritize relevant prospects and personalized communication rather than mass me
 
 ## 7. Six-Month Revenue Forecast
 
+Month five is the forecast for reaching the NT$100,000 monthly target. Track actual receipts separately.
+
 | Month   | Revenue Target | Main Focus                  |
 | ------- | -------------: | --------------------------- |
 | Month 1 |      NT$20,000 | Initial customers           |
@@ -128,6 +130,8 @@ Build recurring revenue through:
 MRR represents contracted monthly recurring subscription or service revenue, excluding one-time projects.
 
 ## 9. XK AI Business Assistant Revenue Strategy
+
+The pilot answers questions about one document at a time and cites the supporting passage. If the document lacks evidence, it returns “待確認” (unconfirmed). Repeat the checks with a second document before inviting the first user. Enterprise accounts and subscriptions follow the pilot.
 
 ### Product Development Stages
 

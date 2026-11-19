@@ -1,5 +1,7 @@
 # Week 03 — Website & Java System Portfolio Development
 
+Case 02 保留通用 Java 企業系統方案，第一個展示案例採用 Rotaract。兩年度版本合為同一案例，驗收證據見 [Case 02](03_case-02-java-enterprise-system.md)。 [2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
+
 > **Xplore Kaleidoscope (XK)**  
 > Explore Possibilities. Create Digital Value.
 
@@ -317,7 +319,7 @@ Week 03 的主要目標是建立 Xplore Kaleidoscope 的第一批技術作品展
 
 ## 4. GitHub Repository Structure
 
-Week 03 沿用 XK 既有 GitHub Repository：
+Week 03 方案與展示規劃文件存放於：
 
 `xplore-kaleidoscope`
 
@@ -368,7 +370,7 @@ xplore-kaleidoscope/
 
 | Directory                        | Description                |
 | -------------------------------- | -------------------------- |
-| frontend/website/                | XK 官方網站                |
+| [xk2022/xk-website](https://github.com/xk2022/xk-website) | XK 官方網站（獨立儲存庫） |
 | frontend/corporate-website-demo/ | Case 01 展示網站           |
 | frontend/enterprise-dashboard/   | Case 02 / Case 03 管理介面 |
 
@@ -470,7 +472,7 @@ Case 03 預計使用：
 | Day 5     | Integration, Testing & Documentation |               8 |
 | **Total** |                                      |          **42** |
 
-以上為初步排程，實際工時依開發複雜度調整。
+以上為工作順序，交期依創辦人正職之外可投入的工時及開發複雜度確認。
 
 ### Day 1 — Planning
 
@@ -520,7 +522,7 @@ Case 03 預計使用：
 
 ### 7.1 Solo Founder Development
 
-XK 初期採一人全職經營模式。
+XK 初期採與正職並行的一人經營模式。
 
 開發時遵循：
 
@@ -572,7 +574,7 @@ XK 初期採一人全職經營模式。
 
 三個案例完成後，將整合至 XK 官方網站：
 
-`frontend/website/`
+[xk2022/xk-website](https://github.com/xk2022/xk-website)
 
 Portfolio 頁面：
 

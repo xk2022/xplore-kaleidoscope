@@ -1,9 +1,11 @@
 # Xplore Kaleidoscope — 品牌視覺識別規範
 
+品牌定名為探索萬象科技（Xplore Kaleidoscope），使用[正式 Logo 03](../../../assets/brand/logo/)。官網程式與發布紀錄由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - **文件名稱：** 品牌視覺識別規範（Brand Identity Guidelines）
 - **品牌名稱：** Xplore Kaleidoscope
 - **品牌簡稱：** XK
-- **中文品牌名稱：** 尚未最終定案，沿用既有個人品牌
+- **中文品牌名稱：** 探索萬象科技
 - **品牌網域：** https://xplorekaleidoscope.com
 - **GitHub Repository：** xplore-kaleidoscope
 - **文件版本：** 1.0
@@ -19,7 +21,7 @@
 | --- | --- |
 | 英文品牌名稱 | Xplore Kaleidoscope |
 | 品牌簡稱 | XK |
-| 中文品牌名稱 | 尚未最終定案 |
+| 中文品牌名稱 | 探索萬象科技 |
 | 官方網域 | xplorekaleidoscope.com |
 | GitHub Repository | xplore-kaleidoscope |
 | 技術標語 | Building Digital Solutions with Web, Java & AI. |
@@ -561,6 +563,8 @@ XK AI Business Assistant
 
 建議目錄：
 
+原規劃的目錄示意；官網已獨立管理。
+
 ```text
 frontend/
 └── website/
@@ -731,7 +735,7 @@ assets/
 - 產品 UI Design System。
 - 完整品牌識別手冊。
 
-初期以完成正式 Logo 及官方網站所需素材為優先，不應因非必要的品牌延伸工作延誤網站上線。
+初期以使用核准的 Logo 03 並備妥官方網站所需素材為優先，不應因非必要的品牌延伸工作延誤網站上線。
 
 ## 12. 品牌識別驗收標準
 

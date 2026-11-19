@@ -1,5 +1,7 @@
 # Portfolio Content Strategy
 
+Case 02 的展示內容以 Rotaract 舊版至新版的演進為主，每項已交付功能附實作或驗收紀錄。參見 [Case 02](03_case-02-java-enterprise-system.md)。 [2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
+
 Xplore Kaleidoscope (XK)
 
 **Brand Slogan:** Explore Possibilities. Create Digital Value.
@@ -570,7 +572,7 @@ Portfolio 案例建議採用集中式資料管理。
 
 建議檔案：
 
-`frontend/website/src/data/projects.ts`
+官網庫內的候選路徑 `src/data/projects.ts`
 
 TypeScript 型別範例：
 

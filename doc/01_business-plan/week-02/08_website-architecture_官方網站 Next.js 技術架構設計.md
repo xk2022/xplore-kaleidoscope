@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — 官方網站技術架構設計
 
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - 文件名稱： 官方網站技術架構設計（Website Architecture）
 - 品牌名稱： Xplore Kaleidoscope
 - 品牌簡稱： XK
@@ -142,13 +144,15 @@ API Spring AI PostgreSQL
 
 Repository：
 
-xplore-kaleidoscope
+xk2022/xk-website
 
 Frontend：
 
-`frontend/website/`
+[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
 
 完整目錄：
+
+原規劃的目錄示意；官網已獨立管理。
 
 ```text
 xplore-kaleidoscope/
@@ -1073,7 +1077,7 @@ Production Deployment
 | --- | --- |
 | Project Name | xplore-kaleidoscope-website |
 | Framework | Next.js |
-| Root Directory | frontend/website |
+| Root Directory | `.` |
 | Build Command | npm run build |
 | Production Branch | main |
 
@@ -1211,9 +1215,9 @@ NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 - frontend-development-guide.md：前端開發規範。
 - deployment-guide.md：正式部署操作手冊。
 
-完成規劃後，開始建立實際專案：
+完成規劃後，實際專案位置：
 
-`frontend/website/`
+[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
 
 ## 22. 結論
 

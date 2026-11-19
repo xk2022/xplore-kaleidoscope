@@ -26,13 +26,13 @@ Building Digital Solutions with Web, Java & AI.
 
 ## First 90 Days
 
-Primary Goal: Monthly Revenue NT$100,000
+The first 90 days establish the service offering and a testable product. NT$100,000 per month is a business milestone, forecast for month five. Actual receipts are tracked separately.
 
 - Establish company brand and website
 - Develop service packages
 - Acquire initial customers
 - Build AI-assisted development workflows
-- Launch AI Business Assistant MVP
+- Pilot XK AI Business Assistant on two documents with passage citations and an explicit “待確認” response for missing evidence
 - Establish recurring revenue model
 
 ## Technology Stack
@@ -47,12 +47,11 @@ Primary Goal: Monthly Revenue NT$100,000
 
 ## Repository Structure
 
-- docs/ — Business planning and documentation
-- projects/ — Product and client projects
-- ai-agents/ — AI agent definitions
-- automation/ — Workflow automation
-- architecture/ — System architecture
-- assets/ — Branding and visual resources
+- [商業企劃](doc/01_business-plan/) — Week 01～03 的工作順序，交期依正職之外可投入的工時確認。
+- [2026-11-19 決議](doc/decisions/2026-11-19.md) — 經營模式、營收試算、文件問答試用與 Rotaract 展示依據。
+- [早期 GPT 對話](doc/00_initGPT/) — 創業規劃的歷史紀錄。
+- [正式 Logo 03](assets/brand/logo/) — 探索萬象科技（XK）的品牌素材。
+- [xk2022/xk-website](https://github.com/xk2022/xk-website) — 官網程式與部署。
 
 ## Business Target
 

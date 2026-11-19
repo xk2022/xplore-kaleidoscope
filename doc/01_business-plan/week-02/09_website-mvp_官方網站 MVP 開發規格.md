@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — 官方網站 MVP 開發規格
 
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - 文件名稱： 官方網站 MVP 開發規格（Website MVP Specification）
 - 品牌名稱： Xplore Kaleidoscope
 - 品牌簡稱： XK
@@ -109,7 +111,7 @@ Building Digital Solutions with Web, Java & AI.
 | F09 | SEO | 基礎搜尋引擎最佳化 |
 | F10 | Navigation | 全站導覽 |
 | F11 | Footer | 全站頁尾 |
-| F12 | Deployment | Vercel 正式部署 |
+| F12 | Deployment | 官網正式部署 |
 
 ### 4.2 Should Have — 建議完成
 
@@ -728,7 +730,7 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 
 ## 14. MVP 開發優先順序
 
-考量一人全職創業的產能，建議分成三個交付階段。
+考量正職並行的一人創業的產能，建議分成三個交付階段。
 
 ### Release 1 — Basic Website
 
@@ -821,7 +823,7 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 ### 16.4 Deployment Acceptance
 
 - GitHub 已同步。
-- Vercel 部署成功。
+- 官網部署成功。
 - 正式網域正常。
 - HTTPS 正常。
 - SEO Metadata 正常。
@@ -838,7 +840,7 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 - 聯絡方式可以正常使用。
 - 手機與桌面版正常。
 - SEO 基礎設定完成。
-- 正式部署至 Vercel。
+- 依官網庫的發布流程完成部署。
 - 使用正式網域。
 - GitHub 原始碼完整提交。
 - 沒有阻礙正式營運的重大問題。
@@ -855,9 +857,9 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 - deployment-guide.md
 - website-launch-checklist.md
 
-接著開始建立：
+官網實作位置：
 
-`frontend/website/`
+[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
 
 第一個實際開發目標：
 

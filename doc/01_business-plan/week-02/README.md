@@ -1,5 +1,7 @@
 # Week 02 — 網站架構、品牌視覺、網域與主機
 
+品牌定名為探索萬象科技（Xplore Kaleidoscope），使用[正式 Logo 03](../../../assets/brand/logo/)。官網程式與發布紀錄由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - 專案名稱： Xplore Kaleidoscope
 - 英文品牌： Xplore Kaleidoscope
 - 品牌標語： Explore Possibilities. Create Digital Value.
@@ -298,8 +300,7 @@ OpenAI API
 ### 6.1 專案位置
 
 ```text
-frontend/
-└── website/
+xk2022/xk-website/（儲存庫根目錄）
 ```
 
 ### 6.2 預計目錄架構
@@ -418,7 +419,7 @@ website/
 - 完成服務介紹
 - 完成聯絡頁面
 - 建立 GitHub 部署流程
-- 完成 Vercel 初次部署
+- 確認官網庫的首次部署結果
 
 ## 9. GitHub 文件與專案目錄
 
@@ -476,9 +477,9 @@ Week 02 的核心驗收目標：
 - 完成網域及主機部署規劃。
 - 建立 Next.js 官網專案。
 - 完成官方網站主要頁面初版。
-- 網站可以透過 Vercel 正常部署。
+- 網站可依官網庫設定正常部署。
 - 手機、平板及桌面瀏覽器均可正常瀏覽。
-- GitHub Repository 具備完整的 Week 02 文件及官網初版原始碼。
+- 本庫提供 Week 02 文件，官網初版原始碼由 xk2022/xk-website 管理。
 
 ## 11. 下一週工作規劃
 
@@ -510,7 +511,7 @@ Week 02 的核心任務，是將 Xplore Kaleidoscope 從商業規劃階段推進
 
 本週優先完成品牌識別、官方網站架構、網域與主機規劃，並開始開發 Next.js 官方網站。
 
-開發過程應以一人全職創業的實際產能為考量，優先建立可以展示專業能力、取得客戶詢問及創造營收的網站功能。
+開發過程應以正職並行的一人創業的實際產能為考量，優先建立可以展示專業能力、取得客戶詢問及創造營收的網站功能。
 
 初期不追求過度複雜的架構，而是建立穩定、容易維護、能夠持續擴充的數位基礎。
 

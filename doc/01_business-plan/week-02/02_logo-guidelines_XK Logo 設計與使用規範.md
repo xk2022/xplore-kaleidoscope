@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — Logo 設計與使用規範
 
+品牌定名為探索萬象科技（Xplore Kaleidoscope），使用[正式 Logo 03](../../../assets/brand/logo/)。官網程式與發布紀錄由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+
 - **文件名稱：** Logo 設計與使用規範（Logo Guidelines）
 - **品牌名稱：** Xplore Kaleidoscope
 - **品牌簡稱：** XK
@@ -74,7 +76,7 @@ Logo 必須符合以下原則：
 
 ### 3.1 主要組成
 
-正式 Logo 預計由兩個主要元素組成：
+正式 Logo 03 由兩個主要元素組成：
 
 - XK Geometric Symbol
 - Xplore Kaleidoscope Wordmark
@@ -435,7 +437,7 @@ return (
 Logo 檔案應放置於：
 
 ```text
-frontend/website/public/logo/
+public/logo/
 ```
 
 ### 9.5 Favicon

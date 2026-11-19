@@ -164,10 +164,10 @@ Example monthly revenue composition:
 
 | Revenue Source | Quantity | Price | Revenue |
 | --- | --- | --- | --- |
-| Website Project | 1 | NT$45,000 | NT$45,000 |
+| Website Project | 1 | NT$40,000 | NT$40,000 |
 | Java Project | 1 | NT$35,000 | NT$35,000 |
-| Maintenance | 4 | NT$3,000 | NT$12,000 |
-| AI Consulting | 1 | NT$8,000 | NT$8,000 |
+| Maintenance | 5 | NT$3,000 | NT$15,000 |
+| AI Consulting | 1 | NT$10,000 | NT$10,000 |
 | Total |  |  | NT$100,000 |
 
 ## 14. Profitability Management

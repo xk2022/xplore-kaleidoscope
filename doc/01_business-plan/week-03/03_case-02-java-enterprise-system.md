@@ -1,5 +1,7 @@
 # Case 02 — XK Enterprise Management System
 
+Case 02 保留為通用 Java 企業系統的方案規格。這一類的第一個展示案例採用 Rotaract，以同一案例呈現[歷年版本](https://github.com/xk2022/xkRotaract)與[新版](https://github.com/xk2022/codex-xk-rotaract)的演進。展示入社申請、審核與名冊時分別附上[工程驗證](https://github.com/xk2022/codex-xk-rotaract/blob/e3b8d3b678635541c157e4dd12aba46f57656fb0/docs/BRANCH_INTEGRATION_2026_10_21.md)與[使用者驗收](https://github.com/xk2022/codex-xk-rotaract/blob/e3b8d3b678635541c157e4dd12aba46f57656fb0/docs/2027/43-user-acceptance-walkthrough.md)，並標出實際驗收狀態。通用規格中的客戶管理、專案管理等功能，各自取得實作證據後才能列為已交付。 [2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
+
 Xplore Kaleidoscope (XK)
 
 Explore Possibilities. Create Digital Value.
@@ -1665,7 +1667,7 @@ XK Enterprise Management System 是 Xplore Kaleidoscope 自行規劃及開發的
 
 ## 23. Project Development Priorities
 
-考量 XK 為一人全職經營，應避免一次開發過多企業功能。
+考量 XK 為與正職並行的一人經營，應避免一次開發過多企業功能。
 
 建議依照以下順序執行：
 
