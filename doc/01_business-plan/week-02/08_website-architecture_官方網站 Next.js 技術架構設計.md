@@ -1,6 +1,6 @@
 # Xplore Kaleidoscope — 官方網站技術架構設計
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網現階段以 GitHub Actions 發布 GitHub Pages 靜態站，正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 - 文件名稱： 官方網站技術架構設計（Website Architecture）
 - 品牌名稱： Xplore Kaleidoscope
@@ -21,7 +21,7 @@
 - 支援未來 AI SaaS 產品整合的前端系統。
 - 具備良好 SEO 與效能的企業官方網站。
 - 能與 Java Spring Boot Backend 整合的前端應用程式。
-- 可以透過 GitHub 與 Vercel 持續部署的開發環境。
+- 可以透過 GitHub 持續部署的開發環境（階段一 GitHub Pages 靜態匯出，正式上線 Vercel）。
 
 本階段優先完成官方網站 MVP，不過度設計大型企業級前端架構。
 
@@ -40,7 +40,7 @@
 | Package Manager | npm |
 | Version Control | Git |
 | Repository | GitHub |
-| Frontend Hosting | Vercel |
+| Frontend Hosting | 階段一：GitHub Pages（靜態匯出，無 SSR 與 API routes）；正式上線：Vercel |
 | Backend | Java / Spring Boot |
 | AI Integration | Spring AI |
 | Database | PostgreSQL / MySQL |
@@ -69,7 +69,7 @@ v
 xplorekaleidoscope.com
 |
 v
-Vercel CDN
+GitHub Pages（階段一）／Vercel CDN（正式上線）
 |
 v
 Next.js App
@@ -88,7 +88,7 @@ v
 api.xplorekaleidoscope.com
 |
 v
-Nginx Reverse Proxy
+Reverse Proxy（TODO Pending，見決議第 1 節）
 |
 v
 Spring Boot Backend
@@ -138,6 +138,8 @@ API Spring AI PostgreSQL
 
 官方網站初期可以使用靜態內容，不需要為每一個頁面建立後端 API。
 
+> 託管限制（決議第 1 節）：階段一以 GitHub Pages 發布靜態匯出（`npm run build:pages`，輸出 `out/`），無法使用 Next.js 的 SSR、Route Handler（API routes）與 ISR。本文中涉及這些功能的範例，僅適用於正式上線的 Vercel 階段，切換時須重新驗收。
+
 ## 4. Next.js 專案架構
 
 ### 4.1 專案位置
@@ -148,11 +150,13 @@ xk2022/xk-website
 
 Frontend：
 
-[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
+規劃路徑為 `frontend/website/`。
+
+> TODO Pending（決議第 10 節）：xk-website 目前以 Repository 根目錄 `.` 為專案根（`package.json`、`src/` 在根目錄）。是否搬入 `frontend/website/`，或在公司庫以此路徑納管，須專案負責人決定。在此之前，本文以 `frontend/website/` 為規劃路徑，現況為 [xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄。
 
 完整目錄：
 
-原規劃的目錄示意；官網已獨立管理。
+以下為規劃目錄示意。服務明細頁為 TODO（xk-website 目前沒有服務明細頁，`/services` 為單頁）。
 
 ```text
 xplore-kaleidoscope/
@@ -180,18 +184,29 @@ xplore-kaleidoscope/
 │ │ │ │
 │ │ │ ├── services/
 │ │ │ │ ├── page.tsx
-│ │ │ │ ├── website-development/
+│ │ │ │ ├── website-development/ # TODO
 │ │ │ │ │ └── page.tsx
-│ │ │ │ ├── java-enterprise/
+│ │ │ │ ├── java-enterprise-solutions/ # TODO
 │ │ │ │ │ └── page.tsx
-│ │ │ │ ├── system-integration/
+│ │ │ │ ├── system-architecture-integration/ # TODO
 │ │ │ │ │ └── page.tsx
-│ │ │ │ ├── ai-solutions/
+│ │ │ │ ├── ai-business-solutions/ # TODO
 │ │ │ │ │ └── page.tsx
-│ │ │ │ └── maintenance/
+│ │ │ │ └── maintenance/ # TODO
 │ │ │ │ └── page.tsx
 │ │ │ │
 │ │ │ ├── solutions/
+│ │ │ │ ├── page.tsx
+│ │ │ │ └── ai-business-assistant/ # TODO
+│ │ │ │ └── page.tsx
+│ │ │ │
+│ │ │ ├── portfolio/
+│ │ │ │ ├── page.tsx
+│ │ │ │ ├── corporate-website/
+│ │ │ │ │ └── page.tsx
+│ │ │ │ ├── enterprise-management/
+│ │ │ │ │ └── page.tsx
+│ │ │ │ └── integration-hub/
 │ │ │ │ └── page.tsx
 │ │ │ │
 │ │ │ ├── contact/
@@ -258,21 +273,28 @@ xplore-kaleidoscope/
 
 ## 5. 網站路由規劃
 
-使用 Next.js App Router。
+使用 Next.js App Router。狀態依 [2026-11-20 決議](../../decisions/2026-11-20.md)第 9 節：標示「已實作」者以 xk-website 現況為依據，標示 TODO 者尚無實作依據。
 
 | URL | 頁面 | 說明 |
 | --- | --- | --- |
 | / | Home | 官方首頁 |
 | /about | About | 品牌與公司介紹 |
-| /services | Services | 全部服務 |
-| /services/website-development | Website | 網站建置 |
-| /services/java-enterprise | Java | Java 企業系統 |
-| /services/system-integration | Integration | 系統架構與整合 |
-| /services/ai-solutions | AI Solutions | AI 商業應用 |
-| /services/maintenance | Maintenance | 維護服務 |
-| /solutions | Solutions | 解決方案及產品 |
-| /contact | Contact | 聯絡我們 |
-| /privacy | Privacy | 隱私權政策 |
+| /services | Services | 服務介紹（已實作，單頁） |
+| /services/website-development | Website | 網站建置（TODO） |
+| /services/java-enterprise-solutions | Java | Java 企業系統（TODO） |
+| /services/system-architecture-integration | Integration | 系統架構與整合（TODO） |
+| /services/ai-business-solutions | AI Solutions | AI 商業應用（TODO） |
+| /services/maintenance | Maintenance | 維護服務（TODO） |
+| /solutions | Solutions | 解決方案及產品（已實作，單頁） |
+| /solutions/ai-business-assistant | AI Business Assistant | AI 商業助理（TODO） |
+| /portfolio | Portfolio | 技術作品集（已實作） |
+| /portfolio/corporate-website | Case | 展示案例詳頁（已實作） |
+| /portfolio/enterprise-management | Case | 展示案例詳頁（已實作） |
+| /portfolio/integration-hub | Case | 展示案例詳頁（已實作） |
+| /contact | Contact | 聯絡我們（已實作，尚無收件管道） |
+| /privacy | Privacy | 隱私權政策草案（已實作，公開環境 404） |
+
+其他規劃中、尚無實作依據的 URL（TODO）：`/insights`、`/insights/[slug]`、`/insights/category/[slug]`、`/en`、`/en/services`、`/en/contact`、`/login`、`/app`。
 
 未來產品商業化後，可增加：
 
@@ -657,46 +679,52 @@ export const services = [
     title: "Website Development",
     titleZh: "網站建置",
     description: "打造現代化、具備良好使用體驗的企業網站與 Web Application。",
-    href: "/services/website-development",
+    href: "/services/website-development", // TODO
   },
   {
     id: "R02",
     title: "Java Enterprise Solutions",
     titleZh: "Java 企業系統",
     description: "提供 Java、Spring Boot 與企業後端系統開發服務。",
-    href: "/services/java-enterprise",
+    href: "/services/java-enterprise-solutions", // TODO
   },
   {
     id: "R03",
     title: "System Architecture & Integration",
     titleZh: "系統架構與整合",
     description: "協助企業規劃系統架構、API 與跨系統整合。",
-    href: "/services/system-integration",
+    href: "/services/system-architecture-integration", // TODO
   },
   {
     id: "R04",
     title: "AI Business Solutions",
     titleZh: "AI 商業應用",
     description: "整合 AI、RAG 與工作流程自動化，提升企業營運效率。",
-    href: "/services/ai-solutions",
+    href: "/services/ai-business-solutions", // TODO
   },
   {
     id: "R05",
     title: "Maintenance Services",
     titleZh: "系統維護服務",
     description: "提供網站、後端、API 及 AI 系統維護服務。",
-    href: "/services/maintenance",
+    href: "/services/maintenance", // TODO
   },
 ];
 ```
 
 內容集中管理，未來增加服務時不需要在多個頁面重複維護相同資料。
 
+補充（決議第 9、11 節）：
+
+- 核心服務共六大（R01–R06）。上列範例只列 R01–R05，第六項 R06 AI SaaS 產品於 `/solutions` 呈現。
+- 上列 `href` 為規劃中的服務明細頁路徑，均為 TODO；xk-website 目前沒有服務明細頁，`/services` 為單頁。
+- xk-website 現況 `/services` 呈現五類技術服務（網站開發、Java 企業系統、系統整合與資料管理、AI 與自動化、雲端基礎架構），與六大分類的對應為 TODO。
+
 ## 11. API Integration
 
 ### 11.1 API Base URL
 
-正式 API：
+正式 API（TODO Pending：正式上線的後端與資料庫託管方式尚未決定，見決議第 1 節）：
 
 https://api.xplorekaleidoscope.com
 
@@ -710,7 +738,7 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 NEXT_PUBLIC_API_BASE_URL=http://localhost:8080
 ```
 
-正式環境應在 Vercel 設定：
+正式上線（Vercel 階段）應在 Vercel 設定。階段一 GitHub Pages 為靜態匯出，`NEXT_PUBLIC_*` 變數於建置時寫入，須在 GitHub Actions 建置步驟提供：
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://xplorekaleidoscope.com
@@ -738,13 +766,59 @@ export async function apiRequest<T>(path: string, options?: RequestInit): Promis
     },
   });
 
-  if (!response.ok) {
-    throw new Error(`API request failed: ${response.status}`);
+  // 後端失敗時仍回傳統一格式（code 為 E 開頭），先解析再判斷
+  const body = (await response.json().catch(() => null)) as ApiResponse<T> | null;
+
+  if (!body) {
+    throw new ApiError("E0500", `API request failed: ${response.status}`, response.status);
   }
 
-  return response.json() as Promise<T>;
+  if (!response.ok || body.code !== "0000") {
+    throw new ApiError(body.code, body.message, response.status);
+  }
+
+  return body.data as T;
 }
 ```
+
+統一回應格式（決議第 7 節）的型別與錯誤類別，放在 `src/types/api.ts`，由 `api-client.ts` 引入（`import { ApiError, type ApiResponse } from "@/types/api";`）：
+
+```ts
+export interface ApiResponse<T> {
+  code: string; // 成功為 "0000"；失敗為 E 開頭的四位數
+  message: string; // 可顯示的繁體中文說明
+  data: T | null; // 失敗時為 null（驗證錯誤可放欄位明細）
+  timestamp: string; // ISO 8601，含 +08:00 時區
+}
+
+export class ApiError extends Error {
+  constructor(
+    public readonly code: string,
+    message: string,
+    public readonly httpStatus: number,
+  ) {
+    super(message);
+    this.name = "ApiError";
+  }
+}
+```
+
+成功回應範例：
+
+```json
+{
+  "code": "0000",
+  "message": "成功",
+  "data": { "userId": 1001, "userName": "王小明" },
+  "timestamp": "2026-11-20T16:51:00+08:00"
+}
+```
+
+錯誤處理原則：
+
+- 以 `code` 判斷結果，`message` 可直接顯示給使用者，不含 stack trace。
+- `E04xx` 為通用請求錯誤（如 `E0401` 未認證、`E0404` 資源不存在），`E05xx` 為系統錯誤，`E1xxx` 為業務錯誤，`E2xxx` 為 AI 與外部服務。
+- `/api/v1/status` 是前端整合驗收用的業務 API，回傳上述格式。健康檢查使用後端 Actuator 的 `/actuator/health`，不屬於前端 API Client 的呼叫範圍。
 
 正式實作時應依 API 回應格式增加：
 
@@ -881,12 +955,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/services",
-    "/services/website-development",
-    "/services/java-enterprise",
-    "/services/system-integration",
-    "/services/ai-solutions",
-    "/services/maintenance",
+    "/services/website-development", // TODO
+    "/services/java-enterprise-solutions", // TODO
+    "/services/system-architecture-integration", // TODO
+    "/services/ai-business-solutions", // TODO
+    "/services/maintenance", // TODO
     "/solutions",
+    "/portfolio",
+    "/portfolio/corporate-website",
+    "/portfolio/enterprise-management",
+    "/portfolio/integration-hub",
     "/contact",
     "/privacy",
   ];
@@ -900,7 +978,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 }
 ```
 
-正式網站應避免將尚未發布的頁面加入 Sitemap。
+正式網站應避免將尚未發布的頁面加入 Sitemap。標示 TODO 的服務明細頁在實際建立前應自 `routes` 移除。
+
+靜態匯出（GitHub Pages 階段）時，`sitemap.ts` 與 `robots.ts` 須宣告 `export const dynamic = "force-static"`。
 
 ### 13.4 Robots
 
@@ -1057,7 +1137,7 @@ v
 Pull Request
 |
 v
-Vercel Preview
+Vercel Preview（正式上線階段；階段一由 GitHub Actions 建置 GitHub Pages）
 |
 v
 Review
@@ -1069,9 +1149,17 @@ v
 Production Deployment
 ```
 
-## 18. Vercel 部署設定
+## 18. 部署設定
 
-### 18.1 Project Configuration
+### 18.0 階段一：GitHub Pages
+
+- 以 GitHub Actions 執行 `npm run build:pages`，輸出 `out/`，預設路徑 `/xk-website`。
+- 靜態匯出，無 SSR、Route Handler（API routes）與 ISR。
+- 與後端串接僅限瀏覽器端呼叫公開 API（見第 11 節）。
+
+### 18.1 正式上線：Vercel Project Configuration
+
+以下為正式上線階段（決議第 1 節）的規劃。Vercel Team／Project 尚未指定，實際部署為 TODO Pending。
 
 | 項目 | 設定 |
 | --- | --- |
@@ -1097,7 +1185,7 @@ NEXT_PUBLIC_SITE_URL=https://xplorekaleidoscope.com
 NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 ```
 
-環境變數應依 Vercel 的 Production、Preview、Development 分別設定。
+正式上線後，環境變數應依 Vercel 的 Production、Preview、Development 分別設定。
 
 ## 19. 開發階段規劃
 
@@ -1157,7 +1245,8 @@ NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 ### Phase 7 — Deployment
 
 - GitHub Integration。
-- Vercel Project。
+- 階段一：GitHub Pages 靜態匯出（GitHub Actions）。
+- 正式上線：Vercel Project（TODO Pending）。
 - Domain Configuration。
 - HTTPS。
 - Production Deployment。
@@ -1193,7 +1282,8 @@ NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 ### Deployment
 
 - GitHub Repository 已連結。
-- Vercel Preview 正常。
+- 階段一：GitHub Pages 發布成功。
+- 正式上線：Vercel Preview 正常（TODO Pending）。
 - Production Deployment 成功。
 - 正式網域正常。
 - HTTPS 正常。
@@ -1215,9 +1305,7 @@ NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 - frontend-development-guide.md：前端開發規範。
 - deployment-guide.md：正式部署操作手冊。
 
-完成規劃後，實際專案位置：
-
-[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
+規劃專案位置為 `frontend/website/`；現況為 [xk2022/xk-website](https://github.com/xk2022/xk-website) Repository 根目錄（TODO Pending，見第 4.1 節）。
 
 ## 22. 結論
 
@@ -1225,7 +1313,7 @@ Xplore Kaleidoscope 官方網站採用 Next.js、React、TypeScript、Tailwind C
 
 使用 App Router 建立模組化網站架構，將 Layout、Section、Shared Components、Configuration 及 API Client 分開管理。
 
-部署方面使用 Vercel，並透過 GitHub 建立版本控制與自動部署流程。
+部署方面，階段一以 GitHub Pages 發布靜態站，正式上線採用 Vercel，並透過 GitHub 建立版本控制與自動部署流程。
 
 初期以企業形象、服務展示、SEO 及客戶聯絡為主要目標，未來再逐步整合 XK AI Business Assistant 與其他 AI SaaS 產品。
 

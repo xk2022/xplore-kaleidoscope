@@ -4,10 +4,12 @@
 
 | 元件 | 位置與流程 | 現況 |
 | --- | --- | --- |
-| XK 公司官網 | [獨立官網庫](https://github.com/xk2022/xk-website) 的 Actions 建置與發布至 GitHub Pages | 依[官網 workflow](https://github.com/xk2022/xk-website/blob/main/.github/workflows/ci.yml)管理 |
-| AI 產品前端 | Node 24 建置 Next.js，建置時指定該環境公開 API origin | 正式平台、網域與發布流程待確認。Vercel 為候選 |
-| AI 產品後端 | Maven 驗證 → 容器映像 → registry → VPS staging → 核准 production | 部署設計；實際主機、映像與 HTTPS 驗收待確認 |
-| 資料庫 | PostgreSQL 17、pgvector 0.8.5、持久化 volume；由後端透過內網連線 | 新環境須驗證實際版本、migration 與備份還原 |
+| XK 公司官網 | [獨立官網庫](https://github.com/xk2022/xk-website) 的 Actions 建置；階段一發布至 GitHub Pages，正式上線 Vercel | 階段一依[官網 workflow](https://github.com/xk2022/xk-website/blob/main/.github/workflows/ci.yml)管理；Vercel 實際部署 TODO Pending |
+| AI 產品前端 | Node 24 建置 Next.js，建置時指定該環境公開 API origin | 正式平台、網域與發布流程待確認。Vercel 為方向 |
+| AI 產品後端 | Maven 驗證 → 容器映像 → registry → VPS staging → 核准 production | 正式上線託管 TODO Pending（[決議第 1 節](../../decisions/2026-11-20.md)）；實際主機、映像與 HTTPS 驗收待確認 |
+| 資料庫 | PostgreSQL 17、pgvector 0.8.5（TODO Pending：文件基準，驗證後轉 Confirmed）、持久化 volume；由後端透過內網連線 | 正式上線託管 TODO Pending（[決議第 1 節](../../decisions/2026-11-20.md)）；新環境須驗證實際版本、migration 與備份還原 |
+
+下方 Docker Compose 與 Nginx 為本機整合、staging 與 Vercel 方案不可行時的備援範例，不是正式上線的既定方案。
 
 ## Docker Compose
 
@@ -78,7 +80,7 @@ docker compose -f compose.yml -f compose.local.yml up -d --wait postgres
 
 ## PostgreSQL、pgvector 與持久化
 
-`pgvector/pgvector:0.8.5-pg17-bookworm` 由[上游映像清單](https://github.com/pgvector/pgvector/blob/v0.8.5/README.md#docker)列出。該標籤指定擴充版本及 PostgreSQL 主版本；發布時記錄映像 digest 與執行中的精確版本。Flyway 使用具權限帳號建立擴充，例如 `V1__enable_vector.sql`：
+版本 PostgreSQL 17、pgvector 0.8.5 為 TODO Pending：文件基準，驗證後轉 Confirmed。`pgvector/pgvector:0.8.5-pg17-bookworm` 由[上游映像清單](https://github.com/pgvector/pgvector/blob/v0.8.5/README.md#docker)列出。該標籤指定擴充版本及 PostgreSQL 主版本；發布時記錄映像 digest 與執行中的精確版本。Flyway 使用具權限帳號建立擴充，例如 `V1__enable_extensions.sql`（命名見[決議第 8 節](../../decisions/2026-11-20.md)）：
 
 ```sql
 CREATE EXTENSION IF NOT EXISTS vector;
@@ -86,7 +88,7 @@ CREATE EXTENSION IF NOT EXISTS hstore;
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 ```
 
-進入 AI 階段時，以後續 migration 依 Spring AI PgVectorStore 的欄位、metadata、1536 維 embedding 與索引建立 schema。完成 migration 後，連到目標資料庫執行：
+進入 AI 階段時，以 `V3__create_vector_store.sql` 依 Spring AI PgVectorStore 的欄位、metadata、1536 維 embedding 與索引建立 schema。完成 migration 後，連到目標資料庫執行：
 
 ```sql
 SHOW server_version;
@@ -117,7 +119,7 @@ server {
 }
 ```
 
-Actuator 在內網檢查；外部用 `/api/v1/status` 驗證 TLS、Nginx 與應用的完整路徑。資料庫只在內網使用。確認檔案上限與 Spring 上傳設定相符，監測憑證到期、HTTP 錯誤、API 延遲、磁碟與資料庫連線數。
+健康檢查使用 Actuator `/actuator/health`，在內網檢查；上方 Nginx 範例只代理 `/api/v1/`，`/actuator/` 不對外開放。外部用 `/api/v1/status` 驗證 TLS、Nginx 與應用的完整路徑（見[決議第 6 節](../../decisions/2026-11-20.md)）。資料庫只在內網使用。確認檔案上限與 Spring 上傳設定相符，監測憑證到期、HTTP 錯誤、API 延遲、磁碟與資料庫連線數。
 
 ## 發布與回復
 

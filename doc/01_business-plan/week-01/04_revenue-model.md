@@ -124,7 +124,7 @@ Build recurring revenue through:
 | --------- | ---------: |
 | Month 1–2 |   NT$3,000 |
 | Month 3–4 |  NT$10,000 |
-| Month 5–6 |  NT$20,000 |
+| Month 5–6 |  NT$15,000–20,000 |
 | Long-term | NT$50,000+ |
 
 MRR represents contracted monthly recurring subscription or service revenue, excluding one-time projects.
@@ -167,10 +167,10 @@ Subscription targets should be validated through pilot customers before full com
 | Month   | Milestone                       |
 | ------- | ------------------------------- |
 | Month 1 | Customer problem validation     |
-| Month 2 | MVP architecture                |
-| Month 3 | Core RAG functionality          |
-| Month 4 | Pilot customer testing          |
-| Month 5 | Subscription and usage controls |
+| Month 2 | Single-document MVP: RAG and source references (Week 05) |
+| Month 3 | First-user pilot with two documents |
+| Month 4 | Pilot customer testing and expansion |
+| Month 5 | Subscription and usage controls (after validation) |
 | Month 6 | Initial commercial launch       |
 
 Service revenue remains the primary funding source during product development.
@@ -179,7 +179,7 @@ Service revenue remains the primary funding source during product development.
 
 As a solo founder, delivery capacity must be protected.
 
-### Suggested Weekly Allocation
+### Suggested Weekly Allocation (illustrative; adjust to actual available hours)
 
 | Activity               | Hours / Week |
 | ---------------------- | -----------: |
@@ -224,7 +224,7 @@ Also maintain a separate cash flow forecast to account for deposits, milestone p
 | Discovery Meetings      |              8 |
 | Proposals               |              5 |
 | Closed Projects         |            2–3 |
-| Recurring Revenue       |      NT$15,000 |
+| Recurring Revenue (from Month 5) |      NT$15,000 |
 | Customer Satisfaction   |           90%+ |
 | Project Delivery        |    On schedule |
 

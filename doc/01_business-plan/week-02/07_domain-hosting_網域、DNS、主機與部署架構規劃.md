@@ -1,6 +1,6 @@
 # Xplore Kaleidoscope — 網域、DNS、主機與部署架構規劃
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網現階段以 GitHub Actions 發布 GitHub Pages 靜態站，正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 - 文件名稱： 網域、DNS、主機與部署架構規劃（Domain & Hosting Strategy）
 - 品牌名稱： Xplore Kaleidoscope
@@ -14,7 +14,7 @@
 
 本文件定義 Xplore Kaleidoscope 官方網站、後端 API、資料庫及相關服務的網域與主機部署架構。
 
-建立一套符合正職並行的一人創業初期需求的基礎設施，兼顧：
+建立一套符合一人公司初期需求的基礎設施，兼顧：
 
 - 部署成本。
 - 系統穩定性。
@@ -36,21 +36,20 @@
 | 前端框架 | Next.js |
 | 前端語言 | TypeScript |
 | UI | Tailwind CSS / shadcn/ui |
-| 前端部署 | Vercel |
+| 前端部署 | 階段一：GitHub Pages 靜態站（GitHub Actions）；正式上線：Vercel |
 | 後端語言 | Java |
 | 後端框架 | Spring Boot |
 | AI 整合 | Spring AI |
-| 後端部署 | Cloud VPS |
+| 後端部署 | 正式上線託管 TODO Pending（專案負責人要求一併以 Vercel 佈署，見決議第 1 節）；Cloud VPS 為本機整合、staging 與備援範例 |
 | 資料庫 | PostgreSQL / MySQL |
 | 容器化 | Docker |
 | 原始碼管理 | GitHub |
 
 ### 2.1 基礎設施設計原則
 
-- Next.js 前端部署於 Vercel。
-- Spring Boot API 部署於 Cloud VPS。
-- 資料庫初期部署於 Cloud VPS。
-- 使用 Docker 管理後端及相關服務。
+- 官網階段一以 GitHub Actions 發布 GitHub Pages 靜態站；正式上線部署於 Vercel。
+- Spring Boot API 與資料庫的正式上線託管為 TODO Pending（要求一併以 Vercel 佈署，實作方式未定）；Cloud VPS 為本機整合、staging 與備援方案。
+- 使用 Docker 管理後端及相關服務（VPS 方案）。
 - 正式網站及 API 全面使用 HTTPS。
 - GitHub 作為程式碼及版本管理中心。
 - 所有密碼、API Keys 及憑證不得提交至 GitHub。
@@ -59,6 +58,8 @@
 ## 3. 整體部署架構
 
 ### 3.1 系統架構圖
+
+> 圖示標示：Vercel 為正式上線階段的官網託管（階段一為 GitHub Pages，使用預設網址）；Cloud VPS 為本機整合、staging 與備援範例，正式上線的後端與資料庫託管 TODO Pending（見決議第 1 節）。
 
 ```text
 Internet
@@ -72,7 +73,8 @@ DNS Provider
 | |
 | |
 Vercel Hosting Cloud VPS
-| |
+(正式上線階段) (staging / 備援範例，
+| 正式上線 TODO Pending)
 Next.js Website Nginx Reverse Proxy
 | |
 | Spring Boot API
@@ -96,9 +98,11 @@ CI / CD Workflow
 
 #### Frontend
 
-使用 Vercel 部署 Next.js 官方網站。
+階段一：以 GitHub Actions 執行 `npm run build:pages`，將靜態匯出發布至 GitHub Pages（預設路徑 `/xk-website`）。GitHub Pages 無法使用 Next.js 的 SSR 與 API routes，切換 Vercel 時須重新驗收。
 
-優點：
+正式上線：使用 Vercel 部署 Next.js 官方網站。
+
+Vercel 優點：
 
 - 支援 Next.js。
 - GitHub 整合。
@@ -109,7 +113,9 @@ CI / CD Workflow
 
 #### Backend
 
-使用 Cloud VPS 部署 Java Spring Boot API。
+> 正式上線託管 TODO Pending（見決議第 1 節）；以下 VPS 設定為本機整合、staging 與備援範例。專案負責人要求正式上線一併以 Vercel 佈署後端與資料庫，實作方式未定。Vercel Functions 官方列出的執行環境為 Node.js、Python、Ruby、Go 等，未列 Java，Spring Boot 能否於 Vercel 執行須驗證。
+
+使用 Cloud VPS 部署 Java Spring Boot API（備援／staging 方案）。
 
 優點：
 
@@ -121,7 +127,7 @@ CI / CD Workflow
 
 #### Database
 
-初期採用 Cloud VPS 上的 PostgreSQL 作為主要資料庫。
+本機整合與 staging 採用 Cloud VPS 上的 PostgreSQL（正式上線的資料庫託管 TODO Pending；可能由 Vercel Marketplace 提供，pgvector 與 Flyway 相容性待驗證）。
 
 MySQL 保留給需要相容既有系統或專案需求的情境。
 
@@ -151,8 +157,8 @@ https://www.xplorekaleidoscope.com
 
 | 子網域 | 用途 | 部署位置 | 優先級 |
 | --- | --- | --- | --- |
-| www.xplorekaleidoscope.com | 官方網站別名 | Vercel | P0 |
-| api.xplorekaleidoscope.com | 後端 API | Cloud VPS | P0 |
+| www.xplorekaleidoscope.com | 官方網站別名 | 正式上線：Vercel（階段一不使用） | P0 |
+| api.xplorekaleidoscope.com | 後端 API | TODO Pending（VPS 為 staging／備援範例） | P0 |
 | app.xplorekaleidoscope.com | AI SaaS 應用程式 | 未來規劃 | P2 |
 | admin.xplorekaleidoscope.com | 管理介面 | 未來規劃 | P2 |
 | dev.xplorekaleidoscope.com | 開發測試環境 | 視需求建立 | P2 |
@@ -185,8 +191,8 @@ DNS 管理平台與網站主機可以分開。
 
 - 網域註冊：選擇支援 DNS 管理及網域轉移的註冊商。
 - DNS：可使用 Cloudflare DNS。
-- 前端：Vercel。
-- 後端：Cloud VPS。
+- 前端：階段一 GitHub Pages（使用預設網址）；正式上線 Vercel。
+- 後端：正式上線託管 TODO Pending；VPS 為 staging／備援範例。
 
 使用 Cloudflare 時，應依 Vercel 與 VPS 的官方 DNS 指引設定記錄，不要直接套用未經確認的 IP。
 
@@ -194,11 +200,13 @@ DNS 管理平台與網站主機可以分開。
 
 以下是規劃範例，實際記錄值必須以服務商提供的資料為準。
 
+階段一使用 GitHub Pages 預設網址，不變更 DNS，也不使用品牌正式網域。正式上線時才將 `@`、`www` 指向 Vercel。下表為正式上線階段的規劃。
+
 | Type | Name | Value | 用途 |
 | --- | --- | --- | --- |
-| A | @ | Vercel 指定 IP | 根網域 |
-| CNAME | www | Vercel 指定目標 | www 網域 |
-| A | api | VPS 公開 IPv4 | API Server |
+| A | @ | Vercel 指定 IP（正式上線時才設定） | 根網域 |
+| CNAME | www | Vercel 指定目標（正式上線時才設定） | www 網域 |
+| A | api | VPS 公開 IPv4（TODO Pending：僅在採用 VPS 時設定） | API Server |
 | AAAA | api | VPS IPv6 | 選用 |
 | TXT | @ | 驗證資訊 | 網域驗證 |
 | MX | @ | 郵件服務商提供 | 電子郵件 |
@@ -248,7 +256,9 @@ nslookup api.xplorekaleidoscope.com
 - api 正確指向 VPS。
 - HTTPS 憑證正常。
 
-## 6. Vercel 前端部署
+## 6. Vercel 前端部署（正式上線階段）
+
+階段一以 GitHub Pages 發布，使用預設網址。本章為正式上線階段的規劃。
 
 ### 6.1 部署目標
 
@@ -258,7 +268,7 @@ https://xplorekaleidoscope.com
 
 部署平台：
 
-Vercel
+Vercel（Vercel Team／Project 尚未指定，TODO Pending）
 
 原始碼：
 
@@ -270,11 +280,13 @@ Next.js 專案位置：
 
 [xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
 
-### 6.2 Vercel 備選方案設定
+### 6.2 正式上線階段（Vercel）設定
+
+Vercel Team／Project 尚未指定（TODO Pending）。以下專案名稱與設定為建議值，建立前須取得專案負責人同意。
 
 建立 Vercel Project：
 
-Project Name：
+Project Name（建議，TODO Pending）：
 
 xplore-kaleidoscope-website
 
@@ -341,6 +353,8 @@ NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 `NEXT_PUBLIC_` 開頭的變數會暴露給瀏覽器，不得放入 API Secret、資料庫密碼或其他敏感資料。
 
 ## 7. Cloud VPS 後端部署
+
+> 正式上線託管 TODO Pending（見決議第 1 節）；以下 VPS 設定為本機整合、staging 與備援範例。專案負責人要求正式上線一併以 Vercel 佈署後端與資料庫，實作方式未定。Vercel Functions 官方列出的執行環境為 Node.js、Python、Ruby、Go 等，未列 Java，Spring Boot 能否於 Vercel 執行須驗證。
 
 ### 7.1 部署目標
 
@@ -448,6 +462,8 @@ Docker Compose：
 https://docs.docker.com/compose/
 
 ## 8. Docker 部署架構
+
+> 正式上線託管 TODO Pending（見決議第 1 節）；以下 VPS 設定為本機整合、staging 與備援範例。Vercel Functions 官方列出的執行環境未列 Java，Spring Boot 能否於 Vercel 執行須驗證。
 
 ### 8.1 容器化原則
 
@@ -569,12 +585,14 @@ networks:
 - PostgreSQL 不直接對公網開放。
 - Backend 只在 Docker 內部網路提供服務。
 - Nginx 負責對外接收 HTTP / HTTPS。
-- 正式部署應固定 PostgreSQL 映像版本及版本升級策略。
+- 正式部署應固定 PostgreSQL 映像版本及版本升級策略。範例的 `postgres:16` 僅為示例；文件基準版本（PostgreSQL 17、pgvector 等）為 TODO Pending：文件基準，產品庫建立後再驗證。
 - BACKEND_IMAGE 應使用明確版本標籤，不使用 latest。
 - .env 必須設定高強度密碼。
 - 上述範例尚未包含正式憑證簽發與更新程序。
 
 ## 9. Nginx Reverse Proxy
+
+> 正式上線託管 TODO Pending（見決議第 1 節）；以下 VPS 設定為本機整合、staging 與備援範例。Vercel Functions 官方列出的執行環境未列 Java，Spring Boot 能否於 Vercel 執行須驗證。
 
 ### 9.1 架構
 
@@ -627,6 +645,11 @@ http2 on;
     ssl_certificate_key
         /etc/letsencrypt/live/api.xplorekaleidoscope.com/privkey.pem;
 
+    # /actuator/ 不對外開放；對外驗證使用 /api/v1/status
+    location /actuator/ {
+        return 404;
+    }
+
     location / {
         proxy_pass http://backend:8080;
 
@@ -647,15 +670,17 @@ http2 on;
 
 正式上線前應確認 Nginx 版本支援設定的 HTTP/2 語法，並完成憑證簽發。
 
+健康檢查使用 Spring Boot Actuator 的 `/actuator/health`（可用 `/actuator/health/liveness`、`/actuator/health/readiness` 細分），僅供內網或容器健康檢查。上例 Nginx 不對外開放 `/actuator/`，對外驗證使用 `/api/v1/status`。
+
 ## 10. HTTPS / SSL 憑證
 
 ### 10.1 HTTPS 規劃
 
 | 網域 | SSL 管理 |
 | --- | --- |
-| xplorekaleidoscope.com | Vercel |
-| www.xplorekaleidoscope.com | Vercel |
-| api.xplorekaleidoscope.com | VPS |
+| xplorekaleidoscope.com | Vercel（正式上線階段） |
+| www.xplorekaleidoscope.com | Vercel（正式上線階段） |
+| api.xplorekaleidoscope.com | VPS（TODO Pending，見決議第 1 節） |
 
 ### 10.2 Vercel SSL
 
@@ -792,7 +817,7 @@ contact@xplorekaleidoscope.com
 | Local | 本機開發 | Docker / Local |
 | Preview | 前端功能預覽 | Vercel Preview |
 | Staging | 整合測試 | 獨立測試環境 |
-| Production | 正式服務 | Vercel + VPS |
+| Production | 正式服務 | 前端 Vercel；後端與資料庫 TODO Pending |
 
 ### 13.2 初期環境策略
 
@@ -811,8 +836,8 @@ contact@xplorekaleidoscope.com
 #### Production
 
 - Frontend：Vercel Production。
-- Backend：Cloud VPS。
-- Database：Cloud VPS PostgreSQL。
+- Backend：TODO Pending（要求以 Vercel 佈署；Cloud VPS 為備援）。
+- Database：TODO Pending（Cloud VPS PostgreSQL 為 staging／備援）。
 
 Staging 可在正式部署流程穩定後再建立獨立環境。
 
@@ -941,7 +966,7 @@ Spring Boot Actuator 應限制敏感端點的公開存取。
 
 ### 16.1 Repository 結構
 
-原規劃的目錄示意；官網已獨立管理。
+原規劃的目錄示意；官網已獨立管理。`frontend/website/` 為規劃路徑（決議第 10 節）。xk-website 現況以 Repository 根目錄 `.` 為專案根（TODO Pending：是否搬入 `frontend/website/` 須專案負責人決定）。
 
 ```text
 xplore-kaleidoscope/
@@ -1139,9 +1164,9 @@ Production
 
 ## 20. 結論
 
-Xplore Kaleidoscope 原部署提案採用 Vercel + Cloud VPS 的分離式部署架構。
+Xplore Kaleidoscope 原部署提案採用 Vercel + Cloud VPS 的分離式部署架構。依 2026-11-20 決議，官網階段一為 GitHub Pages，正式上線為 Vercel；後端與資料庫的正式上線託管 TODO Pending（要求一併以 Vercel 佈署），Cloud VPS 列為本機整合、staging 與備援方案。
 
-前端由 Vercel 負責 Next.js 網站部署，後端由 Cloud VPS 負責 Spring Boot API、資料庫及相關服務。
+原提案中，前端由 Vercel 負責 Next.js 網站部署，後端由 Cloud VPS 負責 Spring Boot API、資料庫及相關服務。
 
 透過 Docker、Nginx、HTTPS、GitHub 及自動化部署流程，建立容易維護且能逐步擴展的技術基礎。
 

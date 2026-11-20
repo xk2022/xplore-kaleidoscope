@@ -63,7 +63,7 @@ XK 的市場定位是：
 
 ## 2. 核心服務分類
 
-初期將服務分成五大類。
+初期將服務分成六大類（R01–R06）。
 
 ### 1. Website Development
 
@@ -87,7 +87,13 @@ AI Chatbot、企業知識庫、RAG、AI Agent 及工作流程自動化。
 
 未來成長主力
 
-### 5. AI SaaS Products
+### 5. Maintenance Services
+
+網站、Java 後端、API 監控與 AI 應用維護，採月費合約。
+
+經常性收入來源
+
+### 6. AI SaaS Products
 
 XK AI Business Assistant、企業 AI 助理及訂閱型軟體產品。
 
@@ -103,7 +109,7 @@ XK AI Business Assistant、企業 AI 助理及訂閱型軟體產品。
 | ---------------------- | ----------------- |
 | Landing Page           | NT$15,000–30,000  |
 | 品牌形象網站           | NT$30,000–60,000  |
-| 企業官方網站           | NT$50,000–100,000 |
+| 專業企業網站           | NT$60,000–100,000 |
 | 客製化 Web Application | NT$80,000 起      |
 | 網站維護               | NT$2,000–6,000/月 |
 
@@ -205,14 +211,16 @@ XK AI Business Assistant、企業 AI 助理及訂閱型軟體產品。
 
 建議每週設定：
 
-- 20 家潛在客戶名單。
-- 10 次有效接觸。
-- 3 次需求訪談。
-- 2 份正式提案。
+- 新增 20 家潛在客戶。
+- 15 次個人化聯繫。
+- 10 次客戶追蹤。
+- 2 次需求訪談。
+- 1–2 份正式提案。
+- 1–2 篇技術或商業內容。
 
 ## 6. 商業營運原則
 
-正職並行的一人創業，必須控制專案數量與交付範圍。
+一人公司必須控制專案數量與交付範圍。
 
 建議初期建立以下制度：
 
@@ -229,17 +237,19 @@ XK AI Business Assistant、企業 AI 助理及訂閱型軟體產品。
 本週應完成並保存以下文件：
 
 ```text
-docs/
-└── business-plan/
+doc/
+└── 01_business-plan/
     └── week-01/
         ├── README.md
-        ├── company-profile.md
-        ├── brand-positioning.md
-        ├── service-catalog.md
-        ├── pricing-strategy.md
-        ├── revenue-model.md
-        └── customer-development.md
+        ├── 00_公司介紹.md             / 00_company-profile.md
+        ├── 01_品牌定位.md             / 01_brand-positioning.md
+        ├── 02_服務項目.md             / 02_service-catalog.md
+        ├── 03_定價策略.md             / 03_pricing-strategy.md
+        ├── 04_營收模式.md             / 04_revenue-model.md
+        └── 05_客戶開發策略.md         / 05_customer-development.md
 ```
+
+每份文件提供繁體中文與英文兩個版本，兩者內容須保持一致。
 
 ### Week 01 驗收清單
 
@@ -253,7 +263,7 @@ docs/
 
 - [ ] 完成目標市場定位
 
-- [ ] 確定五大核心服務分類
+- [ ] 確定六大核心服務分類
 
 - [ ] 建立第一版服務報價表
 

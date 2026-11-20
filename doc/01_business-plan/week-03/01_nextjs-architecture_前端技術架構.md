@@ -4,8 +4,10 @@
 
 | 對象 | 技術與邊界 | 發布 |
 | --- | --- | --- |
-| XK 公司官網 | 品牌、服務、解決方案、作品與聯絡資訊。沿用現有設計系統，靜態頁面可獨立瀏覽 | [官網儲存庫](https://github.com/xk2022/xk-website)自行建置、靜態匯出至 GitHub Pages |
-| XK AI Business Assistant | 上傳文件、提問、檢視原文引用。瀏覽器只連產品 API，模型與資料庫憑證由後端管理 | 產品前端獨立建置；正式平台與網域待確認 |
+| XK 公司官網 | 品牌、服務、解決方案、作品與聯絡資訊。沿用現有設計系統，靜態頁面可獨立瀏覽 | [官網儲存庫](https://github.com/xk2022/xk-website)以 GitHub Actions 建置、靜態匯出。階段一發布至 GitHub Pages；正式上線改用 Vercel（實際部署 TODO Pending，見[決議第 1 節](../../decisions/2026-11-20.md)） |
+| XK AI Business Assistant | 上傳文件、提問、檢視原文引用。瀏覽器只連產品 API，模型與資料庫憑證由後端管理 | 產品前端獨立建置；正式平台與網域 TODO Pending（Vercel 為方向） |
+
+官網原始碼的規劃路徑為 `frontend/website/`。xk-website 目前以 repo 根目錄為專案根（`package.json`、`src/` 在根目錄），是否搬移為 TODO Pending（[決議第 10 節](../../decisions/2026-11-20.md)）。下表路徑相對於前端專案根目錄。
 
 ## 路由與元件
 
@@ -29,17 +31,25 @@
 NEXT_PUBLIC_API_BASE_URL=http://localhost:8080
 ```
 
-以下函式由產品 Client Component 呼叫。公開環境變數在前端建置時設定；切換環境應以該環境的 origin 重新建置。
+以下函式由產品 Client Component 呼叫。公開環境變數在前端建置時設定；切換環境應以該環境的 origin 重新建置。所有 JSON 回應使用統一格式 `{code, message, data, timestamp}`，成功為 `code === "0000"`（見[決議第 7 節](../../decisions/2026-11-20.md)）。
 
 ```typescript
+type ApiResponse<T> = {
+  code: string;
+  message: string;
+  data: T | null;
+  timestamp: string;
+};
+
 type ApiStatus = { status: string };
 
 export async function getApiStatus(): Promise<ApiStatus> {
   const origin = process.env.NEXT_PUBLIC_API_BASE_URL;
   if (!origin) throw new Error("缺少 API 位址");
   const response = await fetch(new URL("/api/v1/status", origin));
-  if (!response.ok) throw new Error(`API 回應 ${response.status}`);
-  return response.json();
+  const body: ApiResponse<ApiStatus> = await response.json();
+  if (body.code !== "0000" || !body.data) throw new Error(body.message);
+  return body.data;
 }
 ```
 
@@ -50,7 +60,7 @@ export async function getApiStatus(): Promise<ApiStatus> {
 - 官網沿用繁體中文、各頁 title／description、canonical 與既有索引政策。靜態匯出須驗證子路徑的導覽、圖片與靜態資源。
 - 採語意化標題、可見焦點、鍵盤操作及螢幕閱讀器可辨識的表單標籤；檢查手機與桌面無水平溢出。
 - 縮減 Client Component 與大型相依套件，對非首屏資源分段載入，圖片提供尺寸與替代文字。
-- 產品 CI 以 Node 24 執行 `npm ci`、lint、型別檢查與 production build。以瀏覽器開啟產品頁，確認網路面板送出 `GET /api/v1/status` 且畫面顯示其值；關閉 API 再試一次，畫面應顯示失敗。
+- 產品 CI 以 Node 24 執行 `npm ci`、lint、型別檢查與 production build。以瀏覽器開啟產品頁，確認網路面板送出 `GET /api/v1/status` 且畫面顯示回應中的 `data.status`；關閉 API 再試一次，畫面應顯示失敗。
 
 後端契約見 [Spring Boot 架構](02_springboot-architecture_後端技術架構規劃.md)，環境與發布分工見[部署架構](04_deployment-architecture_部署架構規劃.md)。
 

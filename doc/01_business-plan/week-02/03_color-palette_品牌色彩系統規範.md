@@ -1,6 +1,6 @@
 # Xplore Kaleidoscope — 品牌色彩系統規範
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網現階段以 GitHub Actions 發布 GitHub Pages 靜態站，正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 - **文件名稱：** 品牌色彩系統規範（Color Palette Guidelines）
 - **品牌名稱：** Xplore Kaleidoscope

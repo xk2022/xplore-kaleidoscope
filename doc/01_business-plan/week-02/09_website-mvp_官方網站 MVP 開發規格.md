@@ -1,6 +1,8 @@
 # Xplore Kaleidoscope — 官方網站 MVP 開發規格
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網分兩階段託管：階段一以 GitHub Actions 發布 GitHub Pages 靜態站，階段二正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。GitHub Pages 為靜態匯出，無 SSR 與 API routes，切換 Vercel 時須重新驗收。本文件中的 Vercel 設定屬正式上線階段的規劃。
+
+URL 狀態：xk-website 已實作 `/`、`/about`、`/services`（單頁）、`/solutions`（單頁）、`/portfolio`、三個 portfolio 詳頁、`/contact`、`/privacy`。`/services/<子頁>` 與 `/solutions/ai-business-assistant` 尚未實作，標示 **TODO**。
 
 - 文件名稱： 官方網站 MVP 開發規格（Website MVP Specification）
 - 品牌名稱： Xplore Kaleidoscope
@@ -55,7 +57,7 @@ Building Digital Solutions with Web, Java & AI.
 | 指標 | 初期目標 |
 | --- | --- |
 | 網站正式上線 | 1 個 |
-| 核心服務頁面 | 5 個 |
+| 核心服務頁面 | 5 個（TODO：xk-website 目前 `/services` 為單頁，尚無服務明細頁） |
 | 完成作品案例 | 2–3 個 |
 | 聯絡表單 | 1 組 |
 | SEO 基礎設定 | 完成 |
@@ -76,11 +78,11 @@ Building Digital Solutions with Web, Java & AI.
 | CSS | Tailwind CSS |
 | Components | shadcn/ui |
 | Icons | Lucide |
-| Frontend Hosting | Vercel |
+| Frontend Hosting | 階段一 GitHub Pages（靜態匯出，無 SSR、API routes）；階段二正式上線 Vercel |
 | Backend | Java / Spring Boot |
 | Database | PostgreSQL |
 | Version Control | GitHub |
-| Infrastructure | Cloud VPS / Docker |
+| Infrastructure | Docker；Cloud VPS 為 TODO Pending（備援方案，見決議第 1 節） |
 
 ### 3.1 開發原則
 
@@ -147,41 +149,40 @@ MVP 不應同時開發所有 Could Have 功能。
 ```text
 /
 ├── about/
-│
-├── services/
-│ ├── website-development/
-│ ├── java-enterprise/
-│ ├── system-integration/
-│ ├── ai-solutions/
-│ └── maintenance/
-│
-├── solutions/
-│
+├── services/                                    (單頁，已實作)
+│   ├── website-development/                     (TODO：尚未實作)
+│   ├── java-enterprise-solutions/               (TODO：尚未實作)
+│   ├── system-architecture-integration/         (TODO：尚未實作)
+│   ├── ai-business-solutions/                   (TODO：尚未實作)
+│   └── maintenance/                             (TODO：尚未實作)
+├── solutions/                                   (單頁，已實作)
 ├── portfolio/
-│
+│   ├── corporate-website/
+│   ├── enterprise-management/
+│   └── integration-hub/
 ├── contact/
-│
 └── privacy/
 ```
 
 ### 5.1 頁面說明
 
-| URL | 頁面名稱 | 優先級 |
-| --- | --- | --- |
-| / | 首頁 | P0 |
-| /services | 服務總覽 | P0 |
-| /services/website-development | 網站建置 | P0 |
-| /services/java-enterprise | Java 企業系統 | P0 |
-| /services/system-integration | 系統架構整合 | P0 |
-| /services/ai-solutions | AI 商業應用 | P0 |
-| /services/maintenance | 系統維護 | P1 |
-| /about | 關於我們 | P0 |
-| /solutions | 解決方案 | P1 |
-| /portfolio | 作品案例 | P1 |
-| /contact | 聯絡我們 | P0 |
-| /privacy | 隱私權政策 | P0 |
+| URL | 頁面名稱 | 優先級 | 實作狀態 |
+| --- | --- | --- | --- |
+| `/` | 首頁 | P0 | 已實作 |
+| `/services` | 服務總覽 | P0 | 已實作（單頁） |
+| `/services/website-development` | 網站建置 | TODO（規劃 P0） | TODO：尚未實作 |
+| `/services/java-enterprise-solutions` | Java 企業系統 | TODO（規劃 P0） | TODO：尚未實作 |
+| `/services/system-architecture-integration` | 系統架構整合 | TODO（規劃 P0） | TODO：尚未實作 |
+| `/services/ai-business-solutions` | AI 商業應用 | TODO（規劃 P0） | TODO：尚未實作 |
+| `/services/maintenance` | 系統維護 | TODO（規劃 P1） | TODO：尚未實作 |
+| `/about` | 關於我們 | P0 | 已實作 |
+| `/solutions` | 解決方案 | P1 | 已實作（單頁） |
+| `/portfolio` | 作品案例 | P1 | 已實作 |
+| `/portfolio/[slug]` | 案例詳頁 | P1 | 已實作三個 slug：`corporate-website`、`enterprise-management`、`integration-hub` |
+| `/contact` | 聯絡我們 | P0 | 已實作（尚無收件管道） |
+| `/privacy` | 隱私權政策 | P0 | 已實作（草案，公開環境 404） |
 
-P0 為正式上線前必須完成，P1 為建議在初版完成。
+P0 為正式上線前必須完成，P1 為建議在初版完成。服務明細頁於 xk-website 實作前，服務內容由 `/services` 單頁呈現。服務明細頁的 slug 以規劃文件的完整名稱為準（2026-11-20 決議第 9 節）。
 
 ## 6. Homepage 功能規格
 
@@ -226,7 +227,7 @@ Explore Possibilities. Create Digital Value.
 
 ### 6.3 Services Section
 
-展示五大核心技術服務：
+展示六大核心服務（R01–R06）：
 
 | 編號 | 服務 | 英文名稱 |
 | --- | --- | --- |
@@ -235,6 +236,9 @@ Explore Possibilities. Create Digital Value.
 | R03 | 系統架構與整合 | System Architecture & Integration |
 | R04 | AI 商業應用 | AI Business Solutions |
 | R05 | 系統維護 | Maintenance Services |
+| R06 | AI SaaS 產品 | AI SaaS Products（XK AI Business Assistant，於 `/solutions` 呈現） |
+
+備註：xk-website 的 `/services` 目前呈現五類技術服務（網站開發、Java 企業系統、系統整合與資料管理、AI 與自動化、雲端基礎架構），與六大分類（R01–R06）的對應為 **TODO**。
 
 每項服務包含：
 
@@ -278,8 +282,9 @@ Explore Possibilities. Create Digital Value.
 
 - Docker
 - GitHub
-- Vercel
-- Cloud VPS
+- GitHub Pages（階段一，靜態匯出）
+- Vercel（階段二，正式上線）
+- Cloud VPS（TODO Pending，備援方案）
 
 技術展示應著重解決問題的能力，而不是單純羅列 Logo。
 
@@ -495,12 +500,14 @@ Response：
 
 ```json
 {
-  "success": true,
-  "message": "您的需求已成功送出。"
+  "code": "0000",
+  "message": "您的需求已成功送出。",
+  "data": null,
+  "timestamp": "2026-11-20T16:51:00+08:00"
 }
 ```
 
-錯誤回應應使用一致的 HTTP Status Code 及 API Error Schema。
+錯誤回應使用統一格式 `{code, message, data, timestamp}` 與對應的 HTTP Status Code，錯誤碼見 [2026-11-20 決議](../../decisions/2026-11-20.md)。聯絡表單目前尚無收件管道（TODO，見 xk-website 的 `/contact`）。
 
 ### 8.6 安全要求
 
@@ -565,10 +572,10 @@ Response：
 
 沿用：
 
-- brand-identity.md
-- logo-guidelines.md
-- color-palette.md
-- typography.md
+- `01_brand-identity_品牌視覺識別規範.md`
+- `02_logo-guidelines_XK Logo 設計與使用規範.md`
+- `03_color-palette_品牌色彩系統規範.md`
+- `04_typography_品牌字體與排版規範.md`
 
 ### 10.2 設計原則
 
@@ -686,12 +693,12 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 
 - About Page。
 - Services Page。
-- Website Development Page。
-- Java Enterprise Page。
-- System Integration Page。
-- AI Solutions Page。
-- Maintenance Page。
-- Solutions Page。
+- Website Development Page（TODO：尚未實作）。
+- Java Enterprise Page（TODO：尚未實作）。
+- System Integration Page（TODO：尚未實作）。
+- AI Solutions Page（TODO：尚未實作）。
+- Maintenance Page（TODO：尚未實作）。
+- Solutions Page（已實作單頁）。
 - Portfolio Page。
 - Contact Page。
 - Privacy Page。
@@ -721,7 +728,8 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 ### Phase 8 — Deployment
 
 - GitHub Repository。
-- Vercel Project。
+- GitHub Pages 發布（階段一，`npm run build:pages`，靜態匯出）。
+- Vercel Project（階段二，Project 尚未指定，TODO Pending）。
 - Environment Variables。
 - Domain Configuration。
 - HTTPS。
@@ -730,7 +738,7 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 
 ## 14. MVP 開發優先順序
 
-考量正職並行的一人創業的產能，建議分成三個交付階段。
+考量一人公司的產能，建議分成三個交付階段。
 
 ### Release 1 — Basic Website
 
@@ -743,7 +751,7 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 - 聯絡頁面。
 - RWD。
 - 基礎 SEO。
-- Vercel 部署。
+- 部署（階段一 GitHub Pages，階段二正式上線 Vercel）。
 
 ### Release 2 — Business Website
 
@@ -857,9 +865,9 @@ SEO 內容應以實際服務能力及客戶需求為基礎，不進行關鍵字�
 - deployment-guide.md
 - website-launch-checklist.md
 
-官網實作位置：
+官網規劃路徑：`frontend/website/`。
 
-[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
+現況：[xk2022/xk-website](https://github.com/xk2022/xk-website) 以 repo 根目錄為專案根（TODO Pending，待專案負責人決定是否搬移）。
 
 第一個實際開發目標：
 

@@ -1,6 +1,6 @@
 # Week 02 — 網站架構、品牌視覺、網域與主機
 
-品牌定名為探索萬象科技（Xplore Kaleidoscope），使用[正式 Logo 03](../../../assets/brand/logo/)。官網程式與發布紀錄由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+品牌定名為探索萬象科技（Xplore Kaleidoscope），使用[正式 Logo 03](../../../assets/brand/logo/)。官網程式與發布紀錄由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。 官網分兩階段託管：階段一以 GitHub Actions 發布 GitHub Pages 靜態站，階段二正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。GitHub Pages 為靜態匯出，無 SSR 與 API routes。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 - 專案名稱： Xplore Kaleidoscope
 - 英文品牌： Xplore Kaleidoscope
@@ -27,7 +27,7 @@
 - 確認網域、DNS 及部署架構。
 - 建立 Next.js 官網專案。
 - 完成第一版 Responsive 官方網站。
-- 建立 GitHub 原始碼管理及 Vercel 部署流程。
+- 建立 GitHub 原始碼管理及部署流程（階段一 GitHub Pages，階段二正式上線 Vercel）。
 
 ### 1.2 本週交付成果
 
@@ -67,10 +67,10 @@ Xplore Kaleidoscope 是整合網站開發、Java 企業系統、系統架構、A
 
 | 文件 | 說明 | 預定位置 |
 | --- | --- | --- |
-| `brand-identity.md` | 完整品牌識別規範 | `week-02/` |
-| `logo-guidelines.md` | Logo 設計與使用規範 | `week-02/` |
-| `color-palette.md` | 品牌色彩系統 | `week-02/` |
-| `typography.md` | 字體與排版規範 | `week-02/` |
+| `01_brand-identity_品牌視覺識別規範.md` | 完整品牌識別規範 | `week-02/` |
+| `02_logo-guidelines_XK Logo 設計與使用規範.md` | Logo 設計與使用規範 | `week-02/` |
+| `03_color-palette_品牌色彩系統規範.md` | 品牌色彩系統 | `week-02/` |
+| `04_typography_品牌字體與排版規範.md` | 字體與排版規範 | `week-02/` |
 
 ### 2.4 品牌素材
 
@@ -120,7 +120,7 @@ Xplore Kaleidoscope 官方網站是公司的主要數位門面，也是初期客
 | CSS Framework | Tailwind CSS |
 | UI Components | shadcn/ui |
 | Icon Library | Lucide Icons |
-| 前端部署 | Vercel |
+| 前端部署 | 階段一 GitHub Pages（靜態匯出，無 SSR、API routes）；階段二正式上線 Vercel |
 | 原始碼管理 | GitHub |
 | 後端 API | Java Spring Boot |
 | 資料庫 | PostgreSQL |
@@ -130,12 +130,18 @@ Xplore Kaleidoscope 官方網站是公司的主要數位門面，也是初期客
 | 頁面 | 路徑 | 說明 |
 | --- | --- | --- |
 | 首頁 | `/` | 品牌介紹及主要服務 |
-| 服務項目 | `/services` | 六大服務分類 |
-| AI 解決方案 | `/solutions` | AI 及企業自動化服務 |
+| 服務項目 | `/services` | 服務介紹（單頁）；六大核心服務中的 R01–R05，R06 AI SaaS 產品於 `/solutions` 呈現 |
+| AI 解決方案 | `/solutions` | AI 及企業自動化服務（單頁） |
+| 作品集 | `/portfolio` | 技術作品集；詳頁 slug：`corporate-website`、`enterprise-management`、`integration-hub` |
 | 關於我們 | `/about` | 公司介紹與技術能力 |
-| 聯絡我們 | `/contact` | 客戶詢問與聯絡表單 |
+| 聯絡我們 | `/contact` | 客戶詢問與聯絡表單（尚無收件管道） |
+| 隱私權政策 | `/privacy` | 草案（公開環境 404） |
 
-初期優先完成首頁、服務項目、AI 解決方案、關於我們及聯絡我們。
+以上為 xk-website 已實作的 URL，依 [2026-11-20 決議](../../decisions/2026-11-20.md)第 9 節。`/services/<子頁>`、`/solutions/ai-business-assistant`、`/insights*`、`/en*`、`/login`、`/app` 尚未實作，列為 **TODO**，詳見 `05_website-sitemap_官方網站資訊架構與網站地圖.md`。
+
+備註：xk-website 的 `/services` 目前呈現五類技術服務（網站開發、Java 企業系統、系統整合與資料管理、AI 與自動化、雲端基礎架構），與六大分類的對應為 **TODO**。
+
+初期優先完成首頁、服務項目、AI 解決方案、作品集、關於我們、聯絡我們及隱私權政策。
 
 ### 3.5 首頁內容規劃
 
@@ -216,7 +222,7 @@ Building Digital Solutions with Web, Java & AI.
 
 採用前後端分離架構。
 
-Frontend：Vercel
+Frontend：階段一 GitHub Pages（靜態匯出，無 SSR、API routes），階段二正式上線 Vercel
 
 負責：
 
@@ -225,7 +231,7 @@ Frontend：Vercel
 - 靜態資源及前端部署。
 - 網站建置與發布。
 
-Backend：Cloud VPS
+Backend：Cloud VPS（TODO Pending：決議第 1 節要求正式上線的後端與資料庫一併以 Vercel 佈署，實作方式尚未決定；Cloud VPS 改列為備援方案）
 
 負責：
 
@@ -300,13 +306,15 @@ OpenAI API
 ### 6.1 專案位置
 
 ```text
-xk2022/xk-website/（儲存庫根目錄）
+frontend/website/
 ```
+
+規劃路徑為 `frontend/website/`。現況：[xk2022/xk-website](https://github.com/xk2022/xk-website) 以 repo 根目錄為專案根（`package.json`、`src/` 在根目錄）。是否搬入 `frontend/website/` 為 **TODO Pending**，待專案負責人決定。
 
 ### 6.2 預計目錄架構
 
 ```text
-website/
+frontend/website/
 ├── public/
 │   ├── images/
 │   ├── icons/
@@ -384,28 +392,30 @@ website/
 
 ### 8.1 品牌識別
 
-- `brand-identity.md`
-- `logo-guidelines.md`
-- `color-palette.md`
-- `typography.md`
+- `01_brand-identity_品牌視覺識別規範.md`
+- `02_logo-guidelines_XK Logo 設計與使用規範.md`
+- `03_color-palette_品牌色彩系統規範.md`
+- `04_typography_品牌字體與排版規範.md`
 - XK Logo 初版
 - Favicon
 
 ### 8.2 網站規劃
 
-- `website-sitemap.md`
-- `homepage-copywriting.md`
-- `website-architecture.md`
+- `05_website-sitemap_官方網站資訊架構與網站地圖.md`
+- `06_homepage-copywriting_官方網站首頁文案規劃.md`
+- `08_website-architecture_官方網站 Next.js 技術架構設計.md`
+- `09_website-mvp_官方網站 MVP 開發規格.md`
 - 官網頁面規劃
 - 首頁 UI 設計方向
 
 ### 8.3 網域及主機
 
-- `domain-hosting.md`
+- `07_domain-hosting_網域、DNS、主機與部署架構規劃.md`
 - 確認網域管理權限
 - DNS 規劃
-- Vercel 專案設定
-- Cloud VPS 規劃
+- GitHub Pages 發布設定（階段一）
+- Vercel 專案設定（階段二，Project 尚未指定）
+- Cloud VPS 規劃（TODO Pending，備援方案）
 - HTTPS 部署規劃
 
 ### 8.4 官網開發
@@ -429,33 +439,37 @@ website/
 xplore-kaleidoscope/
 │
 ├── doc/
+│   ├── decisions/
+│   │   └── 2026-11-20.md
 │   └── 01_business-plan/
 │       ├── week-01/
 │       │   ├── README.md
-│       │   ├── company-profile.md
-│       │   ├── brand-positioning.md
-│       │   ├── service-catalog.md
-│       │   ├── pricing-strategy.md
-│       │   ├── revenue-model.md
-│       │   └── customer-development.md
+│       │   ├── 00_company-profile.md（另有中文版 00_公司介紹.md）
+│       │   ├── 01_brand-positioning.md（中文版 01_品牌定位.md）
+│       │   ├── 02_service-catalog.md（中文版 02_服務項目.md）
+│       │   ├── 03_pricing-strategy.md（中文版 03_定價策略.md）
+│       │   ├── 04_revenue-model.md（中文版 04_營收模式.md）
+│       │   └── 05_customer-development.md（中文版 05_客戶開發策略.md）
 │       │
-│       └── week-02/
-│           ├── README.md
-│           ├── brand-identity.md
-│           ├── logo-guidelines.md
-│           ├── color-palette.md
-│           ├── typography.md
-│           ├── website-sitemap.md
-│           ├── homepage-copywriting.md
-│           ├── domain-hosting.md
-│           ├── website-architecture.md
-│           └── website-mvp.md
+│       ├── week-02/
+│       │   ├── README.md
+│       │   ├── 01_brand-identity_品牌視覺識別規範.md
+│       │   ├── 02_logo-guidelines_XK Logo 設計與使用規範.md
+│       │   ├── 03_color-palette_品牌色彩系統規範.md
+│       │   ├── 04_typography_品牌字體與排版規範.md
+│       │   ├── 05_website-sitemap_官方網站資訊架構與網站地圖.md
+│       │   ├── 06_homepage-copywriting_官方網站首頁文案規劃.md
+│       │   ├── 07_domain-hosting_網域、DNS、主機與部署架構規劃.md
+│       │   ├── 08_website-architecture_官方網站 Next.js 技術架構設計.md
+│       │   └── 09_website-mvp_官方網站 MVP 開發規格.md
+│       │
+│       └── week-03/（技術架構與作品集規劃，共 9 份文件與 README）
 │
 ├── assets/
 │   └── brand/
 │
 ├── frontend/
-│   └── website/
+│   └── website/   （規劃路徑；xk-website 現況以 repo 根目錄為專案根，是否搬移為 TODO Pending）
 │
 ├── backend/
 ├── projects/
@@ -483,27 +497,27 @@ Week 02 的核心驗收目標：
 
 ## 11. 下一週工作規劃
 
-Week 03 — Technical Architecture & Development
+依 [2026-11-20 決議](../../decisions/2026-11-20.md)第 3 節的 Roadmap，每個 Week 是一個工作階段，不是七天期限。
 
-下一階段將進入正式技術架構及後端開發規劃。
+Week 03 — Technical Architecture & Portfolio Planning（技術架構與作品集規劃）
 
-預計文件：
+完成條件：每個展示案例有功能範圍、技術選型與驗收標準。
 
-- `nextjs-architecture.md`
-- `springboot-architecture.md`
-- `ai-integration-architecture.md`
-- `deployment-architecture.md`
-- `github-workflow.md`
+Week 03 文件共 9 份：
 
-主要工作：
+- `01_nextjs-architecture_前端技術架構.md`
+- `02_springboot-architecture_後端技術架構規劃.md`
+- `03_ai-integration-architecture_整合技術架構規劃.md`
+- `04_deployment-architecture_部署架構規劃.md`
+- `05_github-workflow_開發與版本管理規範.md`
+- `06_technical-architecture-overview_整體技術架構總覽.md`
+- `07_technical-decisions_技術決策紀錄.md`
+- `08_system-integration-overview_系統整合總覽.md`
+- `09_implementation-roadmap_技術實作路線圖.md`
 
-- 完善 Next.js 架構。
-- 建立 Spring Boot 專案。
-- 規劃 PostgreSQL 資料模型。
-- 建立前後端 API 整合。
-- 規劃 Spring AI 整合。
-- 建立 Docker 部署環境。
-- 建立 GitHub 開發與發布流程。
+Week 04 — Official Website Development（官網開發）
+
+完成條件：官網上線；開發中的展示案例誠實標示狀態。官網程式由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理，規劃路徑為 `frontend/website/`（現況與搬移決定見 6.1）。
 
 ## 12. 本週總結
 
@@ -511,7 +525,7 @@ Week 02 的核心任務，是將 Xplore Kaleidoscope 從商業規劃階段推進
 
 本週優先完成品牌識別、官方網站架構、網域與主機規劃，並開始開發 Next.js 官方網站。
 
-開發過程應以正職並行的一人創業的實際產能為考量，優先建立可以展示專業能力、取得客戶詢問及創造營收的網站功能。
+開發過程應以一人公司的實際產能為考量，優先建立可以展示專業能力、取得客戶詢問及創造營收的網站功能。
 
 初期不追求過度複雜的架構，而是建立穩定、容易維護、能夠持續擴充的數位基礎。
 

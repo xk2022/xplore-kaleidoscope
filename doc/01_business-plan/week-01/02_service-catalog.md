@@ -4,7 +4,7 @@
 
 ## 1. Overview
 
-Xplore Kaleidoscope (XK) provides integrated digital technology services covering website development, Java enterprise solutions, system architecture and integration, AI business solutions, and AI SaaS products.
+Xplore Kaleidoscope (XK) provides integrated digital technology services covering website development, Java enterprise solutions, system architecture and integration, AI business solutions, maintenance services, and AI SaaS products.
 
 Our services help businesses establish digital foundations, modernize enterprise systems, and adopt practical AI applications.
 
@@ -16,7 +16,8 @@ Our services help businesses establish digital foundations, modernize enterprise
 | S02      | Java Enterprise Solutions         | Enterprise software        |
 | S03      | System Architecture & Integration | System connectivity        |
 | S04      | AI Business Solutions             | Intelligent automation     |
-| S05      | AI SaaS Products                  | Recurring digital services |
+| S05      | Maintenance Services              | Recurring support          |
+| S06      | AI SaaS Products                  | Recurring digital services |
 
 ## 3. S01 — Website Development
 
@@ -134,7 +135,7 @@ Our services help businesses establish digital foundations, modernize enterprise
 - Testing documentation
 - Deployment documentation
 
-## 7. S05 — AI SaaS Products
+## 7. S06 — AI SaaS Products
 
 ### Product
 
@@ -150,7 +151,7 @@ An AI-powered enterprise assistant designed to organize company knowledge, retri
 - RAG Question Answering
 - Source References
 - Conversation Management
-- Multi-tenant Architecture
+- Multi-tenant Architecture (later phase; the first release is single-application, see [2026-11-20 decision](../../decisions/2026-11-20.md))
 
 ### Proposed Subscription Plans
 
@@ -205,7 +206,7 @@ Unless explicitly included in the quotation:
 - Unlimited revisions
 - Ongoing maintenance
 
-## 11. Maintenance Services
+## 11. S05 — Maintenance Services
 
 | Service                    | Suggested Monthly Price |
 | -------------------------- | ----------------------: |

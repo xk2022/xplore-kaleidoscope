@@ -1,6 +1,8 @@
 # Xplore Kaleidoscope — 官方網站首頁文案規劃
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網分兩階段託管：階段一以 GitHub Actions 發布 GitHub Pages 靜態站，階段二正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。GitHub Pages 為靜態匯出，無 SSR 與 API routes。本文件中的 Vercel 設定屬正式上線階段的規劃。
+
+URL 狀態：本文件引用的 `/services/<子頁>`、`/solutions/ai-business-assistant`、`/insights` 在 xk-website 尚未實作，均標示 **TODO：尚未實作**。目前 `/services` 與 `/solutions` 為單頁，連結落地前可先導向 `/services`、`/solutions`。
 
 - **文件名稱：** 官方網站首頁文案規劃（Homepage Copywriting）
 - **品牌名稱：** Xplore Kaleidoscope
@@ -283,6 +285,8 @@ Enterprise RAG Knowledge Base 及 AI Business Assistant。
 
 從網站建置、企業系統開發到 AI 應用整合，依據企業需求提供合適的技術服務。
 
+本區塊呈現六大核心服務中的 R01–R05，R06 AI SaaS 產品於 `/solutions` 呈現（見 10.4）。xk-website 的 `/services` 目前呈現五類技術服務（網站開發、Java 企業系統、系統整合與資料管理、AI 與自動化、雲端基礎架構），與六大分類的對應為 **TODO**。
+
 ### 8.3 R01 Website Development
 
 企業網站與 Web 應用開發
@@ -304,7 +308,7 @@ CTA：
 
 連結：
 
-`/services/website-development`
+`/services/website-development`（TODO：尚未實作）
 
 ### 8.4 R02 Java Enterprise Solutions
 
@@ -326,7 +330,7 @@ CTA：
 
 連結：
 
-`/services/java-enterprise-solutions`
+`/services/java-enterprise-solutions`（TODO：尚未實作）
 
 ### 8.5 R03 System Architecture & Integration
 
@@ -348,7 +352,7 @@ CTA：
 
 連結：
 
-`/services/system-architecture-integration`
+`/services/system-architecture-integration`（TODO：尚未實作）
 
 ### 8.6 R04 AI Business Solutions
 
@@ -370,7 +374,7 @@ CTA：
 
 連結：
 
-`/services/ai-business-solutions`
+`/services/ai-business-solutions`（TODO：尚未實作）
 
 ### 8.7 R05 Maintenance Services
 
@@ -392,7 +396,7 @@ CTA：
 
 連結：
 
-`/services/maintenance`
+`/services/maintenance`（TODO：尚未實作）
 
 ## 9. Technology Capabilities — 技術能力
 
@@ -461,8 +465,9 @@ CTA：
 
 - Docker
 - GitHub
-- Vercel
-- Cloud VPS
+- GitHub Pages（階段一，靜態匯出）
+- Vercel（階段二，正式上線）
+- Cloud VPS（TODO Pending，備援方案）
 
 說明：
 
@@ -520,7 +525,7 @@ CTA：
 
 連結：
 
-`/solutions/ai-business-assistant`
+`/solutions/ai-business-assistant`（TODO：尚未實作，目前 `/solutions` 為單頁）
 
 初期以 Pilot Program 驗證市場需求，不宣稱尚未實際完成的商業功能已正式提供。
 
@@ -606,7 +611,7 @@ Internal Product / MVP
 
 連結：
 
-`/portfolio`
+`/portfolio`（xk-website 已實作三個展示案例：`/portfolio/corporate-website`、`/portfolio/enterprise-management`、`/portfolio/integration-hub`）
 
 注意：
 
@@ -698,7 +703,7 @@ CTA：
 
 連結：
 
-`/insights`
+`/insights`（TODO：尚未實作）
 
 初期尚無文章時，可以暫時隱藏此區塊，不應展示空白文章或虛構發布紀錄。
 
@@ -857,7 +862,7 @@ Image：
 ### 商業溝通
 
 - 清楚介紹品牌定位。
-- 清楚介紹五大核心服務。
+- 清楚介紹六大核心服務（R01–R05 於首頁服務區塊，R06 AI SaaS 產品於 `/solutions`）。
 - 清楚展示技術能力。
 - 清楚介紹 AI 解決方案。
 - 有明確的合作流程。
@@ -881,9 +886,9 @@ Image：
 - `website-architecture.md`：Next.js 官網技術架構。
 - `website-mvp.md`：官網 MVP 開發規格。
 
-Next.js 官網實作位置：
+Next.js 官網規劃路徑：`frontend/website/`。
 
-[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
+現況：[xk2022/xk-website](https://github.com/xk2022/xk-website) 以 repo 根目錄為專案根（TODO Pending，待專案負責人決定是否搬移）。
 
 預計完成：
 
@@ -895,7 +900,7 @@ Next.js 官網實作位置：
 - Header / Footer。
 - Homepage。
 - Responsive Layout。
-- Vercel 部署。
+- 部署：階段一 GitHub Pages，階段二正式上線 Vercel。
 
 ## 21. 結論
 

@@ -1,6 +1,6 @@
 # Xplore Kaleidoscope — 品牌字體與排版規範
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網現階段以 GitHub Actions 發布 GitHub Pages 靜態站，正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 - **文件名稱：** 品牌字體與排版規範（Typography Guidelines）
 - **品牌名稱：** Xplore Kaleidoscope
@@ -79,7 +79,7 @@ Inter 是適合現代數位介面及科技品牌的無襯線字體。
 
 字體來源：
 
-https://fonts.`google.com/specimen/Inter`
+<https://fonts.google.com/specimen/Inter>
 
 ### 3.2 中文字體
 
@@ -98,7 +98,7 @@ Noto Sans TC 為繁體中文網站及數位產品適用的無襯線字體。
 
 字體來源：
 
-https://fonts.`google.com/noto/specimen/Noto`+Sans+TC
+<https://fonts.google.com/noto/specimen/Noto+Sans+TC>
 
 ### 3.3 備用字體
 

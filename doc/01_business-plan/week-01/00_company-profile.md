@@ -1,6 +1,6 @@
 # Xplore Kaleidoscope
 
-創辦人與正職並行，一人負責產品決策及驗收。工作依實際可投入工時排定。[2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
+一人負責產品決策及驗收，工作依實際可投入工時排定。[2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
 
 ## Company Profile
 
@@ -17,7 +17,7 @@ Xplore Kaleidoscope 是一家以網站建置、Java 企業系統、系統架構�
 
 我們結合軟體工程實務、企業系統開發能力與 AI 技術，協助企業建立數位服務、改善營運流程，並逐步實現智慧化轉型。
 
-初期採正職並行的一人創業模式，以專業技術服務建立營收與客戶關係，再逐步發展標準化 AI 解決方案及自有 SaaS 產品。
+初期採一人公司模式，以專業技術服務建立營收與客戶關係，再逐步發展標準化 AI 解決方案及自有 SaaS 產品。
 
 ## 2. Brand Identity
 
@@ -31,7 +31,7 @@ Xplore Kaleidoscope 是一家以網站建置、Java 企業系統、系統架構�
 | Business Type    | Digital Technology & AI Solutions          |
 | Business Model   | Professional Services + AI Products + SaaS |
 | Target Markets   | Taiwan and International Markets           |
-| Operating Model  | Solo founder alongside regular employment                   |
+| Operating Model  | Solo founder                   |
 
 ## 3. Brand Slogan
 

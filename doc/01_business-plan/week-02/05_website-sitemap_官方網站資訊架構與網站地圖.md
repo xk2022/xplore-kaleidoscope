@@ -1,6 +1,8 @@
 # Xplore Kaleidoscope — 官方網站資訊架構與網站地圖
 
-本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網庫已採用 GitHub Actions 發布 GitHub Pages，本文件中的 Vercel 設定屬備選方案。
+本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網分兩階段託管：階段一以 GitHub Actions 發布 GitHub Pages 靜態站，階段二正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。GitHub Pages 為靜態匯出，無 SSR 與 API routes。本文件中的 Vercel 設定屬正式上線階段的規劃。
+
+URL 狀態標記：已在 xk-website 實作的 URL 為正式 URL；尚無實作依據的 URL 一律標示 **TODO：尚未實作**。目前 xk-website 的 `/services` 與 `/solutions` 皆為單頁，沒有服務明細頁。
 
 - **文件名稱：** 官方網站資訊架構與網站地圖（Website Sitemap & Information Architecture）
 - **品牌名稱：** Xplore Kaleidoscope
@@ -80,53 +82,51 @@ Xplore Kaleidoscope 是整合 Website Development、Java Enterprise Solutions、
 Xplore Kaleidoscope
 │
 ├── Home
-│ └── /
+│   └── /
 │
 ├── Services
-│ └── /services
-│ ├── Website Development
-│ │ └── /services/website-development
-│ │
-│ ├── Java Enterprise Solutions
-│ │ └── /services/java-enterprise-solutions
-│ │
-│ ├── System Architecture & Integration
-│ │ └── /services/system-architecture-integration
-│ │
-│ ├── AI Business Solutions
-│ │ └── /services/ai-business-solutions
-│ │
-│ └── Maintenance Services
-│ └── /services/maintenance
+│   └── /services
+│       ├── Website Development
+│       │   └── /services/website-development                  (TODO：尚未實作)
+│       ├── Java Enterprise Solutions
+│       │   └── /services/java-enterprise-solutions            (TODO：尚未實作)
+│       ├── System Architecture & Integration
+│       │   └── /services/system-architecture-integration      (TODO：尚未實作)
+│       ├── AI Business Solutions
+│       │   └── /services/ai-business-solutions                (TODO：尚未實作)
+│       └── Maintenance Services
+│           └── /services/maintenance                          (TODO：尚未實作)
 │
 ├── Solutions
-│ └── /solutions
-│ └── /solutions/ai-business-assistant
+│   └── /solutions
+│       └── /solutions/ai-business-assistant                   (TODO：尚未實作)
 │
 ├── Portfolio
-│ └── /portfolio
-│ └── /portfolio/[slug]
+│   └── /portfolio
+│       ├── /portfolio/corporate-website
+│       ├── /portfolio/enterprise-management
+│       └── /portfolio/integration-hub
 │
 ├── About
-│ └── /about
+│   └── /about
 │
-├── Insights
-│ └── /insights
-│ ├── /insights/[slug]
-│ └── /insights/category/[slug]
+├── Insights                                                   (TODO：尚未實作)
+│   └── /insights
+│       ├── /insights/[slug]
+│       └── /insights/category/[slug]
 │
 ├── Contact
-│ └── /contact
+│   └── /contact
 │
 ├── Legal
-│ ├── /privacy-policy
-│ └── /terms-of-service
+│   ├── /privacy                                               (草案，公開環境 404)
+│   └── /terms-of-service                                      (TODO：尚未實作)
 │
-└── Future
-├── /en
-├── /products
-├── /login
-└── /app
+└── Future                                                     (TODO：尚未實作)
+    ├── /en
+    ├── /products
+    ├── /login
+    └── /app
 ```
 
 ## 4. 第一階段網站頁面
@@ -135,40 +135,40 @@ Xplore Kaleidoscope
 
 ### 4.1 Phase 1 — MVP Pages
 
-| 頁面 | URL | 優先級 |
-| --- | --- | --- |
-| 首頁 | `/` | P0 |
-| 服務總覽 | `/services` | P0 |
-| Website Development | `/services/website-development` | P0 |
-| Java Enterprise Solutions | `/services/java-enterprise-solutions` | P0 |
-| AI Business Solutions | `/services/ai-business-solutions` | P0 |
-| 關於我們 | `/about` | P0 |
-| 聯絡我們 | `/contact` | P0 |
-| 隱私權政策 | `/privacy-policy` | P0 |
+| 頁面 | URL | 優先級 | 實作狀態 |
+| --- | --- | --- | --- |
+| 首頁 | `/` | P0 | 已實作 |
+| 服務總覽 | `/services` | P0 | 已實作（單頁） |
+| Website Development | `/services/website-development` | TODO（規劃 P0） | TODO：尚未實作 |
+| Java Enterprise Solutions | `/services/java-enterprise-solutions` | TODO（規劃 P0） | TODO：尚未實作 |
+| AI Business Solutions | `/services/ai-business-solutions` | TODO（規劃 P0） | TODO：尚未實作 |
+| 關於我們 | `/about` | P0 | 已實作 |
+| 聯絡我們 | `/contact` | P0 | 已實作（尚無收件管道） |
+| 隱私權政策 | `/privacy` | P0 | 已實作（草案，公開環境 404） |
 
-P0 為第一版正式上線的必要頁面。
+P0 為第一版正式上線的必要頁面。三個服務明細頁在 xk-website 尚未實作，目前 `/services` 為單頁，服務內容暫由該頁呈現。
 
 ### 4.2 Phase 2 — Business Expansion
 
-| 頁面 | URL | 優先級 |
-| --- | --- | --- |
-| System Architecture & Integration | `/services/system-architecture-integration` | P1 |
-| Maintenance Services | `/services/maintenance` | P1 |
-| 作品集 | `/portfolio` | P1 |
-| 案例詳細頁 | `/portfolio/[slug]` | P1 |
-| AI Business Assistant | `/solutions/ai-business-assistant` | P1 |
-| 技術文章 | `/insights` | P1 |
+| 頁面 | URL | 優先級 | 實作狀態 |
+| --- | --- | --- | --- |
+| System Architecture & Integration | `/services/system-architecture-integration` | P1 | TODO：尚未實作 |
+| Maintenance Services | `/services/maintenance` | P1 | TODO：尚未實作 |
+| 作品集 | `/portfolio` | P1 | 已實作 |
+| 案例詳細頁 | `/portfolio/[slug]` | P1 | 已實作三個 slug：`corporate-website`、`enterprise-management`、`integration-hub` |
+| AI Business Assistant | `/solutions/ai-business-assistant` | P1 | TODO：尚未實作（目前 `/solutions` 為單頁） |
+| 技術文章 | `/insights` | P1 | TODO：尚未實作 |
 
 ### 4.3 Phase 3 — Product & Internationalization
 
-| 頁面 | URL | 優先級 |
-| --- | --- | --- |
-| 英文首頁 | `/en` | P2 |
-| 英文服務頁 | `/en/services` | P2 |
-| 英文聯絡頁 | `/en/contact` | P2 |
-| AI 產品登入 | `/login` | P2 |
-| AI SaaS Dashboard | `/app` | P2 |
-| 產品方案及訂閱 | `/pricing` | P2 |
+| 頁面 | URL | 優先級 | 實作狀態 |
+| --- | --- | --- | --- |
+| 英文首頁 | `/en` | P2 | TODO：尚未實作 |
+| 英文服務頁 | `/en/services` | P2 | TODO：尚未實作 |
+| 英文聯絡頁 | `/en/contact` | P2 | TODO：尚未實作 |
+| AI 產品登入 | `/login` | P2 | TODO：尚未實作 |
+| AI SaaS Dashboard | `/app` | P2 | TODO：尚未實作 |
+| 產品方案及訂閱 | `/pricing` | P2 | TODO：尚未實作 |
 
 以上 P2 功能應在商業需求確認後開發，不應為了預留功能而增加初期維護成本。
 
@@ -307,7 +307,7 @@ CTA：
 
 ### 6.3 Core Services
 
-首頁展示五項核心技術服務：
+首頁展示六大核心服務中的 R01–R05，R06 AI SaaS 產品於 `/solutions` 呈現：
 
 | 服務 | 說明 |
 | --- | --- |
@@ -317,7 +317,9 @@ CTA：
 | AI Business Solutions | AI Chatbot、RAG 及 Automation |
 | Maintenance Services | 系統維護及技術支援 |
 
-AI SaaS Products 作為獨立產品方向展示，不與客製化服務混淆。
+R06 AI SaaS Products（XK AI Business Assistant）作為獨立產品方向展示，不與客製化服務混淆。
+
+備註：xk-website 的 `/services` 目前呈現五類技術服務（網站開發、Java 企業系統、系統整合與資料管理、AI 與自動化、雲端基礎架構），與六大分類（R01–R06）的對應為 **TODO**。
 
 ### 6.4 Technology Capabilities
 
@@ -354,8 +356,9 @@ AI SaaS Products 作為獨立產品方向展示，不與客製化服務混淆。
 
 - Docker
 - GitHub
-- Vercel
-- Cloud VPS
+- GitHub Pages（階段一，靜態匯出）
+- Vercel（階段二，正式上線）
+- Cloud VPS（TODO Pending，備援方案）
 
 ### 6.5 Selected Projects
 
@@ -404,7 +407,7 @@ URL：
 
 - Services Hero。
 - 服務介紹。
-- 五大服務分類。
+- 服務分類（六大核心服務中的 R01–R05，R06 AI SaaS 產品於 `/solutions` 呈現）。
 - 技術能力。
 - 合作流程。
 - 常見問題。
@@ -414,7 +417,7 @@ URL：
 
 URL：
 
-`/services/website-development`
+`/services/website-development`（TODO：尚未實作）
 
 服務內容：
 
@@ -429,7 +432,7 @@ URL：
 
 URL：
 
-`/services/java-enterprise-solutions`
+`/services/java-enterprise-solutions`（TODO：尚未實作）
 
 服務內容：
 
@@ -444,7 +447,7 @@ URL：
 
 URL：
 
-`/services/system-architecture-integration`
+`/services/system-architecture-integration`（TODO：尚未實作）
 
 服務內容：
 
@@ -458,7 +461,7 @@ URL：
 
 URL：
 
-`/services/ai-business-solutions`
+`/services/ai-business-solutions`（TODO：尚未實作）
 
 服務內容：
 
@@ -472,7 +475,7 @@ URL：
 
 URL：
 
-`/services/maintenance`
+`/services/maintenance`（TODO：尚未實作）
 
 服務內容：
 
@@ -486,7 +489,7 @@ URL：
 
 URL：
 
-`/solutions/ai-business-assistant`
+`/solutions/ai-business-assistant`（TODO：尚未實作，目前 `/solutions` 為單頁）
 
 定位：
 
@@ -538,7 +541,7 @@ URL：
 
 URL：
 
-`/portfolio/[slug]`
+`/portfolio/[slug]`（已實作三個 slug：`corporate-website`、`enterprise-management`、`integration-hub`）
 
 建議內容：
 
@@ -593,7 +596,7 @@ Xplore Kaleidoscope 致力於整合 Web、Java 與 AI 技術，協助企業將�
 
 URL：
 
-`/insights`
+`/insights`（TODO：尚未實作）
 
 目的：
 
@@ -614,7 +617,7 @@ URL：
 
 URL：
 
-`/insights/[slug]`
+`/insights/[slug]`（TODO：尚未實作）
 
 內容：
 
@@ -729,8 +732,8 @@ Footer 建議分為四個區域。
 
 ### 13.4 Legal
 
-- Privacy Policy。
-- Terms of Service。
+- Privacy Policy（`/privacy`）。
+- Terms of Service（TODO：尚未實作）。
 
 Footer 最下方：
 
@@ -753,26 +756,25 @@ Copyright © Xplore Kaleidoscope. All Rights Reserved.
 | --- | --- |
 | 首頁 | `/` |
 | 服務 | `/services` |
-| 網站開發 | `/services/website-development` |
-| Java 系統 | `/services/java-enterprise-solutions` |
-| 系統整合 | `/services/system-architecture-integration` |
-| AI 解決方案 | `/services/ai-business-solutions` |
-| 系統維護 | `/services/maintenance` |
+| 網站開發（TODO） | `/services/website-development` |
+| Java 系統（TODO） | `/services/java-enterprise-solutions` |
+| 系統整合（TODO） | `/services/system-architecture-integration` |
+| AI 解決方案（TODO） | `/services/ai-business-solutions` |
+| 系統維護（TODO） | `/services/maintenance` |
 | 作品集 | `/portfolio` |
 | 關於我們 | `/about` |
-| 技術文章 | `/insights` |
+| 技術文章（TODO） | `/insights` |
 | 聯絡我們 | `/contact` |
-| AI Assistant | `/solutions/ai-business-assistant` |
+| 隱私權政策 | `/privacy` |
+| AI Assistant（TODO） | `/solutions/ai-business-assistant` |
 
 ## 15. Next.js App Router 目錄規劃
 
-建議官網專案：
+規劃路徑：`frontend/website/`。
 
-[xk2022/xk-website](https://github.com/xk2022/xk-website) 根目錄
+現況：[xk2022/xk-website](https://github.com/xk2022/xk-website) 以 repo 根目錄為專案根（`package.json`、`src/` 在根目錄）。是否搬入 `frontend/website/` 為 **TODO Pending**，待專案負責人決定。
 
-目錄結構：
-
-原規劃的目錄示意；官網已獨立管理。
+目錄結構（規劃路徑；`services/` 子頁、`solutions/ai-business-assistant/`、`insights/`、`terms-of-service/` 為 TODO，xk-website 尚未實作）：
 
 ```text
 frontend/
@@ -821,7 +823,7 @@ frontend/
 │ │ ├── contact/
 │ │ │ └── page.tsx
 │ │ │
-│ │ ├── privacy-policy/
+│ │ ├── privacy/
 │ │ │ └── page.tsx
 │ │ │
 │ │ └── terms-of-service/
@@ -908,7 +910,7 @@ frontend/
 
 第二階段：
 
-- 英文版本：/en。
+- 英文版本：`/en`（TODO：尚未實作）。
 - 英文 HTML lang：en。
 - 建立語言切換。
 - 設定 hreflang。
@@ -918,15 +920,15 @@ frontend/
 
 ## 18. 網站開發優先順序
 
-以正職並行的一人創業的實際產能為考量，網站初期不追求大量頁面，而是先建立能夠取得客戶的有效網站。
+以一人公司的實際產能為考量，網站初期不追求大量頁面，而是先建立能夠取得客戶的有效網站。
 
 ### P0 — 官網初版
 
 - Home。
-- Services。
-- Website Development。
-- Java Enterprise Solutions。
-- AI Business Solutions。
+- Services（單頁，已實作）。
+- Website Development（TODO：尚未實作）。
+- Java Enterprise Solutions（TODO：尚未實作）。
+- AI Business Solutions（TODO：尚未實作）。
 - About。
 - Contact。
 - Privacy Policy。
@@ -962,9 +964,9 @@ frontend/
 
 - 首頁完成。
 - 服務總覽完成。
-- Website Development 完成。
-- Java Enterprise Solutions 完成。
-- AI Business Solutions 完成。
+- Website Development 完成（TODO：尚未實作）。
+- Java Enterprise Solutions 完成（TODO：尚未實作）。
+- AI Business Solutions 完成（TODO：尚未實作）。
 - About 完成。
 - Contact 完成。
 - Privacy Policy 完成。
