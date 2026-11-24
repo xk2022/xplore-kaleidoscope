@@ -20,4 +20,4 @@
 
 ## 資料庫變更
 
-採用 Flyway。新增 migration 可依 `V<遞增整數>__<動詞_名詞>.sql` 命名，例如 `V2__create_document_tables.sql`。已套用的版本以新 migration 修正。資料庫擴充由具權限帳號建立；應用帳號只取得服務所需權限。交付時記錄 migration 版本，測試空庫初始化及從上一個支援版本升級。[公司 API 與 Flyway 決議](../decisions/2026-11-20.md)
+採用 Flyway。新增 migration 可依 `V<遞增整數>__<動詞_名詞>.sql` 命名，例如 `V2__create_document_tables.sql`。已套用的版本以新 migration 修正。資料庫擴充由具權限帳號建立；應用帳號只取得服務所需權限。交付時記錄 migration 版本，測試空庫初始化及從上一個支援版本升級。[公司 API 與 Flyway 決議](../98_decisions/2026-11-20.md)

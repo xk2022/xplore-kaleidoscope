@@ -15,4 +15,4 @@ Week 表示工作階段，交期依可用工時安排。下列是完成條件，
 
 ## 原始依據
 
-[2026-11-20.md](../archive/dbae396/doc/decisions/2026-11-20.md)
+[2026-11-20.md](../99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)

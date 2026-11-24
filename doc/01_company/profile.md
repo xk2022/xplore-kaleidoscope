@@ -16,4 +16,4 @@
 | 維運既有系統的企業 | Java 系統改寫、流程調整、資料交換 | 現行系統、人工步驟與驗收案例 |
 | 專業服務團隊 | 內部文件分散、查詢費時 | 可供試用的文件、常見問題及答案來源 |
 
-[公司介紹原稿](../archive/dbae396/doc/01_business-plan/week-01/00_公司介紹.md) · [服務目錄](../02_services/README.md) · [品牌與素材](../03_brand/README.md)
+[公司介紹原稿](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_%E5%85%AC%E5%8F%B8%E4%BB%8B%E7%B4%B9.md) · [服務目錄](../02_services/README.md) · [品牌與素材](../03_brand/README.md)
