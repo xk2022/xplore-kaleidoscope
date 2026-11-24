@@ -7,7 +7,7 @@
 | 交付設計 | [品牌識別與素材](03_brand/README.md) | 取得正確版本的 Logo、色碼與字體 |
 | 開案與技術選型 | [工程規範](04_engineering/README.md) · [網站 Repo 命名](04_engineering/website-repository-naming.md) | 區分已採用規則與待驗證選型 |
 | 找專案與作品 | [專案總覽](05_projects/README.md) | 查規劃、實作所在儲存庫與驗收證據 |
-| 交辦建站工作 | [需求與驗收範本](templates/website-brief.md) | 複製後填入本案素材、互動與交付範圍 |
+| 交辦建站工作 | [Codex 任務單](06_templates/codex-task.md) · [全部範本](06_templates/README.md) | 複製後填入本案素材、互動與交付範圍 |
 | 查決議及舊版本 | [決議](decisions/README.md) · [歷史快照](archive/README.md) | 從採用方案回查原始紀錄 |
 
 日常以繁中分類文件維護。中英文原稿均保留於快照。更新價格、服務範圍或技術選型時，連回採用依據；個案的測試與部署紀錄留在實作 Repo。
