@@ -9,7 +9,7 @@ Xplore Kaleidoscope 提供網站建置、Java 企業系統、架構整合與 AI 
 | 準備報價 | [服務與定價](doc/services/README.md) |
 | 開新網站專案 | [Repo 命名](doc/engineering/website-repository-naming.md) · [開案與驗收範本](doc/templates/website-brief.md) |
 | 使用品牌素材 | [品牌規範](doc/brand/README.md) · [Logo 原檔](assets/brand/logo/) |
-| 查成果與下一階段 | [案例索引](doc/projects/case-studies/README.md) · [公司里程碑](doc/company/roadmap.md) |
+| 查成果與下一階段 | [案例索引](doc/projects/case-studies/README.md) · [公司里程碑](doc/01_company/roadmap.md) |
 | 確認採用方案 | [決議紀錄](doc/decisions/README.md) |
 
 官網程式與實際部署由 [xk-website](https://github.com/xk2022/xk-website) 維護。歷次企劃與整理前的文件可由[原始資料索引](doc/archive/README.md)回查。
