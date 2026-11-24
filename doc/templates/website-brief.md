@@ -25,4 +25,4 @@
 | lint、型別檢查、測試與正式建置 | ＿＿ |
 | 實作提交、預覽方式與待確認事項 | ＿＿ |
 
-[Repo 命名規範](../engineering/website-repository-naming.md) · [服務與報價](../services/README.md)
+[Repo 命名規範](../engineering/website-repository-naming.md) · [服務與報價](../02_services/README.md)
