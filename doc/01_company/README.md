@@ -8,4 +8,4 @@
 | 規劃接案、維護合約及收入目標 | [商業模式與營收試算](business-model.md) |
 | 決定下一階段工作及驗收條件 | [經營里程碑](roadmap.md) |
 
-報價時查閱[服務與定價](../services/README.md)，製作對外素材時使用[品牌規範](../brand/README.md)。經營假設與技術方向的採用依據收錄於[公司決議](../decisions/README.md)。
+報價時查閱[服務與定價](../02_services/README.md)，製作對外素材時使用[品牌規範](../brand/README.md)。經營假設與技術方向的採用依據收錄於[公司決議](../decisions/README.md)。

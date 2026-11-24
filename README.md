@@ -6,7 +6,7 @@ Xplore Kaleidoscope 提供網站建置、Java 企業系統、架構整合與 AI 
 
 | 現在要做的事 | 入口 |
 | --- | --- |
-| 準備報價 | [服務與定價](doc/services/README.md) |
+| 準備報價 | [服務與定價](doc/02_services/README.md) |
 | 開新網站專案 | [Repo 命名](doc/engineering/website-repository-naming.md) · [開案與驗收範本](doc/templates/website-brief.md) |
 | 使用品牌素材 | [品牌規範](doc/brand/README.md) · [Logo 原檔](assets/brand/logo/) |
 | 查成果與下一階段 | [案例索引](doc/projects/case-studies/README.md) · [公司里程碑](doc/01_company/roadmap.md) |
