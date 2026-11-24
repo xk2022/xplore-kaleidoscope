@@ -15,4 +15,4 @@ XK AI Business Assistant 首次試用每次選一份文件。解析後保留文�
 
 Week 03 以 Spring AI、OpenAI 與 pgvector 示範整合；模型名稱、憑證與嵌入維度依實作庫環境設定，向量欄位維度應與嵌入輸出一致。自動測試使用合成資料與測試替身。Spring AI 版本相容性、供應商抽象層為 TODO Pending；版本與真實模型驗收結果回到產品庫記錄。
 
-[首次試用決議](../decisions/2026-11-19.md) · [產品試用紀錄入口](../05_projects/products/ai-assistant.md) · [API 回應契約](api-and-data.md)
+[首次試用決議](../98_decisions/2026-11-19.md) · [產品試用紀錄入口](../05_projects/products/ai-assistant.md) · [API 回應契約](api-and-data.md)

@@ -11,4 +11,4 @@ XK 以幾何萬花筒與 XK 字母組合呈現探索及系統整合的概念。�
 
 設計時以清楚的標題層次與留白組織內容，使用深藍、藍、紫建立視覺層次。需要正式識別時從[Logo 03 素材表](logo-guidelines.md)選擇版本。
 
-[Week 02 原始規範](../archive/dbae396/doc/01_business-plan/week-02/01_brand-identity_%E5%93%81%E7%89%8C%E8%A6%96%E8%A6%BA%E8%AD%98%E5%88%A5%E8%A6%8F%E7%AF%84.md)
+[Week 02 原始規範](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/01_brand-identity_%E5%93%81%E7%89%8C%E8%A6%96%E8%A6%BA%E8%AD%98%E5%88%A5%E8%A6%8F%E7%AF%84.md)

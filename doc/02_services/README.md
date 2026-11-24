@@ -15,4 +15,4 @@
 
 ## 原始依據
 
-[02_服務項目.md](../archive/dbae396/doc/01_business-plan/week-01/02_%E6%9C%8D%E5%8B%99%E9%A0%85%E7%9B%AE.md) · [02_service-catalog.md](../archive/dbae396/doc/01_business-plan/week-01/02_service-catalog.md) · [05_客戶開發策略.md](../archive/dbae396/doc/01_business-plan/week-01/05_%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E7%AD%96%E7%95%A5.md) · [2026-11-20.md](../archive/dbae396/doc/decisions/2026-11-20.md)
+[02_服務項目.md](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/02_%E6%9C%8D%E5%8B%99%E9%A0%85%E7%9B%AE.md) · [02_service-catalog.md](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/02_service-catalog.md) · [05_客戶開發策略.md](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E7%AD%96%E7%95%A5.md) · [2026-11-20.md](../99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)

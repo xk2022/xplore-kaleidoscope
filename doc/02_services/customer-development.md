@@ -29,4 +29,4 @@
 
 另記實際完成數及下一步，據以檢視哪些管道能帶來訪談或成交。金額與付款條件引用[定價策略](pricing.md)，網站範圍引用[網站方案](website-packages.md)。
 
-[客戶開發原稿](../archive/dbae396/doc/01_business-plan/week-01/05_客戶開發策略.md) · [開發目標決議](../decisions/2026-11-20.md)
+[客戶開發原稿](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E7%AD%96%E7%95%A5.md) · [開發目標決議](../98_decisions/2026-11-20.md)

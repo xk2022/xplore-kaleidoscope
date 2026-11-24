@@ -13,4 +13,4 @@
 
 **回報範例（格式示意）**：調整詢價表單欄位提示；已實測空白與合法輸入。建置命令及結果填於 PR。提交為 `<SHA>`，合併至 `<目標分支>`，CI 結果為 `<狀態或連結>`；尚待確認事項為 `<具體項目>`。
 
-[測試與發布](testing-and-release.md) · [Week 03 Git 工作流程](../archive/dbae396/doc/01_business-plan/week-03/05_github-workflow_開發與版本管理規範.md)
+[測試與發布](testing-and-release.md) · [Week 03 Git 工作流程](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-03/05_github-workflow_%E9%96%8B%E7%99%BC%E8%88%87%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86%E8%A6%8F%E7%AF%84.md)
