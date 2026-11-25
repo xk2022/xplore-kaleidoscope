@@ -11,7 +11,7 @@
 
 ## 發布核對
 
-官網第一階段使用 GitHub Pages 靜態匯出，確認專案路徑、深層網址與資產連結。Vercel 是正式上線方向，實際部署需取得環境與驗收證據；正式後端與資料庫託管仍為 TODO Pending。APP 新案依 [APP 部署規範](app-deployment-standard.md) 及 [2026-11-25 決議](../98_decisions/2026-11-25.md)：DEMO 採 Vercel + Railway，PRD 採 VPS + Docker Compose，實際部署待驗證。其他專案依各自發布設定。
+官網第一階段使用 GitHub Pages 靜態匯出，確認專案路徑、深層網址與資產連結。Vercel 是正式上線方向，實際部署需取得環境與驗收證據；正式後端與資料庫託管仍為 TODO Pending。APP 新案依 [APP 部署規範](app-deployment-standard.md) 及 [2026-11-25 決議](../98_decisions/2026-11-25.md)：個人非商業 DEMO 採 Vercel Hobby + Render Free + Neon Free，客戶驗收另用合規環境，PRD 採 VPS + Docker Compose，實際部署待驗證。其他專案依各自發布設定。
 
 記錄發布環境、commit、部署紀錄、網址與主要流程實測結果；容器交付時記錄映像 digest，涉及資料變更時一併記錄 migration 及相容的回復方式。[部署決議](../98_decisions/2026-11-20.md)
 
