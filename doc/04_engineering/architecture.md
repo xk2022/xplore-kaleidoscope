@@ -11,6 +11,8 @@
 | 決策狀態 | 工程基準 |
 | --- | --- |
 | Confirmed | 產品先採單應用、單租戶；採用 Maven、Flyway、pgvector 及 GitHub Actions。Node.js 24.x 已在官網採用。 |
-| TODO Pending | Java 21、Spring Boot 3.5.14、Spring AI 1.1.7、PostgreSQL 17、pgvector 0.8.5 為產品文件基準，須在實作庫驗證依賴與整合。認證方案與正式後端、資料庫託管仍待確認。 |
+| TODO Pending | Java 21、Spring Boot 3.5.14、Spring AI 1.1.7、PostgreSQL 17、pgvector 0.8.5 為產品文件基準，須在實作庫驗證依賴與整合。認證方案與實際託管驗證仍待確認。APP 部署方向依 2026-11-25 決議採用。 |
 
 當多家客戶共用部署、合約要求資料隔離，或需要企業成員、角色與訂閱時，記錄對資料模型、權限與遷移的影響，交由負責人決定是否引入多租戶。[技術決議](../98_decisions/2026-11-20.md)
+
+APP 新案採 Monorepo + Modular Monolith、React + TypeScript + Vite 與 Spring Boot；詳見 [APP 開發規範](app-development-standard.md) 及 [APP 決議](../98_decisions/2026-11-25.md)。
