@@ -496,6 +496,22 @@
       "version": "1.0"
     },
     {
+      "id": "XK-DOC-0063",
+      "kind": "document",
+      "path": "13_automation/knowledge/README.md",
+      "status": "reference",
+      "title": "本地知識搜尋與引用",
+      "version": "1.0"
+    },
+    {
+      "id": "XK-DOC-0064",
+      "kind": "document",
+      "path": "13_automation/knowledge/acceptance.md",
+      "status": "reference",
+      "title": "XK-KS-M4 本地檢索驗收",
+      "version": "1.0"
+    },
+    {
       "id": "XK-PRJ-0001",
       "kind": "project",
       "path": "08_projects/official-website/overview.md",

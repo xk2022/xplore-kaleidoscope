@@ -24,3 +24,14 @@ jobs:
           done
           python 13_automation/scripts/generate_registries.py
           python -m unittest discover -s 13_automation/tests -v
+      - name: Build local knowledge database
+        run: python 13_automation/knowledge/knowledge.py build
+      - name: Publish verified search artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: xk-knowledge
+          path: |
+            .xk-knowledge/index.json
+            .xk-knowledge/knowledge.sqlite
+          include-hidden-files: true
+          if-no-files-found: error

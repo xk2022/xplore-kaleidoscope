@@ -12,7 +12,7 @@ def check(root):
         kind = data.get("kind")
         if kind not in KINDS or data.get("type", kind) != kind:
             yield f"{path}: type 或 kind 不相符"
-        statuses = ("reference", "pending", "confirmed") + (("superseded",) if kind == "decision" else ())
+        statuses = ("reference", "pending", "confirmed", "deprecated", "archived") + (("superseded",) if kind == "decision" else ())
         if data.get("status") not in statuses:
             yield f"{path}: status 不受支援"
         if "version" not in data and path in legacy and legacy[path] == data.get("id"):
