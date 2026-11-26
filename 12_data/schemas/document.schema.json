@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "知識庫文件",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^XK-DOC-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "const": "document"
+    },
+    "status": {
+      "enum": [
+        "reference",
+        "pending",
+        "confirmed"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "kind",
+    "status"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "status": {
+        "const": "confirmed"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "source"
+    ]
+  }
+}

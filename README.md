@@ -1,6 +1,15 @@
+---
+id: XK-DOC-0001
+kind: document
+title: 探索萬象科技公司知識庫
+status: reference
+---
+
 # 探索萬象科技｜XK SYSTEM
 
 Xplore Kaleidoscope 提供網站建置、Java 企業系統、架構整合與 AI 服務。本庫維護公司的經營方向、服務條件、品牌規範、工程約定與展示案例。
+
+新版知識庫採 Git 管理。維護者先讀[文件治理](00_governance/README.md)，提交前執行[文件驗證](13_automation/README.md)。既有內容的位置與盤點結果見[遷移計畫](migration-plan.md)。
 
 **[依工作查找公司文件](doc/README.md)**
 

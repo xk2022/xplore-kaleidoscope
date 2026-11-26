@@ -1,0 +1,99 @@
+來源路徑,格式,SHA256,內容完全相同的其他文件,失效庫內路徑,來源類別,M2處理建議
+README.md,md,4c11c22bd231ebc745887d4e2640ef59698759c078cffd3957377b2ec3f3e6dc,,,既有文件,核對來源後人工確認
+doc/01_company/README.md,md,556148f892e3557ecfda99e808ad7b9d588d1f05019dcd2759f6479d5010af01,,profile.md | business-model.md | roadmap.md,既有文件,核對來源後人工確認
+doc/01_company/公司簡介.md,md,51178acd95b053fbb26120d4e8eff87352687e7b55ddc1036c6f9e0e17ced364,,../archive/dbae396/doc/01_business-plan/week-01/00_公司介紹.md,既有文件,核對來源後人工確認
+doc/01_company/商業模式與營收目標.md,md,b899a2640351ae74b408581c6651e459781d0f7f4cd4b45d377d2f80908575b8,,../02_services/pricing.md | ../decisions/2026-11-19.md | ../archive/dbae396/doc/01_business-plan/week-01/04_營收模式.md | ../archive/dbae396/doc/01_business-plan/week-01/04_revenue-model.md,既有文件,核對來源後人工確認
+doc/01_company/客戶分類.md,md,85b54e2087892a57d4e4377ef010f4c0f8c2850f1ff0855ef413f21c28b27631,,,既有文件,核對來源後人工確認
+doc/01_company/經營里程碑.md,md,5b169c7e2972a170d71a5820ac06d853b4ec7ef2cb7df0aad75d8735960c7bce,,../engineering/README.md | ../projects/case-studies/README.md | ../projects/README.md | ../archive/dbae396/doc/decisions/2026-11-20.md,既有文件,核對來源後人工確認
+doc/02_services/README.md,md,66dfb6bd0567c4bbc1c55103dd3e9fa229f6ce3976888a0c6084f0800c621d4a,,customer-development.md | website-packages.md | pricing.md,既有文件,核對來源後人工確認
+doc/02_services/定價策略.md,md,7fc427fcc9c3e69693e545b222c0d4357da638040c3455647af73e7e1cd91a1a,,../archive/dbae396/doc/01_business-plan/week-01/03_%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md | ../archive/dbae396/doc/01_business-plan/week-01/03_pricing-strategy.md,既有文件,核對來源後人工確認
+doc/02_services/客戶開發與需求訪談.md,md,fc4a65cdaa155b471d09f35b0e6f1f4e2c2406b0b6dc5cb8ab7801d58832aa99,,pricing.md | website-packages.md | ../archive/dbae396/doc/01_business-plan/week-01/05_客戶開發策略.md | ../decisions/2026-11-20.md,既有文件,核對來源後人工確認
+doc/02_services/網站建置方案.md,md,876c8835561f3919017ed05fdaf1455eb1b8483ef3e63e0c2d301f705cf9a75a,,pricing.md | ../engineering/website-repository-naming.md | ../templates/website-brief.md,既有文件,核對來源後人工確認
+doc/03_brand/README.md,md,d8119818de4079ef6e55f4a3c3896e257b8537780bdcfdc34619937811d0c4a7,,brand-identity.md | color-palette.md | typography.md | ../01_company/profile.md,既有文件,核對來源後人工確認
+doc/03_brand/logo-guidelines.md,md,b1284c66453b6d0a942e66bcf28f48bb0989258efd5715963eeae66e92aa6aec,,,既有文件,核對來源後人工確認
+doc/03_brand/品牌色票與介面用途.md,md,77f4e083ca10810b0c67e3a47dfe6ecd75721fd2725be94cad2284cedcf5782a,,,既有文件,核對來源後人工確認
+doc/03_brand/品牌識別.md,md,c70cc37de47dda8d71828a61e4a5b7f17b675adbc983a53397bc14f32cefee48,,../01_company/profile.md,既有文件,核對來源後人工確認
+doc/03_brand/字體與排版.md,md,f7f4268ddc58c5533f664040518e8ee61a0ec53fdff000f9946d80dcf7a269c6,,,既有文件,核對來源後人工確認
+doc/04_engineering/README.md,md,19ab35751ccb138c49fe1476026d0275da7f7705881daba1db235a541220a1ce,,,既有文件,核對來源後人工確認
+doc/04_engineering/ai-integration.md,md,35b5d67c87d872c6c4638fb2e77467c77cf9d6b80ce4335ecb18a3df6d63ea7a,,,既有文件,核對來源後人工確認
+doc/04_engineering/api-and-data.md,md,1aac4822057f2b0193618c8d20301e23b5b5dc25a1c3bd76a3a24d43717d3e50,,,既有文件,核對來源後人工確認
+doc/04_engineering/app-deployment-standard.md,md,5c032325d582cfda43137d8682c52a395a32428b35a4b0714891257017c4ccdc,,,既有文件,核對來源後人工確認
+doc/04_engineering/app-development-standard.md,md,ebcb0e08c9156a8d27f3ee80a06048be00cc6e06860b7cf052241731db6a5e5d,,,既有文件,核對來源後人工確認
+doc/04_engineering/app-operations-standard.md,md,dec6fbc6e85607b12e252d1fce4dd4f4cca62c7789c4df7628c25d46e850d796,,,既有文件,核對來源後人工確認
+doc/04_engineering/app-testing-standard.md,md,704dbea7fc45c8af6d4c4505d32cb932cac5c89253c89d48376ef363dd96a6f1,,,既有文件,核對來源後人工確認
+doc/04_engineering/architecture.md,md,06fb668bdebb03eb67fc6d0d106bb32b622d74995f5801fcaf39049e8eaa6210,,,既有文件,核對來源後人工確認
+doc/04_engineering/development-workflow.md,md,d9750f27f4c4568ff9785bcca963b45a8f25a5ead58707c3078fb8a135d9f8a8,,,既有文件,核對來源後人工確認
+doc/04_engineering/testing-and-release.md,md,c1f3ca85c374e49f8586ecfd4f415ad3e0af80848491254958efe92fed78292f,,,既有文件,核對來源後人工確認
+doc/04_engineering/website-project-readme-template.md,md,76970869748212ccd94aaf50e0e439956653407dcd16e96bc2ba258d74e58979,,,既有文件,核對來源後人工確認
+doc/04_engineering/website-repository-naming.md,md,88b3384d900e5c25a40a265cd54c9414c231b8d9829b64290c6eb88538398b95,,,既有文件,核對來源後人工確認
+doc/05_projects/README.md,md,2c5dca1d1cf888bf2044a14902380901a97232fd2473c1d607c4e098bc517419,,,既有文件,核對來源後人工確認
+doc/05_projects/case-studies/README.md,md,a202f1f4ab7fa6bdbdfb9325626c1c02edcb44ad9ac1c3c0ad819a8161293693,,,既有文件,核對來源後人工確認
+doc/05_projects/case-studies/landing-pages.md,md,fe538f5c381f6225d74e5148f44a8b4c03f377bbbbf94f2d846b68b393b05c39,,,既有文件,核對來源後人工確認
+doc/05_projects/official-website/README.md,md,d609007fa0802c16d368f1b2f1e47f0cac8f81d0d0f764181623123844212ff7,,,既有文件,核對來源後人工確認
+doc/05_projects/products/README.md,md,bef02bee539806ac9bd2addcd312f64368e7c93814ed42e7321a72e883a896ed,,,既有文件,核對來源後人工確認
+doc/05_projects/products/ai-assistant.md,md,901f5084ad8a9e407a5cbeb525b96933fc0034a304cbc42bd3637319a14f6773,,,既有文件,核對來源後人工確認
+doc/05_projects/products/fashion-commerce.md,md,c84b360e5157daac65324423a72ac2917a7495b1f3d8637205496665f1d9c5e9,,,既有文件,核對來源後人工確認
+doc/06_templates/README.md,md,fed74b36917a64c924de632eea5da137e12263fa0d2a3e0e3d41a134f59ce3bd,,,既有文件,核對來源後人工確認
+doc/06_templates/acceptance-and-handoff.md,md,41f08bb58fa21523a23ba3bf14e260b141baf5d7d63c8840da6b99b16df0d923,,,既有文件,核對來源後人工確認
+doc/06_templates/codex-task.md,md,722d8afed288cd5fc2926a8bc3a077faefaa9bac18365d27c379ae56d6715ab9,,,既有文件,核對來源後人工確認
+doc/06_templates/proposal-and-quotation.md,md,c96d852d10e3d893dcc5fc326f3d5840c09458792bb1b2e3cec6cf415deabe83,,../02_services/website-packages.md | ../02_services/pricing.md,既有文件,核對來源後人工確認
+doc/06_templates/website-brief.md,md,c55e65e7a742a16d76434c71d1db28700715925c58ad3cb51d87802503fe39b4,,,既有文件,核對來源後人工確認
+doc/97_temp/20261124_湯包readme更新.md,md,6a1ca34a8e30039934ec7512fa33506e1412ccfc07afb3bdddbd7aad2f08482f,,,既有文件,核對來源後人工確認
+doc/98_decisions/2026-11-19.md,md,c774f701da2f57515353dbb8ae7c8ad9d79320dcddf7214460e4a50f07c22011,,,決議,核對來源後人工確認
+doc/98_decisions/2026-11-20.md,md,18ae346dd2c7aafa8710f2779e20a272f3e3283d9fb6c31151890584c283ef7b,,,決議,核對來源後人工確認
+doc/98_decisions/2026-11-25.md,md,f4447aaa79088ec397095eb9696684e1d9a4dedd491d8fabb02d81c665f01c50,,,決議,核對來源後人工確認
+doc/98_decisions/README.md,md,24a919e15429a533d9cf94669fe907e38c170fe2c60d9d5c3ece253dee09d801,,,決議,核對來源後人工確認
+doc/99_archive/202611[dbae396]/README.md,md,5bca19ddf0d30a0fc139bddf6bfe961627a890ace168af43818862205922500e,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/README20261118.md,md,4fe310556291d33847620cd96a1e6e5d2d3e06b204df8abc64762063bd36e97a,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/00_成立一人ai網路公司.md,md,74fa462a889807044d30fe3334e41905e0381de8e78a260794d4f68e24b937e8,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/01_產生 90 天成立計畫.md,md,5be7824e25535cbbddfb2d0638fcb28c4dcfca3ccddf0319c1acc1dd9ef85f9e,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/02_在github上命名repo.md,md,7ac6e471c6fac5871c6a7c5e249bc4b3313e8f1eeeb3bc031d0c6624d55de3d2,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/03_繼續規劃我的整合型 AI 網路公司.md,md,d4d005fd07e784675bcb4e1dc2c1c7f00ef0c728d94a17f26b74e65d30c43ff4,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/04_目前使用的個人品牌名稱或網站網址.md,md,252762da846a6209dfb399a027964a5ffd9ccf9fb509425f45ae58876bf93760,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/05_Xplore Kaleidoscope 正式建置技術決策如下.md,md,47c2cb37d9b494ed6b7e6a36719360f7866760a88aa5d6dcb6bb02b1a800715e,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/06_壓縮week1策略規劃_20261118.md,md,3d9b52707a7ff0383dbefa67f288481831190b1d679c2c982f62e7a127bda758,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/00_initGPT/07_檢視 Xplore Kaleidoscope 的整體建置進度_20261120.md,md,9247f27628abc19649e1957717a92e5734446808b104e2d11ee22e707d2b3e0c,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/00_company-profile.md,md,02e38c99e539116bec7b086a0e04f0c0b46c396b0c49da2b31beee26bd937431,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/00_公司介紹.md,md,43ace91c7aca6ae3656e158454594734fc266da596086ea1f6ceabb7f9bb9bf7,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/01_brand-positioning.md,md,5266699f8d7f672ec84cbae0ca472a367541ec96b81493994c777e2e54097fe3,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/01_品牌定位.md,md,b173dbd4391d354b4fa74479c805f6ddc9db35d6cbae36ede285256befa15f8f,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/02_service-catalog.md,md,b565c8f628cd85b8a00759b464bd0ab68dd37650119d37deaf60205700035c9e,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/02_服務項目.md,md,878369d0fc112231c0ef2477d090e68d5a9304f4c57f561aeeb2b54b1fac2a28,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/03_pricing-strategy.md,md,069e1018f379d94b2c02e9c71b8bf003889410669ea5e44cde50ef8498801d8b,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/03_定價策略.md,md,df40c125b933c9358cf1036efeeed64cabaf58ed5a1487f720f47278eda3a333,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/04_revenue-model.md,md,6595f5adcdc1245b5676bbcb9eaa3d51a3310849d745607200cf2f15e31a1403,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/04_營收模式.md,md,04dd22f72e766fc779de6c2fc89e840da6e2b40b9d17bf3631433123d513f142,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/05_customer-development.md,md,9cc76a147965ce07859d81369432ddf23c202c9ace9e505f1bb89097b3720241,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/05_客戶開發策略.md,md,f7784deb68763653e9133f90eb45cf0987ea5d1cef811ddec506db8d6d0c80a1,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-01/README.md,md,fb159635c7e4c44267226ee3a220e09f6d024acf96523d1caaf5896083292f81,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/01_brand-identity_品牌視覺識別規範.md,md,386a90807ea250b335b89c48b4e935a83fe0dc95c1d07ca90ee0e8d7baf9d495,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/02_logo-guidelines_XK Logo 設計與使用規範.md,md,cd597eed1e6a32e241b851c25594f8212ddcdbca34c2d77122a103397242edc9,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/03_color-palette_品牌色彩系統規範.md,md,f53bc414b3e776f720bd46b862fb523b5d2b46367b307fda7c76d9b73b1aeb4d,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/04_typography_品牌字體與排版規範.md,md,99657b5aaecd21753bda7cb0856ff663563a2dbbdaa7d82e7004305ede6badac,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/05_website-sitemap_官方網站資訊架構與網站地圖.md,md,b9ada2f394e67ae67dd1c49b2fd5d84faec0624bf1c1d4345bd7851097c4c2af,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/06_homepage-copywriting_官方網站首頁文案規劃.md,md,366024123da5b385d1953687689ac6058da822ddc22a0f9a57a6bdb045bc1d2b,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/07_domain-hosting_網域、DNS、主機與部署架構規劃.md,md,fee4790ee8c85ea07e4ab1e84f172b0733204e81eac5635f6dbb804be8a66a8c,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/08_website-architecture_官方網站 Next.js 技術架構設計.md,md,98a2b8b1e115c9e9236d93228ae61157f7b5e1a86fe4aabf7c2f02df97ec254d,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/09_website-mvp_官方網站 MVP 開發規格.md,md,2188c90a1823e7877974827e08148fd7ecb5617c173099830c78b3cb1a4200e9,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-02/README.md,md,58fb7bcfe1a72ad4c874169905f3263764511862e410ff0bbafddc7b670dc9ff,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/01_nextjs-architecture_前端技術架構.md,md,5b1be7b9367bc94752d61392f2552e891687517a290568e154ae616aa7319781,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/02_springboot-architecture_後端技術架構規劃.md,md,a5deae090935ed91d302afd61c7fd408f6b57c6446ee4caa5c73e0debffe821c,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/03_ai-integration-architecture_整合技術架構規劃.md,md,9c34d595474b490fbe709b0e326337657c5a6468c1f3ff679034373e1ab1d5c3,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/04_deployment-architecture_部署架構規劃.md,md,b2d77bc3d452a97068627ea7e29594e254b74b76eebfedbdb0c8eb220513c3f0,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/05_github-workflow_開發與版本管理規範.md,md,f0b76885747c8ccfe098abccc62420f4462e37c81645bbf3c9cb4179ede06cd1,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/06_technical-architecture-overview_整體技術架構總覽.md,md,2fc88c8a24ef0df908a912193324ea32eafe81e1a88f6e57bedb65d8cb5bb15a,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/07_technical-decisions_技術決策紀錄.md,md,3773d87a11caa1d4c757331f3ceba074a051c2b27beaeeae615616868282a74f,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/08_system-integration-overview_系統整合總覽.md,md,54df8f9c747aa476669343aa2078d53cd34d7a97ba00ab161b5c46f00052ce63,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/09_implementation-roadmap_技術實作路線圖.md,md,05291a9b962429f10be922cb64447e428d0f7522a998ec92ebe3f5fd085b462c,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-03/README.md,md,9884caa937ebaf7f5f68dc3ae30b68516413c6a71eeb942881ca008e00ac4427,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-04/01_portfolio-strategy_XK 技術作品展示策略.md,md,a21274daacd55ca648c1c6aafdd617406295ad91059664c977325195e9533f5b,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-04/02_case-01-corporate-website.md,md,d6e9349ee31115d768d222874715dac34fc55f9eb5783ebaf56eac59882a2e6d,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-04/03_case-02-java-enterprise-system.md,md,35307360304dd5ad393f3c468118ba47694f670e9d5451807c3a030ca64ed47f,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-04/04_case-03-api-integration-platform.md,md,f7aee2f4855020cdaeac53a272268ff4b0672ab9fa0e224216f0929bc547b370,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-04/05_portfolio-content.md,md,3998fe31f1fab3f4d8c2c5d7f0a954b28ca2a848441bb44f78275bf1d7a7fcf0,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/01_business-plan/week-04/README.md,md,b675cc52c63d7f89b98adc54eee332fd443b1e3c295c27dc461a379d8fb20c1b,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/decisions/2026-11-19.md,md,560b3bf24c43d453c41dcbd18af78cbf2d08803392147cf4f0fe110d9141d219,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/decisions/2026-11-20.md,md,c86b0dad8524ebfee53b8d0f494059bc5f56a238c566a7d8aaaf9a452dd838b0,,,歷史快照,原址保留
+doc/99_archive/202611[dbae396]/doc/website-repository-naming.md,md,eaeb86528dc366fc13a25d06002a44d1d5d407bc2e6bceee2d0ca43dcd5a3e80,,,歷史快照,原址保留
+doc/99_archive/README.md,md,9021b46939db712bbee070b87c953421bfcff3fc57656a94138d29f9d0957f7f,,,歷史快照,原址保留
+doc/README.md,md,2bff17ca498fe44dce21898b69c7f3f2e93e686b9d36f365ae5618a3d199201f,,,既有文件,核對來源後人工確認

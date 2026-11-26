@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "知識庫專案",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^XK-PRJ-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "const": "project"
+    },
+    "status": {
+      "enum": [
+        "reference",
+        "pending",
+        "confirmed"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_source": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "kind",
+    "status",
+    "project_source"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "status": {
+        "const": "confirmed"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "source"
+    ]
+  }
+}
