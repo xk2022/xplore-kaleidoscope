@@ -7,4 +7,6 @@ status: reference
 
 # 自有產品
 
-現行資料請見[既有文件](../doc/05_projects/products/README.md)。M1 保留來源位置。
+- [產品進度](overview.md)
+- [XK AI Business Assistant｜首次試用](ai-assistant.md)
+- [服飾電商核心｜產品規劃](fashion-commerce.md)

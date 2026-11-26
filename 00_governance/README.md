@@ -7,7 +7,7 @@ status: reference
 
 # 文件治理
 
-現行資料請見[既有文件](../doc/README.md)。M1 保留來源位置。
+日常查閱請從[公司文件工作索引](../09_knowledge/work-index.md)進入。來源、版本與待確認事項見 [M2 遷移報告](../migration-report.md)。
 
 - [文件維護](documentation-policy.md)
 - [命名與編號](naming-conventions.md)

@@ -17,3 +17,7 @@ M1 基線見 [migration-inventory.csv](migration-inventory.csv)，逐列保留�
 4. 核准後才搬移，更新引用、執行驗證、比對原文與版本，通過後再規劃下一批。
 
 待確認事項包括每批範圍、近似文件的正式版本、失效連結的正確目標。M1 僅建立骨架。
+
+## M2 執行結果
+
+參閱[逐筆對照表](migration-map.csv)與[遷移報告](migration-report.md)。

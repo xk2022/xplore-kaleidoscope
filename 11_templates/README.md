@@ -7,4 +7,8 @@ status: reference
 
 # 工作範本
 
-現行資料請見[既有文件](../doc/06_templates/README.md)。M1 保留來源位置。
+- [接案與交付範本](overview.md)
+- [驗收與交接單](acceptance-and-handoff.md)
+- [Codex 任務單](codex-task.md)
+- [提案與報價單](proposal-and-quotation.md)
+- [網站需求單](website-brief.md)

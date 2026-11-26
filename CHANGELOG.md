@@ -7,6 +7,10 @@ status: reference
 
 # 知識庫變更紀錄
 
+## XK-KS-M2
+
+建立 43 份可追溯的新版文件，校正 31 處舊連結。參閱[工作索引](09_knowledge/work-index.md)、[逐筆對照表](migration-map.csv)與[驗證及待確認事項](migration-report.md)。
+
 ## XK-KS-M1
 
 新增分類入口、治理說明、四種 Schema、範例與驗證腳本，建立既有文件的遷移前盤點。
