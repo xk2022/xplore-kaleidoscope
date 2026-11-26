@@ -174,7 +174,7 @@ Primary Domain
 
 **`xplorekaleidoscope.com`**
 
-[https://xplorekaleidoscope.com](https://xplorekaleidoscope.com?utm_source=chatgpt.com)
+[XK 主網域](https://xplorekaleidoscope.com/)
 
 複製網域
 

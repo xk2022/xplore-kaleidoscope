@@ -203,32 +203,32 @@
     {
       "id": "XK-DOC-0026",
       "kind": "document",
-      "path": "01_company/公司簡介.md",
-      "source": "doc/01_company/公司簡介.md",
+      "path": "01_company/profile.md",
+      "source": "doc/01_company/profile.md",
       "status": "reference",
       "title": "探索萬象科技｜公司簡介"
     },
     {
       "id": "XK-DOC-0027",
       "kind": "document",
-      "path": "02_business/商業模式與營收目標.md",
-      "source": "doc/01_company/商業模式與營收目標.md",
+      "path": "02_business/business-model.md",
+      "source": "doc/01_company/business-model.md",
       "status": "reference",
       "title": "商業模式與營收目標"
     },
     {
       "id": "XK-DOC-0028",
       "kind": "document",
-      "path": "02_business/客戶分類.md",
-      "source": "doc/01_company/客戶分類.md",
+      "path": "02_business/customer-segmentation.md",
+      "source": "doc/01_company/customer-segmentation.md",
       "status": "reference",
       "title": "客戶分類"
     },
     {
       "id": "XK-DOC-0029",
       "kind": "document",
-      "path": "01_company/經營里程碑.md",
-      "source": "doc/01_company/經營里程碑.md",
+      "path": "01_company/roadmap.md",
+      "source": "doc/01_company/roadmap.md",
       "status": "reference",
       "title": "經營里程碑"
     },
@@ -243,16 +243,16 @@
     {
       "id": "XK-DOC-0031",
       "kind": "document",
-      "path": "03_services/定價策略.md",
-      "source": "doc/02_services/定價策略.md",
+      "path": "03_services/pricing.md",
+      "source": "doc/02_services/pricing.md",
       "status": "reference",
       "title": "Xplore Kaleidoscope — 定價策略"
     },
     {
       "id": "XK-DOC-0032",
       "kind": "document",
-      "path": "03_services/客戶開發與需求訪談.md",
-      "source": "doc/02_services/客戶開發與需求訪談.md",
+      "path": "03_services/customer-development.md",
+      "source": "doc/02_services/customer-development.md",
       "status": "reference",
       "title": "客戶開發與需求訪談"
     },
@@ -275,24 +275,24 @@
     {
       "id": "XK-DOC-0035",
       "kind": "document",
-      "path": "05_brand/品牌色票與介面用途.md",
-      "source": "doc/03_brand/品牌色票與介面用途.md",
+      "path": "05_brand/color-palette.md",
+      "source": "doc/03_brand/color-palette.md",
       "status": "reference",
       "title": "品牌色票與介面用途"
     },
     {
       "id": "XK-DOC-0036",
       "kind": "document",
-      "path": "05_brand/品牌識別.md",
-      "source": "doc/03_brand/品牌識別.md",
+      "path": "05_brand/brand-identity.md",
+      "source": "doc/03_brand/brand-identity.md",
       "status": "reference",
       "title": "品牌識別"
     },
     {
       "id": "XK-DOC-0037",
       "kind": "document",
-      "path": "05_brand/字體與排版.md",
-      "source": "doc/03_brand/字體與排版.md",
+      "path": "05_brand/typography.md",
+      "source": "doc/03_brand/typography.md",
       "status": "reference",
       "title": "字體與排版"
     },
@@ -557,9 +557,9 @@
     {
       "id": "XK-SVC-0001",
       "kind": "service",
-      "path": "03_services/網站建置方案.md",
+      "path": "03_services/website-packages.md",
       "service_code": "R01",
-      "source": "doc/02_services/網站建置方案.md",
+      "source": "doc/02_services/website-packages.md",
       "status": "reference",
       "title": "R01 網站建置方案"
     }

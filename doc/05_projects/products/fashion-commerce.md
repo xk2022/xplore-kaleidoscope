@@ -2,7 +2,7 @@
 
 原稿探討以 Java 後端與 TypeScript 前端建立服飾品牌可使用的電商系統，涵蓋商品規格、庫存、購物車、訂單、付款物流與管理後台。
 
-規劃中的開發順序為專案基礎、商品、庫存、購物車及訂單、金物流、後台與品牌設計，最後執行測試及部署。資料表、API、訂單狀態與背景工作均有設計草稿。實際交付範圍、第三方串接與完成度仍須依產品庫驗收。[原始產品與架構筆記](../../99_archive/202611%5Bdbae396%5D/doc/02_fashion%20commerce%20core/%E5%BA%8F)
+規劃中的開發順序為專案基礎、商品、庫存、購物車及訂單、金物流、後台與品牌設計，最後執行測試及部署。資料表、API、訂單狀態與背景工作均有設計草稿。實際交付範圍、第三方串接與完成度仍須依產品庫驗收。[原始產品與架構筆記](../../99_archive/202611%5Bdbae396%5D/doc/02_fashion%20commerce%20core/preface.md)
 
 ## 服飾品牌與買家的 MVP
 
@@ -15,4 +15,4 @@
 | 訂單 | 原型為模擬交易；正式訂單流程待驗收 | 核對建立、查詢與狀態變更 |
 | 金流物流 | 正式收款與出貨串接屬待確認範圍 | 選定業者後驗證付款及配送回報 |
 
-[衣序 SELECT 展示](https://xk2022.github.io/codex-xk-apparel-store/) · [原型驗收紀錄](https://github.com/xk2022/codex-xk-apparel-store/blob/302f9580fa6b74f153964d8834274510f5f638cc/docs/ACCEPTANCE.md)
+[衣序 SELECT 展示](https://xk2022.github.io/codex-xk-apparel-store/) · [原型驗收紀錄](https://github.com/xk2022/codex-xk-apparel-store/blob/177ef857d987441c7e6bb9ba8bb3b9dc3306305a/docs/ACCEPTANCE.md)

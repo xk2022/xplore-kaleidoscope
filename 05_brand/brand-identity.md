@@ -1,4 +1,14 @@
+---
+id: XK-DOC-0036
+kind: document
+title: 品牌識別
+status: reference
+source: doc/03_brand/brand-identity.md
+---
+
 # 品牌識別
+
+文件版本 1.0 · [原始文件](../doc/03_brand/brand-identity.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%AD%98%E5%88%A5.md)
 
 繁體中文提案首次出現品牌時可寫「探索萬象科技（Xplore Kaleidoscope，簡稱 XK）」，後文使用 XK。英文場合使用完整名稱 Xplore Kaleidoscope。
 
@@ -11,4 +21,4 @@ XK 以幾何萬花筒與 XK 字母組合呈現探索及系統整合的概念。�
 
 設計時以清楚的標題層次與留白組織內容，使用深藍、藍、紫建立視覺層次。需要正式識別時從[Logo 03 素材表](logo-guidelines.md)選擇版本。
 
-[Week 02 原始規範](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/01_brand-identity_%E5%93%81%E7%89%8C%E8%A6%96%E8%A6%BA%E8%AD%98%E5%88%A5%E8%A6%8F%E7%AF%84.md)
+[Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/01_brand-identity.md)

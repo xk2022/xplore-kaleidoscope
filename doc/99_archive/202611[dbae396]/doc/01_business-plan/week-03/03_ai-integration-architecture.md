@@ -52,7 +52,7 @@ spring:
 | `OPENAI_CHAT_MODEL` | 使用該帳戶可呼叫、支援聊天的模型 ID |
 | `OPENAI_EMBEDDING_MODEL` | 使用支援指定維度的模型，例如 `text-embedding-3-small`，並驗證實際回傳長度 |
 
-Flyway 負責建立 starter 所需的擴充、`vector_store` 資料表、向量欄位與索引；AI 階段的資料表以 `V3__create_vector_store.sql` 建立，擴充由 `V1__enable_extensions.sql` 啟用（[決議第 8 節](../../decisions/2026-11-20.md)）。[部署架構](04_deployment-architecture_部署架構規劃.md)列出版本驗證方式。保留模型 ID、維度與索引版本，切換嵌入模型時重建索引並重新驗證檢索品質。
+Flyway 負責建立 starter 所需的擴充、`vector_store` 資料表、向量欄位與索引；AI 階段的資料表以 `V3__create_vector_store.sql` 建立，擴充由 `V1__enable_extensions.sql` 啟用（[決議第 8 節](../../decisions/2026-11-20.md)）。[部署架構](04_deployment-architecture.md)列出版本驗證方式。保留模型 ID、維度與索引版本，切換嵌入模型時重建索引並重新驗證檢索品質。
 
 ## 文件處理與 RAG
 

@@ -180,4 +180,4 @@ Explore Possibilities. Create Digital Value.
 
 ## 原始依據
 
-[03_定價策略.md](../archive/dbae396/doc/01_business-plan/week-01/03_%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) · [03_pricing-strategy.md](../archive/dbae396/doc/01_business-plan/week-01/03_pricing-strategy.md)
+[03_pricing-strategy-zh-tw.md](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy-zh-tw.md) · [03_pricing-strategy.md](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy.md)

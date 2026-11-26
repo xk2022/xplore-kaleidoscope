@@ -572,10 +572,10 @@ Response：
 
 沿用：
 
-- `01_brand-identity_品牌視覺識別規範.md`
-- `02_logo-guidelines_XK Logo 設計與使用規範.md`
-- `03_color-palette_品牌色彩系統規範.md`
-- `04_typography_品牌字體與排版規範.md`
+- `01_brand-identity.md`
+- `02_logo-guidelines.md`
+- `03_color-palette.md`
+- `04_typography.md`
 
 ### 10.2 設計原則
 

@@ -23,4 +23,4 @@ source: doc/03_brand/logo-guidelines.md
 
 維持原始長寬比與配色，避免拉伸、旋轉或自行加陰影。編修由[Logo 03 設計主檔](../assets/brand/logo/source/original-design-files/xk-logo-03-master.svg)開始。
 
-[Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/02_logo-guidelines_XK%20Logo%20%E8%A8%AD%E8%A8%88%E8%88%87%E4%BD%BF%E7%94%A8%E8%A6%8F%E7%AF%84.md)
+[Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/02_logo-guidelines.md)

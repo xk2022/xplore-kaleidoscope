@@ -3,12 +3,12 @@ id: XK-DOC-0031
 kind: document
 title: Xplore Kaleidoscope — 定價策略
 status: reference
-source: doc/02_services/定價策略.md
+source: doc/02_services/pricing.md
 ---
 
 # Xplore Kaleidoscope — 定價策略
 
-文件版本 1.0 · [原始文件](../doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md)
+文件版本 1.0 · [原始文件](../doc/02_services/pricing.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md)
 
 > Explore Possibilities. Create Digital Value.
 
@@ -190,4 +190,4 @@ Explore Possibilities. Create Digital Value.
 
 ## 原始依據
 
-[03_定價策略.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) · [03_pricing-strategy.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy.md)
+[03_pricing-strategy-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy-zh-tw.md) · [03_pricing-strategy.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy.md)

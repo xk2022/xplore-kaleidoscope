@@ -1,14 +1,4 @@
----
-id: XK-DOC-0037
-kind: document
-title: 字體與排版
-status: reference
-source: doc/03_brand/字體與排版.md
----
-
 # 字體與排版
-
-文件版本 1.0 · [原始文件](../doc/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md)
 
 英文及數字使用 Inter，繁體中文使用 Noto Sans TC。網站可依序設定 `Inter, "Noto Sans TC", system-ui, sans-serif`；未載入品牌字體時由裝置字體接替。製作提案時用相同的字體搭配，匯出 PDF 後檢查中文換行與字重。
 
@@ -22,4 +12,4 @@ source: doc/03_brand/字體與排版.md
 
 導覽文字使用 14–16px、字重 500、行高 1.5。按鈕使用 14–16px、字重 600、行高 1.5，讓主要動作在手機上保持清楚。驗收時使用實際的中英文標題、較長的按鈕文字及系統備援字體，確認換行後仍能完整閱讀與操作。
 
-[Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/04_typography_%E5%93%81%E7%89%8C%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88%E8%A6%8F%E7%AF%84.md)
+[Week 02 原始規範](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/04_typography.md)

@@ -8,15 +8,15 @@ Week 03 的工作是技術架構與作品集規劃，範圍依 [2026-11-20 決�
 
 | 文件 | 負責的技術決定 |
 | --- | --- |
-| [Next.js 前端](01_nextjs-architecture_前端技術架構.md) | 官網與產品前端的邊界、App Router、API client、瀏覽器驗收 |
-| [Spring Boot 後端](02_springboot-architecture_後端技術架構規劃.md) | Maven、API 契約、資料來源、Flyway、健康檢查 |
-| [AI 整合](03_ai-integration-architecture_整合技術架構規劃.md) | Spring AI、OpenAI、embedding、檢索、引用與缺少依據的處理 |
-| [部署架構](04_deployment-architecture_部署架構規劃.md) | Compose、Nginx、資料庫版本、環境設定與還原 |
-| [GitHub 開發流程](05_github-workflow_開發與版本管理規範.md) | 分支、Node／Java 版本、測試、映像發布與環境核准 |
-| [整體技術架構總覽](06_technical-architecture-overview_整體技術架構總覽.md) | 前端、後端、資料庫與 AI 各層的整體關係與邊界 |
-| [技術決策紀錄](07_technical-decisions_技術決策紀錄.md) | 各技術項目的 Confirmed／TODO Pending 狀態與決策核准規則 |
-| [系統整合總覽](08_system-integration-overview_系統整合總覽.md) | 前端、後端、資料庫、AI 與外部服務之間的整合方式 |
-| [技術實作路線圖](09_implementation-roadmap_技術實作路線圖.md) | 技術實作的階段順序與各階段完成條件 |
+| [Next.js 前端](01_nextjs-architecture.md) | 官網與產品前端的邊界、App Router、API client、瀏覽器驗收 |
+| [Spring Boot 後端](02_springboot-architecture.md) | Maven、API 契約、資料來源、Flyway、健康檢查 |
+| [AI 整合](03_ai-integration-architecture.md) | Spring AI、OpenAI、embedding、檢索、引用與缺少依據的處理 |
+| [部署架構](04_deployment-architecture.md) | Compose、Nginx、資料庫版本、環境設定與還原 |
+| [GitHub 開發流程](05_github-workflow.md) | 分支、Node／Java 版本、測試、映像發布與環境核准 |
+| [整體技術架構總覽](06_technical-architecture-overview.md) | 前端、後端、資料庫與 AI 各層的整體關係與邊界 |
+| [技術決策紀錄](07_technical-decisions.md) | 各技術項目的 Confirmed／TODO Pending 狀態與決策核准規則 |
+| [系統整合總覽](08_system-integration-overview.md) | 前端、後端、資料庫、AI 與外部服務之間的整合方式 |
+| [技術實作路線圖](09_implementation-roadmap.md) | 技術實作的階段順序與各階段完成條件 |
 
 ## 共用基準
 

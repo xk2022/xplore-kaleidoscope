@@ -64,7 +64,7 @@ class KnowledgeTests(unittest.TestCase):
             self.assertFalse(self.api.verify(dict(c, **{key: "wrong"})))
 
     def test_excluded_sources_and_revocation(self):
-        rel = "05_brand/品牌色票與介面用途.md"
+        rel = "05_brand/color-palette.md"
         policy = json.loads((self.root/k.POLICY).read_text())
         del policy[rel]
         (self.root/k.POLICY).write_text(k.encode(policy))
@@ -79,13 +79,13 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(api.lookup("XK-DOC-0035"), [])
 
     def test_changed_file_denied(self):
-        p = self.root/"05_brand/品牌色票與介面用途.md"
+        p = self.root/"05_brand/color-palette.md"
         p.write_text("PRIVATE_SYNTHETIC_CANARY")
         with self.assertRaisesRegex(ValueError, "審閱"):
             k.Knowledge(self.root)
 
     def test_historical_and_restricted_metadata(self):
-        rel = "05_brand/品牌色票與介面用途.md"
+        rel = "05_brand/color-palette.md"
         p = self.root/rel
         initial = p.read_text()
         for change in ("status: archived", "status: deprecated", "status: reference\nindexable: false",

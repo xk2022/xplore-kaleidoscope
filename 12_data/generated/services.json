@@ -3,9 +3,9 @@
     {
       "id": "XK-SVC-0001",
       "kind": "service",
-      "path": "03_services/網站建置方案.md",
+      "path": "03_services/website-packages.md",
       "service_code": "R01",
-      "source": "doc/02_services/網站建置方案.md",
+      "source": "doc/02_services/website-packages.md",
       "status": "reference",
       "title": "R01 網站建置方案"
     }

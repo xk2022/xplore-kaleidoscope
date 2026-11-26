@@ -726,7 +726,7 @@ export const services = [
 
 正式 API（TODO Pending：正式上線的後端與資料庫託管方式尚未決定，見決議第 1 節）：
 
-https://api.xplorekaleidoscope.com
+`https://api.xplorekaleidoscope.com`
 
 環境變數：
 

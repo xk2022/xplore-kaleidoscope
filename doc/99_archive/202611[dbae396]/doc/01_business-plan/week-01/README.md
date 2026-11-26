@@ -241,12 +241,12 @@ doc/
 └── 01_business-plan/
     └── week-01/
         ├── README.md
-        ├── 00_公司介紹.md             / 00_company-profile.md
-        ├── 01_品牌定位.md             / 01_brand-positioning.md
-        ├── 02_服務項目.md             / 02_service-catalog.md
-        ├── 03_定價策略.md             / 03_pricing-strategy.md
-        ├── 04_營收模式.md             / 04_revenue-model.md
-        └── 05_客戶開發策略.md         / 05_customer-development.md
+        ├── 00_company-profile-zh-tw.md             / 00_company-profile.md
+        ├── 01_brand-positioning-zh-tw.md             / 01_brand-positioning.md
+        ├── 02_service-catalog-zh-tw.md             / 02_service-catalog.md
+        ├── 03_pricing-strategy-zh-tw.md             / 03_pricing-strategy.md
+        ├── 04_revenue-model-zh-tw.md             / 04_revenue-model.md
+        └── 05_customer-development-zh-tw.md         / 05_customer-development.md
 ```
 
 每份文件提供繁體中文與英文兩個版本，兩者內容須保持一致。

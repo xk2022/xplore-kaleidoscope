@@ -358,9 +358,9 @@ NEXT_PUBLIC_API_BASE_URL=https://api.xplorekaleidoscope.com
 
 ### 7.1 部署目標
 
-API 網址：
+API 網址（規劃範例）：
 
-https://api.xplorekaleidoscope.com
+`https://api.xplorekaleidoscope.com`
 
 部署平台：
 
