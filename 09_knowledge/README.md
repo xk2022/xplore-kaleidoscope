@@ -7,4 +7,4 @@ status: reference
 
 # 知識條目
 
-本區保留給知識條目。未來收錄範圍依[遷移計畫](../migration-plan.md)逐批確認。
+- [公司文件工作索引](work-index.md)

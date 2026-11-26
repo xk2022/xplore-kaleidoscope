@@ -7,4 +7,4 @@ status: reference
 
 # 營運作業
 
-本區保留給營運作業。未來收錄範圍依[遷移計畫](../migration-plan.md)逐批確認。
+- [APP 維運規範 v1.0](app-operations-standard.md)

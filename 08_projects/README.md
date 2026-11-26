@@ -7,4 +7,7 @@ status: reference
 
 # 專案索引
 
-現行資料請見[既有文件](../doc/05_projects/README.md)。M1 保留來源位置。
+- [XK 專案總覽](overview.md)
+- [作品集與展示證據](case-studies/overview.md)
+- [一頁式作品展示對照表](case-studies/landing-pages.md)
+- [XK 公司官網](official-website/overview.md)
