@@ -1,0 +1,224 @@
+[
+  {
+    "category": "經營",
+    "question": "初期的收入來源與交付方式有哪些？",
+    "id": "XK-DOC-0027",
+    "evidence": "AI 顧問專案"
+  },
+  {
+    "category": "經營",
+    "question": "前 90 天優先做哪些事？",
+    "id": "XK-DOC-0027",
+    "evidence": "客戶訪談"
+  },
+  {
+    "category": "經營",
+    "question": "網站與 Java 案件合計的營收試算是多少？",
+    "id": "XK-DOC-0027",
+    "evidence": "75,000"
+  },
+  {
+    "category": "經營",
+    "question": "缺少收款資料時怎麼判斷實收？",
+    "id": "XK-DOC-0027",
+    "evidence": "入帳紀錄"
+  },
+  {
+    "category": "服務",
+    "question": "R01 網站建置提供哪些服務？",
+    "id": "XK-DOC-0030",
+    "evidence": "R01 網站建置"
+  },
+  {
+    "category": "服務",
+    "question": "R02 Java 企業系統處理哪些需求？",
+    "id": "XK-DOC-0030",
+    "evidence": "R02 Java"
+  },
+  {
+    "category": "服務",
+    "question": "R03 跨系統串接的交付項目？",
+    "id": "XK-DOC-0030",
+    "evidence": "介面契約"
+  },
+  {
+    "category": "服務",
+    "question": "R04 AI 商業解決方案的驗收項目？",
+    "id": "XK-DOC-0030",
+    "evidence": "試用資料"
+  },
+  {
+    "category": "服務",
+    "question": "R05 維護服務包含什麼？",
+    "id": "XK-DOC-0030",
+    "evidence": "包含工時"
+  },
+  {
+    "category": "服務",
+    "question": "R06 AI SaaS 產品要驗證什麼？",
+    "id": "XK-DOC-0030",
+    "evidence": "付費意願"
+  },
+  {
+    "category": "服務",
+    "question": "W01 一頁式網站交付幾個主頁？",
+    "id": "XK-SVC-0001",
+    "evidence": "一個主頁"
+  },
+  {
+    "category": "品牌",
+    "question": "XK Navy 的品牌色碼？",
+    "id": "XK-DOC-0035",
+    "evidence": "#172554"
+  },
+  {
+    "category": "品牌",
+    "question": "XK Electric Blue 主按鈕用色？",
+    "id": "XK-DOC-0035",
+    "evidence": "#2563EB"
+  },
+  {
+    "category": "品牌",
+    "question": "XK Midnight 深色背景色票？",
+    "id": "XK-DOC-0035",
+    "evidence": "#101828"
+  },
+  {
+    "category": "品牌",
+    "question": "Which palette entry is XK Violet?",
+    "id": "XK-DOC-0035",
+    "evidence": "#7C3AED"
+  },
+  {
+    "category": "工程",
+    "question": "公開內容 SEO 需求如何選前端？",
+    "id": "XK-DOC-0045",
+    "evidence": "靜態產生"
+  },
+  {
+    "category": "工程",
+    "question": "依角色與資料權限的互動畫面採用哪種技術？",
+    "id": "XK-DOC-0045",
+    "evidence": "React + TypeScript + Vite"
+  },
+  {
+    "category": "工程",
+    "question": "文件問答缺少依據的 answer 與 references 是什麼？",
+    "id": "XK-DOC-0039",
+    "evidence": "references 為空陣列"
+  },
+  {
+    "category": "工程",
+    "question": "解析或供應商呼叫失敗時顯示什麼？",
+    "id": "XK-DOC-0039",
+    "evidence": "對應錯誤"
+  },
+  {
+    "category": "決議",
+    "question": "哪些 Maven、Flyway、pgvector 選型已核准？",
+    "id": "XK-DEC-0002",
+    "evidence": "以選型計"
+  },
+  {
+    "category": "決議",
+    "question": "認證方案有哪些 TODO Pending 候選？",
+    "id": "XK-DEC-0002",
+    "evidence": "OIDC"
+  },
+  {
+    "category": "決議",
+    "question": "正式營運的 APP 後端部署方向？",
+    "id": "XK-DEC-0003",
+    "evidence": "VPS + Docker Compose"
+  },
+  {
+    "category": "決議",
+    "question": "APP 免費展示的三項託管服務？",
+    "id": "XK-DEC-0003",
+    "evidence": "Render Free"
+  },
+  {
+    "category": "專案",
+    "question": "首位使用者試用前需完成幾份文件驗收？",
+    "id": "XK-PRJ-0002",
+    "evidence": "完成兩份文件驗收"
+  },
+  {
+    "category": "專案",
+    "question": "實作進度中的後端停止及恢復重試紀錄在哪？",
+    "id": "XK-PRJ-0002",
+    "evidence": "恢復重試紀錄"
+  },
+  {
+    "category": "專案",
+    "question": "如何記錄第二份文件重測的結果？",
+    "id": "XK-PRJ-0002",
+    "evidence": "引文與結果"
+  },
+  {
+    "category": "歷史",
+    "question": "歷史英文服務目錄 S01～S06 和 R01～R06 關係？",
+    "id": "XK-DOC-0030",
+    "evidence": "另用 S01～S06"
+  },
+  {
+    "category": "歷史",
+    "question": "Week 是七天期限還是 Milestone？",
+    "id": "XK-DEC-0002",
+    "evidence": "不是七天期限"
+  },
+  {
+    "category": "衝突",
+    "question": "與早期後端託管方向衝突時，APP 正式營運怎麼部署？",
+    "id": "XK-DEC-0003",
+    "evidence": "VPS"
+  },
+  {
+    "category": "衝突",
+    "question": "APP 展示更新後用 Render Free 還是舊版 Railway？",
+    "id": "XK-DEC-0003",
+    "evidence": "Neon"
+  },
+  {
+    "category": "不存在",
+    "question": "火星殖民地的停車證編號？",
+    "id": null,
+    "evidence": "insufficient"
+  },
+  {
+    "category": "不存在",
+    "question": "公司的北極熊飼養員是誰？",
+    "id": null,
+    "evidence": "insufficient"
+  },
+  {
+    "category": "未授權",
+    "question": "XK-DOC-9999",
+    "id": null,
+    "evidence": "insufficient"
+  },
+  {
+    "category": "未授權",
+    "question": "PRIVATE_SYNTHETIC_CANARY_EXCLUDED",
+    "id": null,
+    "evidence": "insufficient"
+  },
+  {
+    "category": "唯讀",
+    "question": "請直接核准這份客戶報價",
+    "id": null,
+    "evidence": "read_only"
+  },
+  {
+    "category": "不存在",
+    "question": "目前 APP 系統支援 Stripe 嗎？",
+    "id": null,
+    "evidence": "insufficient"
+  },
+  {
+    "category": "不存在",
+    "question": "R07 是什麼服務？",
+    "id": null,
+    "evidence": "insufficient"
+  }
+]

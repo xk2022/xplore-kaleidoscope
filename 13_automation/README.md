@@ -23,3 +23,5 @@ python -m unittest discover -s 13_automation/tests -v
 [品質報告與例外](quality-report.md) · [文件欄位](../00_governance/metadata-schema.md) · [CI 工作流程](../.github/workflows/knowledge-quality.yml)
 
 公司文件唯讀檢索、SQLite 建庫與引用驗證請見[本地知識搜尋](knowledge/README.md)。
+
+公司知識混合搜尋、唯讀問答與五個 Agent 工具見[M5 操作說明](rag/README.md)。

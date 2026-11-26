@@ -26,6 +26,10 @@ jobs:
           python -m unittest discover -s 13_automation/tests -v
       - name: Build local knowledge database
         run: python 13_automation/knowledge/knowledge.py build
+      - name: Build and evaluate local RAG
+        run: |
+          python 13_automation/rag/interface.py build
+          python 13_automation/rag/evaluate.py > .xk-knowledge/rag-evaluation.json
       - name: Publish verified search artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -33,5 +37,7 @@ jobs:
           path: |
             .xk-knowledge/index.json
             .xk-knowledge/knowledge.sqlite
+            .xk-knowledge/rag.sqlite
+            .xk-knowledge/rag-evaluation.json
           include-hidden-files: true
           if-no-files-found: error

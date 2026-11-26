@@ -52,8 +52,13 @@ def terms(query):
     return list(dict.fromkeys(parts))
 
 
-def documents(root):
+def documents(root, additional_policy=None):
     policy = json.loads((root / POLICY).read_text())
+    if additional_policy is not None:
+        extra = json.loads((root / additional_policy).read_text())
+        if policy.keys() & extra.keys():
+            raise ValueError("索引來源重複")
+        policy.update(extra)
     docs = {}
     by_path = {}
     for rel, rule in sorted(policy.items()):
