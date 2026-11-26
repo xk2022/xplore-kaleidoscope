@@ -382,3 +382,145 @@ CLI 使用說明。
 M5 RAG 架構建議。
 
 所有驗收結果必須以實際執行證據為準。
+
+XK-KS-M5：RAG & AI Agent Platform
+專案目標
+
+在 M1～M4 已完成的基礎上，建立具備語意檢索、混合搜尋、來源引用及 AI Agent 擴充能力的公司知識平台。
+
+執行原則
+Git Repository 仍為唯一正式知識來源。
+SQLite FTS5 保留作為關鍵字搜尋。
+不直接修改原始公司文件。
+所有 Chunk 必須保留文件 ID、版本、狀態及來源路徑。
+僅索引有權限使用的文件。
+不得把客戶機密傳送到未核准的外部服務。
+AI 回答必須提供可追溯引用。
+無可靠來源時必須明確表示資料不足。
+不得讓 Agent 自動核准決議、報價或合約。
+所有索引及向量資料都必須能從正式文件重新產生。
+M5.1：Document Chunking
+
+建立文件切片工具。
+
+要求：
+
+依 Markdown 標題切分。
+保留標題階層。
+保留 Metadata。
+避免切斷完整表格及清單。
+設定可調整的 Chunk 大小與重疊。
+排除不適合索引的機密資料。
+支援繁體中文與英文。
+M5.2：Embedding
+
+建立 Embedding 介面。
+
+要求：
+
+模型設定外部化。
+支援更換 Embedding 模型。
+記錄模型名稱及版本。
+支援批次處理。
+支援增量更新。
+避免重複產生相同文件的向量。
+M5.3：Vector Search
+
+評估並實作向量搜尋。
+
+優先評估：
+
+PostgreSQL
+pgvector
+
+要求：
+
+保留原始文件關聯。
+支援 Metadata Filter。
+支援重新索引。
+支援刪除過期 Chunk。
+不得把向量資料當成正式文件。
+M5.4：Hybrid RAG
+
+整合：
+
+SQLite FTS5。
+Vector Search。
+Metadata Filtering。
+Result Ranking。
+Citation Verification。
+
+要求：
+
+關鍵字與語意搜尋結果可以合併。
+優先使用正式有效文件。
+正式決議優先於未核准草稿。
+不允許舊文件覆蓋新決議。
+回答必須附文件來源。
+M5.5：Knowledge Agent
+
+建立唯讀 Knowledge Agent。
+
+支援：
+
+公司服務查詢。
+商業模式查詢。
+技術規範查詢。
+公司決議查詢。
+專案索引查詢。
+歷史資料追溯。
+
+要求：
+
+能回答資料來源。
+能指出資料狀態。
+能辨識資訊衝突。
+無資料時不虛構答案。
+不具備修改正式文件的權限。
+M5.6：Agent Integration
+
+評估 MCP 工具介面。
+
+初期提供：
+
+search_knowledge
+retrieve_document
+lookup_decision
+lookup_service
+lookup_project
+
+所有工具預設唯讀，並遵守文件權限。
+
+驗收測試
+
+建立至少 30 題公司知識測試集，涵蓋：
+
+公司經營。
+R01～R06 服務。
+品牌規範。
+工程規範。
+正式決議。
+專案資料。
+歷史文件。
+衝突文件。
+不存在的資訊。
+
+評估：
+
+Retrieval Recall@5。
+Citation Accuracy。
+Answer Groundedness。
+Unauthorized Retrieval。
+Stale Document Retrieval。
+最終交付
+Chunking 工具。
+Embedding 介面。
+Vector Search。
+Hybrid RAG。
+Knowledge Agent。
+MCP 工具規格。
+測試資料集。
+評估報告。
+部署與維護文件。
+
+本任務採階段交付，每個子階段完成測試與驗收後才能進入下一階段。
