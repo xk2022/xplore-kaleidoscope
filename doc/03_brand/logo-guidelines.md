@@ -1,5 +1,7 @@
 # Logo 03 選用與下載
 
+> 此頁保留 V1.0 原始內容。現行 V2.0 規範請見 [新版品牌文件](../../05_brand/logo-guidelines.md)。
+
 | 版位與背景 | 正式素材 |
 | --- | --- |
 | 淺底公司簡介、正式文件 | [主版 SVG](../../assets/brand/logo/svg/xk-logo-primary.svg) · [主版 PNG](../../assets/brand/logo/png/xk-logo-primary.png) |

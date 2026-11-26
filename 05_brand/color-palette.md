@@ -3,12 +3,25 @@ id: XK-DOC-0035
 kind: document
 title: 品牌色票與介面用途
 status: reference
+version: "2.0"
 source: doc/03_brand/color-palette.md
 ---
 
 # 品牌色票與介面用途
 
-文件版本 1.0 · [原始文件](../doc/03_brand/color-palette.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md)
+文件版本 2.0 · [原始文件](../doc/03_brand/color-palette.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md)
+
+## Logo V2.0 母品牌色彩
+
+| 使用角色 | 色名 | HEX |
+| --- | --- | --- |
+| 背景 | XK Obsidian Black／曜石黑 | `#0C1017` |
+| X 與字標 | XK Champagne Gold／香檳金 | `#C5A46D` |
+| K | XK Exploration Blue／探索藍 | `#3977A8` |
+
+依 [Logo 母稿](logo-guidelines.md) 使用。以下既有介面色票仍供原網站與產品使用。
+
+## 既有介面色票
 
 | 使用角色 | 色名 | HEX | 適用情境 |
 | --- | --- | --- | --- |

@@ -15,8 +15,8 @@ XK 官網、公司簡報、提案、作品集外框及製作署名採用本規�
 | 手上的工作 | 查閱文件 |
 | --- | --- |
 | 撰寫品牌名稱、標語或製作署名 | [品牌識別](brand-identity.md) |
-| 製作導覽列、提案封面或網站圖示 | [Logo 03 選用與下載](logo-guidelines.md) |
+| 製作導覽列、提案封面或網站圖示 | [Logo V2.0 母稿與使用規範](logo-guidelines.md) |
 | 設定背景、文字與互動元件 | [品牌色票](color-palette.md) |
 | 排版中英文標題與內文 | [字體與排版](typography.md) |
 
-[下載正式 Logo 03 素材](../assets/brand/logo) · [公司對外簡介](../01_company/profile.md)
+[下載 V2.0 母稿](../assets/brand/logo/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg) · [公司對外簡介](../01_company/profile.md)

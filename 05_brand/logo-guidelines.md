@@ -1,16 +1,38 @@
 ---
 id: XK-DOC-0034
 kind: document
-title: Logo 03 選用與下載
+title: Logo V2.0 母稿與使用規範
 status: reference
+version: "2.0"
 source: doc/03_brand/logo-guidelines.md
 ---
 
-# Logo 03 選用與下載
+# Logo V2.0 母稿與使用規範
 
-文件版本 1.0 · [原始文件](../doc/03_brand/logo-guidelines.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/logo-guidelines.md)
+文件版本 2.0 · [原始文件](../doc/03_brand/logo-guidelines.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/logo-guidelines.md)
 
-| 版位與背景 | 正式素材 |
+## V2.0 正式母稿（2026-11-26）
+
+採用 Premium Horizontal Combination Logo 為 XK 母品牌主識別。唯一設計母稿為 [SVG 向量母稿](../assets/brand/logo/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg)，依 [品牌決議](../10_decisions/2026-11-26.md) 執行。
+
+| 規格 | 定義 |
+| --- | --- |
+| 英文品牌名稱 | Xplore Kaleidoscope |
+| 字標 | Manrope SemiBold（600），已轉向量路徑 |
+| 色彩 | 曜石黑 `#0C1017`、香檳金 `#C5A46D`、探索藍 `#3977A8` |
+| 圖形 | XK 融合、45° 斜線、中央菱形負空間 |
+| 符號 | 384 × 240 向量單位 |
+| 圖文間距 | 64 向量單位 |
+| 畫布 | 2198 × 480，四周安全距離 120 向量單位 |
+| 數位最小寬度 | 建議 240 px（200 px 尚可，140 px 字標過小） |
+
+已實際渲染 720、480、320、240、200、140 px。金／黑對比 8.08:1，藍／黑 3.97:1，金／藍 2.03:1。SVG 路徑及數位縮放已驗證。實體印刷打樣待驗證。
+
+## V1.0 歷史與過渡素材（Logo 03）
+
+以下表格為原版素材。V2.0 其他衍生版須由母稿統一製作並驗收，既有網站與產品暫用原部署資產，待新版相對應素材交付後再安排更新。
+
+| 版位與背景 | 原版素材 |
 | --- | --- |
 | 淺底公司簡介、正式文件 | [主版 SVG](../assets/brand/logo/svg/xk-logo-primary.svg) · [主版 PNG](../assets/brand/logo/png/xk-logo-primary.png) |
 | 網站導覽列、簡報頁首 | [橫式 SVG](../assets/brand/logo/svg/xk-logo-horizontal.svg) |
@@ -21,6 +43,6 @@ source: doc/03_brand/logo-guidelines.md
 
 四周安全距離可先抓符號寬度的 15%。沿用原稿的數位尺寸測試起點：主版寬 160px、橫式寬 140px、符號或字母組合 24 × 24px、favicon 16 × 16px。縮小後若文字難以辨識，改用符號版，並在實際背景檢查對比。
 
-維持原始長寬比與配色，避免拉伸、旋轉或自行加陰影。編修由[Logo 03 設計主檔](../assets/brand/logo/source/original-design-files/xk-logo-03-master.svg)開始。
+維持原始長寬比與配色，避免拉伸、旋轉或自行加陰影。歷史版本編修由[Logo 03 設計主檔](../assets/brand/logo/source/original-design-files/xk-logo-03-master.svg)開始。
 
 [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/02_logo-guidelines.md)
