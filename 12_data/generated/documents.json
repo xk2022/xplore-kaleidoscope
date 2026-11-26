@@ -25,6 +25,21 @@
       "title": "2026-11-25 APP 工程規範決議"
     },
     {
+      "id": "XK-DEC-0004",
+      "kind": "decision",
+      "path": "10_decisions/2026-11-26.md",
+      "related": [
+        "XK-DOC-0034",
+        "XK-DOC-0035",
+        "XK-DOC-0036",
+        "XK-DOC-0037"
+      ],
+      "source": "assets/brand/logo/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg",
+      "status": "confirmed",
+      "title": "2026-11-26 Logo V2.0 母稿決議",
+      "version": "2.0"
+    },
+    {
       "id": "XK-DOC-0001",
       "kind": "document",
       "path": "README.md",
@@ -270,7 +285,8 @@
       "path": "05_brand/logo-guidelines.md",
       "source": "doc/03_brand/logo-guidelines.md",
       "status": "reference",
-      "title": "Logo 03 選用與下載"
+      "title": "Logo V2.0 母稿與使用規範",
+      "version": "2.0"
     },
     {
       "id": "XK-DOC-0035",
@@ -278,7 +294,8 @@
       "path": "05_brand/color-palette.md",
       "source": "doc/03_brand/color-palette.md",
       "status": "reference",
-      "title": "品牌色票與介面用途"
+      "title": "品牌色票與介面用途",
+      "version": "2.0"
     },
     {
       "id": "XK-DOC-0036",
@@ -286,7 +303,8 @@
       "path": "05_brand/brand-identity.md",
       "source": "doc/03_brand/brand-identity.md",
       "status": "reference",
-      "title": "品牌識別"
+      "title": "品牌識別",
+      "version": "2.0"
     },
     {
       "id": "XK-DOC-0037",
@@ -294,7 +312,8 @@
       "path": "05_brand/typography.md",
       "source": "doc/03_brand/typography.md",
       "status": "reference",
-      "title": "字體與排版"
+      "title": "字體與排版",
+      "version": "2.0"
     },
     {
       "id": "XK-DOC-0038",

@@ -1,5 +1,7 @@
 # 品牌識別
 
+> 此頁保留 V1.0 原始內容。現行 V2.0 規範請見 [新版品牌文件](../../05_brand/brand-identity.md)。
+
 繁體中文提案首次出現品牌時可寫「探索萬象科技（Xplore Kaleidoscope，簡稱 XK）」，後文使用 XK。英文場合使用完整名稱 Xplore Kaleidoscope。
 
 | 使用情境 | 核定文字 |

@@ -3,12 +3,15 @@ id: XK-DOC-0037
 kind: document
 title: 字體與排版
 status: reference
+version: "2.0"
 source: doc/03_brand/typography.md
 ---
 
 # 字體與排版
 
-文件版本 1.0 · [原始文件](../doc/03_brand/typography.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md)
+文件版本 2.0 · [原始文件](../doc/03_brand/typography.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md)
+
+Logo V2.0 字標採用 Manrope SemiBold（600），以母稿內的向量路徑為正式圖形。一般介面與文件排版沿用原規範。
 
 英文及數字使用 Inter，繁體中文使用 Noto Sans TC。網站可依序設定 `Inter, "Noto Sans TC", system-ui, sans-serif`；未載入品牌字體時由裝置字體接替。製作提案時用相同的字體搭配，匯出 PDF 後檢查中文換行與字重。
 
