@@ -19,7 +19,9 @@
         "reference",
         "pending",
         "confirmed",
-        "superseded"
+        "superseded",
+        "deprecated",
+        "archived"
       ]
     },
     "source": {
@@ -79,6 +81,25 @@
             "pattern": "^XK-DEC-[0-9]{4}$"
           }
         }
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "indexable": {
+      "type": "boolean"
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "internal",
+        "restricted",
+        "confidential"
       ]
     }
   },

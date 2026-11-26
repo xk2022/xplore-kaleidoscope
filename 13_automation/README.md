@@ -21,3 +21,5 @@ python -m unittest discover -s 13_automation/tests -v
 每支腳本皆可單獨執行。索引比對失敗時，以 `python 13_automation/scripts/generate_registries.py --write` 更新四份產物，再檢視差異。工具只寫入具有正確產物標記的專用位置或新檔案。
 
 [品質報告與例外](quality-report.md) · [文件欄位](../00_governance/metadata-schema.md) · [CI 工作流程](../.github/workflows/knowledge-quality.yml)
+
+公司文件唯讀檢索、SQLite 建庫與引用驗證請見[本地知識搜尋](knowledge/README.md)。

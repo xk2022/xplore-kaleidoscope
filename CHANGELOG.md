@@ -7,6 +7,10 @@ status: reference
 
 # 知識庫變更紀錄
 
+## XK-KS-M4
+
+建立[本地知識搜尋](13_automation/knowledge/README.md)、可重建的 SQLite FTS5 索引及原文引用驗證。[驗收報告](13_automation/knowledge/acceptance.md)記錄搜尋題目與結果。
+
 ## XK-KS-M3
 
 新增文件、引用、錨點與索引品質檢查，並在 push 和 PR 執行。參閱[操作說明](13_automation/README.md)與[品質報告](13_automation/quality-report.md)。
