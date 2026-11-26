@@ -186,3 +186,88 @@ Schema 驗證結果
 只有在原始資料完整、遷移關係可追溯、Schema 通過且待確認事項有明確紀錄時，才能將 M2 標記為完成。
 
 本階段不實作 RAG、不建立向量資料庫，也不自動核准商業或技術決議。
+
+XK-KS-M3：知識庫自動化驗證與品質管理
+專案目標
+
+為 XK Knowledge System 建立自動化文件品質驗證機制，確保 Markdown、YAML、JSON、文件 ID、引用關係及內部連結符合治理規範。
+
+前置條件
+M1 已完成。
+M2 已完成。
+新版目錄及 Schema 已建立。
+原始文件已完成遷移。
+工作項目
+
+1. Metadata Validation
+   檢查重要 Markdown 文件的 YAML Frontmatter。
+   驗證必填欄位。
+   驗證 status、type、version 等欄位。
+   區分一般文件與特殊文件。
+2. ID Validation
+   掃描全 Repository 的正式文件 ID。
+   檢查 ID 重複。
+   檢查 ID 格式。
+   不自動重新分配既有 ID。
+3. Schema Validation
+   驗證所有正式 YAML 登錄資料。
+   使用 JSON Schema Draft 2020-12。
+   輸出明確的錯誤位置及原因。
+4. Link Validation
+   檢查 Markdown 相對路徑。
+   檢查錨點。
+   排除外部連結及程式碼範例。
+   排除允許存在的歷史來源連結。
+5. Reference Validation
+   檢查 related、decision、supersedes 等引用。
+   檢查引用目標是否存在。
+   檢查被取代決議的狀態。
+   不自行修改決議內容。
+6. Registry Generation
+   讀取正式文件 Metadata。
+   產生文件索引。
+   產生服務索引。
+   產生專案索引。
+   產生決議索引。
+
+產生資料應標示為 generated，不得覆寫人工維護的正式資料。
+
+7. GitHub Actions
+
+建立 CI 工作流程：
+
+Push 時執行驗證。
+Pull Request 時執行驗證。
+Python 測試失敗時阻止通過。
+不得在 CI 中輸出客戶機密或敏感資料。8. 測試
+
+建立正向及負向測試：
+
+正常文件應通過。
+缺少必要 Metadata 應失敗。
+重複 ID 應失敗。
+不存在的引用應失敗。
+錯誤 Schema 應失敗。
+失效內部連結應失敗。
+驗收條件
+所有驗證腳本可以獨立執行。
+測試案例通過。
+現有正式文件通過檢查，或有明確的例外紀錄。
+GitHub Actions 可以執行。
+錯誤訊息包含檔案路徑及錯誤原因。
+不自動改寫正式文件。
+不改動歷史快照。
+產生 migration/quality report 或等效品質報告。
+最終回報
+
+提供：
+
+新增及修改檔案。
+驗證工具使用方式。
+測試結果。
+CI 執行結果。
+尚未通過的文件清單。
+例外規則。
+M4 AI 整合建議。
+
+未經人工確認，不得自動修正正式商業規範或技術決議。
