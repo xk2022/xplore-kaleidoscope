@@ -7,6 +7,10 @@ status: reference
 
 # 知識庫變更紀錄
 
+## XK-KS-M3
+
+新增文件、引用、錨點與索引品質檢查，並在 push 和 PR 執行。參閱[操作說明](13_automation/README.md)與[品質報告](13_automation/quality-report.md)。
+
 ## XK-KS-M2
 
 建立 43 份可追溯的新版文件，校正 31 處舊連結。參閱[工作索引](09_knowledge/work-index.md)、[逐筆對照表](migration-map.csv)與[驗證及待確認事項](migration-report.md)。
