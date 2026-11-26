@@ -28,6 +28,45 @@
     "project_source": {
       "type": "string",
       "minLength": 1
+    },
+    "type": {
+      "const": "project"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+(?:\\.[0-9]+)?$"
+    },
+    "related": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^XK-(?:DOC|DEC|SVC|PRJ)-[0-9]{4}$"
+        },
+        {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^XK-(?:DOC|DEC|SVC|PRJ)-[0-9]{4}$"
+          }
+        }
+      ]
+    },
+    "decision": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^XK-DEC-[0-9]{4}$"
+        },
+        {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^XK-DEC-[0-9]{4}$"
+          }
+        }
+      ]
     }
   },
   "required": [

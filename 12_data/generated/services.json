@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "id": "XK-SVC-0001",
+      "kind": "service",
+      "path": "03_services/網站建置方案.md",
+      "service_code": "R01",
+      "source": "doc/02_services/網站建置方案.md",
+      "status": "reference",
+      "title": "R01 網站建置方案"
+    }
+  ],
+  "generated": true,
+  "registry": "services"
+}
