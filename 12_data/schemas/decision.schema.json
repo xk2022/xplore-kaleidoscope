@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "知識庫決議",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^XK-DEC-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "const": "decision"
+    },
+    "status": {
+      "enum": [
+        "reference",
+        "pending",
+        "confirmed"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "kind",
+    "status",
+    "source"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "status": {
+        "const": "confirmed"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "source"
+    ]
+  }
+}

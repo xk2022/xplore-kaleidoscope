@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "知識庫服務",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^XK-SVC-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "const": "service"
+    },
+    "status": {
+      "enum": [
+        "reference",
+        "pending",
+        "confirmed"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "service_code": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "kind",
+    "status",
+    "service_code"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "status": {
+        "const": "confirmed"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "source"
+    ]
+  }
+}
