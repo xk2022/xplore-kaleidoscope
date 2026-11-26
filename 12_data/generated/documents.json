@@ -512,6 +512,22 @@
       "version": "1.0"
     },
     {
+      "id": "XK-DOC-0065",
+      "kind": "document",
+      "path": "13_automation/rag/README.md",
+      "status": "reference",
+      "title": "混合檢索與唯讀 Knowledge Agent",
+      "version": "1.0"
+    },
+    {
+      "id": "XK-DOC-0066",
+      "kind": "document",
+      "path": "13_automation/rag/acceptance.md",
+      "status": "reference",
+      "title": "XK-KS-M5 分階段驗收與評估",
+      "version": "1.0"
+    },
+    {
       "id": "XK-PRJ-0001",
       "kind": "project",
       "path": "08_projects/official-website/overview.md",

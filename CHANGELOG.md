@@ -7,6 +7,10 @@ status: reference
 
 # 知識庫變更紀錄
 
+## XK-KS-M5
+
+加入[混合檢索與唯讀 Agent](13_automation/rag/README.md)、增量向量索引及[37 題驗收](13_automation/rag/acceptance.md)。
+
 ## XK-KS-M4
 
 建立[本地知識搜尋](13_automation/knowledge/README.md)、可重建的 SQLite FTS5 索引及原文引用驗證。[驗收報告](13_automation/knowledge/acceptance.md)記錄搜尋題目與結果。

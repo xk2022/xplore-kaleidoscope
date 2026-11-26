@@ -1,0 +1,18 @@
+{
+  "04_products/ai-assistant.md": {
+    "id": "XK-PRJ-0002",
+    "sha256": "7762c68cfe6d3ac69775f53c88db8eaa49fd05548d2ec38641c3e77d47b6ea0b",
+    "tags": [
+      "專案",
+      "試用"
+    ]
+  },
+  "02_business/商業模式與營收目標.md": {
+    "id": "XK-DOC-0027",
+    "sha256": "a0ff57991f734de971d2a8e622ea00810b2afb1788d46dae580dbf98bc707e8f",
+    "tags": [
+      "經營",
+      "營收"
+    ]
+  }
+}
