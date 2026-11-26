@@ -82,4 +82,4 @@ jobs:
 - 依產品庫分支規則從整合分支開 feature branch，使用 `feat`、`fix`、`docs` 或 `ci` 描述變更。PR 說明範圍、測試命令、實際結果與尚待確認事項。
 - 後端整合測試必須實際啟動 Spring context、執行 Flyway 並查詢 `vector`。AI 測試使用測試替身與合成文件。另行執行真實模型驗收時，由受控環境注入 OpenAI 金鑰。
 - 分開建置成功尚不足以驗證瀏覽器整合。在聯合測試環境啟動兩個成品，檢查 `/actuator/health`、瀏覽器呼叫 `/api/v1/status`、CORS 與失敗畫面。`/api/v1/status` 的回應須符合統一格式 `{code, message, data, timestamp}`（[決議第 7 節](../../decisions/2026-11-20.md)）。
-- 產品庫採用時將 actions 固定至經審查的 commit SHA，並由維護者定期更新。發版記錄 commit、映像 digest、migration 版本及 staging 驗收結果。部署核准與回復程序見[部署章](04_deployment-architecture_部署架構規劃.md)。
+- 產品庫採用時將 actions 固定至經審查的 commit SHA，並由維護者定期更新。發版記錄 commit、映像 digest、migration 版本及 staging 驗收結果。部署核准與回復程序見[部署章](04_deployment-architecture.md)。

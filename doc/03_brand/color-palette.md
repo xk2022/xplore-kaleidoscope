@@ -1,14 +1,4 @@
----
-id: XK-DOC-0035
-kind: document
-title: 品牌色票與介面用途
-status: reference
-source: doc/03_brand/品牌色票與介面用途.md
----
-
 # 品牌色票與介面用途
-
-文件版本 1.0 · [原始文件](../doc/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md)
 
 | 使用角色 | 色名 | HEX | 適用情境 |
 | --- | --- | --- | --- |
@@ -23,4 +13,4 @@ source: doc/03_brand/品牌色票與介面用途.md
 
 淺色內容區可用白底與深灰內文；深色頁尾可用 Midnight 背景、白色文字及反白 Logo。交付時逐一檢查文字、按鈕與焦點在實際底色上的對比，成功或錯誤訊息也要用文字說明。完整色階、漸層、語意色與 CSS 變數見原稿。
 
-[Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/03_color-palette_%E5%93%81%E7%89%8C%E8%89%B2%E5%BD%A9%E7%B3%BB%E7%B5%B1%E8%A6%8F%E7%AF%84.md)
+[Week 02 原始規範](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/03_color-palette.md)

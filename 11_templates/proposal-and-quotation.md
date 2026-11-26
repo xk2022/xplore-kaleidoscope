@@ -32,4 +32,4 @@ source: doc/06_templates/proposal-and-quotation.md
 
 確認紀錄：雙方確認人＿＿／＿＿，日期＿＿，採用版本＿＿。
 
-編製依據：[網站方案](../03_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) · [現行定價與付款政策](../03_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md)。
+編製依據：[網站方案](../03_services/website-packages.md) · [現行定價與付款政策](../03_services/pricing.md)。

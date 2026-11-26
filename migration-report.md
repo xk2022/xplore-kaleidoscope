@@ -35,10 +35,10 @@ status: reference
 
 | 新版文件 | 原文行號 |
 | --- | --- |
-| [商業模式與營收目標](02_business/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) | [L19](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md#L19) |
-| [客戶分類](02_business/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md) | [L20](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md#L20), [L32](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md#L32) |
+| [商業模式與營收目標](02_business/business-model.md) | [L19](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md#L19) |
+| [客戶分類](02_business/customer-segmentation.md) | [L20](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md#L20), [L32](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md#L32) |
 | [服務目錄](03_services/overview.md) | [L14](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/README.md#L14) |
-| [客戶開發與需求訪談](03_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) | [L12](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md#L12) |
+| [客戶開發與需求訪談](03_services/customer-development.md) | [L12](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md#L12) |
 | [工程文件索引](06_engineering/overview.md) | [L12](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/README.md#L12) |
 | [文件問答整合與驗收](06_engineering/ai-integration.md) | [L9](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/ai-integration.md#L9), [L16](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/ai-integration.md#L16) |
 | [APP 測試與品質規範 v1.0](06_engineering/app-testing-standard.md) | [L13](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-testing-standard.md#L13) |
@@ -64,34 +64,34 @@ status: reference
 
 | 來源文件 | 舊目標 | 核對後的來源 |
 | --- | --- | --- |
-| [XK-DOC-0025](01_company/overview.md) | `profile.md` | [公司簡介.md](doc/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md) |
-| [XK-DOC-0025](01_company/overview.md) | `business-model.md` | [商業模式與營收目標.md](doc/01_company/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) |
-| [XK-DOC-0025](01_company/overview.md) | `roadmap.md` | [經營里程碑.md](doc/01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md) |
-| [XK-DOC-0026](01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md) | `../archive/dbae396/doc/01_business-plan/week-01/00_公司介紹.md` | [00_公司介紹.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_%E5%85%AC%E5%8F%B8%E4%BB%8B%E7%B4%B9.md) |
-| [XK-DOC-0027](02_business/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) | `../02_services/pricing.md` | [定價策略.md](doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) |
-| [XK-DOC-0027](02_business/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) | `../decisions/2026-11-19.md` | [2026-11-19.md](doc/98_decisions/2026-11-19.md) |
-| [XK-DOC-0027](02_business/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) | `../archive/dbae396/doc/01_business-plan/week-01/04_營收模式.md` | [04_營收模式.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_%E7%87%9F%E6%94%B6%E6%A8%A1%E5%BC%8F.md) |
-| [XK-DOC-0027](02_business/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) | `../archive/dbae396/doc/01_business-plan/week-01/04_revenue-model.md` | [04_revenue-model.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model.md) |
-| [XK-DOC-0029](01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md) | `../engineering/README.md` | [README.md](doc/04_engineering/README.md) |
-| [XK-DOC-0029](01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md) | `../projects/case-studies/README.md` | [README.md](doc/05_projects/case-studies/README.md) |
-| [XK-DOC-0029](01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md) | `../projects/README.md` | [README.md](doc/05_projects/README.md) |
-| [XK-DOC-0029](01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md) | `../archive/dbae396/doc/decisions/2026-11-20.md` | [2026-11-20.md](doc/99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md) |
-| [XK-DOC-0030](03_services/overview.md) | `customer-development.md` | [客戶開發與需求訪談.md](doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) |
-| [XK-DOC-0030](03_services/overview.md) | `website-packages.md` | [網站建置方案.md](doc/02_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) |
-| [XK-DOC-0030](03_services/overview.md) | `pricing.md` | [定價策略.md](doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) |
-| [XK-DOC-0031](03_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) | `../archive/dbae396/doc/01_business-plan/week-01/03_%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md` | [03_定價策略.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) |
-| [XK-DOC-0031](03_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) | `../archive/dbae396/doc/01_business-plan/week-01/03_pricing-strategy.md` | [03_pricing-strategy.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy.md) |
-| [XK-DOC-0032](03_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) | `pricing.md` | [定價策略.md](doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) |
-| [XK-DOC-0032](03_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) | `website-packages.md` | [網站建置方案.md](doc/02_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) |
-| [XK-DOC-0032](03_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) | `../archive/dbae396/doc/01_business-plan/week-01/05_客戶開發策略.md` | [05_客戶開發策略.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E7%AD%96%E7%95%A5.md) |
-| [XK-DOC-0032](03_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) | `../decisions/2026-11-20.md` | [2026-11-20.md](doc/98_decisions/2026-11-20.md) |
-| [XK-SVC-0001](03_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) | `pricing.md` | [定價策略.md](doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) |
-| [XK-SVC-0001](03_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) | `../engineering/website-repository-naming.md` | [website-repository-naming.md](doc/04_engineering/website-repository-naming.md) |
-| [XK-SVC-0001](03_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) | `../templates/website-brief.md` | [website-brief.md](doc/06_templates/website-brief.md) |
-| [XK-DOC-0033](05_brand/overview.md) | `brand-identity.md` | [品牌識別.md](doc/03_brand/%E5%93%81%E7%89%8C%E8%AD%98%E5%88%A5.md) |
-| [XK-DOC-0033](05_brand/overview.md) | `color-palette.md` | [品牌色票與介面用途.md](doc/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md) |
-| [XK-DOC-0033](05_brand/overview.md) | `typography.md` | [字體與排版.md](doc/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md) |
-| [XK-DOC-0033](05_brand/overview.md) | `../01_company/profile.md` | [公司簡介.md](doc/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md) |
-| [XK-DOC-0036](05_brand/%E5%93%81%E7%89%8C%E8%AD%98%E5%88%A5.md) | `../01_company/profile.md` | [公司簡介.md](doc/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md) |
-| [XK-DOC-0057](11_templates/proposal-and-quotation.md) | `../02_services/website-packages.md` | [網站建置方案.md](doc/02_services/%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md) |
-| [XK-DOC-0057](11_templates/proposal-and-quotation.md) | `../02_services/pricing.md` | [定價策略.md](doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md) |
+| [XK-DOC-0025](01_company/overview.md) | `profile.md` | [profile.md](doc/01_company/profile.md) |
+| [XK-DOC-0025](01_company/overview.md) | `business-model.md` | [business-model.md](doc/01_company/business-model.md) |
+| [XK-DOC-0025](01_company/overview.md) | `roadmap.md` | [roadmap.md](doc/01_company/roadmap.md) |
+| [XK-DOC-0026](01_company/profile.md) | `../archive/dbae396/doc/01_business-plan/week-01/00_company-profile-zh-tw.md` | [00_company-profile-zh-tw.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_company-profile-zh-tw.md) |
+| [XK-DOC-0027](02_business/business-model.md) | `../02_services/pricing.md` | [pricing.md](doc/02_services/pricing.md) |
+| [XK-DOC-0027](02_business/business-model.md) | `../decisions/2026-11-19.md` | [2026-11-19.md](doc/98_decisions/2026-11-19.md) |
+| [XK-DOC-0027](02_business/business-model.md) | `../archive/dbae396/doc/01_business-plan/week-01/04_revenue-model-zh-tw.md` | [04_revenue-model-zh-tw.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model-zh-tw.md) |
+| [XK-DOC-0027](02_business/business-model.md) | `../archive/dbae396/doc/01_business-plan/week-01/04_revenue-model.md` | [04_revenue-model.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model.md) |
+| [XK-DOC-0029](01_company/roadmap.md) | `../engineering/README.md` | [README.md](doc/04_engineering/README.md) |
+| [XK-DOC-0029](01_company/roadmap.md) | `../projects/case-studies/README.md` | [README.md](doc/05_projects/case-studies/README.md) |
+| [XK-DOC-0029](01_company/roadmap.md) | `../projects/README.md` | [README.md](doc/05_projects/README.md) |
+| [XK-DOC-0029](01_company/roadmap.md) | `../archive/dbae396/doc/decisions/2026-11-20.md` | [2026-11-20.md](doc/99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md) |
+| [XK-DOC-0030](03_services/overview.md) | `customer-development.md` | [customer-development.md](doc/02_services/customer-development.md) |
+| [XK-DOC-0030](03_services/overview.md) | `website-packages.md` | [website-packages.md](doc/02_services/website-packages.md) |
+| [XK-DOC-0030](03_services/overview.md) | `pricing.md` | [pricing.md](doc/02_services/pricing.md) |
+| [XK-DOC-0031](03_services/pricing.md) | `../archive/dbae396/doc/01_business-plan/week-01/03_pricing-strategy-zh-tw.md` | [03_pricing-strategy-zh-tw.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy-zh-tw.md) |
+| [XK-DOC-0031](03_services/pricing.md) | `../archive/dbae396/doc/01_business-plan/week-01/03_pricing-strategy.md` | [03_pricing-strategy.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy.md) |
+| [XK-DOC-0032](03_services/customer-development.md) | `pricing.md` | [pricing.md](doc/02_services/pricing.md) |
+| [XK-DOC-0032](03_services/customer-development.md) | `website-packages.md` | [website-packages.md](doc/02_services/website-packages.md) |
+| [XK-DOC-0032](03_services/customer-development.md) | `../archive/dbae396/doc/01_business-plan/week-01/05_customer-development-zh-tw.md` | [05_customer-development-zh-tw.md](doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_customer-development-zh-tw.md) |
+| [XK-DOC-0032](03_services/customer-development.md) | `../decisions/2026-11-20.md` | [2026-11-20.md](doc/98_decisions/2026-11-20.md) |
+| [XK-SVC-0001](03_services/website-packages.md) | `pricing.md` | [pricing.md](doc/02_services/pricing.md) |
+| [XK-SVC-0001](03_services/website-packages.md) | `../engineering/website-repository-naming.md` | [website-repository-naming.md](doc/04_engineering/website-repository-naming.md) |
+| [XK-SVC-0001](03_services/website-packages.md) | `../templates/website-brief.md` | [website-brief.md](doc/06_templates/website-brief.md) |
+| [XK-DOC-0033](05_brand/overview.md) | `brand-identity.md` | [brand-identity.md](doc/03_brand/brand-identity.md) |
+| [XK-DOC-0033](05_brand/overview.md) | `color-palette.md` | [color-palette.md](doc/03_brand/color-palette.md) |
+| [XK-DOC-0033](05_brand/overview.md) | `typography.md` | [typography.md](doc/03_brand/typography.md) |
+| [XK-DOC-0033](05_brand/overview.md) | `../01_company/profile.md` | [profile.md](doc/01_company/profile.md) |
+| [XK-DOC-0036](05_brand/brand-identity.md) | `../01_company/profile.md` | [profile.md](doc/01_company/profile.md) |
+| [XK-DOC-0057](11_templates/proposal-and-quotation.md) | `../02_services/website-packages.md` | [website-packages.md](doc/02_services/website-packages.md) |
+| [XK-DOC-0057](11_templates/proposal-and-quotation.md) | `../02_services/pricing.md` | [pricing.md](doc/02_services/pricing.md) |

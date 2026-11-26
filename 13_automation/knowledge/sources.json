@@ -1,7 +1,7 @@
 {
   "10_decisions/2026-11-19.md": {
     "id": "XK-DEC-0001",
-    "sha256": "1514db2dc5dcea6c94ce84ac45adfde74c1eeb0b0d98ebe4dde3642f47005a3f",
+    "sha256": "404d6a3587e6d45a1d0d0fed44cc9a1d996fd4ccc737e4f7fe615405f7663f8d",
     "tags": [
       "決議",
       "經營"
@@ -9,7 +9,7 @@
   },
   "10_decisions/2026-11-20.md": {
     "id": "XK-DEC-0002",
-    "sha256": "a595608d4583b138fc6f016c819502b00e03c8f7fe4295be66cf353c839eaa09",
+    "sha256": "8694979a3c5f6e6267d93c7441ce0db74fd3b04b1d1b4c633b11bce6f4f6feba",
     "tags": [
       "決議",
       "技術選型",
@@ -27,15 +27,15 @@
   },
   "03_services/overview.md": {
     "id": "XK-DOC-0030",
-    "sha256": "f3433a59fca14772f5bc4400de24edd134f8ea13d89d1b33c9bebf0732838212",
+    "sha256": "0fe839fcfb223584241226d252f8b70005007e4717ebf70cb3665f2b30177a59",
     "tags": [
       "服務分類",
       "服務目錄"
     ]
   },
-  "05_brand/品牌色票與介面用途.md": {
+  "05_brand/color-palette.md": {
     "id": "XK-DOC-0035",
-    "sha256": "209576452f1f847bfb23d1ffead1a28393d7f07bb7626a196ce61d2dfe2fd223",
+    "sha256": "8cdfbc9504a4ce24d6b0261b62b5f2c78c5888878e6223949481a74605c3bb89",
     "tags": [
       "品牌",
       "色票"
@@ -73,9 +73,9 @@
       "技術選型"
     ]
   },
-  "03_services/網站建置方案.md": {
+  "03_services/website-packages.md": {
     "id": "XK-SVC-0001",
-    "sha256": "eef99f14789fafea56f5c161ac7f32db6cb2c947172b63c1aaecae0483e5d88f",
+    "sha256": "931d35c67d9ffba2d028091f31fbded67fd01518625340e79c4f7c59a10750c2",
     "tags": [
       "網站建置",
       "交付範圍"

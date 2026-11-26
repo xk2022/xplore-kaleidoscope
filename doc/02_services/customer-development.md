@@ -1,14 +1,4 @@
----
-id: XK-DOC-0032
-kind: document
-title: 客戶開發與需求訪談
-status: reference
-source: doc/02_services/客戶開發與需求訪談.md
----
-
 # 客戶開發與需求訪談
-
-文件版本 1.0 · [原始文件](../doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
 ## 從哪裡找客戶
 
@@ -37,6 +27,6 @@ source: doc/02_services/客戶開發與需求訪談.md
 | 正式提案 | 1～2 |
 | 內容發布 | 1～2 篇 |
 
-另記實際完成數及下一步，據以檢視哪些管道能帶來訪談或成交。金額與付款條件引用[定價策略](%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md)，網站範圍引用[網站方案](%E7%B6%B2%E7%AB%99%E5%BB%BA%E7%BD%AE%E6%96%B9%E6%A1%88.md)。
+另記實際完成數及下一步，據以檢視哪些管道能帶來訪談或成交。金額與付款條件引用[定價策略](pricing.md)，網站範圍引用[網站方案](website-packages.md)。
 
-[客戶開發原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E7%AD%96%E7%95%A5.md) · [開發目標決議](../10_decisions/2026-11-20.md)
+[客戶開發原稿](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_customer-development-zh-tw.md) · [開發目標決議](../98_decisions/2026-11-20.md)

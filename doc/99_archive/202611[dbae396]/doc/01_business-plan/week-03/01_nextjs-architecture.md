@@ -62,7 +62,7 @@ export async function getApiStatus(): Promise<ApiStatus> {
 - 縮減 Client Component 與大型相依套件，對非首屏資源分段載入，圖片提供尺寸與替代文字。
 - 產品 CI 以 Node 24 執行 `npm ci`、lint、型別檢查與 production build。以瀏覽器開啟產品頁，確認網路面板送出 `GET /api/v1/status` 且畫面顯示回應中的 `data.status`；關閉 API 再試一次，畫面應顯示失敗。
 
-後端契約見 [Spring Boot 架構](02_springboot-architecture_後端技術架構規劃.md)，環境與發布分工見[部署架構](04_deployment-architecture_部署架構規劃.md)。
+後端契約見 [Spring Boot 架構](02_springboot-architecture.md)，環境與發布分工見[部署架構](04_deployment-architecture.md)。
 
 ## 品牌、SEO 與版面驗收
 

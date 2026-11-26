@@ -67,10 +67,10 @@ Xplore Kaleidoscope 是整合網站開發、Java 企業系統、系統架構、A
 
 | 文件 | 說明 | 預定位置 |
 | --- | --- | --- |
-| `01_brand-identity_品牌視覺識別規範.md` | 完整品牌識別規範 | `week-02/` |
-| `02_logo-guidelines_XK Logo 設計與使用規範.md` | Logo 設計與使用規範 | `week-02/` |
-| `03_color-palette_品牌色彩系統規範.md` | 品牌色彩系統 | `week-02/` |
-| `04_typography_品牌字體與排版規範.md` | 字體與排版規範 | `week-02/` |
+| `01_brand-identity.md` | 完整品牌識別規範 | `week-02/` |
+| `02_logo-guidelines.md` | Logo 設計與使用規範 | `week-02/` |
+| `03_color-palette.md` | 品牌色彩系統 | `week-02/` |
+| `04_typography.md` | 字體與排版規範 | `week-02/` |
 
 ### 2.4 品牌素材
 
@@ -137,7 +137,7 @@ Xplore Kaleidoscope 官方網站是公司的主要數位門面，也是初期客
 | 聯絡我們 | `/contact` | 客戶詢問與聯絡表單（尚無收件管道） |
 | 隱私權政策 | `/privacy` | 草案（公開環境 404） |
 
-以上為 xk-website 已實作的 URL，依 [2026-11-20 決議](../../decisions/2026-11-20.md)第 9 節。`/services/<子頁>`、`/solutions/ai-business-assistant`、`/insights*`、`/en*`、`/login`、`/app` 尚未實作，列為 **TODO**，詳見 `05_website-sitemap_官方網站資訊架構與網站地圖.md`。
+以上為 xk-website 已實作的 URL，依 [2026-11-20 決議](../../decisions/2026-11-20.md)第 9 節。`/services/<子頁>`、`/solutions/ai-business-assistant`、`/insights*`、`/en*`、`/login`、`/app` 尚未實作，列為 **TODO**，詳見 `05_website-sitemap.md`。
 
 備註：xk-website 的 `/services` 目前呈現五類技術服務（網站開發、Java 企業系統、系統整合與資料管理、AI 與自動化、雲端基礎架構），與六大分類的對應為 **TODO**。
 
@@ -392,25 +392,25 @@ frontend/website/
 
 ### 8.1 品牌識別
 
-- `01_brand-identity_品牌視覺識別規範.md`
-- `02_logo-guidelines_XK Logo 設計與使用規範.md`
-- `03_color-palette_品牌色彩系統規範.md`
-- `04_typography_品牌字體與排版規範.md`
+- `01_brand-identity.md`
+- `02_logo-guidelines.md`
+- `03_color-palette.md`
+- `04_typography.md`
 - XK Logo 初版
 - Favicon
 
 ### 8.2 網站規劃
 
-- `05_website-sitemap_官方網站資訊架構與網站地圖.md`
-- `06_homepage-copywriting_官方網站首頁文案規劃.md`
-- `08_website-architecture_官方網站 Next.js 技術架構設計.md`
-- `09_website-mvp_官方網站 MVP 開發規格.md`
+- `05_website-sitemap.md`
+- `06_homepage-copywriting.md`
+- `08_website-architecture.md`
+- `09_website-mvp.md`
 - 官網頁面規劃
 - 首頁 UI 設計方向
 
 ### 8.3 網域及主機
 
-- `07_domain-hosting_網域、DNS、主機與部署架構規劃.md`
+- `07_domain-hosting.md`
 - 確認網域管理權限
 - DNS 規劃
 - GitHub Pages 發布設定（階段一）
@@ -444,24 +444,24 @@ xplore-kaleidoscope/
 │   └── 01_business-plan/
 │       ├── week-01/
 │       │   ├── README.md
-│       │   ├── 00_company-profile.md（另有中文版 00_公司介紹.md）
-│       │   ├── 01_brand-positioning.md（中文版 01_品牌定位.md）
-│       │   ├── 02_service-catalog.md（中文版 02_服務項目.md）
-│       │   ├── 03_pricing-strategy.md（中文版 03_定價策略.md）
-│       │   ├── 04_revenue-model.md（中文版 04_營收模式.md）
-│       │   └── 05_customer-development.md（中文版 05_客戶開發策略.md）
+│       │   ├── 00_company-profile.md（另有中文版 00_company-profile-zh-tw.md）
+│       │   ├── 01_brand-positioning.md（中文版 01_brand-positioning-zh-tw.md）
+│       │   ├── 02_service-catalog.md（中文版 02_service-catalog-zh-tw.md）
+│       │   ├── 03_pricing-strategy.md（中文版 03_pricing-strategy-zh-tw.md）
+│       │   ├── 04_revenue-model.md（中文版 04_revenue-model-zh-tw.md）
+│       │   └── 05_customer-development.md（中文版 05_customer-development-zh-tw.md）
 │       │
 │       ├── week-02/
 │       │   ├── README.md
-│       │   ├── 01_brand-identity_品牌視覺識別規範.md
-│       │   ├── 02_logo-guidelines_XK Logo 設計與使用規範.md
-│       │   ├── 03_color-palette_品牌色彩系統規範.md
-│       │   ├── 04_typography_品牌字體與排版規範.md
-│       │   ├── 05_website-sitemap_官方網站資訊架構與網站地圖.md
-│       │   ├── 06_homepage-copywriting_官方網站首頁文案規劃.md
-│       │   ├── 07_domain-hosting_網域、DNS、主機與部署架構規劃.md
-│       │   ├── 08_website-architecture_官方網站 Next.js 技術架構設計.md
-│       │   └── 09_website-mvp_官方網站 MVP 開發規格.md
+│       │   ├── 01_brand-identity.md
+│       │   ├── 02_logo-guidelines.md
+│       │   ├── 03_color-palette.md
+│       │   ├── 04_typography.md
+│       │   ├── 05_website-sitemap.md
+│       │   ├── 06_homepage-copywriting.md
+│       │   ├── 07_domain-hosting.md
+│       │   ├── 08_website-architecture.md
+│       │   └── 09_website-mvp.md
 │       │
 │       └── week-03/（技術架構與作品集規劃，共 9 份文件與 README）
 │
@@ -505,15 +505,15 @@ Week 03 — Technical Architecture & Portfolio Planning（技術架構與作品�
 
 Week 03 文件共 9 份：
 
-- `01_nextjs-architecture_前端技術架構.md`
-- `02_springboot-architecture_後端技術架構規劃.md`
-- `03_ai-integration-architecture_整合技術架構規劃.md`
-- `04_deployment-architecture_部署架構規劃.md`
-- `05_github-workflow_開發與版本管理規範.md`
-- `06_technical-architecture-overview_整體技術架構總覽.md`
-- `07_technical-decisions_技術決策紀錄.md`
-- `08_system-integration-overview_系統整合總覽.md`
-- `09_implementation-roadmap_技術實作路線圖.md`
+- `01_nextjs-architecture.md`
+- `02_springboot-architecture.md`
+- `03_ai-integration-architecture.md`
+- `04_deployment-architecture.md`
+- `05_github-workflow.md`
+- `06_technical-architecture-overview.md`
+- `07_technical-decisions.md`
+- `08_system-integration-overview.md`
+- `09_implementation-roadmap.md`
 
 Week 04 — Official Website Development（官網開發）
 

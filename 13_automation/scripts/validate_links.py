@@ -49,7 +49,8 @@ def parse(path):
 
 def check(root):
     parse.cache_clear()
-    for path in files(root, {".md"}):
+    paths = sorted(set(files(root, {".md"})) | set((root / "doc").rglob("*.md")))
+    for path in paths:
         name = path.relative_to(root)
         for number, url in enumerate(parse(path).urls, 1):
             u = urlsplit(url)
@@ -62,7 +63,7 @@ def check(root):
                 continue
             if u.fragment and dest.is_dir():
                 dest = dest / "README.md"
-            if u.fragment and dest.suffix.lower() == ".md" and dest.relative_to(root).parts[0] != "doc":
+            if u.fragment and dest.suffix.lower() == ".md":
                 if not dest.exists() or unquote(u.fragment) not in parse(dest).ids:
                     yield f"{name}: Markdown 錨點不存在（第 {number} 個連結）"
 

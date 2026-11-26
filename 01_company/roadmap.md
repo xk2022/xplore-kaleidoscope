@@ -3,12 +3,12 @@ id: XK-DOC-0029
 kind: document
 title: 經營里程碑
 status: reference
-source: doc/01_company/經營里程碑.md
+source: doc/01_company/roadmap.md
 ---
 
 # 經營里程碑
 
-文件版本 1.0 · [原始文件](../doc/01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md)
+文件版本 1.0 · [原始文件](../doc/01_company/roadmap.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md)
 
 Week 表示工作階段，交期依可用工時安排。下列是完成條件，實際進度以各案驗收紀錄為準。
 

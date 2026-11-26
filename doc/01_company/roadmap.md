@@ -11,8 +11,8 @@ Week 表示工作階段，交期依可用工時安排。下列是完成條件，
 | Week 05 | AI MVP（XK AI Business Assistant） | 上傳文件、依文件回答並附來源、基本錯誤處理 |
 | Week 06 | Business Validation（商業驗證） | 客戶訪談、Pilot、付費意願與收入 |
 
-前三階段依序查閱[服務與定價](../02_services/README.md)、[品牌規範](../03_brand/README.md)、[工程規範](../engineering/README.md)與[案例索引](../projects/case-studies/README.md)。官網上線及 AI 首次試用各自回到[專案總覽](../projects/README.md)查核。
+前三階段依序查閱[服務與定價](../02_services/README.md)、[品牌規範](../03_brand/README.md)、[工程規範](../04_engineering/README.md)與[案例索引](../05_projects/case-studies/README.md)。官網上線及 AI 首次試用各自回到[專案總覽](../05_projects/README.md)查核。
 
 ## 原始依據
 
-[2026-11-20.md](../archive/dbae396/doc/decisions/2026-11-20.md)
+[2026-11-20.md](../99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)

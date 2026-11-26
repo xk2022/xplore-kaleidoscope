@@ -6,7 +6,7 @@
 | --- | --- |
 | 公司起源與早期討論 | [對話筆記](202611%5Bdbae396%5D/doc/00_initGPT/) |
 | Week 01～04 商業、品牌、技術與作品企劃 | [階段文件](202611%5Bdbae396%5D/doc/01_business-plan/) |
-| 服飾電商探索 | [原始筆記](202611%5Bdbae396%5D/doc/02_fashion%20commerce%20core/%E5%BA%8F) |
+| 服飾電商探索 | [原始筆記](202611%5Bdbae396%5D/doc/02_fashion%20commerce%20core/preface.md) |
 | 舊版首頁 | [2026-11-18 快照](202611%5Bdbae396%5D/README20261118.md) |
 
 現行文件請從[工作索引](../README.md)進入。

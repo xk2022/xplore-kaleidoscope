@@ -1047,7 +1047,7 @@ N8N_ENCRYPTION_KEY=change-me
 
 ## 14. Integration Development Roadmap
 
-建議依以下順序逐步實作。與商業 Week 的對應見 [09 技術實作路線圖](09_implementation-roadmap_技術實作路線圖.md)。
+建議依以下順序逐步實作。與商業 Week 的對應見 [09 技術實作路線圖](09_implementation-roadmap.md)。
 
 ### Phase 1 — Basic Infrastructure
 

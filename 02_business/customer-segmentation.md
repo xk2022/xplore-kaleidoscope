@@ -3,12 +3,12 @@ id: XK-DOC-0028
 kind: document
 title: 客戶分類
 status: reference
-source: doc/01_company/客戶分類.md
+source: doc/01_company/customer-segmentation.md
 ---
 
 # 客戶分類
 
-文件版本 1.0 · [原始文件](../doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md) · 原文待核事項見[遷移報告](../migration-report.md)
+文件版本 1.0 · [原始文件](../doc/01_company/customer-segmentation.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%AE%A2%E6%88%B6%E5%88%86%E9%A1%9E.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
 在客戶關係管理（CRM）與商業系統中，區分「未成立客戶」與「已付款客戶」通常會依據銷售漏斗（Sales Funnel）的階段來命名，最常見的代號組合是 OP（或 LQ）對比 CL，以及 UN 對比 PD。
 以下依照不同的系統邏輯為您分類常見的英文縮寫代號：

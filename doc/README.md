@@ -2,8 +2,8 @@
 
 | 工作 | 文件 | 使用方式 |
 | --- | --- | --- |
-| 確認公司目標與優先順序 | [公司經營](01_company/README.md) · [里程碑](01_company/經營里程碑.md) | 核對收入試算、階段目標和完成條件 |
-| 訪談與報價 | [服務目錄](02_services/README.md) · [定價策略](02_services/定價策略.md) | 先確定交付範圍，再估工時、加購與維護 |
+| 確認公司目標與優先順序 | [公司經營](01_company/README.md) · [里程碑](01_company/roadmap.md) | 核對收入試算、階段目標和完成條件 |
+| 訪談與報價 | [服務目錄](02_services/README.md) · [定價策略](02_services/pricing.md) | 先確定交付範圍，再估工時、加購與維護 |
 | 交付設計 | [品牌識別與素材](03_brand/README.md) | 取得正確版本的 Logo、色碼與字體 |
 | 開案與技術選型 | [工程規範](04_engineering/README.md) · [網站 Repo 命名](04_engineering/website-repository-naming.md) | 區分已採用規則與待驗證選型 |
 | 查產品進度與驗收 | [專案總覽](05_projects/README.md) | 查規劃、實作所在儲存庫與驗收證據 |

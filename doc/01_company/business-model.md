@@ -18,4 +18,4 @@ XK 初期以網站建置、Java 開發、系統整合及 AI 顧問專案取得�
 
 預估於第五個月達到月營收 NT$100,000。其中網站與 Java 案件合計 NT$75,000，五份維護合約提供每月 NT$15,000 的經常性收入。表中的件數與金額用於排程及試算。實際收款以入帳紀錄核對，缺少收款資料時列為待確認。
 
-個案報價與維護費率請查[定價策略](../02_services/pricing.md)。產品試用與營收目標可回查[經營決議](../decisions/2026-11-19.md)、[中文營收模型](../archive/dbae396/doc/01_business-plan/week-01/04_營收模式.md)及[英文營收模型](../archive/dbae396/doc/01_business-plan/week-01/04_revenue-model.md)。
+個案報價與維護費率請查[定價策略](../02_services/pricing.md)。產品試用與營收目標可回查[經營決議](../98_decisions/2026-11-19.md)、[中文營收模型](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model-zh-tw.md)及[英文營收模型](../99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model.md)。
