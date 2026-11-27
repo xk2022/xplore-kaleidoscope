@@ -18,7 +18,7 @@ Xplore Kaleidoscope 提供網站建置、Java 企業系統、架構整合與 AI 
 | 準備報價           | [定價策略](doc/02_services/pricing.md) · [提案與報價範本](doc/06_templates/proposal-and-quotation.md)                                                        |
 | 開新網站或應用系統 | [架構選型](doc/04_engineering/architecture.md) · [Repo 命名](doc/04_engineering/website-repository-naming.md) · [開案與驗收範本](doc/06_templates/README.md) |
 | 交辦 Codex         | [Codex 任務單](doc/06_templates/codex-task.md)                                                                                                               |
-| 使用品牌素材       | [品牌規範](doc/03_brand/README.md) · [Logo 原檔](assets/brand/logo/)                                                                                         |
+| 使用品牌素材       | [品牌規範](05_brand/README.md) · [Logo V2.0](assets/brand/logo/v2/)                                                                                         |
 | 查產品進度與驗收   | [專案總覽](doc/05_projects/README.md)                                                                                                                        |
 | 找對外展示案例     | [案例索引](doc/05_projects/case-studies/README.md)                                                                                                           |
 | 確認公司經營目標   | [經營里程碑](doc/01_company/roadmap.md)                                                                                                                      |

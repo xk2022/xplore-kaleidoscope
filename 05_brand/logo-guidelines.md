@@ -13,7 +13,7 @@ source: doc/03_brand/logo-guidelines.md
 
 ## V2.0 正式母稿（2026-11-26）
 
-採用 Premium Horizontal Combination Logo 為 XK 母品牌主識別。唯一設計母稿為 [SVG 向量母稿](../assets/brand/logo/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg)，依 [品牌決議](../10_decisions/2026-11-26.md) 執行。
+採用 Premium Horizontal Combination Logo 為 XK 母品牌主識別。唯一設計母稿為 [SVG 向量母稿](../assets/brand/logo/v2/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg)，依 [品牌決議](../10_decisions/2026-11-26.md) 執行。
 
 | 規格 | 定義 |
 | --- | --- |
@@ -44,21 +44,21 @@ source: doc/03_brand/logo-guidelines.md
 
 全部八款 SVG 與 favicon SVG 的 XK 幾何路徑沿用同一母稿。完整字標均使用 Manrope 600 的原始向量輪廓。主版 PNG 為 2198 × 480 px，符號 PNG 為 512 × 512 px；皆保留指定黑底。橫式完整字標最小建議寬 240 px，較小版位採符號。SVG 結構、色彩、像素尺寸、ICO 多尺寸及實際渲染均已檢查；實體印刷與各網站部署驗收待後續執行。
 
-## V1.0 歷史與過渡素材（Logo 03）
+## V1.0 封存素材（Logo 03）
 
-以下表格為原版素材。V2.0 衍生資產已完成數位驗收，既有網站與產品暫用原部署資產，待各案更新及驗收後切換。
+以下資產已集中封存於 [v1](../assets/brand/logo/v1/)，僅供歷史追溯；現行正式來源為 [v2](../assets/brand/logo/v2/)。既有部署須完成個案更新與驗收後切換。
 
 | 版位與背景 | 原版素材 |
 | --- | --- |
-| 淺底公司簡介、正式文件 | [主版 SVG](../assets/brand/logo/svg/xk-logo-primary.svg) · [主版 PNG](../assets/brand/logo/png/xk-logo-primary.png) |
-| 網站導覽列、簡報頁首 | [橫式 SVG](../assets/brand/logo/svg/xk-logo-horizontal.svg) |
-| 封面或置中直向版面 | [直式 SVG](../assets/brand/logo/svg/xk-logo-vertical.svg) |
-| 小型品牌符號或頭像 | [符號 SVG](../assets/brand/logo/svg/xk-logo-symbol.svg) · [符號 PNG](../assets/brand/logo/png/xk-logo-symbol.png) · [XK 字母組合 SVG](../assets/brand/logo/svg/xk-logo-monogram.svg) |
-| 深色封面、單色印刷、淺底深色識別 | [反白 SVG](../assets/brand/logo/svg/xk-logo-white.svg) · [單色 SVG](../assets/brand/logo/svg/xk-logo-monochrome.svg) · [深色 SVG](../assets/brand/logo/svg/xk-logo-dark.svg) |
-| 瀏覽器分頁、Apple 主畫面 | [ICO](../assets/brand/logo/favicon/favicon.ico) · [SVG 圖示](../assets/brand/logo/favicon/icon.svg) · [Apple PNG](../assets/brand/logo/favicon/apple-icon.png) |
+| 淺底公司簡介、正式文件 | [主版 SVG](../assets/brand/logo/v1/svg/xk-logo-primary.svg) · [主版 PNG](../assets/brand/logo/v1/png/xk-logo-primary.png) |
+| 網站導覽列、簡報頁首 | [橫式 SVG](../assets/brand/logo/v1/svg/xk-logo-horizontal.svg) |
+| 封面或置中直向版面 | [直式 SVG](../assets/brand/logo/v1/svg/xk-logo-vertical.svg) |
+| 小型品牌符號或頭像 | [符號 SVG](../assets/brand/logo/v1/svg/xk-logo-symbol.svg) · [符號 PNG](../assets/brand/logo/v1/png/xk-logo-symbol.png) · [XK 字母組合 SVG](../assets/brand/logo/v1/svg/xk-logo-monogram.svg) |
+| 深色封面、單色印刷、淺底深色識別 | [反白 SVG](../assets/brand/logo/v1/svg/xk-logo-white.svg) · [單色 SVG](../assets/brand/logo/v1/svg/xk-logo-monochrome.svg) · [深色 SVG](../assets/brand/logo/v1/svg/xk-logo-dark.svg) |
+| 瀏覽器分頁、Apple 主畫面 | [ICO](../assets/brand/logo/v1/favicon/favicon.ico) · [SVG 圖示](../assets/brand/logo/v1/favicon/icon.svg) · [Apple PNG](../assets/brand/logo/v1/favicon/apple-icon.png) |
 
 四周安全距離可先抓符號寬度的 15%。沿用原稿的數位尺寸測試起點：主版寬 160px、橫式寬 140px、符號或字母組合 24 × 24px、favicon 16 × 16px。縮小後若文字難以辨識，改用符號版，並在實際背景檢查對比。
 
-維持原始長寬比與配色，避免拉伸、旋轉或自行加陰影。歷史版本編修由[Logo 03 設計主檔](../assets/brand/logo/source/original-design-files/xk-logo-03-master.svg)開始。
+維持原始長寬比與配色，避免拉伸、旋轉或自行加陰影。歷史版本編修由[Logo 03 設計主檔](../assets/brand/logo/v1/source/original-design-files/xk-logo-03-master.svg)開始。
 
 [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/02_logo-guidelines.md)
