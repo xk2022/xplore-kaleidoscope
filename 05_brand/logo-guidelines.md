@@ -28,9 +28,25 @@ source: doc/03_brand/logo-guidelines.md
 
 已實際渲染 720、480、320、240、200、140 px。金／黑對比 8.08:1，藍／黑 3.97:1，金／藍 2.03:1。SVG 路徑及數位縮放已驗證。實體印刷打樣待驗證。
 
+## V2.0 正式衍生資產（2026-11-27）
+
+| 版型 | 正式素材 | 使用條件 |
+| --- | --- | --- |
+| Premium Primary | [SVG](../assets/brand/logo/v2/svg/xk-logo-primary.svg) · [PNG](../assets/brand/logo/v2/png/xk-logo-primary.png) | 橫式主識別，自帶曜石黑背景 |
+| Premium Horizontal | [SVG](../assets/brand/logo/v2/svg/xk-logo-horizontal.svg) | 透明背景，置於曜石黑底 |
+| Premium Vertical | [SVG](../assets/brand/logo/v2/svg/xk-logo-vertical.svg) | 直式封面，曜石黑背景 |
+| Premium Symbol | [SVG](../assets/brand/logo/v2/svg/xk-logo-symbol.svg) · [PNG](../assets/brand/logo/v2/png/xk-logo-symbol.png) | 方形黑底符號 |
+| Light Monogram | [SVG](../assets/brand/logo/v2/svg/xk-logo-monogram.svg) | 淺底透明符號 |
+| Light Combination | [SVG](../assets/brand/logo/v2/svg/xk-logo-dark.svg) | 淺色背景，黑 X／藍 K |
+| Monochrome | [SVG](../assets/brand/logo/v2/svg/xk-logo-monochrome.svg) | 單色深墨印刷用向量 |
+| White | [SVG](../assets/brand/logo/v2/svg/xk-logo-white.svg) | 深色背景上的全白識別 |
+| Favicon／Apple | [ICO](../assets/brand/logo/v2/favicon/favicon.ico) · [SVG](../assets/brand/logo/v2/favicon/icon.svg) · [PNG](../assets/brand/logo/v2/favicon/apple-icon.png) | ICO 16／32／48 px，Apple 180 × 180 px |
+
+全部八款 SVG 與 favicon SVG 的 XK 幾何路徑沿用同一母稿。完整字標均使用 Manrope 600 的原始向量輪廓。主版 PNG 為 2198 × 480 px，符號 PNG 為 512 × 512 px；皆保留指定黑底。橫式完整字標最小建議寬 240 px，較小版位採符號。SVG 結構、色彩、像素尺寸、ICO 多尺寸及實際渲染均已檢查；實體印刷與各網站部署驗收待後續執行。
+
 ## V1.0 歷史與過渡素材（Logo 03）
 
-以下表格為原版素材。V2.0 其他衍生版須由母稿統一製作並驗收，既有網站與產品暫用原部署資產，待新版相對應素材交付後再安排更新。
+以下表格為原版素材。V2.0 衍生資產已完成數位驗收，既有網站與產品暫用原部署資產，待各案更新及驗收後切換。
 
 | 版位與背景 | 原版素材 |
 | --- | --- |
