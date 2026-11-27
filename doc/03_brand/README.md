@@ -11,4 +11,4 @@ XK 官網、公司簡報、提案、作品集外框及製作署名採用本規�
 | 設定背景、文字與互動元件 | [品牌色票](color-palette.md) |
 | 排版中英文標題與內文 | [字體與排版](typography.md) |
 
-[下載正式 Logo 03 素材](../../assets/brand/logo/) · [公司對外簡介](../01_company/profile.md)
+[V1.0 封存素材](../../assets/brand/logo/v1/) · [公司對外簡介](../01_company/profile.md)
