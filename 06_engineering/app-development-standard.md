@@ -18,6 +18,8 @@ source: doc/04_engineering/app-development-standard.md
 
 ## Repo 基準
 
+所有網站沿用[共用首層結構](website-project-readme-template.md)。APP 的 Compose 設定放在根目錄，前端與後端分別從 `frontend/`、`backend/` 建置。
+
 ```text
 xk-app-<topic>/
 ├── README.md
