@@ -19,4 +19,4 @@ XK 官網、公司簡報、提案、作品集外框及製作署名採用本規�
 | 設定背景、文字與互動元件 | [品牌色票](color-palette.md) |
 | 排版中英文標題與內文 | [字體與排版](typography.md) |
 
-[下載 V2.0 母稿](../assets/brand/logo/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg) · [V2.0 正式資產](../assets/brand/logo/v2/) · [公司對外簡介](../01_company/profile.md)
+[下載 V2.0 母稿](../assets/brand/logo/v2/source/original-design-files/xk-logo-premium-horizontal-master-v2.svg) · [V2.0 正式資產](../assets/brand/logo/v2/) · [公司對外簡介](../01_company/profile.md)
