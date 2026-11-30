@@ -16,3 +16,5 @@
 [CM-002 XK-Rotaract 正式部署與試營運規劃](cm-002-rotaract-pilot.md)
 
 [CM-003 Logistics 商業交付與報價確認](cm-003-logistics-commercial-delivery.md)
+
+[CM-004 XK-LeadFlow MVP 產品規劃](products/leadflow.md)
