@@ -79,3 +79,7 @@ MVP 不做 LINE/IG 自動讀取、AI 評分、電子簽約、金流、自動寄�
 ## 10. LF-003 進度
 
 2026-11-30 已確認既有 Private [xk-app-leadflow](https://github.com/xk2022/xk-app-leadflow) main 初始 README，建立 [Draft PR #1](https://github.com/xk2022/xk-app-leadflow/pull/1)，head 411fb1e2962ffbebfdf48aacff1eb48f7461e874。React/Java/PG17、空 workspace migration、預設拒絕、Compose、CI 候選已提交。尚未實測，lockfile、OWNER 初始化/登入、正式 OpenAPI、資料字典、E2E 及 TLS 待補；不得進 LF-004 或正式部署。LF-001 外部驗證仍待完成。
+
+## 11. LF-003B 進度
+
+2026-11-30 建立 [Draft PR #2](https://github.com/xk2022/xk-app-leadflow/pull/2)，head 52aef3bfeea7bf250bf43635bd25573904aa7f33，基於 #1。OpenAPI 3.1 JSON 24 業務操作、12 表資料字典、V2–V5 SQL 設計稿及契約規則已提交；V1 不變，未啟用新 migration。未執行 OpenAPI validator、PG17 SQL 或 CI，身份契約、稽核不可變 guard、重播完整收據及 migration 實際順序仍須驗證，尚未合併或正式定版驗收。LF-003C 待執行；LF-004 不得提前開工。
