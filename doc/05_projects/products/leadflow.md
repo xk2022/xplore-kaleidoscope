@@ -75,3 +75,7 @@ MVP 不做 LINE/IG 自動讀取、AI 評分、電子簽約、金流、自動寄�
 ## 9. LF-002 執行進度
 
 [PRD、UI/UX、ERD 與 API 草案 V0.1](leadflow-lf-002-specification.md) 已建立；M1 自用優先，待負責人核准及 LF-001 驗證。尚未建立產品庫、實作或部署。
+
+## 10. LF-003 進度
+
+2026-11-30 已確認既有 Private [xk-app-leadflow](https://github.com/xk2022/xk-app-leadflow) main 初始 README，建立 [Draft PR #1](https://github.com/xk2022/xk-app-leadflow/pull/1)，head 411fb1e2962ffbebfdf48aacff1eb48f7461e874。React/Java/PG17、空 workspace migration、預設拒絕、Compose、CI 候選已提交。尚未實測，lockfile、OWNER 初始化/登入、正式 OpenAPI、資料字典、E2E 及 TLS 待補；不得進 LF-004 或正式部署。LF-001 外部驗證仍待完成。
