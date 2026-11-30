@@ -40,6 +40,15 @@
       "version": "2.0"
     },
     {
+      "id": "XK-DEC-0005",
+      "kind": "decision",
+      "path": "10_decisions/2026-11-30-shared-modules.md",
+      "source": "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核",
+      "status": "confirmed",
+      "title": "共用模組架構決議",
+      "version": "1.0"
+    },
+    {
       "id": "XK-DOC-0001",
       "kind": "document",
       "path": "README.md",
@@ -544,6 +553,33 @@
       "path": "13_automation/rag/acceptance.md",
       "status": "reference",
       "title": "XK-KS-M5 分階段驗收與評估",
+      "version": "1.0"
+    },
+    {
+      "id": "XK-DOC-0067",
+      "kind": "document",
+      "path": "06_engineering/shared-module-development-standard.md",
+      "source": "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核",
+      "status": "confirmed",
+      "title": "共用模組開發規範",
+      "version": "1.0"
+    },
+    {
+      "id": "XK-DOC-0068",
+      "kind": "document",
+      "path": "06_engineering/shared-module-inventory.md",
+      "source": "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核",
+      "status": "confirmed",
+      "title": "共用模組 Repository 盤點",
+      "version": "1.0"
+    },
+    {
+      "id": "XK-DOC-0069",
+      "kind": "document",
+      "path": "06_engineering/shared-module-roadmap.md",
+      "source": "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核",
+      "status": "confirmed",
+      "title": "共用模組 SM 任務卡",
       "version": "1.0"
     },
     {

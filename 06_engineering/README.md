@@ -18,3 +18,7 @@ status: reference
 - [測試、交付與發布](testing-and-release.md)
 - [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md)
 - [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)
+
+- [共用模組開發規範](shared-module-development-standard.md)
+- [共用模組盤點](shared-module-inventory.md)
+- [SM 任務卡](shared-module-roadmap.md)

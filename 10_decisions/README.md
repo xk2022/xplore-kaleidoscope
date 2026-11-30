@@ -12,3 +12,5 @@ status: reference
 - [2026-11-25 APP 工程規範決議](2026-11-25.md)
 - [2026-11-26 Logo V2.0 母稿決議](2026-11-26.md)
 - [公司決議](overview.md)
+
+- [共用模組架構決議](2026-11-30-shared-modules.md)

@@ -39,3 +39,5 @@ CORP 依[命名規範](website-repository-naming.md)代表企業形象官網。�
 當多家客戶共用部署、合約要求資料隔離，或需要企業成員、角色與訂閱時，記錄對資料模型、權限與遷移的影響，交由負責人決定是否引入多租戶。[技術決議](../10_decisions/2026-11-20.md)
 
 APP 新案採 Monorepo + Modular Monolith、React + TypeScript + Vite 與 Spring Boot；詳見 [APP 開發規範](app-development-standard.md) 及 [APP 決議](../10_decisions/2026-11-25.md)。
+
+共用套件整合另見 [共用模組開發規範](shared-module-development-standard.md)。
