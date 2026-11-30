@@ -96,3 +96,7 @@ CM-001 內部規劃完成，商業門檻尚未通過。未聯絡客戶、未發�
 ## 訂金確認與正式開工
 
 2026-11-30 負責人確認訂金 NT$74,000 已入帳，核准執行 LM-PRD-001；未獨立查核銀行憑證。商業門檻已通過，雙庫驗收仍待完成。正式資源費用及上線仍需依規範確認。
+
+## LM-PRD-001 技術基線驗收
+
+2026-11-30：PR #5 已合併，APP `d91a525b1ed27515863d4f5351d512a6cb9e4443` / SHOP `b58240e77bd0fa61d7e85131fb78f74af2e37b69`，main CI [verify](https://github.com/xk2022/xk-app-little-me/actions/runs/46375402494)、[M3 pair](https://github.com/xk2022/xk-app-little-me/actions/runs/46375402505) 成功。APP README 文件同步提交 `bff59f2cc5b784ac3b6c9ae614ff57a0e9bd0d67`。僅 pilot 技術基線驗收，正式交易與 UAT 未通過或未執行。後續差距及營運條件由 [LM-PRD-002](https://github.com/xk2022/xk-app-little-me/issues/6) 承接。
