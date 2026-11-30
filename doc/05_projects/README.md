@@ -8,3 +8,7 @@
 | [自有產品](products/README.md) | AI 助理已驗證前後端連線；服飾商城有互動原型 | 分別驗收文件問答與購物流程 |
 
 本庫記錄專案定位、範圍與里程碑；實作 Repo 維護程式、測試與發布版本。
+
+## 商業化執行
+
+[CM 任務總表](../01_company/business-model.md#xk-cm-商業化任務卡) · [CM-001 Little Me 商業交付與報價確認](cm-001-little-me-commercial-delivery.md)
