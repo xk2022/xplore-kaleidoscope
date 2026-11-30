@@ -143,7 +143,7 @@ Rotaract 任期內優先免費自願試營運；Free 方案與未來付費方案
 | CM-001 | Little Me 商業交付與報價確認 | 交付範圍、成本、報價、客戶書面確認及訂金 | 內部方案完成；待客戶確認 |
 | CM-002 | XK-Rotaract 正式部署與試營運規劃 | 組織同意、安全及交接計畫 | 規劃完成；待實作與核准 |
 | CM-003 | Logistic 商業交付與報價確認 | 訪談、範圍、報價、簽約 | 內部方案完成；待客戶確認 |
-| CM-004 | XK-LeadFlow MVP 產品規劃 | 自用需求、外部訪談、MVP 驗收 | 待執行 |
+| CM-004 | XK-LeadFlow MVP 產品規劃 | 自用需求、外部訪談、MVP 驗收 | 規劃完成；待 LF-001 驗證 |
 | CM-005 | XK-Shop 產品化評估 | CM-001 後正式交付及第二客戶需求 | 待執行 |
 | CM-006 | XK-Logistic 產品化評估 | CM-003 後正式交付及第二客戶需求 | 待執行 |
 | CM-007 | 公司營收與商業化 KPI 管理 | 收款、MRR、成本與工時台帳 | 待執行 |
@@ -154,3 +154,5 @@ CM-002 與 CM-003 可在 CM-001 等待客戶決策期間進行規劃，但重大
 CM-002 執行紀錄：[部署與試營運規劃](../05_projects/cm-002-rotaract-pilot.md)。
 
 CM-003 執行紀錄：[Logistics 商業交付方案](../05_projects/cm-003-logistics-commercial-delivery.md)。
+
+CM-004 執行紀錄：[LeadFlow MVP](../05_projects/products/leadflow.md)。
