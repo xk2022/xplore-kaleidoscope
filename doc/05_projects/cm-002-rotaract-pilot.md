@@ -63,3 +63,7 @@ A–F 均待執行；本文件不授權購買、部署、DNS 變更或真實資�
 ## 8. CM-002A 執行進度｜2026-11-30
 
 已固定產品 main 4a7712436a7217f6065560e3ff695c39510896ee，完成配置與公開價格查核，提出單一同源 Render Web Service 候選方案。產品文件 [PR #28](https://github.com/xk2022/xk-app-rotaract/pull/28) 待審核，未合併。免費 Render 封鎖 SMTP 25/465/587，建議付費 staging 驗證；估算 NT$224/月起，完整 Pilot 情境 NT$2,624/月（規劃匯率 32，未稅，非實際帳單）。待核准預算、帳戶及寄件網域；未驗證實際帳單、未重跑 CI、未部署。CM-002B 尚未開始。
+
+## 9. CM-002B 進度
+
+2026-11-30：已建立產品 [Draft PR #29](https://github.com/xk2022/xk-app-rotaract/pull/29)，head 51bdbf78ce8f1eaa2705b0b62d46a13bbddbe459，基於尚未合併的 #28。新增單一容器 Dockerfile、必要環境變數啟動檢查、JDBC TLS 與 SMTP STARTTLS profile。Render workspace 服務清單為空；Neon 與 SMTP 未連接。受邀存取限制、代理信任、個資日誌遮罩、新 Docker build/CI 尚待完成，故未建立公開服務或產生費用。CM-002B 進行中，未驗收。#28 CI 查核時仍執行中，待通過及合併後調整 #29 base。
