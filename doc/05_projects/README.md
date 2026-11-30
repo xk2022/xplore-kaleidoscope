@@ -12,3 +12,5 @@
 ## 商業化執行
 
 [CM 任務總表](../01_company/business-model.md#xk-cm-商業化任務卡) · [CM-001 Little Me 商業交付與報價確認](cm-001-little-me-commercial-delivery.md)
+
+[CM-002 XK-Rotaract 正式部署與試營運規劃](cm-002-rotaract-pilot.md)
