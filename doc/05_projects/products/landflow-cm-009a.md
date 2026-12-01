@@ -32,3 +32,6 @@ R01 schema 白名單、版本、欄位限制、未知區塊拒絕；R02 品牌�
 P0 Design tokens、Header/Hero/Services/FAQ/CTA/Footer、來源與素材標示、摘要表單狀態機、外部連結、靜態發布；P1 商品/案例/多情境、日期數量規則、雙語、活動、真實收件與分析；P2 自助編輯、多租戶、任意客製元件、AI Agent。先做兩個合成案例（工程詢價與餐飲預留），每案三種風格，同一renderer，6個輸出皆須通過硬規則及主要流程，另測未知區塊、惡意URL、假收件、缺素材、破版。比較人工基線與AI總工時（含修復驗收）、成本、首次通過率；目標6/6最終通過、首次至少5/6、總工時降低30%為待核准假設。未達不擴張。CM-009A-V 補全清冊、固定SHA、逐庫程式/授權/測試矩陣；CM-009B 市場訪談與付費承諾；CM-009C 成本；CM-009D MVP核准。未建產品庫、未改網站、未部署、未購買。
 ## CM-009A-V 2026-12-01
 新增 xk-template-lp，已識別20候選；六核心來源固定版本選定原始碼盤點完成，14候選仍待深入。 [資產盤點](landflow-asset-audit.md) · [Component Standard](landflow-component-standard.md) · [Rule Engine V1.0](landflow-rule-engine-v1.md) · [Acceptance Standard](landflow-acceptance-standard.md)。規格 In Review，未實作引擎、未跑CI/PoC，授權及依賴待查；不宣稱全量盤點或正式驗收。
+
+## CM-009A-V2
+20/20 已識別候選完成固定版本選定入口/發布契約盤點；[去重與規格審查](landflow-dedup-and-spec-review.md) 建立10類canonical模組與12規則正負例對照，修正G6階段。完整授權、lockfile、實際測試、CI仍待；規格In Review，不宣稱引擎已實作。
