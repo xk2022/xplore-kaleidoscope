@@ -18,3 +18,5 @@ AI 只輸出 PageSpec 候選，不得取得規則、registry、秘密、CI、發
 | LF-R011 | repair | 只改允許的PageSpec路徑，最多2次修復，不能改規則/測試；失敗保留合格版本 |
 | LF-R012 | cost | 記錄token/費用/人工分鐘，超核准額度停止；未核准付費API不得使用 |
 規則引擎為確定性判定；事實真偽、素材授權、視覺品質無法完全自動證明，必須人工證據。M1 先 CLI+JSON Schema+TS validator+Next renderer；不做自由程式生成、SaaS、付費API。Policy Pack 實際可執行 schema、validator、fixture 及測試於 LDF PoC 實作，本文非已運作引擎。
+## V2 審查修正
+PASS 必須限定 stage；發布前 G6a 核准與發布後 G6b smoke 分離。缺可信任成本上限禁止付費呼叫。完整對照見 [規格審查](landflow-dedup-and-spec-review.md)。
