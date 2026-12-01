@@ -10,3 +10,5 @@
 | G5 | 安全掃描、秘密、CSP相容、環境SEO、核准footer、禁止未核准網路 |
 | G6 | 人工核准精確digest、隔離發布、線上smoke、失敗回滾 |
 PoC：合成工程詢價/餐飲預留各3風格，6站同renderer；最終6/6、首次至少5/6、核心流程100%、總工時降低30%為目標非結果。測惡意URL、未知元件、假收件、缺素材、破版、舊policy、跨站asset、validator crash、超重試/預算、digest變動、發布失敗。記錄人工對照基線及總工時/費用。未執行 PoC、CI 或瀏覽器測試。
+## V2 審查修正
+G6a 為發布前核准固定digest；G6b 為發布後 smoke，未通過不得標 LIVE，回滾或停用。見 [規格審查](landflow-dedup-and-spec-review.md)。
