@@ -28,3 +28,8 @@
 | 部署 | ＿＿ | 平台、環境與網址＿＿ |
 
 交付時回報主要變更、實際執行的 lint／型別檢查／測試／建置與結果、受測 SHA、預覽方式及待確認事項。以[驗收與交接單](acceptance-and-handoff.md)記錄證據。[工程交付流程](../04_engineering/development-workflow.md)
+
+
+## CI 治理（必填）
+
+依[現行 Codex 任務單](../../11_templates/codex-task.md)及[INFRA-001](../../06_engineering/development-workflow.md)填寫驗證層級、遠端觸發時機、證據保存與未執行原因。
