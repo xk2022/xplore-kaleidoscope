@@ -1,40 +1,40 @@
 ---
 id: XK-DOC-0042
 kind: document
-title: APP 開發規範 v1.0
+title: APP 開發規範 v1.1
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "doc/04_engineering/app-development-standard.md"
-decision: "2026-11-25.md"
+decision: XK-DEC-0003
 related:
   - XK-DOC-0023
   - XK-DOC-0040
   - XK-DOC-0041
-visibility: internal
-indexable: true
+  - XK-DOC-0065
+  - XK-DOC-0066
 ---
 
-# APP 開發規範 v1.0
+# APP 開發規範 v1.1
 
 [原始文件](../doc/04_engineering/app-development-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-development-standard.md)
 
 > **AI 架構與開發最高紅線**：
 >
 > 1. **模組化單體隔離（Modular Monolith）**：後端業務模組依領域（Domain）劃分，**嚴禁跨模組直接呼叫或操作其他模組的資料存取層（Repository / DAO）**，模組間互動必須透過明確定義的公開 Service 接口或事件。
-> 2. **防過度設計原則**：**不預設微服務架構**、**單租戶優先**（多租戶架構須另行審議）、**認證方案依個案審議（嚴禁未經確認自行實作 JWT 或自建密碼系統）**。
-> 3. **開案骨架優先（Walking Skeleton）**：新案必須先建立可正常啟動的前後端、測試資料庫與 CI 流水線並驗證通過後，才允許開始開發業務功能。
-> 4. **範本狀態誠實原則**：`xk-template-app` 僅為後續規劃項目，在其實作與測試正式通過前，**嚴禁宣稱範本已完成或直接引用為已驗證基準**。
+> 2. **共用底座優先原則（`XK-DOC-0066`）**：新建任何具備權限控管、後台管理或資料庫 CRUD 的 `xk-app-*` 系統時，**嚴禁從零手寫統一回應封裝、RBAC 權限表或後台側邊欄框架**；必須優先沿用 `xk-base`、`xk-upms` 與 `xk-adm` 進行擴充開發。
+> 3. **防過度設計原則**：**不預設微服務架構（不拆為多個 Maven 物理子模組）**、**單租戶優先**（多租戶架構須另行審議）、**認證方案依個案審議（嚴禁未經確認自行實作 JWT 或自建密碼系統）**。
+> 4. **開案骨架優先（Walking Skeleton）**：新案必須先建立可正常啟動的前後端、測試資料庫與低耗能 CI 流水線並驗證通過後，才允許開始開發業務功能。
 
 ---
 
 ## 1. 適用範圍與標準技術棧
 
-- **適用對象**：所有 `xk-app-*` 新建專案一律強制套用；既有系統採漸進式導入（依 [2026-11-25 決議](../10_decisions/2026-11-25.md) 執行）。
+- **適用對象**：所有 `xk-app-*` 新建專案一律強制套用；既有系統採漸進式導入（依 [2026-11-25 決議](../10_decisions/2026-11-25.md) `XK-DEC-0003` 執行）。
 - **核心技術棧**：
-  - **前端**：React + TypeScript + Vite
-  - **後端**：Spring Boot + Maven（Java）
+  - **前端**：React + TypeScript + Vite（Tailwind CSS + shadcn/ui + Lucide）
+  - **後端**：Java 21 + Spring Boot + Maven（單一專案內以 Package 邏輯分層）
   - **資料庫與遷移**：PostgreSQL + Flyway（統一由後端維護唯一資料庫來源）
-  - **版本基準**：沿用 [架構選擇與系統分工](architecture.md)，並於首案驗證通過後記錄實際採用版本。
+  - **版本基準**：沿用 [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`），並於首案驗證通過後記錄實際採用版本。
 
 ## 2. 標準 Monorepo 目錄結構
 
@@ -44,6 +44,7 @@ indexable: true
 xk-app-<topic>/
 ├── README.md
 ├── AGENTS.md
+├── .editorconfig
 ├── frontend/
 ├── backend/
 │   └── src/main/resources/db/migration/
@@ -57,24 +58,38 @@ xk-app-<topic>/
 └── .env.example
 ```
 
-## 3. 程式碼、契約與安全規範
+## 3. 後端單體分層 Package 與設定管理規範
+
+為兼顧乾淨架構依賴隔離與 AI 協作低認知負擔，單一 Spring Boot 專案內不拆分為多個 Maven 物理子模組，統一於 `com.xk.<專案名>` 下按領域與職責劃分 Package：
+
+| Package 層級                                           | 類別命名後綴                            | 核心職責與依賴邊界                                                                                                                            |
+| :----------------------------------------------------- | :-------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------- |
+| `config/`                                              | `*Config` / `*Properties`               | 應用程式組裝、Bean 設定與環境屬性綁定。**業務程式碼內嚴禁散落 `@Value` 硬編碼**，一律透過 `@ConfigurationProperties` 強型別類別集中讀取設定。 |
+| `domain.<領域>.controller/`                            | `*Controller`                           | 僅處理 HTTP 路由、參數驗證（Jakarta Validation）、呼叫對應 Service 並回傳 `ApiResponse<T>`。                                                  |
+| `domain.<領域>.dto/`                                   | `*Request` / `*Query` / `*Response`     | 定義不可變 Java `record` 契約物件，與資料庫 Entity 徹底隔離。                                                                                 |
+| `domain.<領域>.service/`                               | `*Service`                              | 核心業務邏輯與 `@Transactional` 交易邊界；跨領域協作僅能呼叫其他領域的公開 `*Service` 接口。                                                  |
+| `domain.<領域>.repository/`<br>`domain.<領域>.entity/` | `*Repository`<br>`*Entity`              | Spring Data JPA 資料存取與資料庫實體映射（**僅限同領域 `*Service` 內部呼叫**）。                                                              |
+| `client.<外部系統>/`                                   | `*Client`（介面）<br>`*Adapter`（實作） | 外部第三方服務串接（如 LLM、金流、LINE 通知）統一透過介面與實作類隔離外部協定細節。                                                           |
+
+## 4. 程式碼、契約與安全規範
 
 - **文件必填項目**：`README.md` 必須完整記錄專案用途、環境需求、本機啟動、測試指令、部署方式與版本資訊。
 - **機密隔離**：`.env` 與任何真實憑證、金鑰嚴禁提交至版控（僅提供不含敏感值的 `.env.example`，遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
-- **前後端契約一致**：API 端點與 JSON 回應格式嚴格遵循 [API 契約與資料變更](api-and-data.md)（`XK-DOC-0040`）；前端 TypeScript 型別定義、表單驗證邏輯與錯誤碼處理必須與後端契約完全對齊。
-- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併](development-workflow.md) 透過 Pull Request（PR）進行審查。
+- **前後端契約與風格一致**：API 端點與 JSON 回應格式嚴格遵循 [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）；命名與排版遵循 [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）。
+- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）進行審查。
 
-## 4. 開案與啟動驗收門檻（Kickoff Gate）
+## 5. 開案與啟動驗收門檻（Kickoff Gate）
 
 1. **規格確認**：動工前先確認主要業務流程、角色權限邊界、資料模型（ERD）、API 契約、目標環境及驗收條件（Acceptance Criteria）。
-2. **基礎骨架驗證**：建立具備 `frontend/`、`backend/`、測試資料庫與 GitHub Actions CI 的最小可運行骨架並通過整合測試後，方可進入正式功能開發。
+2. **基礎骨架驗證**：建立具備 `frontend/`、`backend/`、測試資料庫與低耗能 GitHub Actions CI 的最小可運行骨架並通過整合測試後，方可進入正式功能開發。
 
 ## 關聯文件與決議
 
-- [APP 測試](app-testing-standard.md) · [APP 部署](app-deployment-standard.md) · [2026-11-25 決議](../10_decisions/2026-11-25.md)
+- [APP 測試](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署](app-deployment-standard.md)（`XK-DOC-0041`） · [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`） · [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`） · [2026-11-25 決議](../10_decisions/2026-11-25.md)（`XK-DEC-0003`）
 
 ## AI 交付前自檢清單（APP Development Checklist）
 
 - [ ] 後端業務模組是否嚴格遵守 Modular Monolith，無任何跨模組直接呼叫其他模組 Repository／DAO 的行為？
+- [ ] 是否優先沿用 `xk-base`、`xk-upms` 與 `xk-adm` 底座，且業務程式碼內無散落的 `@Value` 硬編碼？
 - [ ] 是否維持單租戶優先，且未在未經審議的情況下自行實作微服務或自建 JWT 認證？
 - [ ] `.env` 與任何真實 API Key、密碼是否已排除於 Git 版控之外（僅保留 `.env.example`）？
