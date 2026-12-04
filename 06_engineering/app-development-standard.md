@@ -72,3 +72,9 @@ xk-app-<topic>/
 ## 關聯文件與決議
 
 - [APP 測試](app-testing-standard.md) · [APP 部署](app-deployment-standard.md) · [2026-11-25 決議](../10_decisions/2026-11-25.md)
+
+## AI 交付前自檢清單（APP Development Checklist）
+
+- [ ] 後端業務模組是否嚴格遵守 Modular Monolith，無任何跨模組直接呼叫其他模組 Repository／DAO 的行為？
+- [ ] 是否維持單租戶優先，且未在未經審議的情況下自行實作微服務或自建 JWT 認證？
+- [ ] `.env` 與任何真實 API Key、密碼是否已排除於 Git 版控之外（僅保留 `.env.example`）？

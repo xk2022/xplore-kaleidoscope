@@ -62,3 +62,10 @@ indexable: true
 
 - [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`） · [網站 Repo 命名規範](website-repository-naming.md)
 - [技術決議](../10_decisions/2026-11-20.md) · [APP 決議](../10_decisions/2026-11-25.md)
+
+## AI 交付前自檢清單（Architecture Checklist）
+
+- [ ] 公開內容與 SEO 頁面（`LP`、`BRAND`、`CORP`）是否採用 Next.js 並檢查輸出 HTML 包含完整文案與 Meta 資訊？
+- [ ] 需登入與角色權限控管的互動系統（`APP`、管理後台）是否採用 React + Vite + Spring Boot？
+- [ ] 後端是否對每一次 API 請求獨立驗證操作權限與資料讀取範圍（零信任原則）？
+- [ ] 單純產生前端摘要的表單，是否已確認未發送無效網路請求且重新整理後草稿清空？

@@ -66,3 +66,9 @@ indexable: true
 
 - [APP 測試規範](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`） · [任務、分支與合併](development-workflow.md)（`XK-DOC-0046`）
 - [部署決議](../10_decisions/2026-11-20.md) · [APP 決議](../10_decisions/2026-11-25.md)
+
+## AI 交付前自檢清單（Release & Footer Checklist）
+
+- [ ] 客戶正式版建置產物中，是否已全數移除「`XK SYSTEM 作品集展示`」、「`自主展示專案`」、「`R01／W01`」與「`返回 Showcase`」入口？
+- [ ] 正式網站底部署名是否符合需求單指定款式、手機版獨立一行，且在未取得客戶回連同意前「`XK SYSTEM`」僅使用純文字？
+- [ ] 是否已留存測試視窗尺寸、操作步驟、實際結果與精確 `commit SHA` 證據？

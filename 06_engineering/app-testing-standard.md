@@ -51,3 +51,9 @@ indexable: true
 ## 關聯文件
 
 - [APP 開發規範 v1.0](app-development-standard.md) · [APP 部署規範 v1.1](app-deployment-standard.md) · [測試、交付與發布](testing-and-release.md)
+
+## AI 交付前自檢清單（Testing Checklist）
+
+- [ ] 自動化測試是否同時涵蓋「正常情境」與「錯誤／邊界情境」（無效輸入、權限阻擋、狀態衝突）？
+- [ ] 受環境限制無法執行的測試項目（如無 Docker 跑 Testcontainers），是否已在驗收紀錄中誠實標註「未執行與原因」？
+- [ ] 測試是否使用獨立測試資料庫與合成資料，未對正式環境執行任何寫入測試？
