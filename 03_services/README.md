@@ -1,13 +1,19 @@
 ---
 id: XK-DOC-0005
 kind: document
-title: 服務目錄
-status: reference
+title: 服務目錄索引
+status: confirmed
+version: "1.0"
+source: "XK-DOC-0001 探索萬象科技公司知識庫"
 ---
 
-# 服務目錄
+# 服務目錄索引
 
-- [服務目錄](overview.md)
-- [Xplore Kaleidoscope — 定價策略](pricing.md)
-- [客戶開發與需求訪談](customer-development.md)
-- [R01 網站建置方案](website-packages.md)
+本目錄維護探索萬象科技（XK SYSTEM）的六大核心服務分類（`R01～R06`）、定價策略、客戶開發流程與具體方案規格。
+
+| 文件                                          | ID            | 狀態        | 核心內容與 AI 使用邊界                                                     |
+| :-------------------------------------------- | :------------ | :---------- | :------------------------------------------------------------------------- |
+| [服務總覽（R01～R06）](overview.md)           | `XK-DOC-0030` | `confirmed` | 六大服務分類定義與初步討論項目。**接收新需求時第一步必讀。**               |
+| [Xplore Kaleidoscope — 定價策略](pricing.md)  | `XK-DOC-0031` | `confirmed` | 報價區間、最低接案門檻、付款條件與內部成本公式。**內部公式嚴禁對外揭露。** |
+| [客戶開發與需求訪談](customer-development.md) | `XK-DOC-0032` | `confirmed` | 開發管道、訪談五階段問題清單、商機評分與每週追蹤目標。                     |
+| [R01 網站建置方案](website-packages.md)       | `XK-SVC-0001` | `confirmed` | `R01` 旗下 `W01` 一頁式網站與企業形象官網之交付範圍與驗收標準。            |

@@ -1,10 +1,28 @@
 ---
 id: XK-DOC-0017
 kind: document
-title: 文件維護指引
-status: reference
+title: AI 跨庫開發與文件維護最高準則
+status: confirmed
 ---
 
-# 文件維護指引
+# AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
 
-先讀 [治理入口](00_governance/README.md) 與現行決議，查來源、保留歷史，僅修改工作指定範圍。新增文件填寫 metadata，提交前執行四項[驗證](13_automation/README.md)。涉及 R01～R06 定義、待確認事項轉正式決議或全面遷移，交由負責人確認。客戶端程式、資料與測試紀錄留在個案庫。
+本儲存庫為探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）之唯一正式規範庫（SSOT）。所有 AI Agent（如 Codex）在本庫維護文件，或於其他儲存庫（`xk-website`、`xk-app-*` 等）開發程式時，必須嚴格遵守以下規則。
+
+## 1. 跨 Repo 開發必讀路由（依任務讀取）
+
+在目標程式庫動手寫程式前，先讀取該庫的 `README.md` 與 `AGENTS.md`，並依任務性質讀取本庫對應規範：
+
+- **開新專案與命名**：必讀 [網站專案 Repo 命名規範](06_engineering/website-repository-naming.md)（`XK-DOC-0049`）與 [README 範本](06_engineering/website-project-readme-template.md)（`XK-DOC-0048`）。
+- **技術選型與架構**：必讀 [架構選擇與系統分工](06_engineering/architecture.md)（`XK-DOC-0045`）與 [APP 開發規範](06_engineering/app-development-standard.md)（`XK-DOC-0042`）。
+- **後端 API 與資料庫**：必讀 [API 契約與資料變更](06_engineering/api-and-data.md)（`XK-DOC-0040`）。
+- **前端品牌與視覺**：必讀 [Logo V2.0 規範](05_brand/logo-guidelines.md)（`XK-DOC-0034`）、[品牌色票](05_brand/color-palette.md)（`XK-DOC-0035`）與 [字體排版](05_brand/typography.md)（`XK-DOC-0037`）。
+- **文案與服務介紹**：必讀 [公司簡介](01_company/profile.md)（`XK-DOC-0026`）、[品牌識別](05_brand/brand-identity.md)（`XK-DOC-0036`）與 [服務目錄](03_services/overview.md)（`XK-DOC-0030`）。
+- **測試、Git 流程與發布**：必讀 [任務、分支與合併](06_engineering/development-workflow.md)（`XK-DOC-0046`）與 [測試、交付與發布](06_engineering/testing-and-release.md)（`XK-DOC-0047`）。
+
+## 2. 跨庫執行最高紅線
+
+1. **最小權限與授權邊界**：僅修改任務明確指定的檔案；未獲明確「合併」或「部署」授權前，嚴禁執行 `git merge` 或觸發部署。
+2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
+3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
+4. **遇重大變更交由負責人確認**：涉及 `R01～R06` 服務定義調整、待確認事項（`pending`）轉正式決議，或跨庫架構遷移時，一律輸出提案交由負責人確認。

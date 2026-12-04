@@ -2,19 +2,46 @@
 id: XK-DOC-0008
 kind: document
 title: 工程規範
-status: reference
+status: confirmed
+version: "1.0"
+source: "XK-DOC-0001 探索萬象科技公司知識庫"
+visibility: internal
+indexable: true
 ---
 
 # 工程規範
 
-- [工程文件索引](overview.md)
-- [文件問答整合與驗收](ai-integration.md)
-- [API 契約與資料變更](api-and-data.md)
-- [APP 部署規範 v1.1](app-deployment-standard.md)
-- [APP 開發規範 v1.0](app-development-standard.md)
-- [APP 測試與品質規範 v1.0](app-testing-standard.md)
-- [架構選擇與系統分工](architecture.md)
-- [任務、分支與合併](development-workflow.md)
-- [測試、交付與發布](testing-and-release.md)
-- [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md)
-- [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)
+本目錄定義探索萬象科技（XK SYSTEM）之系統架構、API 契約、前後端開發、測試驗收與部署標準。**所有自動化開發代理（Codex）與工程師在執行專案任務時必須嚴格遵守。**
+
+## 依任務階段查找規範（AI 開發路由）
+
+### 1. 總覽與開案初始化
+
+| 規範文件                                                             | 適用時機與核心內容                                             |
+| :------------------------------------------------------------------- | :------------------------------------------------------------- |
+| [工程文件索引](overview.md)                                          | 工程規範總入口與技術文件對照。                                 |
+| [架構選擇與系統分工](architecture.md)                                | 評估技術棧（Next.js / Spring Boot / 資料庫）與前後端職責邊界。 |
+| [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)     | 建立新網站儲存庫時，依方案代碼（如 `W01`）選擇標準 Repo 前綴。 |
+| [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md) | 初始化或重構網站專案文件時的標準結構範本。                     |
+
+### 2. 開發實作與跨系統整合
+
+| 規範文件                                         | 適用時機與核心內容                                                 |
+| :----------------------------------------------- | :----------------------------------------------------------------- |
+| [APP 開發規範 v1.0](app-development-standard.md) | 程式碼風格、目錄結構、狀態管理與開發安全準則。                     |
+| [API 契約與資料變更](api-and-data.md)            | RESTful API 介面定義、錯誤碼格式與資料庫 Schema 變更規範。         |
+| [文件問答整合與驗收](ai-integration.md)          | AI 應用（RAG／問答）之原文引用、缺乏依據回覆「待確認」與驗收標準。 |
+
+### 3. 測試、合併與發布門檻
+
+| 規範文件                                           | 適用時機與核心內容                                         |
+| :------------------------------------------------- | :--------------------------------------------------------- |
+| [APP 測試與品質規範 v1.0](app-testing-standard.md) | 單元測試、模型測試、DOM 互動測試與品質檢查門檻。           |
+| [任務、分支與合併](development-workflow.md)        | Git 分支策略、Commit 規範、PR 審查與合併授權邊界。         |
+| [測試、交付與發布](testing-and-release.md)         | 驗收證據保存規則（如 `ACCEPTANCE.md`）與正式環境發布條件。 |
+| [APP 部署規範 v1.1](app-deployment-standard.md)    | CI/CD 流程、環境變數隔離與靜態／後端部署標準。             |
+
+## AI 工程操作最高紅線
+
+- **授權邊界隔離**：「通過 CI 測試」或「完成本地建置」**不等於授權合併或部署**；未取得明確合併授權前，一律僅能交付 PR 或本地驗證結果。
+- **證據驅動驗收**：嚴禁未經實際執行測試並保存證據（如測試報告、HTTP smoke 紀錄），即在文件或 `ACCEPTANCE.md` 中將項目勾選為通過。

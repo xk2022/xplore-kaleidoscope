@@ -2,11 +2,17 @@
 id: XK-DOC-0006
 kind: document
 title: 自有產品
-status: reference
+status: confirmed
+version: "1.0"
+source: "XK-DOC-0001 探索萬象科技公司知識庫"
 ---
 
 # 自有產品
 
-- [產品進度](overview.md)
-- [XK AI Business Assistant｜首次試用](ai-assistant.md)
-- [服飾電商核心｜產品規劃](fashion-commerce.md)
+本目錄維護探索萬象科技（XK SYSTEM）自有產品線的規劃、實作儲存庫對應與驗收狀態。
+
+| 文件                                                  | ID            | 狀態        | 核心內容與 AI 對外揭露紅線                                                                          |
+| :---------------------------------------------------- | :------------ | :---------- | :-------------------------------------------------------------------------------------------------- |
+| [產品進度](overview.md)                               | `XK-DOC-0053` | `confirmed` | 自有產品總覽、當前可驗證階段與下一里程碑。                                                          |
+| [XK AI Business Assistant｜首次試用](ai-assistant.md) | `XK-PRJ-0002` | `confirmed` | 企業文件問答系統試辦規格與驗收題目。**目前處於連線通過、文件問答與首位試用待補登階段。**            |
+| [服飾電商核心｜產品規劃](fashion-commerce.md)         | `XK-PRJ-0003` | `confirmed` | 服飾電商系統規劃與「衣序 SELECT」原型狀態。**嚴禁將線上互動原型宣稱為可營運商城或已支援真實金流。** |

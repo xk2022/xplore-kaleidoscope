@@ -2,32 +2,91 @@
 id: XK-DOC-0040
 kind: document
 title: API 契約與資料變更
-status: reference
-source: doc/04_engineering/api-and-data.md
+status: confirmed
+version: "1.0"
+source: "doc/04_engineering/api-and-data.md"
+decision: "2026-11-20.md"
+related:
+  - XK-DOC-0039
+  - XK-DOC-0023
+visibility: internal
+indexable: true
 ---
 
 # API 契約與資料變更
 
-文件版本 1.0 · [原始文件](../doc/04_engineering/api-and-data.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/api-and-data.md)
+[原始文件](../doc/04_engineering/api-and-data.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/api-and-data.md)
 
-業務 API 使用 `/api/v1`。前端整合驗收呼叫 `/api/v1/status`；服務健康檢查使用 Spring Boot Actuator 的 `/actuator/health`。對外公開 Actuator 時依決議僅開放 health。
+> **AI 後端開發與資料安全最高紅線**：
+>
+> 1. **嚴禁修改已套用的 Flyway Migration**：任何已合併或已執行過的 `V*.sql` 檔案**絕對禁止直接修改**，修正 Schema 一律新增下一個遞增版本的 Migration 檔案。
+> 2. **Actuator 安全暴露限制**：對外公開 Spring Boot Actuator 端點時，**僅允許開放 `/actuator/health`**，嚴禁暴露 `env`、`beans`、`heapdump` 等敏感端點（遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
+> 3. **錯誤碼與訊息規範**：所有業務回應必須使用統一 JSON 封裝格式；`message` 必須為**可直接向終端使用者顯示的繁體中文**，且錯誤訊息應引導使用者採取下一步，嚴禁直接將 Java StackTrace 或資料庫原始錯誤拋給前端。
 
-業務 JSON 回應包含字串 code、可顯示的繁中 message、物件／陣列／null 的 data，以及帶 +08:00 時區的 ISO 8601 timestamp。以下為契約示例。
+---
+
+## 1. 路由與健康檢查端點
+
+| 用途                   | 端點路徑           | 規範說明                                                  |
+| :--------------------- | :----------------- | :-------------------------------------------------------- |
+| **業務 API 根路徑**    | `/api/v1/...`      | 所有業務功能端點統一掛載於 `/api/v1` 版本前綴下。         |
+| **前後端整合連線驗收** | `/api/v1/status`   | 前端啟動與整合測試時呼叫，驗證業務層正常運作。            |
+| **服務健康檢查**       | `/actuator/health` | 採用 Spring Boot Actuator；對外公開時**僅限開放此端點**。 |
+
+## 2. 統一 JSON 回應契約（Standard Response Envelope）
+
+所有業務 API 回應（無論成功或失敗）均須包含以下四個頂層欄位，用戶端依 **HTTP 狀態碼** 與 **業務 `code`** 雙重處理結果：
+
+| 欄位            | 類型                          | 格式與規範                                                                        |
+| :-------------- | :---------------------------- | :-------------------------------------------------------------------------------- |
+| **`code`**      | `string`                      | 成功固定為 `"0000"`；錯誤依下表區間編碼。                                         |
+| **`message`**   | `string`                      | 可直接顯示於介面的**繁體中文**提示訊息（失敗時應提供具體修正方向）。              |
+| **`data`**      | `object` \| `array` \| `null` | 成功時放回傳資料；欄位驗證失敗時放欄位錯誤明細 Map；無資料或一般錯誤時為 `null`。 |
+| **`timestamp`** | `string`                      | 帶 `+08:00` 時區的 ISO 8601 時間戳記（例如：`2026-11-24T10:00:00+08:00`）。       |
+
+### 標準契約範例
 
 **成功（HTTP 200）**
 
 ```json
-{"code":"0000","message":"成功","data":{"id":1001},"timestamp":"2026-11-24T10:00:00+08:00"}
+{
+  "code": "0000",
+  "message": "成功",
+  "data": { "id": 1001 },
+  "timestamp": "2026-11-24T10:00:00+08:00"
+}
 ```
 
 **欄位驗證失敗（HTTP 400）**
+_(註：欄位明細的鍵名由個案 API 契約定義)_
 
 ```json
-{"code":"E0400","message":"請確認輸入欄位","data":{"quantity":"份數須為正整數"},"timestamp":"2026-11-24T10:01:00+08:00"}
+{
+  "code": "E0400",
+  "message": "請確認輸入欄位",
+  "data": { "quantity": "份數須為正整數" },
+  "timestamp": "2026-11-24T10:01:00+08:00"
+}
 ```
 
-欄位明細的鍵名由個案 API 契約定義。用戶端依 HTTP 狀態與業務碼處理結果。錯誤碼範圍依決議建議區分通用請求 E04xx、伺服器 E05xx、業務 E1xxx、AI 或外部服務 E2xxx；對外訊息應可供使用者採取下一步。
+### 業務錯誤碼區間定義
 
-## 資料庫變更
+| 錯誤碼前綴  | 適用類別          | 典型 HTTP 狀態                | 說明                                                                                    |
+| :---------- | :---------------- | :---------------------------- | :-------------------------------------------------------------------------------------- |
+| **`0000`**  | 業務處理成功      | `200`                         | 含「AI 文件問答查無依據，回覆待確認」（見[AI 整合](ai-integration.md) `XK-DOC-0039`）。 |
+| **`E04xx`** | 通用請求錯誤      | `400` / `401` / `403` / `404` | 參數驗證失敗（`E0400`）、未授權、資源不存在等。                                         |
+| **`E05xx`** | 伺服器內部錯誤    | `500`                         | 未預期系統異常（對外隱藏技術細節，僅顯示可操作提示）。                                  |
+| **`E1xxx`** | 領域業務規則錯誤  | `400` / `409` / `422`         | 如庫存不足、狀態不允許取消、配額已滿等商業邏輯阻擋。                                    |
+| **`E2xxx`** | AI 或外部服務錯誤 | `502` / `503` / `504`         | LLM 供應商呼叫失敗、文件解析異常、第三方金物流 API 逾時。                               |
 
-採用 Flyway。新增 migration 可依 `V<遞增整數>__<動詞_名詞>.sql` 命名，例如 `V2__create_document_tables.sql`。已套用的版本以新 migration 修正。資料庫擴充由具權限帳號建立；應用帳號只取得服務所需權限。交付時記錄 migration 版本，測試空庫初始化及從上一個支援版本升級。[公司 API 與 Flyway 決議](../10_decisions/2026-11-20.md)
+## 3. 資料庫變更規範（Flyway）
+
+- **版本工具**：統一採用 **Flyway** 管理資料庫結構演進。
+- **檔案命名格式**：嚴格遵循 `V<遞增整數>__<動詞_名詞>.sql`（雙底線分隔，例如：`V2__create_document_tables.sql`）。
+- **不可變原則（Immutable）**：已套用的 Migration 版本嚴禁回頭修改，任何調整一律透過新增下一版 Migration 修正。
+- **權限最小化隔離**：資料庫 Extension（如 `pgvector`）或結構變更由具備高權限的管理員帳號建立；應用程式執行期帳號**僅取得業務所需的最小資料操作權限**（禁止授予 `DROP` 或 `SUPERUSER` 權限）。
+- **交付與驗證要求**：交付專案時必須明確記錄當前 Migration 版本號，並同時驗證 **(1) 空庫從頭初始化** 與 **(2) 從上一個支援版本平滑升級** 皆無錯誤。
+
+## 關聯決議
+
+- [公司 API 與 Flyway 決議](../10_decisions/2026-11-20.md)
