@@ -25,3 +25,8 @@ source: doc/04_engineering/app-testing-standard.md
 測試須涵蓋正常及錯誤情境、資料一致性、角色隔離（如適用）、空庫初始化與升級。使用獨立測試資料，避免對正式資料執行寫入測試。保留測試報告、commit SHA、建置結果及發布證據。
 
 沿用 [測試與發布通則](testing-and-release.md)。
+
+
+## INFRA-001 適用方式
+
+原 CI 品質門檻中的每次 PR 完整驗證，調整為 PR 正式驗收（Ready for Review）及必要重驗；Draft 開發循環採本機 L0–L2。完整測試內容及必要合併關卡不變。依[公司 AI-Native CI/CD 治理](development-workflow.md)執行。
