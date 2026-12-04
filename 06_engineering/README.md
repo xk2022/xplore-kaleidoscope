@@ -3,45 +3,42 @@ id: XK-DOC-0008
 kind: document
 title: 工程規範
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "XK-DOC-0001 探索萬象科技公司知識庫"
-visibility: internal
-indexable: true
 ---
 
 # 工程規範
 
-本目錄定義探索萬象科技（XK SYSTEM）之系統架構、API 契約、前後端開發、測試驗收與部署標準。**所有自動化開發代理（Codex）與工程師在執行專案任務時必須嚴格遵守。**
+本目錄為探索萬象科技（XK SYSTEM）所有程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）之最高技術與開發準則。**所有 AI Agent（如 Codex）在執行開發、重構、CI 設定或發布任務前，必須依下方路由讀取對應規範並嚴格遵守。**
 
-## 依任務階段查找規範（AI 開發路由）
+> **AI 工程執行最高紅線**：
+>
+> 1. **本地優先才准推送（Local-First Gate）**：必須先在本地完成 `lint`、`typecheck`、測試與 `build` 並確認全綠，**才允許執行 `git push`**；嚴禁把 GitHub Actions 當作遠端除錯編譯器。
+> 2. **CI/CD 額度節流紅線**：**嚴禁設定 `on: schedule` 定時排程**；工作分支推送不觸發重型 CI，統一於 PR（非 Draft）或 `workflow_dispatch` 觸發，並排除純文件變更（詳見 `XK-DOC-0046` v1.1）。
+> 3. **授權邊界隔離**：通過本地測試或 CI **不等於授權合併或部署**；未獲明確授權前，一律僅交付工作分支或 PR。
+> 4. **誠實證據原則**：未實際執行並留存證據的測試項目，嚴禁標記為通過。
 
-### 1. 總覽與開案初始化
+## 1. AI 任務快速路由（依當前工作讀取）
 
-| 規範文件                                                             | 適用時機與核心內容                                             |
-| :------------------------------------------------------------------- | :------------------------------------------------------------- |
-| [工程文件索引](overview.md)                                          | 工程規範總入口與技術文件對照。                                 |
-| [架構選擇與系統分工](architecture.md)                                | 評估技術棧（Next.js / Spring Boot / 資料庫）與前後端職責邊界。 |
-| [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)     | 建立新網站儲存庫時，依方案代碼（如 `W01`）選擇標準 Repo 前綴。 |
-| [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md) | 初始化或重構網站專案文件時的標準結構範本。                     |
+| 當前開發任務                | 必讀規範（SSOT）                                                                                                                                                                                 | 核心檢查重點                                                                            |
+| :-------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------- |
+| **開新專案與建立 Repo**     | [Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）<br>[README 範本](website-project-readme-template.md)（`XK-DOC-0048`）                                                             | 確認五種前綴分類、統一首層結構（`frontend/`），既有舊庫不觸發改名。                     |
+| **技術選型與系統分工**      | [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>[APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）                                                                      | SEO 公開頁用 Next.js、權限互動系統用 React + Vite + Spring Boot；單應用與模組隔離優先。 |
+| **後端 API 與資料庫變更**   | [API 契約與資料變更](api-and-data.md)（`XK-DOC-0040`）                                                                                                                                           | `/api/v1`、統一 JSON 四欄位封裝、Flyway 不可修改已套用版本。                            |
+| **AI 文件問答與整合**       | [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）                                                                                                                                         | 單文件檢索隔離、缺依據回傳 `code: "0000"` 與「待確認」。                                |
+| **Git 分支、PR 與 CI 設定** | [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）                                                                                                                                | 分支命名、Draft PR 隔離、低耗能 `ci.yml` 範本與標準回報格式。                           |
+| **測試驗收、頁尾與部署**    | [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）<br>[APP 測試規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）<br>[APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`） | 正式版移除展示標記、頁尾署名規則、四環境隔離與鎖定 `commit SHA` 部署。                  |
 
-### 2. 開發實作與跨系統整合
+## 2. 完整工程文件清冊
 
-| 規範文件                                         | 適用時機與核心內容                                                 |
-| :----------------------------------------------- | :----------------------------------------------------------------- |
-| [APP 開發規範 v1.0](app-development-standard.md) | 程式碼風格、目錄結構、狀態管理與開發安全準則。                     |
-| [API 契約與資料變更](api-and-data.md)            | RESTful API 介面定義、錯誤碼格式與資料庫 Schema 變更規範。         |
-| [文件問答整合與驗收](ai-integration.md)          | AI 應用（RAG／問答）之原文引用、缺乏依據回覆「待確認」與驗收標準。 |
-
-### 3. 測試、合併與發布門檻
-
-| 規範文件                                           | 適用時機與核心內容                                         |
-| :------------------------------------------------- | :--------------------------------------------------------- |
-| [APP 測試與品質規範 v1.0](app-testing-standard.md) | 單元測試、模型測試、DOM 互動測試與品質檢查門檻。           |
-| [任務、分支與合併](development-workflow.md)        | Git 分支策略、Commit 規範、PR 審查與合併授權邊界。         |
-| [測試、交付與發布](testing-and-release.md)         | 驗收證據保存規則（如 `ACCEPTANCE.md`）與正式環境發布條件。 |
-| [APP 部署規範 v1.1](app-deployment-standard.md)    | CI/CD 流程、環境變數隔離與靜態／後端部署標準。             |
-
-## AI 工程操作最高紅線
-
-- **授權邊界隔離**：「通過 CI 測試」或「完成本地建置」**不等於授權合併或部署**；未取得明確合併授權前，一律僅能交付 PR 或本地驗證結果。
-- **證據驅動驗收**：嚴禁未經實際執行測試並保存證據（如測試報告、HTTP smoke 紀錄），即在文件或 `ACCEPTANCE.md` 中將項目勾選為通過。
+- [工程文件索引](overview.md)（`XK-DOC-0038`）
+- [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）
+- [API 契約與資料變更](api-and-data.md)（`XK-DOC-0040`）
+- [APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`）
+- [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）
+- [APP 測試與品質規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）
+- [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）
+- [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）
+- [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）
+- [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md)（`XK-DOC-0048`）
+- [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）
