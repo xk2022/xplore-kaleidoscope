@@ -40,3 +40,8 @@ source: doc/06_templates/codex-task.md
 交付時回報主要變更、實際執行的 lint／型別檢查／測試／建置與結果、受測 SHA、預覽方式及待確認事項。以[驗收與交接單](acceptance-and-handoff.md)記錄證據。[工程交付流程](../06_engineering/development-workflow.md)
 
 建站與搬移任務請核對[共用首層結構](../06_engineering/website-project-readme-template.md)，並從 `frontend/` 實測安裝、建置與展示輸出。
+
+
+## AI 開發與 CI 資源治理（必填）
+
+先讀[公司 INFRA-001](../06_engineering/development-workflow.md)。填寫風險等級、L0–L4 適用範圍、本機命令與結果、遠端觸發時機、Artifact 保存期限、正式證據位置與 SHA、未執行原因。Draft 不反覆觸發完整 CI；必要遠端檢查未通過不得結案或合併。以降低遠端用量 80% 為目標，不得降低品質門檻。
