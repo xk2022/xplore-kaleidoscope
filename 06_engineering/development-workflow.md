@@ -56,6 +56,6 @@ AQG：CI 額度或環境阻擋時記錄 BLOCKED_CI，申請等效隔離驗證，
 ## 5. 成本、證據與交付
 新增現金支出 NT$0，禁止自動升級、採購、修改計費；依核准額度設定熔斷，具體百分比另核准，無法確認零支出則停止非必要遠端運算。延續 INFRA-001 三項各降至少 80% 目標（非已達標）。一般 CI 報告/Build Artifact 1 天，PR/失敗 trace 3 天；正式驗收/UAT/交付產物與原始證據依合約持久隔離封存，先驗證讀回再清理。短期 Artifact 不得作為唯一可部署產物來源。
 
-任務回報須列 Repository、Base/Head/Tree SHA、遠端 URL、實際測試 PASS/FAIL/NOT RUN/NOT CONFIGURED、阻擋、PR、授權、部署狀態、證據位置及回滾。保存、合併、CI、部署為不同授權；未獲明確合併或部署授權不得執行。文件 PR 不觸發 CI/CD；必要治理驗證在工程工作區完成。既有庫遷移前盤點所有分支/Tag、Workflow、Rulesets、外部平台、成本與備份，先保存程式與回復證據，再透過獨立核准 PR 對齊；不刪除歷史、不改寫 Git、不自動解除產品阻擋。
+任務回報須列 Repository、Base/Head/Tree SHA、遠端 URL、實際測試 PASS/FAIL/NOT RUN/NOT CONFIGURED、阻擋、PR、授權、部署狀態、證據位置及回滾。保存、合併、CI、部署為不同授權；未獲明確合併或部署授權不得執行。文件 PR 不觸發 CI/CD；公司文件僅驗收現行規範衝突及遠端保存，其他文件缺口使用時修正（依 XK-DEC-0005）；產品品質門檻不變。既有庫遷移前盤點所有分支/Tag、Workflow、Rulesets、外部平台、成本與備份，先保存程式與回復證據，再透過獨立核准 PR 對齊；不刪除歷史、不改寫 Git、不自動解除產品阻擋。
 
 相關：[工程入口](README.md)、[部署](app-deployment-standard.md)、[測試發布](testing-and-release.md)、[雲端候選](cloud-hosting-standard.md)、[AGENTS](../AGENTS.md)。
