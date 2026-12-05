@@ -35,7 +35,7 @@ decision:
 | :---------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **靜態網站或提案展示**        | 1. [網站 Repo 命名](website-repository-naming.md)（`XK-DOC-0049`）<br>2. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>3. [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）<br>4. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                                                                                 |
 | **有收件或資料庫的業務系統**  | 1. [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>2. [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）<br>5. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                        |
-| **APP Web 應用系統**          | 1. [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）<br>2. [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`）<br>5. [APP 測試與品質規範 v1.1](app-testing-standard.md)（`XK-DOC-0044`）<br>6. [APP 維運規範 v1.0](../07_operations/app-operations-standard.md)（`XK-DOC-0043`） |
+| **APP Web 應用系統**          | 1. [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）<br>2. [APP 開發規範 v1.1](app-development-standard.md)（`XK-DOC-0042`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`）<br>5. [APP 測試與品質規範 v1.1](app-testing-standard.md)（`XK-DOC-0044`）<br>6. [APP 維運規範 v1.0](../07_operations/app-operations-standard.md)（`XK-DOC-0043`） |
 | **文件問答（RAG / AI 應用）** | 1. [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>2. [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）<br>3. [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）<br>4. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                                                                                               |
 
 ---
@@ -45,22 +45,21 @@ decision:
 | 當前開發工作                | 必讀規範（SSOT）                                                                                                                                                                                 | 核心檢查重點                                                                                                           |
 | :-------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------- |
 | **開新專案與建立 Repo**     | [Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）<br>[README 範本](website-project-readme-template.md)（`XK-DOC-0048`）<br>[共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`） | 確認五種前綴分類、統一首層結構（`frontend/`）；APP 專案優先沿用 `xk-base`、`xk-upms` 與 `xk-adm`；既有舊庫不觸發改名。 |
-| **技術選型與系統分工**      | [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>[APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）                                                                      | SEO 公開頁用 Next.js、權限互動系統用 React + Vite + Spring Boot；單應用與模組隔離優先。                                |
+| **技術選型與系統分工**      | [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>[APP 開發規範 v1.1](app-development-standard.md)（`XK-DOC-0042`）                                                                      | SEO 公開頁用 Next.js、權限互動系統用 React + Vite + Spring Boot；單應用與模組隔離優先。                                |
 | **撰寫程式碼與命名**        | [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）                                                                                                                                | TypeScript 零 `any`、React 元件 `PascalCase`、Java DTO 隔離 `@Entity`、布林屬性禁加 `is` 前綴、資源單複數規則。        |
 | **後端 API 與資料庫變更**   | [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）                                                                                                                                      | `/api/v1`、統一 JSON 四欄位封裝、分頁與批次字典契約、Flyway 不可修改已套用版本、舊系統 `stg_*` 資轉隔離。              |
 | **AI 文件問答與整合**       | [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）                                                                                                                                         | 單文件檢索隔離、缺依據回傳 `code: "0000"` 與「待確認」。                                                               |
-| **Git 分支、PR 與 CI 設定** | [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）                                                                                                                                | 分支命名、Draft PR 隔離、低耗能 `ci.yml` 範本與標準回報格式。                                                          |
-| **測試驗收、頁尾與部署**    | [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）<br>[APP 測試規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）<br>[APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`） | 正式版移除展示標記、頁尾署名規則、四環境隔離與鎖定 `commit SHA` 部署。                                                 |
+| **Git 分支、PR 與 CI 設定** | [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）                                                                                                                                | 分支命名、Draft PR 隔離、release-only CI/CD 與標準回報格式。                                                          |
+| **測試驗收、頁尾與部署**    | [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）<br>[APP 測試規範 v1.1](app-testing-standard.md)（`XK-DOC-0044`）<br>[APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`） | 正式版移除展示標記、頁尾署名規則、四環境隔離與鎖定 `commit SHA` 部署。                                                 |
 
 ---
 
 ## 3. 完整工程文件清冊
 
-- [工程文件索引](overview.md)（`XK-DOC-0038`，若已併入本文件可省略此行）
 - [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）
 - [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）
 - [APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`）
-- [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）
+- [APP 開發規範 v1.1](app-development-standard.md)（`XK-DOC-0042`）
 - [APP 測試與品質規範 v1.1](app-testing-standard.md)（`XK-DOC-0044`）
 - [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）
 - [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）
