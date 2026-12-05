@@ -1,3 +1,7 @@
+# 相容入口｜Codex 任務單
+
+請使用 [現行 Codex 任務單](../../11_templates/codex-task.md)，下列歷史原稿不得直接派工。
+
 # Codex 任務單
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。

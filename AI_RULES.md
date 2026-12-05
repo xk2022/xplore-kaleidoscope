@@ -16,4 +16,8 @@ status: active
 ## 2. 跨庫引用原則
 
 - 撰寫官網文案或功能規格時，必須同步核對 `xk-website` 的 `README.md` 與 `AGENTS.md`，確保技術棧（Next.js 16 / Tailwind 4）與路由規範一致。
-- 收到開發任務時，必須先檢查 `doc/06_templates/codex-task.md` 的格式要求，缺漏驗收標準（Acceptance Criteria）時應主動要求補齊，不可自行腦補實作。
+- 收到開發任務時，必須先檢查 `11_templates/codex-task.md` 的格式要求，缺漏驗收標準（Acceptance Criteria）時應主動要求補齊，不可自行腦補實作。
+
+## 3. 工程持久化與發布
+
+以 [現行工程規範](06_engineering/development-workflow.md) 為準；main 純文件，僅 release 分支可執行 CI/CD。安全檢查後受控保存 GitHub 並讀回，暫時工作區不得作唯一交付。既有安全及發布阻擋不解除。
