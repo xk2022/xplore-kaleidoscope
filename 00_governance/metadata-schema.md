@@ -3,13 +3,13 @@ id: XK-DOC-0021
 kind: document
 title: 文件欄位
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 ---
 
 # 文件欄位
 
-所有新版 Markdown 檔首必須使用 YAML front matter。特定類型（決議依據、服務代碼、實作來源）之擴充欄位見[結構與範例](../12_data/README.md)。
+所有新版 Markdown 檔首必須使用 YAML front matter。擴充欄位直接記於文件；服務代碼與文件 ID 分開。
 
 ## 1. 核心必填與狀態欄位（M1–M3）
 
@@ -19,7 +19,7 @@ source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 | **`title`**   | `string`          | 必填                           | 繁體中文標題。                                                                                                                                                  |
 | **`kind`**    | `string`          | 必填                           | 僅限 `document`、`decision`、`service`、`project`。若同時提供 `type`，兩者值**必須一致**。                                                                      |
 | **`status`**  | `string`          | 必填                           | 現行有效：`reference`（參考）、`pending`（待確認）、`confirmed`（已確認）。<br>排除檢索：`superseded`（已取代）、`deprecated`（已棄用）、`archived`（已歸檔）。 |
-| **`version`** | `string`          | 新正式文件必填                 | 必須為字串格式（如 `"1.0"`）。M1、M2 既有文件例外依[路徑與 ID 清單](../13_automation/legacy-versions.json)核對。                                                |
+| **`version`** | `string`          | 新正式文件必填                 | 必須為字串格式（如 `"1.0"`）。歷史文件缺版本時標記 legacy，核對 Git 歷史，不猜測版本。                                                |
 | **`source`**  | `string` / `list` | **`status: confirmed` 時必填** | 標明確認依據之原始文件 ID、決議或外部來源。                                                                                                                     |
 
 ## 2. 關聯與生命週期欄位（M3）
@@ -32,10 +32,12 @@ source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 
 ## 3. 檢索與可見性欄位（M4 選用）
 
-檢索範圍與既有文件處理方式見[本地知識搜尋](../13_automation/knowledge/README.md)。凡 `status` 為 `deprecated`、`archived` 或 `superseded` 之文件，**一律自動排除於現行知識搜尋**。
+檢索以 [工作索引](../09_knowledge/work-index.md) 與各 README 為準。凡 `status` 為 `deprecated`、`archived` 或 `superseded` 之文件，**不得作為現行規範引用**。
 
 | 欄位             | 類型           | 預設／說明                                                 |
 | :--------------- | :------------- | :--------------------------------------------------------- |
 | **`tags`**       | `list[string]` | 選用。用於分類與關鍵字檢索。                               |
 | **`visibility`** | `string`       | 選用。控制存取與對外揭露層級（如 `internal` / `public`）。 |
-| **`indexable`**  | `boolean`      | 選用。明確指定是否納入本地知識庫向量／全文索引。           |
+| **`indexable`**  | `boolean`      | 選用。明確指定是否可納入現行知識檢索，不要求維護向量索引。           |
+
+純文件治理不要求 Python、Registry、RAG 或 CI。可使用暫時性檢查工具，但須保存實際檢查範圍、結果及 SHA。既有特殊 ID、缺少來源或版本的歷史文件保留並標記待確認，不偽造依據。

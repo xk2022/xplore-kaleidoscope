@@ -23,7 +23,7 @@ related:
 > 1. **模組化單體隔離（Modular Monolith）**：後端業務模組依領域（Domain）劃分，**嚴禁跨模組直接呼叫或操作其他模組的資料存取層（Repository / DAO）**，模組間互動必須透過明確定義的公開 Service 接口或事件。
 > 2. **共用底座優先原則（`XK-DOC-0066`）**：新建任何具備權限控管、後台管理或資料庫 CRUD 的 `xk-app-*` 系統時，**嚴禁從零手寫統一回應封裝、RBAC 權限表或後台側邊欄框架**；必須優先沿用 `xk-base`、`xk-upms` 與 `xk-adm` 進行擴充開發。
 > 3. **防過度設計原則**：**不預設微服務架構（不拆為多個 Maven 物理子模組）**、**單租戶優先**（多租戶架構須另行審議）、**認證方案依個案審議（嚴禁未經確認自行實作 JWT 或自建密碼系統）**。
-> 4. **開案骨架優先（Walking Skeleton）**：新案必須先建立可正常啟動的前後端、測試資料庫與低耗能 CI 流水線並驗證通過後，才允許開始開發業務功能。
+> 4. **開案骨架優先（Walking Skeleton）**：新案必須先建立可正常啟動的前後端、測試資料庫與release 分支低耗能 CI 流水線並驗證通過後，才允許開始開發業務功能。
 
 ---
 
@@ -38,7 +38,7 @@ related:
 
 ## 2. 標準 Monorepo 目錄結構
 
-所有網站專案沿用[共用首層結構](website-project-readme-template.md)；APP 專案的 Docker Compose 設定統一置於根目錄，前端與後端分別從 `frontend/` 與 `backend/` 獨立建置：
+程式分支（非 main）沿用[共用首層結構](website-project-readme-template.md)；APP 專案的 Docker Compose 設定統一置於根目錄，前端與後端分別從 `frontend/` 與 `backend/` 獨立建置：
 
 ```text
 xk-app-<topic>/
@@ -76,12 +76,12 @@ xk-app-<topic>/
 - **文件必填項目**：`README.md` 必須完整記錄專案用途、環境需求、本機啟動、測試指令、部署方式與版本資訊。
 - **機密隔離**：`.env` 與任何真實憑證、金鑰嚴禁提交至版控（僅提供不含敏感值的 `.env.example`，遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
 - **前後端契約與風格一致**：API 端點與 JSON 回應格式嚴格遵循 [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）；命名與排版遵循 [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）。
-- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）進行審查。
+- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）進行審查。
 
 ## 5. 開案與啟動驗收門檻（Kickoff Gate）
 
 1. **規格確認**：動工前先確認主要業務流程、角色權限邊界、資料模型（ERD）、API 契約、目標環境及驗收條件（Acceptance Criteria）。
-2. **基礎骨架驗證**：建立具備 `frontend/`、`backend/`、測試資料庫與低耗能 GitHub Actions CI 的最小可運行骨架並通過整合測試後，方可進入正式功能開發。
+2. **基礎骨架驗證**：建立具備 `frontend/`、`backend/`、測試資料庫與release 分支低耗能 GitHub Actions CI 的最小可運行骨架並通過整合測試後，方可進入正式功能開發。
 
 ## 關聯文件與決議
 

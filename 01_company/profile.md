@@ -36,4 +36,4 @@ indexable: true
 ## 關聯與原稿
 
 - [公司介紹原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_company-profile-zh-tw.md)（歷史快照，僅供溯源，勿直接作為現行文案）
-- [服務目錄](../03_services/overview.md) · [品牌與素材](../05_brand/overview.md)
+- [服務目錄](../03_services/README.md) · [品牌與素材](../05_brand/README.md)

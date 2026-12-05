@@ -3,6 +3,8 @@ id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
 status: confirmed
+version: "1.1"
+source: "XK-DEC-0005"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
@@ -17,7 +19,7 @@ status: confirmed
 - **技術選型與架構**：必讀 [架構選擇與系統分工](06_engineering/architecture.md)（`XK-DOC-0045`）與 [APP 開發規範](06_engineering/app-development-standard.md)（`XK-DOC-0042`）。
 - **後端 API 與資料庫**：必讀 [API 契約與資料變更](06_engineering/api-and-data.md)（`XK-DOC-0040`）。
 - **前端品牌與視覺**：必讀 [Logo V2.0 規範](05_brand/logo-guidelines.md)（`XK-DOC-0034`）、[品牌色票](05_brand/color-palette.md)（`XK-DOC-0035`）與 [字體排版](05_brand/typography.md)（`XK-DOC-0037`）。
-- **文案與服務介紹**：必讀 [公司簡介](01_company/profile.md)（`XK-DOC-0026`）、[品牌識別](05_brand/brand-identity.md)（`XK-DOC-0036`）與 [服務目錄](03_services/overview.md)（`XK-DOC-0030`）。
+- **文案與服務介紹**：必讀 [公司簡介](01_company/profile.md)（`XK-DOC-0026`）、[品牌識別](05_brand/brand-identity.md)（`XK-DOC-0036`）與 [服務目錄](03_services/README.md)（`XK-DOC-0030`）。
 - **測試、Git 流程與發布**：必讀 [任務、分支與合併](06_engineering/development-workflow.md)（`XK-DOC-0046`）與 [測試、交付與發布](06_engineering/testing-and-release.md)（`XK-DOC-0047`）。
 
 ## 2. 跨庫執行最高紅線
@@ -26,3 +28,7 @@ status: confirmed
 2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **遇重大變更交由負責人確認**：涉及 `R01～R06` 服務定義調整、待確認事項（`pending`）轉正式決議，或跨庫架構遷移時，一律輸出提案交由負責人確認。
+
+## 3. INFRA-002 V7 強制執行
+
+依 [XK-DOC-0046 v1.3](06_engineering/development-workflow.md)：main 純文件；dev/sit/uat 異動；僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格。方案 C 解除通用 NO_REMOTE，保留產品安全、驗收及發布阻擋。每個里程碑、暫停、交接及結束前安全檢查、受控 Commit/Push、遠端 SHA 讀回並提供 URL；Codex 虛擬硬碟不得為唯一交付。未保存標記 REMOTE_PERSISTENCE_BLOCKED；不得宣稱已完成。任務授權、敏感資料與外部自動觸發須先核對；未核准 Merge/Deploy 不執行。

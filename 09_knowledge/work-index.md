@@ -22,12 +22,12 @@ indexable: true
 
 | 工作任務                   | 正式文件入口（SSOT）                                                                                                                | 操作與 AI 執行方式                                                       |
 | :------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------- |
-| **確認公司目標與優先順序** | [公司經營](../01_company/overview.md) · [商業模式與營收目標](../02_business/business-model.md) · [里程碑](../01_company/roadmap.md) | 核對內部收入試算（嚴禁對外揭露）、階段目標與完成條件（DoD）。            |
-| **客戶訪談與報價估算**     | [服務目錄](../03_services/overview.md) · [定價策略](../03_services/pricing.md) · [客戶開發](../03_services/customer-development.md) | 先依 `R01～R06` 確定交付範圍，再估工時、加購與維護（嚴禁外洩底價公式）。 |
-| **品牌與視覺設計交付**     | [品牌識別與素材](../05_brand/overview.md)                                                                                           | 取得 V2.0 正式 Logo 路徑、色票 HEX 與字體規範（嚴禁引用 `v1/`）。        |
-| **開案初始化與技術選型**   | [工程規範](../06_engineering/overview.md) · [網站 Repo 命名](../06_engineering/website-repository-naming.md)                        | 區分 `Confirmed` 規則與 `TODO Pending` 選型，並嚴格套用五種 Repo 前綴。  |
-| **查產品進度與驗收狀態**   | [專案總覽](../08_projects/overview.md) · [產品進度](../04_products/overview.md)                                                     | 查規劃定位、實作所在儲存庫與實際驗收證據（不以授權或預覽推認上線）。     |
+| **確認公司目標與優先順序** | [公司經營](../01_company/README.md) · [商業模式與營收目標](../02_business/business-model.md) · [里程碑](../01_company/roadmap.md) | 核對內部收入試算（嚴禁對外揭露）、階段目標與完成條件（DoD）。            |
+| **客戶訪談與報價估算**     | [服務目錄](../03_services/README.md) · [定價策略](../03_services/pricing.md) · [客戶開發](../03_services/customer-development.md) | 先依 `R01～R06` 確定交付範圍，再估工時、加購與維護（嚴禁外洩底價公式）。 |
+| **品牌與視覺設計交付**     | [品牌識別與素材](../05_brand/README.md)                                                                                           | 取得 V2.0 正式 Logo 路徑、色票 HEX 與字體規範（嚴禁引用 `v1/`）。        |
+| **開案初始化與技術選型**   | [工程規範](../06_engineering/README.md) · [網站 Repo 命名](../06_engineering/website-repository-naming.md)                        | 區分 `Confirmed` 規則與 `TODO Pending` 選型，並嚴格套用五種 Repo 前綴。  |
+| **查產品進度與驗收狀態**   | [專案總覽](../08_projects/README.md) · [產品進度](../04_products/README.md)                                                     | 查規劃定位、實作所在儲存庫與實際驗收證據（不以授權或預覽推認上線）。     |
 | **找對外展示案例**         | [案例索引](../08_projects/case-studies/overview.md) · [作品展示對照表](../08_projects/case-studies/landing-pages.md)                | 挑選適合客戶需求的 Showcase 展示案例，並誠實說明模擬表單邊界。           |
-| **交辦 Codex 開發任務**    | [Codex 任務單](../11_templates/codex-task.md) · [全部範本](../11_templates/overview.md)                                             | 複製後明確填入允許修改範圍、素材、互動邊界、交付層級與驗收指令。         |
+| **交辦 Codex 開發任務**    | [Codex 任務單](../11_templates/codex-task.md) · [全部範本](../11_templates/README.md)                                             | 複製後明確填入允許修改範圍、素材、互動邊界、交付層級與驗收指令。         |
 | **系統上線與維運（R05）**  | [APP 維運規範](../07_operations/app-operations-standard.md) · [APP 部署規範](../06_engineering/app-deployment-standard.md)          | 核對健康檢查、日誌無憑證規範、每日加密備份與上線前還原演練。             |
-| **查正式決議及歷史版本**   | [決議總覽](../10_decisions/overview.md) · [歷史快照](../doc/99_archive/README.md)                                                   | 從現行採用方案回查原始決議依據與歷史版本紀錄。                           |
+| **查正式決議及歷史版本**   | [決議總覽](../10_decisions/README.md) · [歷史快照](../doc/99_archive/README.md)                                                   | 從現行採用方案回查原始決議依據與歷史版本紀錄。                           |

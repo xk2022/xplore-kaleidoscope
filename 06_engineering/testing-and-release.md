@@ -3,7 +3,7 @@ id: XK-DOC-0047
 kind: document
 title: 測試、交付與發布
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "doc/04_engineering/testing-and-release.md"
 decision:
   - "2026-11-20.md"
@@ -59,7 +59,7 @@ indexable: true
 ## 3. 環境發布核對與紀錄要求
 
 - **自有官網（`xk-website`）**：第一階段使用 GitHub Pages 靜態匯出，發布前確認專案路徑、深層網址重整（Reload）與靜態資產連結；Vercel 為正式上線方向，實際部署須取得環境與驗收證據；正式後端與資料庫託管目前仍為 **`TODO Pending`**。
-- **APP 新案（`xk-app-*`）**：依 [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`）及 [2026-11-25 決議](../10_decisions/2026-11-25.md) 執行（`DEMO` 採 Vercel Hobby + Render Free + Neon Free 非商業技術驗證；客戶驗收 `STG` 另用合規商業環境；`PRD` 採 VPS + Docker Compose，實際部署待首案驗證）。
+- **APP 新案（`xk-app-*`）**：依 [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`）及 [2026-11-25 決議](../10_decisions/2026-11-25.md) 執行（`DEMO` 採 Vercel Hobby + Render Free + Neon Free 非商業技術驗證；客戶驗收 `UAT` 另用合規商業環境；`PROD` 採 VPS + Docker Compose，實際部署待首案驗證）。
 - **發布完成留存項目**：每次發布必須完整記錄**發布環境、精確 `commit SHA`、部署執行紀錄（CI/CD Run）、公開或測試網址與主要流程實測結果**；容器交付須記錄映像 `digest`，涉及資料庫變更須一併記錄 Flyway `migration` 版本及相容的 Rollback 回復方式。
 
 ## 關聯文件與決議
@@ -72,3 +72,11 @@ indexable: true
 - [ ] 客戶正式版建置產物中，是否已全數移除「`XK SYSTEM 作品集展示`」、「`自主展示專案`」、「`R01／W01`」與「`返回 Showcase`」入口？
 - [ ] 正式網站底部署名是否符合需求單指定款式、手機版獨立一行，且在未取得客戶回連同意前「`XK SYSTEM`」僅使用純文字？
 - [ ] 是否已留存測試視窗尺寸、操作步驟、實際結果與精確 `commit SHA` 證據？
+
+## INFRA-002 規劃補充
+
+雲端 UAT 候選及執行前門檻見 [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`）；不改變既有發布與驗收要求。
+
+## INFRA-002 V7 發布門檻
+
+依 [XK-DOC-0046 v1.3](development-workflow.md) 僅 release 分支執行 CI/CD，main 純文件；DEV/SIT 已核准啟用才自動部署，UAT/PROD 獨立核准。AQG 須等效驗證、獨立覆核、核准及相容分支保護；不得將 AQG 當遠端 CI PASS。正式 Tag、產物、部署與驗收綁定，成功後以 doc PR 更新 main 索引。手動發布同樣適用。既有產品安全與發布阻擋維持。

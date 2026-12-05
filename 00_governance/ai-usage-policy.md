@@ -3,7 +3,7 @@ id: XK-DOC-0022
 kind: document
 title: AI 使用
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "XK-DOC-0002 文件治理規範"
 ---
 
@@ -11,8 +11,8 @@ source: "XK-DOC-0002 文件治理規範"
 
 ## 1. 引用與溯源強制規範
 
-- **必填三要素**：Codex、RAG 與所有 Agent 在引用知識庫內容時，**必須同時附上 `id`、`來源路徑` 與 `version`**（例如：`[XK-DOC-0021](00_governance/metadata-schema.md) v1.0`）。
-- **版本例外處理**：若引用 M1/M2 既有文件且無 `version` 欄位，須先核對 [路徑與 ID 清單](../13_automation/legacy-versions.json) 並標註 `legacy`。
+- **必填三要素**：Codex、RAG 與所有 Agent 在引用知識庫內容時，**必須同時附上 `id`、`來源路徑` 與 `version`**（例如：`[XK-DOC-0021](metadata-schema.md) v1.0`）。
+- **版本例外處理**：若引用 M1/M2 既有文件且無 `version` 欄位，須核對 Git 歷史並標註 `legacy`，無法確認則標記待確認。
 
 ## 2. 檢索與狀態過濾紅線
 

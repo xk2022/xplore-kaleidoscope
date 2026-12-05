@@ -3,7 +3,7 @@ id: XK-DOC-0056
 kind: document
 title: Codex 任務單
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "doc/06_templates/codex-task.md"
 related:
   - XK-DOC-0017
@@ -17,7 +17,7 @@ indexable: false
 
 [原始文件](../doc/06_templates/codex-task.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/codex-task.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
-> **AI 使用提示**：本文件為標準唯讀派工母版，**嚴禁直接修改本檔案填入個案任務**。執行派工時若「操作授權」表中有任何欄位留白（`＿＿`），**AI 必須一律視為「略過」（不執行該動作）**，嚴禁自行推論授權。
+> **AI 使用提示**：本文件為標準唯讀派工母版，**嚴禁直接修改本檔案填入個案任務**。執行派工時若「操作授權」表中有任何欄位留白（`＿＿`），**除一般工程工作分支的安全持久化外，AI 必須視為「略過」**（安全持久化依 INFRA-002 V7 方案 C 預設授權；明確禁止或存在意外觸發風險則停止請示），嚴禁自行推論授權。
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。
 
@@ -65,4 +65,8 @@ indexable: false
 
 ## AI 開發與 CI 資源治理（必填）
 
-先讀[公司 INFRA-001](../06_engineering/development-workflow.md)。填寫風險等級、L0–L4 適用範圍、本機命令與結果、遠端觸發時機、Artifact 保存期限、正式證據位置與 SHA、未執行原因。Draft 不反覆觸發完整 CI；必要遠端檢查未通過不得結案或合併。以降低遠端用量 80% 為目標，不得降低品質門檻。
+先讀[公司 INFRA-001／002](../06_engineering/development-workflow.md)。填寫風險等級、L0–L4 適用範圍、本機命令與結果、遠端觸發時機、Artifact 保存期限、正式證據位置與 SHA、未執行原因。Draft 不反覆觸發完整 CI；release 必要遠端檢查未通過不得驗收或合併，AQG 依正式規範。以降低遠端用量 80% 為目標，不得降低品質門檻。
+
+## GitHub 持久化（必填）
+
+記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般安全保存依公司方案 C 及任務授權；若明確禁止 Push 或有意外觸發風險，停止請示。main/dev/sit/uat 與工作分支無 CI/CD；release 正式 PR 才執行。未保存標記 REMOTE_PERSISTENCE_BLOCKED。

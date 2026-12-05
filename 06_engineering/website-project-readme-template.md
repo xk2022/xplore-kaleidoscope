@@ -3,7 +3,7 @@ id: XK-DOC-0048
 kind: document
 title: XK SYSTEM 網站專案 README 範本
 status: confirmed
-version: "1.1"
+version: "1.2"
 source: "doc/04_engineering/website-project-readme-template.md"
 related:
   - XK-DOC-0023
@@ -19,7 +19,7 @@ indexable: true
 
 > **AI 網站初始化與 Showcase Hub 規範紅線**：
 >
-> 1. **結構不可變原則**：所有新建網站專案（`LP`、`CORP`、`BRAND`、`SHOP`、`APP`）**一律採用統一首層目錄結構**，前端套件與資產集中於 `frontend/`；純前端靜態專案亦須保留 `frontend/index.html`。
+> 1. **結構不可變原則**：所有新建網站專案的程式分支（`LP`、`CORP`、`BRAND`、`SHOP`、`APP`）**一律採用統一首層目錄結構**，前端套件與資產集中於 `frontend/`；純前端靜態專案亦須保留 `frontend/index.html`。
 > 2. **展示部署雙軌隔離**：作品集展示統一由中央 Hub（`xk2022/xk-website-showcase`）發布，個別專案原則上不自行開啟 GitHub Pages。**私有儲存庫（Private Repo）必須交付經審查且鎖定 SHA-256 的靜態成品 ZIP（`staticArtifact`）**，嚴禁將私有 Repo 設為公開或要求跨庫讀取憑證。
 > 3. **概念提案（`proposal`）防誤認紅線**：凡狀態為 `proposal` 的案件，必須設定 `indexable: false`（保留 `noindex` 並排除於 Sitemap），且畫面與文案必須明確標示「概念提案・非官方網站，未代表正式客戶委託」。
 
@@ -271,3 +271,7 @@ AI 或工程師在為不同前綴的儲存庫初始化 `README.md` 時，必須�
 - 資安防護細節與權限控管策略
 
 > **核心分工原則**：`README.md` 的目的是讓閱讀者與 AI 快速理解專案定位、交付狀態、技術架構與展示網址，**不取代完整的專案規格或技術文件**。每個網站保留獨立的原始碼 Repo，所有作品集展示網站統一交由 `xk2022/xk-website-showcase` 集中管理建置與發布。
+
+## INFRA-002 V7 分支導航
+
+main 為純文件入口；上列程式目錄及啟動指令適用 dev 或核准程式分支，不適用 main。README 必須列出實際分支連結、環境、版本 Tag/SHA、驗收及發布索引；AGENTS 在 main 與程式分支均提供適用導航。只有 release 分支可執行 CI/CD；依 [開發規範](development-workflow.md) 裁減環境。Showcase 既有發布綁定須另行遷移核准。
