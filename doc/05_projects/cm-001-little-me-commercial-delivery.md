@@ -100,3 +100,7 @@ CM-001 內部規劃完成，商業門檻尚未通過。未聯絡客戶、未發�
 ## LM-PRD-001 技術基線驗收
 
 2026-11-30：PR #5 已合併，APP `d91a525b1ed27515863d4f5351d512a6cb9e4443` / SHOP `b58240e77bd0fa61d7e85131fb78f74af2e37b69`，main CI [verify](https://github.com/xk2022/xk-app-little-me/actions/runs/46375402494)、[M3 pair](https://github.com/xk2022/xk-app-little-me/actions/runs/46375402505) 成功。APP README 文件同步提交 `bff59f2cc5b784ac3b6c9ae614ff57a0e9bd0d67`。僅 pilot 技術基線驗收，正式交易與 UAT 未通過或未執行。後續差距及營運條件由 [LM-PRD-002](https://github.com/xk2022/xk-app-little-me/issues/6) 承接。
+
+## INFRA-002｜優先雲端 UAT 規劃
+
+Cloud First 免費優先方向已核准；[候選規範與清冊](../../06_engineering/cloud-hosting-standard.md) 規劃 `little-me-uat` 和 `little-me-admin-uat`，7 天、零支出，付費另核准。平台商用條款、額度、技術相容及成本尚未驗證，未建立資源、DNS 或部署；不構成 UAT 通過。既有 PRD 決議、商業交付狀態與阻擋均維持。

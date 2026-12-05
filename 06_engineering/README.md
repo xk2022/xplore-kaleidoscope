@@ -69,6 +69,7 @@ decision:
 - [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）
 - [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）
 - [共用技術資產與底座規範 v1.0](shared-modules.md)（`XK-DOC-0066`）
+- [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`，INFRA-002，待驗證）
 
 ## 關聯決議與歷史依據
 

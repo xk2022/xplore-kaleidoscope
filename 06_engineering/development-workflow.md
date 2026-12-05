@@ -165,3 +165,7 @@ jobs:
 
 - [工程規範總入口 v1.4](README.md)（`XK-DOC-0008`） · [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`） · [APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`） · [文件維護指引](../AGENTS.md)（`XK-DOC-0017`）
 - [Week 03 Git 工作流程](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-03/05_github-workflow.md)（僅供歷史溯源，勿直接引用）
+
+## INFRA-002 文件專屬例外
+
+負責人核准 INFRA-002 公司文件的分支、commit、push、PR，僅在必要治理及文件 checks 通過後合併；其他 NO_REMOTE、BLOCKED_CI、工程凍結及發布限制不變。規劃見 [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`）。

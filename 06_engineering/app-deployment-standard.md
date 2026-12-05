@@ -57,3 +57,7 @@ indexable: true
 ## 關聯文件與決議
 
 - [APP 測試](app-testing-standard.md) · [維運](../07_operations/app-operations-standard.md) · [平台決議](../10_decisions/2026-11-25.md)
+
+## INFRA-002 規劃補充
+
+[雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`）記錄 Cloud First 免費優先方向及待驗證選項；不取代本文件及既有正式部署決議，執行仍須符合授權與發布門檻。
