@@ -19,7 +19,7 @@ related:
 > 1. **型別安全零妥協（TypeScript）**：嚴禁使用 `any` 型別（未知型別一律使用 `unknown` 搭配型別守衛），所有 API 契約與表單資料必須明確定義 `interface` 或 `type`。
 > 2. **實體與契約隔離（Java / Spring Boot）**：**嚴禁將資料庫 `@Entity` 直接作為 Controller 的 API 回傳值**，所有輸入與輸出必須透過獨立 DTO / `record` 轉換。
 > 3. **依賴注入規範**：Spring Bean 一律採用**建構子注入（Constructor Injection）**搭配 `private final`，嚴禁使用 `@Autowired` 欄位注入。
-> 4. **本地格式化與單一目的**：推送前必須於本地通過 Lint 與格式化檢查；**嚴禁在業務修改 PR 中順手全域格式化無關檔案**（遵循 `XK-DOC-0046`）。
+> 4. **本地格式化與單一目的**：release 驗收前必須通過 Lint 與格式化檢查；安全 WIP 保存不以全綠為前提；**嚴禁在業務修改 PR 中順手全域格式化無關檔案**（遵循 `XK-DOC-0046`）。
 
 ---
 

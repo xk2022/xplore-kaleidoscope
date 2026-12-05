@@ -4,7 +4,8 @@ kind: document
 title: 任務、分支與合併
 status: confirmed
 version: "1.3"
-source: "doc/04_engineering/development-workflow.md"
+source: "XK-DEC-0005; doc/04_engineering/development-workflow.md"
+decision: XK-DEC-0005
 related:
   - XK-DOC-0008
   - XK-DOC-0017

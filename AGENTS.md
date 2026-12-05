@@ -3,6 +3,8 @@ id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
 status: confirmed
+version: "1.1"
+source: "XK-DEC-0005"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則

@@ -3,6 +3,8 @@ id: XK-AI-0001
 kind: policy
 title: AI 執行與協作最高準則
 status: active
+version: "1.1"
+source: "XK-DEC-0005"
 ---
 
 # AI 協作與合規紅線（所有 Agent 必讀）
@@ -21,3 +23,5 @@ status: active
 ## 3. 工程持久化與發布
 
 以 [現行工程規範](06_engineering/development-workflow.md) 為準；main 純文件，僅 release 分支可執行 CI/CD。安全檢查後受控保存 GitHub 並讀回，暫時工作區不得作唯一交付。既有安全及發布阻擋不解除。
+
+既有 XK-AI-0001 為歷史識別碼；現行權威入口為 [AGENTS](AGENTS.md) 與 [AI 使用](00_governance/ai-usage-policy.md)，不重新配號。

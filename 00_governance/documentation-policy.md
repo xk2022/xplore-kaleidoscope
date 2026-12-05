@@ -3,7 +3,7 @@ id: XK-DOC-0019
 kind: document
 title: 文件維護
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "XK-DOC-0002 文件治理規範"
 related:
   - XK-DOC-0017
@@ -27,3 +27,7 @@ related:
 ## 3. 疑義降級處理（保守原則）
 
 - **有疑義即標記待確認**：當文件的適用範圍、數據準確性或決議狀態存在任何疑義時，**嚴禁自行猜測或補全**，必須將該區塊標註或將文件 `status` 設為 `pending`，交由負責人確認。
+
+## 4. 純文件驗收
+
+依 XK-DEC-0005，檢查 Markdown/YAML 欄位、ID 防撞、相對連結、索引、權威來源及規範衝突；記錄範圍、命令或方法、結果、未執行原因、遠端 SHA。可用暫時工具，不維護強制 Python/Registry/RAG/CI。歷史報告保留，失效工具引用標示歷史。未確認來源不得補造。

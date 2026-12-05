@@ -3,7 +3,8 @@ id: XK-DOC-0001
 kind: document
 title: 探索萬象科技公司知識庫
 status: confirmed
-version: "2.1"
+version: "2.2"
+source: "XK-DEC-0005"
 ---
 
 # 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
