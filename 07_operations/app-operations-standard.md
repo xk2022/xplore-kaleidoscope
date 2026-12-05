@@ -52,3 +52,5 @@ indexable: true
 ## INFRA-002 規劃補充
 
 雲端平台成本、環境與備份候選見 [雲端主機與部署平台規範候選](../06_engineering/cloud-hosting-standard.md)（`XK-DOC-0067`）；本規範的正式環境還原與維運要求維持。
+
+INFRA-002 V7 環境命名統一 DEV/SIT/UAT/PROD，歷史 STG/PRD 依個案映射；部署來源、固定版本與核准依 [Git 開發規範](../06_engineering/development-workflow.md)。既有維運及回復門檻不降低。

@@ -26,3 +26,7 @@ status: confirmed
 2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **遇重大變更交由負責人確認**：涉及 `R01～R06` 服務定義調整、待確認事項（`pending`）轉正式決議，或跨庫架構遷移時，一律輸出提案交由負責人確認。
+
+## 3. INFRA-002 V7 強制執行
+
+依 [XK-DOC-0046 v1.3](06_engineering/development-workflow.md)：main 純文件；dev/sit/uat 異動；僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格。方案 C 解除通用 NO_REMOTE，保留產品安全、驗收及發布阻擋。每個里程碑、暫停、交接及結束前安全檢查、受控 Commit/Push、遠端 SHA 讀回並提供 URL；Codex 虛擬硬碟不得為唯一交付。未保存標記 REMOTE_PERSISTENCE_BLOCKED；不得宣稱已完成。任務授權、敏感資料與外部自動觸發須先核對；未核准 Merge/Deploy 不執行。

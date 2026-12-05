@@ -3,7 +3,7 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.2"
+version: "1.3"
 source: "doc/04_engineering/development-workflow.md"
 related:
   - XK-DOC-0008
@@ -13,159 +13,48 @@ related:
   - XK-DOC-0047
 ---
 
-# 任務、分支與合併
+# 任務、分支與合併｜INFRA-002 V7
 
-[原始文件](../doc/04_engineering/development-workflow.md) · [遷移時版本](https://github.com)
+負責人於 2026-12-06 核准 V7、遠端保存方案 C、整合 PR #37。合併生效後取代 v1.2 中衝突的 Local-First Push、main CI/CD 與通用 NO_REMOTE 規則；既有合約、安全、產品驗收及發布阻擋仍有效。政策核准不等於實際遷移或部署授權。
 
-> **AI Git 操作與 CI/CD 節流最高紅線**：
->
-> 1. **嚴格遵守授權交付層級**：開始任務前必須確認本次任務被授權到哪一級（`本機預覽`、`推送分支`、`合併` 或 `部署`）。**未獲明確「合併」或「部署」授權前，嚴禁執行 `git merge`、合併 PR 或觸發任何生產部署**。
-> 2. **本地優先才准推送（Local-First Gate）**：Codex 與工程師必須先在本地環境跑通 `lint`、`typecheck`、單元測試與 `build`，**確認零錯誤後才允許 `git push`**，嚴禁把 GitHub Actions 當作遠端除錯編譯器反覆試錯。
-> 3. **禁止工作分支觸發重型 CI 與定時排程**：工作分支（`feat/*`、`fix/*`）單純 `push` 不觸發完整建置或瀏覽器測試；**全庫嚴禁設定每小時／每 30 分鐘的 `schedule` 定時排程**，跨庫同步一律改用 `workflow_dispatch`（手動觸發）。
-> 4. **提交前安全檢查**：每次 `git commit` 前，必須先檢查 `git diff` 確認無憑證、金鑰或真實客戶資料（遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
+## 1. 分支與權限
+| 分支 | 職責 | 遠端 CI | CD |
+| --- | --- | --- | --- |
+| main | 純文件管理、版本索引 | 禁止 | 禁止 |
+| dev | Development 功能與修復 | 禁止 | 禁止 |
+| sit | System Integration Testing 異動 | 禁止 | 禁止 |
+| uat | User Acceptance Testing 異動 | 禁止 | 禁止 |
+| release/dev | DEV 發布 | 允許 | CI 通過後自動 |
+| release/sit | SIT 發布 | 允許 | CI 通過後自動 |
+| release/uat | UAT 發布 | 允許 | 人工核准後自動 |
+| release/prod | Production 發布 | 允許 | 人工核准後自動 |
 
----
+完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND、Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫既有文件治理工具的遷移另行盤點，不在本 PR 刪除。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
 
-## 1. INFRA-001｜AI-Native CI/CD 治理與五級驗證（2026-12-04 核准方向）
+工作分支採 feat/任務編號-主題、fix/任務編號-主題、doc/任務編號-主題、ci/任務編號-主題、hotfix/任務編號-主題；舊 docs/* 保留歷史、不觸發 CI/CD。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 強制保護；dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；共享分支禁止 Rebase/Force Push，個人未共享分支可 Rebase。Commit 使用 Conventional Commits（feat:, fix:, docs:, ci:）。
 
-適用所有 XK SYSTEM 現有及新建 Repository、AI/Codex 任務及客戶交付庫。核心目標為**節省遠端運算資源而非減少必要驗證**；既有合約、安全及分支保護要求優先。
+## 2. 版本晉升與修復
+正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。工作分支到異動分支或 doc 到 main 採 Squash；環境晉升採 Merge Commit。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
 
-### 1.1 五級驗證門檻（L0～L4）
+PROD 緊急修正從實際營運 Tag/SHA 切 hotfix，不從未發布 HEAD 切出；經必要安全、回歸、整合及發布核准後可緊急晉升。若 release/prod 含未發布變更，停止並請負責人核准隔離方案，不混入未驗收內容。Rollback 重新部署上一個已驗收 Tag/Digest，核對 Migration 相容、備份還原及 Smoke，不 Reset 或 Force Push。
 
-| 層級     | 執行時機                | 強制驗證要求                                                                   |
-| :------- | :---------------------- | :----------------------------------------------------------------------------- |
-| **`L0`** | 每次本機修改            | 本機語法、Lint、型別檢查（適用項）。                                           |
-| **`L1`** | 功能模組修改            | 本機受影響單元測試及 API 契約測試。                                            |
-| **`L2`** | 任務卡完成前            | 本機完整適用測試、`build` 建置、整合驗證與證據留存。                           |
-| **`L3`** | PR 正式驗收             | 最新 `head SHA` 的必要遠端完整 CI；PR 轉為 Ready for Review 或內容變更後重驗。 |
-| **`L4`** | `main` 整合、發布與交付 | 必要整合檢查；發布前完整適用 E2E、安全掃描、Migration、部署與 Smoke 驗收。     |
+SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、Hotfix v1.2.1。正式 Tag 指向實際發布驗收成功 Commit；禁止移動、覆蓋、刪除重建。Build Once Deploy Many 優先，保存來源 SHA、Tree、依賴、產物 SHA-256/Digest；環境專屬 Build 須記錄原因並重驗。PROD 成功後以 doc/* PR 更新 main 發布索引（版本、來源 SHA、Digest、時間、驗收、回復方式），禁止將程式分支 Merge 到 main。
 
-- **分層執行與高風險保護**：開發分支 `push` 與 Draft PR 預設不觸發完整遠端 CI（僅保留必要輕量檢查）；純文件變更只跑文件驗證；前後端依變更路徑與依賴範圍選擇測試（無法判定影響時擴大驗證）。**涉及付款、退款、庫存、權限、派工、證照、資料庫 Migration、共用模組（`xk-base` / `xk-upms` / `xk-adm`）及安全設定時，嚴禁省略完整適用測試**。
-- **誠實與熔斷原則**：不得繞過 `required checks`、偽造成功或以本機結果冒充遠端結果。若 GitHub Actions 額度不足，則標記為 `BLOCKED_CI`，維持 Draft 或待驗收狀態，**嚴禁擅自合併或發布**。
+## 3. GitHub 優先持久化（方案 C）
+通用 NO_REMOTE 解除，恢復依任務及分支授權的遠端操作；不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD、SOURCE_RECOVERY_BLOCKED 或任何產品安全、驗收、發布限制，不代表可擅自 Merge、部署、採購。每次開始從 GitHub 讀取正確分支及 Base SHA；先檢查既有 Workflow、外部部署綁定及遠端權限。若舊設定會意外觸發 CI/CD 或存在個案明確禁令，停止並請負責人處理，不擅自改設定。
 
-### 1.2 Workflow 節流與 Artifact 保存治理
+Codex 雲端虛擬硬碟、/workspace、/tmp、/mnt/data 僅暫時工作區，不得作為唯一交付。每個子任務、重要里程碑、暫停、交接或結束前，安全檢查 Git diff（含 staged/untracked、Secrets、客戶資料及歷史敏感內容），Commit 並受控 Push 到授權私有工作分支；未完成或測試失敗可保存但明確標記 WIP/FAIL/NOT RUN，不得宣稱驗收通過。重新從 GitHub 讀取遠端 SHA、Tree 或檔案，核對一致並提供 branch/commit/PR URL。遠端保存失敗標記 REMOTE_PERSISTENCE_BLOCKED，立即回報並將可還原 Bundle/Patch 與必要未追蹤檔封存至授權隔離持久位置，驗證 checksum 與還原；不得只留下暫時路徑。無法取得歷史工作區標記 SOURCE_RECOVERY_BLOCKED，重新實作不得冒充原始成果。重大交付另保存獨立備份、原始測試與失敗證據、建置產物、回滾及重建步驟。不得將憑證或真實客戶資料提交 Git。不得以 GitHub Actions 額度不足為由禁止安全且不觸發 CI/CD 的保存。
 
-| 控制面向                | 強制規範與設定標準                                                                                                                                                   | 執行目的                                     |
-| :---------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------- |
-| **工作分支命名**        | 從指定整合分支（如 `main`）切出獨立工作分支，採 `feat/<主題>`、`fix/<主題>`、`docs/<主題>`、`ci/<主題>` 命名；**嚴禁直接推送主幹**。                                 | 隔離變更範圍，防止誤觸主分支自動部署。       |
-| **觸發時機與 Draft PR** | 工作分支一般 `push` 不跑完整 CI；統一於**建立或更新 Pull Request（目標為 `main` 且 `draft == false`）**或手動核准時觸發。                                            | 避免修改過程頻繁推送導致重複跑建置。         |
-| **純文件變更忽略**      | 所有程式庫的 CI Workflow 必須設定 `paths-ignore`（排除 `**.md`、`docs/**`、`.gitignore`）。                                                                          | 修改說明文件或驗收紀錄時，零消耗 CI 額度。   |
-| **並行自動取消**        | 避免 `push` / `pull_request` 重複觸發；品質驗證（CI）一律設 `cancel-in-progress: true` 取消過時執行，正式部署（CD）一律設 `cancel-in-progress: false` 確保發布完整。 | 消除重複建置消耗，同時保護正式發布不被中斷。 |
-| **排程禁令**            | **嚴禁使用 `on: schedule`**，定期同步一律改用 `workflow_dispatch` 手動觸發。                                                                                         | 徹底消除空轉排程消耗。                       |
+## 4. 品質與 CI/CD
+L0 語法/Lint/型別、L1 單元/API 契約、L2 完整適用測試/Build/整合、L3 正式發布 PR 遠端品質門檻、L4 環境發布驗收。一般工作及異動分支可自行執行 L0–L2，但完整通過不再是 Push 前置條件；提交前安全檢查仍強制。release PR 必須完成適用 L0–L3，發布完成 L4。付款、退款、庫存、權限、派工、證照、Migration、共用模組、安全設定不得省略完整適用測試。純文件在工程工作區驗證格式、連結、索引，不跑遠端 CI。
 
-| Artifact 產物類型             | 預設保存天數         | 治理要求                                                                                                             |
-| :---------------------------- | :------------------- | :------------------------------------------------------------------------------------------------------------------- |
-| **一般 CI 報告與 build 產物** | `1 天`               | 一般成功執行不重複上傳大型截圖或完整證據包。                                                                         |
-| **PR 報告、失敗截圖與 trace** | `3 天`               | 僅上傳排查失敗所需之必要檔案。                                                                                       |
-| **正式驗收、UAT、交付證據**   | 依合約及治理要求封存 | 封存至已授權隔離儲存；保留原始失敗與重測、命令、結果、SHA、環境、時間、Checksum 與可讀取位置（先驗證可讀性再清理）。 |
+只允許正式非 Draft PR 的 base 為四個明確 release 分支時觸發 CI；opened/synchronize/reopened/ready_for_review；合併後僅必要驗證與核准部署。工作分支 Push、main/dev/sit/uat PR 或 Push、Draft、Tag Push、schedule 不執行。workflow_dispatch 僅核准 release ref，須在 job 執行前檢查白名單、授權與成本；若平台要求預設分支存在 Workflow 才能 dispatch，不能為此擅自將 Workflow 放回 main，須採 release PR/Push 或另核准控制方案。PR 驗證須綁定最新 head 與實際合併候選 Tree；變更後重驗。純文件排除不得造成 required check 永久等待；使用明確 gate 設計，不偽造成功。CI cancel-in-progress:true，CD false；最小權限、隔離 Secrets，禁止不可信 PR 取得部署憑證。外部平台不得監聽非 release 分支自動部署。DEV/SIT 自動 CD 僅在環境已核准啟用、成本可控、合併版本驗證通過時；UAT/PROD 另有獨立發布核准。未對齊庫保持既有發布阻擋，不因政策生效自動開啟。
 
-- **成本與基線紀律**：新增現金支出為零；未經核准不得採購或修改計費設定，亦不得擅刪既有證據或將機密／客戶資料提交至公共庫。各庫對齊時應提交對齊 PR，更新 `AGENTS.md` / `README.md`、Workflow 與回滾證據（目標使遠端完整 CI 次數、計費分鐘與儲存 GB-hours 較基線降低至少 80%）。
+AQG：CI 額度或環境阻擋時記錄 BLOCKED_CI，申請等效隔離驗證，保存命令、原始結果、SHA/Tree/Digest、環境與 checksum，獨立覆核、負責人核准；AQG_PASS 不等於 CI_PASS，須有正式相容 required checks 機制，禁止繞過保護、掩蓋失敗或安全阻擋。未滿足必要門檻不得發布。
 
----
+## 5. 成本、證據與交付
+新增現金支出 NT$0，禁止自動升級、採購、修改計費；依核准額度設定熔斷，具體百分比另核准，無法確認零支出則停止非必要遠端運算。延續 INFRA-001 三項各降至少 80% 目標（非已達標）。一般 CI 報告/Build Artifact 1 天，PR/失敗 trace 3 天；正式驗收/UAT/交付產物與原始證據依合約持久隔離封存，先驗證讀回再清理。短期 Artifact 不得作為唯一可部署產物來源。
 
-## 2. 標準執行三步驟（Standard Workflow）
+任務回報須列 Repository、Base/Head/Tree SHA、遠端 URL、實際測試 PASS/FAIL/NOT RUN/NOT CONFIGURED、阻擋、PR、授權、部署狀態、證據位置及回滾。保存、合併、CI、部署為不同授權；未獲明確合併或部署授權不得執行。文件 PR 不觸發 CI/CD；必要治理驗證在工程工作區完成。既有庫遷移前盤點所有分支/Tag、Workflow、Rulesets、外部平台、成本與備份，先保存程式與回復證據，再透過獨立核准 PR 對齊；不刪除歷史、不改寫 Git、不自動解除產品阻擋。
 
-1. **啟動環境與授權盤點**：
-   - 讀取目標儲存庫的 `README.md`、適用的 `AGENTS.md`、套件設定檔（`package.json` / `pom.xml`）及 `.github/workflows/` CI 設定。
-   - 明確核對本次任務的**需求範圍、目標基準分支（Base Branch）、驗收條件（Acceptance Criteria）與授權交付方式**。
-2. **本地開發、全綠驗證與規範提交**：
-   - 從目標庫指定的整合分支切出工作分支，執行 `L0`～`L2` 本地驗證。
-   - Commit Message 統一採用 Conventional Commits 前綴（`feat:`、`fix:`、`docs:`、`ci:`）清楚說明主要變更。
-   - **提交與推送前必須完成本地實測**（確認測試通過且版本一致），並檢視 `git diff` 排除無關或敏感檔案。
-3. **發起 PR 與審查合併**：
-   - 推送分支後建立 Pull Request（未完全就緒前先設為 Draft PR），PR 描述必須完整載明：**變更目的、影響範圍、本地驗證命令與實際結果、尚待確認事項**。
-   - 若本輪獲得合併授權，合併前必須再次核對 `base` 分支、`head` 分支與實際檔案差異，並確認 `L3` 必要檢查已通過（留意目標分支合併後是否會觸發 `L4` 自動部署）。
-
----
-
-## 3. 四級交付方式與完成條件（Delivery Gates）
-
-| 約定交付方式       | 強制完成條件（Definition of Done）                                                                              |
-| :----------------- | :-------------------------------------------------------------------------------------------------------------- |
-| **本機預覽**       | 提供可重現的本地啟動步驟、本機預覽網址（如 `http://127.0.0.1:3000`）與實際操作／測試紀錄（通過 `L0`～`L2`）。   |
-| **推送分支**       | 遠端工作分支可讀取，且最新提交的 `commit SHA` 與本地受測通過版本完全一致（若有開 PR 則附上 PR 連結）。          |
-| **合併（Merge）**  | PR 已正式合併（僅限獲得明確合併授權時執行），且目標分支已可讀取預期變更並通過目標分支 `L3` / `L4` 檢查。        |
-| **部署（Deploy）** | 核對目標環境、實際發布版本（`commit SHA` / `digest`）、公開或測試可用網址，並完成主要流程 Smoke Test 證據留存。 |
-
----
-
-## 4. 標準任務完成回報格式
-
-每次任務結束回報時，必須依以下結構填寫實際證據（嚴禁留白或虛構狀態）：
-
-> **回報範例（格式示意）**：調整詢價表單欄位提示；已於本地實測空白與合法輸入通過（`L0`～`L2` 通過）。本地建置與測試結果已填於 PR。提交為 `<SHA>`，合併至 `<目標分支>`（若僅授權推送分支則註明「僅推送分支，未合併」），CI 結果為 `<狀態或連結>`；尚待確認事項為 `<具體項目>`。
-
----
-
-## 5. 標準低耗能 CI 範本（`.github/workflows/ci.yml`）
-
-以下範本供程式碼儲存庫建立或優化 `L3` CI 時直接套用（純文件知識庫不套用此工作流程）：
-
-```yaml
-name: CI Quality Gate
-
-on:
-  pull_request:
-    branches:
-      - main
-    types: [opened, synchronize, reopened, ready_for_review]
-    paths-ignore:
-      - "**.md"
-      - "docs/**"
-      - ".gitignore"
-      - "LICENSE"
-  workflow_dispatch:
-
-concurrency:
-  group: github.workflow -{{ github.ref }}
-  cancel-in-progress: true
-
-permissions:
-  contents: read
-
-jobs:
-  verify:
-    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.draft == false
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    defaults:
-      run:
-        working-directory: frontend
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js 24
-        uses: actions/setup-node@v4
-        with:
-          node-version: "24"
-          cache: "npm"
-          cache-dependency-path: frontend/package-lock.json
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Lint
-        run: npm run lint
-
-      - name: Unit tests
-        run: npm test
-
-      - name: Production build
-        run: npm run build
-```
-
----
-
-## 關聯文件與歷史依據
-
-- [工程規範總入口 v1.4](README.md)（`XK-DOC-0008`） · [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`） · [APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`） · [文件維護指引](../AGENTS.md)（`XK-DOC-0017`）
-- [Week 03 Git 工作流程](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-03/05_github-workflow.md)（僅供歷史溯源，勿直接引用）
-
-## INFRA-002 文件專屬例外
-
-負責人核准 INFRA-002 公司文件的分支、commit、push、PR，僅在必要治理及文件 checks 通過後合併；其他 NO_REMOTE、BLOCKED_CI、工程凍結及發布限制不變。規劃見 [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`）。
+相關：[工程入口](README.md)、[部署](app-deployment-standard.md)、[測試發布](testing-and-release.md)、[雲端候選](cloud-hosting-standard.md)、[AGENTS](../AGENTS.md)。

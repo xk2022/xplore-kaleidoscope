@@ -16,7 +16,7 @@ indexable: true
 
 # INFRA-002｜雲端主機與部署平台規範候選
 
-本文件記錄負責人核准的 **Cloud First、免費優先規劃方向**及待驗證候選，不是平台商用合規、免費額度或部署許可的證明。既有 [APP 部署規範](app-deployment-standard.md) 與 [APP 決議](../10_decisions/2026-11-25.md) 繼續有效；APP PRD 仍以 VPS + Docker Compose 為既定方向，任何取代或例外須另依治理核准。公司官網及其他產品既有決議不受改變。INFRA-001、NO_REMOTE、BLOCKED_CI、工程凍結及發布限制維持；本次僅為文件寫入例外。
+本文件記錄負責人核准的 **Cloud First、免費優先規劃方向**及待驗證候選，不是平台商用合規、免費額度或部署許可的證明。既有 [APP 部署規範](app-deployment-standard.md) 與 [APP 決議](../10_decisions/2026-11-25.md) 繼續有效；APP PROD 仍以 VPS + Docker Compose 為既定方向，任何取代或例外須另依治理核准。公司官網及其他產品既有決議不受改變。INFRA-002 V7 方案 C 解除通用 NO_REMOTE；既有 BLOCKED_CI、產品安全、驗收與發布限制維持。平台候選不構成部署或採購授權。
 
 ## 平台候選與驗證門檻
 
@@ -31,7 +31,7 @@ indexable: true
 
 ## 環境、成本與維運門檻
 
-每產品及 DEV、DEMO、UAT/STG、PRD 分別盤點帳戶與資源所有權、來源碼版本、網域、資料庫、儲存、秘密、權限與流量；資料庫及憑證不得跨環境共用。僅使用合成資料，禁止真實客戶資料，除非另經資料治理與個案授權。預先確認 HTTPS、存取控制、CORS、資料匯出／刪除、備份還原、回滾、故障處理與服務責任；正式環境仍須符合 [維運規範](../07_operations/app-operations-standard.md) 和 [發布驗收](testing-and-release.md)。
+每產品及 DEV、DEMO、SIT、UAT、PROD 分別盤點帳戶與資源所有權、來源碼版本、網域、資料庫、儲存、秘密、權限與流量；資料庫及憑證不得跨環境共用。僅使用合成資料，禁止真實客戶資料，除非另經資料治理與個案授權。預先確認 HTTPS、存取控制、CORS、資料匯出／刪除、備份還原、回滾、故障處理與服務責任；正式環境仍須符合 [維運規範](../07_operations/app-operations-standard.md) 和 [發布驗收](testing-and-release.md)。
 
 | 產品／環境 | 計畫上限 | 成本紀錄及處置 |
 | --- | --- | --- |

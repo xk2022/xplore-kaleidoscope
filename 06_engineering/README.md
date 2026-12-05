@@ -3,7 +3,7 @@ id: XK-DOC-0008
 kind: document
 title: 工程規範
 status: confirmed
-version: "1.4"
+version: "1.5"
 source: "doc/04_engineering/README.md"
 decision:
   - XK-DEC-0002
@@ -19,8 +19,8 @@ decision:
 > **AI 工程執行、CI/CD 節流與防暴走最高紅線**：
 >
 > 1. **先讀目標庫環境**：動手寫程式前，**必須先讀取目標儲存庫（Target Repo）根目錄的 `README.md` 與 `AGENTS.md`**，確認啟動指令、技術棧版本、分支保護規則與本地驗證指令。
-> 2. **本地優先才准推送（Local-First Gate）**：必須先在本地完成 `lint`、`typecheck`、測試與 `build` 並確認全綠，**才允許執行 `git push`**；嚴禁把 GitHub Actions 當作遠端除錯編譯器。
-> 3. **CI/CD 額度節流與並發隔離**：**嚴禁設定 `on: schedule` 定時排程**；工作分支推送不觸發重型 CI，統一於 PR（非 Draft）或 `workflow_dispatch` 觸發並排除純文件變更。品質驗證（CI）一律設 `cancel-in-progress: true` 節省額度，正式部署（CD）一律設 `cancel-in-progress: false` 確保發布完整（詳見 `XK-DOC-0046` v1.1）。
+> 2. **GitHub 優先持久化**：依 XK-DOC-0046 v1.3 安全檢查後受控 Push 並讀回；完整品質門檻集中 release 分支。
+> 3. **CI/CD**：僅四個 release 分支具備資格；main、dev、sit、uat、工作分支與 Draft 不執行，禁止 schedule；CI 取消過時執行，CD 不取消。
 > 4. **依賴凍結原則**：除任務單明確指定外，**嚴禁修改 `package.json` 或 `pom.xml` 新增或升級第三方依賴**，安裝套件一律使用鎖定檔指令（如 `npm ci`）。
 > 5. **單一目的與規模上限**：一個工作分支與 PR 僅處理單一功能或缺陷，**嚴禁順手格式化或重構無關檔案**；若修改範圍需超過 **10 個程式碼檔案**或觸及全站共用核心，必須先暫停並回報請求確認。
 > 6. **三次錯誤熔斷機制**：在本地修復同一個編譯、型別或測試錯誤時，**最多連續嘗試修正 3 次**；若第 3 次仍未通過，必須立即停止修改、還原無效變更並回報錯誤日誌請求人工介入。
@@ -33,9 +33,9 @@ decision:
 
 | 開發任務類型                  | 強制閱讀順序（SSOT）                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | :---------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **靜態網站或提案展示**        | 1. [網站 Repo 命名](website-repository-naming.md)（`XK-DOC-0049`）<br>2. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>3. [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）<br>4. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                                                                                 |
-| **有收件或資料庫的業務系統**  | 1. [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>2. [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）<br>5. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                        |
-| **APP Web 應用系統**          | 1. [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）<br>2. [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`）<br>5. [APP 測試與品質規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）<br>6. [APP 維運規範 v1.0](../07_operations/app-operations-standard.md)（`XK-DOC-0043`） |
+| **靜態網站或提案展示**        | 1. [網站 Repo 命名](website-repository-naming.md)（`XK-DOC-0049`）<br>2. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>3. [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）<br>4. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                                                                                 |
+| **有收件或資料庫的業務系統**  | 1. [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>2. [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）<br>5. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                        |
+| **APP Web 應用系統**          | 1. [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）<br>2. [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）<br>3. [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`）<br>4. [APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`）<br>5. [APP 測試與品質規範 v1.1](app-testing-standard.md)（`XK-DOC-0044`）<br>6. [APP 維運規範 v1.0](../07_operations/app-operations-standard.md)（`XK-DOC-0043`） |
 | **文件問答（RAG / AI 應用）** | 1. [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>2. [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）<br>3. [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）<br>4. [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）                                                                                                                                                                               |
 
 ---
@@ -49,8 +49,8 @@ decision:
 | **撰寫程式碼與命名**        | [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）                                                                                                                                | TypeScript 零 `any`、React 元件 `PascalCase`、Java DTO 隔離 `@Entity`、布林屬性禁加 `is` 前綴、資源單複數規則。        |
 | **後端 API 與資料庫變更**   | [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）                                                                                                                                      | `/api/v1`、統一 JSON 四欄位封裝、分頁與批次字典契約、Flyway 不可修改已套用版本、舊系統 `stg_*` 資轉隔離。              |
 | **AI 文件問答與整合**       | [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）                                                                                                                                         | 單文件檢索隔離、缺依據回傳 `code: "0000"` 與「待確認」。                                                               |
-| **Git 分支、PR 與 CI 設定** | [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）                                                                                                                                | 分支命名、Draft PR 隔離、低耗能 `ci.yml` 範本與標準回報格式。                                                          |
-| **測試驗收、頁尾與部署**    | [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）<br>[APP 測試規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）<br>[APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`） | 正式版移除展示標記、頁尾署名規則、四環境隔離與鎖定 `commit SHA` 部署。                                                 |
+| **Git 分支、PR 與 CI 設定** | [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）                                                                                                                                | 分支命名、Draft PR 隔離、低耗能 `ci.yml` 範本與標準回報格式。                                                          |
+| **測試驗收、頁尾與部署**    | [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）<br>[APP 測試規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）<br>[APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`） | 正式版移除展示標記、頁尾署名規則、四環境隔離與鎖定 `commit SHA` 部署。                                                 |
 
 ---
 
@@ -59,11 +59,11 @@ decision:
 - [工程文件索引](overview.md)（`XK-DOC-0038`，若已併入本文件可省略此行）
 - [文件問答整合與驗收](ai-integration.md)（`XK-DOC-0039`）
 - [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）
-- [APP 部署規範 v1.1](app-deployment-standard.md)（`XK-DOC-0041`）
+- [APP 部署規範 v1.2](app-deployment-standard.md)（`XK-DOC-0041`）
 - [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`）
-- [APP 測試與品質規範 v1.0](app-testing-standard.md)（`XK-DOC-0044`）
+- [APP 測試與品質規範 v1.1](app-testing-standard.md)（`XK-DOC-0044`）
 - [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）
-- [任務、分支與合併 v1.1](development-workflow.md)（`XK-DOC-0046`）
+- [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）
 - [測試、交付與發布](testing-and-release.md)（`XK-DOC-0047`）
 - [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md)（`XK-DOC-0048`）
 - [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）
