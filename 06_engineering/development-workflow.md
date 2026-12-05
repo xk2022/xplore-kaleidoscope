@@ -30,7 +30,7 @@ related:
 | release/uat | UAT 發布 | 允許 | 人工核准後自動 |
 | release/prod | Production 發布 | 允許 | 人工核准後自動 |
 
-完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND、Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫既有文件治理工具的遷移另行盤點，不在本 PR 刪除。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
+完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND、Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
 
 工作分支採 feat/任務編號-主題、fix/任務編號-主題、doc/任務編號-主題、ci/任務編號-主題、hotfix/任務編號-主題；舊 docs/* 保留歷史、不觸發 CI/CD。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 強制保護；dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；共享分支禁止 Rebase/Force Push，個人未共享分支可 Rebase。Commit 使用 Conventional Commits（feat:, fix:, docs:, ci:）。
 
@@ -47,7 +47,7 @@ SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、
 Codex 雲端虛擬硬碟、/workspace、/tmp、/mnt/data 僅暫時工作區，不得作為唯一交付。每個子任務、重要里程碑、暫停、交接或結束前，安全檢查 Git diff（含 staged/untracked、Secrets、客戶資料及歷史敏感內容），Commit 並受控 Push 到授權私有工作分支；未完成或測試失敗可保存但明確標記 WIP/FAIL/NOT RUN，不得宣稱驗收通過。重新從 GitHub 讀取遠端 SHA、Tree 或檔案，核對一致並提供 branch/commit/PR URL。遠端保存失敗標記 REMOTE_PERSISTENCE_BLOCKED，立即回報並將可還原 Bundle/Patch 與必要未追蹤檔封存至授權隔離持久位置，驗證 checksum 與還原；不得只留下暫時路徑。無法取得歷史工作區標記 SOURCE_RECOVERY_BLOCKED，重新實作不得冒充原始成果。重大交付另保存獨立備份、原始測試與失敗證據、建置產物、回滾及重建步驟。不得將憑證或真實客戶資料提交 Git。不得以 GitHub Actions 額度不足為由禁止安全且不觸發 CI/CD 的保存。
 
 ## 4. 品質與 CI/CD
-L0 語法/Lint/型別、L1 單元/API 契約、L2 完整適用測試/Build/整合、L3 正式發布 PR 遠端品質門檻、L4 環境發布驗收。一般工作及異動分支可自行執行 L0–L2，但完整通過不再是 Push 前置條件；提交前安全檢查仍強制。release PR 必須完成適用 L0–L3，發布完成 L4。付款、退款、庫存、權限、派工、證照、Migration、共用模組、安全設定不得省略完整適用測試。純文件在工程工作區驗證格式、連結、索引，不跑遠端 CI。
+L0 語法/Lint/型別、L1 單元/API 契約、L2 完整適用測試/Build/整合、L3 正式發布 PR 遠端品質門檻、L4 環境發布驗收。一般工作及異動分支可自行執行 L0–L2，但完整通過不再是 Push 前置條件；提交前安全檢查仍強制。release PR 必須完成適用 L0–L3，發布完成 L4。付款、退款、庫存、權限、派工、證照、Migration、共用模組、安全設定不得省略完整適用測試。公司純文件僅依 XK-DEC-0005 驗收規範衝突及遠端保存；格式、連結、索引使用時修正，不跑遠端 CI。
 
 只允許正式非 Draft PR 的 base 為四個明確 release 分支時觸發 CI；opened/synchronize/reopened/ready_for_review；合併後僅必要驗證與核准部署。工作分支 Push、main/dev/sit/uat PR 或 Push、Draft、Tag Push、schedule 不執行。workflow_dispatch 僅核准 release ref，須在 job 執行前檢查白名單、授權與成本；若平台要求預設分支存在 Workflow 才能 dispatch，不能為此擅自將 Workflow 放回 main，須採 release PR/Push 或另核准控制方案。PR 驗證須綁定最新 head 與實際合併候選 Tree；變更後重驗。純文件排除不得造成 required check 永久等待；使用明確 gate 設計，不偽造成功。CI cancel-in-progress:true，CD false；最小權限、隔離 Secrets，禁止不可信 PR 取得部署憑證。外部平台不得監聽非 release 分支自動部署。DEV/SIT 自動 CD 僅在環境已核准啟用、成本可控、合併版本驗證通過時；UAT/PROD 另有獨立發布核准。未對齊庫保持既有發布阻擋，不因政策生效自動開啟。
 
