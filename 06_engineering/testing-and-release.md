@@ -3,7 +3,7 @@ id: XK-DOC-0047
 kind: document
 title: 測試、交付與發布
 status: confirmed
-version: "1.1"
+version: "1.2"
 source: "doc/04_engineering/testing-and-release.md"
 decision:
   - "2026-11-20.md"
@@ -36,7 +36,7 @@ indexable: true
 | **網站展示**  | 以約定的手機與桌面寬度檢查導覽、鍵盤焦點與主要按鈕；完整操作一次合法輸入、錯誤輸入與返回修改。若約定僅產生摘要（無後端收件），須核對無異常網路請求及重新整理後的記憶體清空狀態。 | 實測視窗尺寸、操作步驟、實際結果、對應 `commit SHA`。           |
 | **業務 API**  | 核對成功與失敗的 HTTP 狀態碼、業務 `code` 與欄位錯誤明細；聯合啟動前後端，檢查 `/actuator/health`、瀏覽器呼叫 `/api/v1/status`、CORS 跨來源設定與前端失敗提示畫面。              | API 契約測試紀錄、前後端整合測試結果。                          |
 | **資料與 AI** | 在獨立測試資料庫執行 Flyway 遷移；使用向量儲存的產品須實際載入 Spring Context 並查詢 `pgvector`；先用測試替身與合成文件跑自動測試，再記錄真實模型試用結果。                      | Flyway Migration 版本號、測試報告、真實問答題目與來源引文紀錄。 |
-| **純文件**    | 檢查新增或改名後的相對連結是否有效（無 Dead Link）、附件路徑、索引同步及 YAML／Markdown 範例格式。                                                                               | 受驗版本、檢查範圍與自動化驗證通過紀錄。                        |
+| **純文件** | 公司及純文件庫依現行 XK-DEC-0005 驗收規範衝突及 GitHub 保存／讀回；其他格式、連結與索引問題使用時修正，不要求全庫自動化或遠端 CI。其他文件任務依實際授權範圍檢查必要項目。 | 固定受驗版本、實際檢查範圍及結果、遠端 SHA／Tree 讀回；不得將未執行項目填為通過。 |
 
 ## 2. 正式客戶網站頁尾與署名規範
 
@@ -79,4 +79,6 @@ indexable: true
 
 ## INFRA-002 V7 發布門檻
 
-依 [XK-DOC-0046 v1.3](development-workflow.md) 僅 release 分支執行 CI/CD，main 純文件；DEV/SIT 已核准啟用才自動部署，UAT/PROD 獨立核准。AQG 須等效驗證、獨立覆核、核准及相容分支保護；不得將 AQG 當遠端 CI PASS。正式 Tag、產物、部署與驗收綁定，成功後以 doc PR 更新 main 索引。手動發布同樣適用。既有產品安全與發布阻擋維持。
+依 [XK-DOC-0046 v1.6](development-workflow.md) 僅四個明確 release 分支具 CI/CD 資格，main 純文件；DEV/SIT 已核准啟用才自動部署，UAT/PROD 獨立核准。AQG 須等效驗證、獨立覆核、核准及正式相容的 required checks 機制；不得將 AQG 當遠端 CI PASS。平台支援時分支強制保護必須啟用；免費私有庫受方案限制時只可依第 1.1 節的 13 項補償控制核准及驗收，不能以補償取代 AQG 或 required checks。正式 Tag、產物、部署與驗收綁定，成功後以 doc PR 更新 main 索引。手動發布同樣適用。既有產品安全與發布阻擋維持。
+
+補償驗收分兩階段：合併前核對平台限制、管理權限、Repository／分支／責任人／有效期限與複核條件，固定最新 Base SHA、Head SHA 及實際候選 Merge Tree，保存必要原始工程、驗收、回滾證據並完成獨立覆核及管理授權；合併後讀回遠端 SHA／Tree 比對。只有兩階段皆通過才記 `COMPENSATING_CONTROL_PASS`。沒有實測的前後驗收不得預填 PASS；例外到期、條件或來源變動、非預期結果一律停止並重新驗收。這只驗收有限範圍的流程補償，不代表平台強制保護、CI_PASS、Cloud V、客戶 UAT 或發布通過；L0～L4、AQG、CI、安全、證據保存及發布門檻不變。
