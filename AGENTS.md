@@ -31,4 +31,6 @@ source: "XK-DEC-0005"
 
 ## 3. INFRA-002 V7 強制執行
 
-依 [XK-DOC-0046 v1.3](06_engineering/development-workflow.md)：main 純文件；dev/sit/uat 異動；僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格。方案 C 解除通用 NO_REMOTE，保留產品安全、驗收及發布阻擋。每個里程碑、暫停、交接及結束前安全檢查、受控 Commit/Push、遠端 SHA 讀回並提供 URL；Codex 虛擬硬碟不得為唯一交付。未保存標記 REMOTE_PERSISTENCE_BLOCKED；不得宣稱已完成。任務授權、敏感資料與外部自動觸發須先核對；未核准 Merge/Deploy 不執行。
+依 [XK-DOC-0046 v1.4](06_engineering/development-workflow.md)：main 純文件；dev/sit/uat 異動；僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格。方案 C 解除通用 NO_REMOTE，保留產品安全、驗收及發布阻擋。每個里程碑、暫停、交接及結束前安全檢查、受控 Commit/Push、遠端 SHA 讀回並提供 URL；Codex 虛擬硬碟不得為唯一交付。未保存標記 REMOTE_PERSISTENCE_BLOCKED；不得宣稱已完成。任務授權、敏感資料與外部自動觸發須先核對；未核准 Merge/Deploy 不執行。
+
+main 集中各環境必要文件與進度，依 INFRA-002-DOC-SYNC 里程碑批次同步，不合併程式分支、不觸發 CI/CD。
