@@ -3,7 +3,7 @@ id: XK-DOC-0012
 kind: document
 title: 決議紀錄
 status: confirmed
-version: "1.1"
+version: "1.2"
 source: "doc/98_decisions/README.md"
 related:
   - XK-DEC-0001
@@ -39,4 +39,8 @@ related:
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 
-負責人核准八分支、main 純文件、release-only CI/CD、遠端保存方案 C，並核准整合既有 PR #37。詳細規範見 [XK-DOC-0046 v1.3](../06_engineering/development-workflow.md)。本次只修訂公司文件，不執行產品遷移、部署或採購；既有產品安全及發布阻擋保留。規範於公司 PR 合併後生效。
+負責人核准八分支、main 純文件、release-only CI/CD、遠端保存方案 C，並核准整合既有 PR #37。詳細規範見 [XK-DOC-0046 v1.7](../06_engineering/development-workflow.md)。本次只修訂公司文件，不執行產品遷移、部署或採購；既有產品安全及發布阻擋保留。規範於公司 PR 合併後生效。
+
+## 工程持久化保存範圍補充
+
+[DOC0068 v1.0｜工程持久化與證據保存](../06_engineering/engineering-persistence.md) 依負責人 2026-12-06 核准及 [DEC0005 補充決議](2026-12-06.md#補充核准工程持久化與證據保存簡化)，於本次公司文件 PR 實際合併 main 後統一生效。日常 GitHub 保存，不強制一般雙重備份；可選歷史封存不阻擋安全獨立工程，實際安全、品質、備份還原及發布控制維持。

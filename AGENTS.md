@@ -3,8 +3,8 @@ id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
 status: confirmed
-version: "1.2"
-source: "XK-DEC-0005"
+version: "1.3"
+source: "XK-DEC-0005; XK-DOC-0068 v1.0"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
@@ -31,8 +31,10 @@ source: "XK-DEC-0005"
 
 ## 3. INFRA-002 V7 強制執行
 
-依 [XK-DOC-0046 v1.6](06_engineering/development-workflow.md)：main 純文件；dev/sit/uat 異動；僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格。方案 C 解除通用 NO_REMOTE，保留產品安全、驗收及發布阻擋。每個里程碑、暫停、交接及結束前安全檢查、受控 Commit/Push、遠端 SHA 讀回並提供 URL；Codex 虛擬硬碟不得為唯一交付。未保存標記 REMOTE_PERSISTENCE_BLOCKED；不得宣稱已完成。任務授權、敏感資料與外部自動觸發須先核對；未核准 Merge/Deploy 不執行。
+依 [XK-DOC-0046 v1.7](06_engineering/development-workflow.md)：main 純文件；dev/sit/uat 異動；僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格。方案 C 解除通用 NO_REMOTE，保留產品安全、驗收及發布阻擋。GitHub 為日常工程主要持久化平台；重要里程碑、暫停、交接及結束前安全檢查、受控 Commit/Push、遠端 SHA 讀回並提供 URL，版本發布以 Tag 追溯；Codex 虛擬硬碟不得為唯一交付。依 [XK-DOC-0068 v1.0](06_engineering/engineering-persistence.md) 保存必要測試、失敗、重測、版本與驗收紀錄；日常不強制 Mirror、Bundle、ZIP、Google Drive 雙備份或永久全部 CI Artifact。額外保全僅適用不可重建交付物、合約要求、重大遷移及必要營運備份。必要成果未保存標記 ENGINEERING_PERSISTENCE_BLOCKED（相容舊 REMOTE_PERSISTENCE_BLOCKED），限定受影響成果，不得冒稱完成；非必要歷史封存不得阻擋其他安全獨立工程。保存與實際產品發布分別判定，正式 DB 備份、安全、客戶隔離、必要測試及回滾門檻不變。任務授權、敏感資料與外部自動觸發須先核對；未核准 Merge/Deploy 不執行。
 
 產品 main 僅在 release/dev、release/sit、release/uat、release/prod 發布里程碑完成後同步必要文件；日常異動留原分支，不合併程式分支、不觸發 CI/CD。公司及純文件庫仍依授權文件 PR 更新。
 
 平台支援時 main／release/* 必須啟用強制分支保護。免費私有庫確因方案限制無法啟用時，僅依 XK-DOC-0046 第 1.1 節的 13 項控制，經管理者核准並完成前後驗收後登記 `COMPENSATING_CONTROL_PASS`；須保存適用 Repository、分支、責任人、期限及複核條件。禁止直接 Push main／release/*，一律 PR、固定 Base／Head／候選 Merge Tree、獨立覆核及管理授權、合併後遠端 SHA／Tree 讀回；平台保護可用或條件改變時停止沿用例外並重新驗收。流程補償不等同平台保護，不降低產品安全、L0～L4、AQG、CI、發布門檻，也不把未執行項目或既有阻擋標記為通過。
+
+XK-DOC-0068 生效後統一適用各產品，不再逐案申請相同日常保存例外；各產品下次工程啟動時讀取最新公司規範，不發起全庫批次修改或非必要 CI/CD。不授權敏感 API 原件複製、清理既有證據、產品合併或部署。
