@@ -3,8 +3,8 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.6"
-source: "XK-DEC-0005; doc/04_engineering/development-workflow.md"
+version: "1.7"
+source: "XK-DEC-0005 工程持久化簡化補充核准; XK-DOC-0068 v1.0; doc/04_engineering/development-workflow.md"
 decision: XK-DEC-0005
 related:
   - XK-DOC-0008
@@ -12,6 +12,7 @@ related:
   - XK-DOC-0023
   - XK-DOC-0041
   - XK-DOC-0047
+  - XK-DOC-0068
 ---
 
 # 任務、分支與合併｜INFRA-002 V7
@@ -47,7 +48,7 @@ related:
 7. 合併前執行獨立覆核及管理授權確認。
 8. 合併後遠端 SHA/Tree 讀回。
 9. 禁止 Force Push、刪除歷史、移動 Tag。
-10. 保存完整原始工程、驗收及回滾證據。
+10. 依 XK-DOC-0068 保存該次工程、驗收及回滾的必要證據；原始碼由 Git 版本與 PR 追溯，不衍生全部歷史檔案永久封存或日常雙重備份義務。
 11. 非預期變更立即停止合併及發布。
 12. 補償控制不得宣稱平台強制保護。
 13. 不降低產品安全、L0～L4、AQG、CI、發布驗收要求。
@@ -68,9 +69,13 @@ PROD 緊急修正從實際營運 Tag/SHA 切 hotfix，不從未發布 HEAD 切�
 SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、Hotfix v1.2.1。正式 Tag 指向實際發布驗收成功 Commit；禁止移動、覆蓋、刪除重建。Build Once Deploy Many 優先，保存來源 SHA、Tree、依賴、產物 SHA-256/Digest；環境專屬 Build 須記錄原因並重驗。PROD 成功後以 doc/* PR 更新 main 發布索引（版本、來源 SHA、Digest、時間、驗收、回復方式），禁止將程式分支 Merge 到 main。
 
 ## 3. GitHub 優先持久化（方案 C）
-通用 NO_REMOTE 解除，恢復依任務及分支授權的遠端操作；不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD、SOURCE_RECOVERY_BLOCKED 或任何產品安全、驗收、發布限制，不代表可擅自 Merge、部署、採購。每次開始從 GitHub 讀取正確分支及 Base SHA；先檢查既有 Workflow、外部部署綁定及遠端權限。若舊設定會意外觸發 CI/CD 或存在個案明確禁令，停止並請負責人處理，不擅自改設定。
+通用 NO_REMOTE 解除，恢復依任務及分支授權的遠端操作；不解除實際 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 或任何品質、安全、合約與發布限制，不代表可擅自 Merge、部署、採購。每次開始核對 GitHub 正確分支及 Base SHA、Workflow、外部部署綁定與權限；舊設定若會意外觸發 CI/CD 或存在明確個案禁令，停止相關操作並請負責人處理，不擅改設定。
 
-Codex 雲端虛擬硬碟、/workspace、/tmp、/mnt/data 僅暫時工作區，不得作為唯一交付。每個子任務、重要里程碑、暫停、交接或結束前，安全檢查 Git diff（含 staged/untracked、Secrets、客戶資料及歷史敏感內容），Commit 並受控 Push 到授權私有工作分支；未完成或測試失敗可保存但明確標記 WIP/FAIL/NOT RUN，不得宣稱驗收通過。重新從 GitHub 讀取遠端 SHA、Tree 或檔案，核對一致並提供 branch/commit/PR URL。遠端保存失敗標記 REMOTE_PERSISTENCE_BLOCKED，立即回報並將可還原 Bundle/Patch 與必要未追蹤檔封存至授權隔離持久位置，驗證 checksum 與還原；不得只留下暫時路徑。無法取得歷史工作區標記 SOURCE_RECOVERY_BLOCKED，重新實作不得冒充原始成果。重大交付另保存獨立備份、原始測試與失敗證據、建置產物、回滾及重建步驟。不得將憑證或真實客戶資料提交 Git。不得以 GitHub Actions 額度不足為由禁止安全且不觸發 CI/CD 的保存。
+依 [XK-DOC-0068 v1.0](engineering-persistence.md)，GitHub 是日常工程主要持久化平台。原始碼、必要設定、文件與驗收摘要在授權、適當可見性的庫保存，以 Commit、受控 Push、PR 及版本發布 Tag 追溯；重要里程碑、暫停、交接與結束前做安全檢查並核對遠端 SHA／必要 Tree、提供 URL。工作區不得為唯一交付。日常已安全保存 GitHub 並讀回，不另強制 Mirror、Bundle、ZIP 或 Google Drive 雙備份；Google Drive 為選用工具，不是一般開發或環境部署依賴。未完成或測試失敗可標 WIP／FAIL／NOT RUN 保存，不冒稱驗收通過；安全保存不以完整測試全綠為前置。
+
+必要成果尚未遠端保存時，記 ENGINEERING_PERSISTENCE_BLOCKED（相容舊 REMOTE_PERSISTENCE_BLOCKED），列具體對象、影響及補救；不得稱該成果已交付，但不連帶停止其他安全獨立工程。僅在不可重建內容或工作區失效風險等必要情況，採最小範圍且已授權的替代保存，不預設全庫打包或 Drive。額外保全只適用不可重建交付物、合約要求、重大遷移及必要營運備份，依其敏感性選授權媒介、完整性與必要還原檢查。
+
+可選歷史封存待辦不單獨阻擋一般開發、修復、治理、SIT 或雲端 UAT 工程。SOURCE_RECOVERY_BLOCKED／NOT ATTESTED 仍如實記錄；只有目前工作或必要驗收確實依賴缺失來源時才阻擋相應工作，新成果不得冒充舊原件。保存與產品發布分別判定；必要回滾映像、DB 備份、合約或安全問題可同時構成保存與發布阻擋，不得改列可選封存後解除。不得將憑證或真實客戶資料提交 Git；不因保存簡化放行敏感原件複製，也不因 Actions 額度不足禁止安全且不觸發 CI/CD 的保存。
 
 ## 4. 品質與 CI/CD
 L0 語法/Lint/型別、L1 單元/API 契約、L2 完整適用測試/Build/整合、L3 正式發布 PR 遠端品質門檻、L4 環境發布驗收。一般工作及異動分支可自行執行 L0–L2，但完整通過不再是 Push 前置條件；提交前安全檢查仍強制。release PR 必須完成適用 L0–L3，發布完成 L4。付款、退款、庫存、權限、派工、證照、Migration、共用模組、安全設定不得省略完整適用測試。公司純文件僅依 XK-DEC-0005 驗收規範衝突及遠端保存；格式、連結、索引使用時修正，不跑遠端 CI。
@@ -80,7 +85,7 @@ L0 語法/Lint/型別、L1 單元/API 契約、L2 完整適用測試/Build/整�
 AQG：CI 額度或環境阻擋時記錄 BLOCKED_CI，申請等效隔離驗證，保存命令、原始結果、SHA/Tree/Digest、環境與 checksum，獨立覆核、負責人核准；AQG_PASS 不等於 CI_PASS，須有正式相容 required checks 機制，禁止繞過保護、掩蓋失敗或安全阻擋。未滿足必要門檻不得發布。
 
 ## 5. 成本、證據與交付
-新增現金支出 NT$0，禁止自動升級、採購、修改計費；依核准額度設定熔斷，具體百分比另核准，無法確認零支出則停止非必要遠端運算。延續 INFRA-001 三項各降至少 80% 目標（非已達標）。一般 CI 報告/Build Artifact 1 天，PR/失敗 trace 3 天；正式驗收/UAT/交付產物與原始證據依合約持久隔離封存，先驗證讀回再清理。短期 Artifact 不得作為唯一可部署產物來源。
+新增現金支出 NT$0，禁止自動升級、採購、修改計費；依核准額度設定熔斷，具體百分比另核准，無法確認零支出則停止非必要遠端運算。延續 INFRA-001 三項各降至少 80% 目標（非已達標）。一般 CI 報告/Build Artifact 1 天，PR/失敗 trace 3 天的既有設定沿用，不要求永久保存全部歷史 Artifact。必要結果、失敗與有效重測對應、來源版本及驗收摘要留在 GitHub Commit／PR／版本紀錄；必要摘要不得只依賴即將到期 URL。依 XK-DOC-0068，額外保全限不可重建交付物、合約要求、重大遷移與必要營運備份；實際發布需可取回的已驗收產物、備份與回滾，不以 Git Tag 代替。既有原件、失敗或不可重建產物不因本次修訂自動刪除；受合約、法律保留及營運規範要求者依原要求辦理。
 
 任務回報須列 Repository、Base/Head/Tree SHA、遠端 URL、實際測試 PASS/FAIL/NOT RUN/NOT CONFIGURED、阻擋、PR、授權、部署狀態、證據位置及回滾。保存、合併、CI、部署為不同授權；未獲明確合併或部署授權不得執行。文件 PR 不觸發 CI/CD；公司文件僅驗收現行規範衝突及遠端保存，其他文件缺口使用時修正（依 XK-DEC-0005）；產品品質門檻不變。既有庫遷移前盤點所有分支/Tag、Workflow、Rulesets、外部平台、成本與備份，先保存程式與回復證據，再透過獨立核准 PR 對齊；不刪除歷史、不改寫 Git、不自動解除產品阻擋。
 
