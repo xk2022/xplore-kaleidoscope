@@ -3,7 +3,7 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.3"
+version: "1.4"
 source: "XK-DEC-0005; doc/04_engineering/development-workflow.md"
 decision: XK-DEC-0005
 related:
@@ -59,3 +59,11 @@ AQG：CI 額度或環境阻擋時記錄 BLOCKED_CI，申請等效隔離驗證，
 任務回報須列 Repository、Base/Head/Tree SHA、遠端 URL、實際測試 PASS/FAIL/NOT RUN/NOT CONFIGURED、阻擋、PR、授權、部署狀態、證據位置及回滾。保存、合併、CI、部署為不同授權；未獲明確合併或部署授權不得執行。文件 PR 不觸發 CI/CD；公司文件僅驗收現行規範衝突及遠端保存，其他文件缺口使用時修正（依 XK-DEC-0005）；產品品質門檻不變。既有庫遷移前盤點所有分支/Tag、Workflow、Rulesets、外部平台、成本與備份，先保存程式與回復證據，再透過獨立核准 PR 對齊；不刪除歷史、不改寫 Git、不自動解除產品阻擋。
 
 相關：[工程入口](README.md)、[部署](app-deployment-standard.md)、[測試發布](testing-and-release.md)、[雲端候選](cloud-hosting-standard.md)、[AGENTS](../AGENTS.md)。
+
+## 6. INFRA-002-DOC-SYNC｜main 專案文件管理中心
+
+main 集中管理各階段文件，不限 PROD 正式發布。dev、sit、uat、release/dev、release/sit、release/uat、release/prod 及 doc/* 的實質文件異動均須同步。dev：需求、功能、任務與進度；sit：整合、API 契約及測試；uat：客戶需求、驗收及問題；各 release：版本、部署、驗收、來源 SHA/Tree、產物 Digest（如適用）；PROD 另記正式版本及 Rollback。doc/* 管理文件及決議。
+
+同步時機：任務完成或暫停交接、階段驗收完成、各環境發布完成、需求/架構/決議實質變更，或發現文件與實際不符。批次同步，不要求每次 Commit 更新。從 main 建立 doc/任務編號-主題，僅帶入必要且安全的文件差異，經授權 PR Squash Merge；禁止整支程式分支合併 main，禁止帶入程式、Workflow、憑證、客戶個資或建置產物。未驗收內容標記 WIP/FAIL/NOT RUN 等實際狀態，記錄來源分支及 SHA；區分各環境版本，禁止以 DEV 文件覆蓋已驗收 PROD 紀錄。main 不執行 CI/CD。文件同步不構成部署或合併授權；保留產品阻擋及工作分支。
+
+完整 APP 建議 docs/00_overview、01_requirements、02_architecture、03_design、04_api、05_database、06_development、07_testing、08_acceptance、09_deployment、10_operations、11_tasks、12_decisions、13_releases；簡單專案按需裁減，既有有效目錄不強制搬移。README 提供導航；各環境紀錄以明確版本及狀態區隔。公司文件仍採衝突限定驗收，不為同步進行全庫掃描。
