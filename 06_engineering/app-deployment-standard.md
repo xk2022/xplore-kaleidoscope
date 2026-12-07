@@ -1,19 +1,22 @@
 ---
 id: XK-DOC-0041
 kind: document
-title: APP 部署規範 v1.2
+title: APP 部署規範 v1.3
 status: confirmed
-version: "1.2"
-source: "doc/04_engineering/app-deployment-standard.md"
-decision: "2026-11-25.md"
+version: "1.3"
+source: "XK-DEC-0006; doc/04_engineering/app-deployment-standard.md"
+decision:
+  - XK-DEC-0003
+  - XK-DEC-0006
 related:
   - XK-DOC-0023
   - XK-DOC-0040
+  - XK-DOC-0046
 visibility: internal
 indexable: true
 ---
 
-# APP 部署規範 v1.2
+# APP 部署規範 v1.3
 
 [原始文件](../doc/04_engineering/app-deployment-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-deployment-standard.md)
 
@@ -48,7 +51,7 @@ indexable: true
 
 ## 3. 標準發布與驗收流程（Release Gate）
 
-1. **CI 與分支觸發**：僅 release/dev、release/sit、release/uat、release/prod；DEV/SIT 核准啟用後 CI 通過自動部署，UAT/PROD 獨立人工核准後自動化部署。main 不部署。依 XK-DOC-0046 v1.3。
+1. **CI 與分支觸發**：依 [XK-DOC-0046 v1.8](development-workflow.md)／INFRA-002 V8，main、dev、sit、uat 與一般工作分支的 Push／PR／Merge 不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格；每次晉升、執行遠端 CI/CD、套件發布與部署，須有對應環境的獨立管理授權並鎖定候選 SHA／Tree／適用 Digest。一般 DEV 持續整合授權及環境已啟用不代表 release/dev 或其他 release 授權；UAT／PROD 必須分別人工核准。核准範圍內才可自動化執行，main 不部署。本條取代 V7 僅依 DEV/SIT 環境啟用即自動部署的推定，原文及歷史授權由 Git 保留。
 2. **容器與網路隔離**：容器映像鎖定 `commit SHA` 或 `digest`；`PROD` 採用 Docker Compose，由反向代理統一處理 HTTPS 與路由，應用與資料庫置於內部私有網路（**資料庫嚴禁對公網開放**）。
 3. **機密管理**：各環境獨立設定檔與機密，連線字串及 API 金鑰一律透過平台機密管理（Secrets）注入，嚴禁寫入程式碼庫。
 4. **發布前檢查與發布後驗證**：發布前須先確認備份狀態、Flyway Migration 相容性與 Rollback 回復方案；發布後必須依序執行 `/actuator/health`、`/api/v1/status` 及核心業務流程 Smoke Test。
@@ -58,6 +61,7 @@ indexable: true
 ## 關聯文件與決議
 
 - [APP 測試](app-testing-standard.md) · [維運](../07_operations/app-operations-standard.md) · [平台決議](../10_decisions/2026-11-25.md)
+- [INFRA-002 V8 管理決議](../10_decisions/2026-12-08-infra-002-v8.md)（`XK-DEC-0006`）
 
 ## INFRA-002 規劃補充
 

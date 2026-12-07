@@ -1,20 +1,23 @@
 ---
 id: XK-DOC-0042
 kind: document
-title: APP 開發規範 v1.1
+title: APP 開發規範 v1.2
 status: confirmed
-version: "1.1"
-source: "doc/04_engineering/app-development-standard.md"
-decision: XK-DEC-0003
+version: "1.2"
+source: "XK-DEC-0006; doc/04_engineering/app-development-standard.md"
+decision:
+  - XK-DEC-0003
+  - XK-DEC-0006
 related:
   - XK-DOC-0023
   - XK-DOC-0040
   - XK-DOC-0041
+  - XK-DOC-0046
   - XK-DOC-0065
   - XK-DOC-0066
 ---
 
-# APP 開發規範 v1.1
+# APP 開發規範 v1.2
 
 [原始文件](../doc/04_engineering/app-development-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-development-standard.md)
 
@@ -23,7 +26,7 @@ related:
 > 1. **模組化單體隔離（Modular Monolith）**：後端業務模組依領域（Domain）劃分，**嚴禁跨模組直接呼叫或操作其他模組的資料存取層（Repository / DAO）**，模組間互動必須透過明確定義的公開 Service 接口或事件。
 > 2. **共用底座優先原則（`XK-DOC-0066`）**：新建任何具備權限控管、後台管理或資料庫 CRUD 的 `xk-app-*` 系統時，**嚴禁從零手寫統一回應封裝、RBAC 權限表或後台側邊欄框架**；必須優先沿用 `xk-base`、`xk-upms` 與 `xk-adm` 進行擴充開發。
 > 3. **防過度設計原則**：**不預設微服務架構（不拆為多個 Maven 物理子模組）**、**單租戶優先**（多租戶架構須另行審議）、**認證方案依個案審議（嚴禁未經確認自行實作 JWT 或自建密碼系統）**。
-> 4. **開案骨架優先（Walking Skeleton）**：新案必須先建立可正常啟動的前後端、測試資料庫與release 分支低耗能 CI 流水線並驗證通過後，才允許開始開發業務功能。
+> 4. **開案骨架優先（Walking Skeleton）**：新案必須先建立可正常啟動的前後端與測試資料庫，通過適用本機 L0～L2 及整合測試後，才允許開始開發業務功能；release 分支 CI/CD 依對應環境的獨立管理授權執行，不以未核准遠端 CI 作為日常開發前置條件。
 
 ---
 
@@ -76,16 +79,17 @@ xk-app-<topic>/
 - **文件必填項目**：`README.md` 必須完整記錄專案用途、環境需求、本機啟動、測試指令、部署方式與版本資訊。
 - **機密隔離**：`.env` 與任何真實憑證、金鑰嚴禁提交至版控（僅提供不含敏感值的 `.env.example`，遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
 - **前後端契約與風格一致**：API 端點與 JSON 回應格式嚴格遵循 [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）；命名與排版遵循 [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）。
-- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.3](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）進行審查。
+- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.8](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）審查。以 GitHub 已保存來源開發；每次任務結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 工作分支及遠端 SHA／Tree 讀回，不逐案要求一般保存核准。符合 V8 適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋者，依持續授權 PR／Squash Merge 至 dev；必要測試、安全及明確整合禁令不因此解除。日常保存與 DEV 整合不得觸發 CI/CD 或部署。
 
 ## 5. 開案與啟動驗收門檻（Kickoff Gate）
 
 1. **規格確認**：動工前先確認主要業務流程、角色權限邊界、資料模型（ERD）、API 契約、目標環境及驗收條件（Acceptance Criteria）。
-2. **基礎骨架驗證**：建立具備 `frontend/`、`backend/`、測試資料庫與release 分支低耗能 GitHub Actions CI 的最小可運行骨架並通過整合測試後，方可進入正式功能開發。
+2. **基礎骨架驗證**：建立具備 `frontend/`、`backend/` 與測試資料庫的最小可運行骨架，通過適用本機 L0～L2 及整合測試後，方可進入正式功能開發。release 分支低耗能 GitHub Actions CI/CD 的執行仍須依 V8 對應環境授權；此條取代舊文要求先執行 release CI 才可開發的歧義，不降低骨架、產品測試或發布門檻。
 
 ## 關聯文件與決議
 
 - [APP 測試](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署](app-deployment-standard.md)（`XK-DOC-0041`） · [前後端程式碼風格 v1.1](code-style.md)（`XK-DOC-0065`） · [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`） · [2026-11-25 決議](../10_decisions/2026-11-25.md)（`XK-DEC-0003`）
+- [INFRA-002 V8 管理決議](../10_decisions/2026-12-08-infra-002-v8.md)（`XK-DEC-0006`）；舊版條文與原授權紀錄由 Git 歷史保留。
 
 ## AI 交付前自檢清單（APP Development Checklist）
 

@@ -3,12 +3,13 @@ id: XK-DOC-0047
 kind: document
 title: 測試、交付與發布
 status: confirmed
-version: "1.3"
-source: "XK-DEC-0005; doc/04_engineering/testing-and-release.md"
+version: "1.4"
+source: "XK-DEC-0006; XK-DEC-0005; doc/04_engineering/testing-and-release.md"
 decision:
   - XK-DEC-0002
   - XK-DEC-0003
   - XK-DEC-0005
+  - XK-DEC-0006
 related:
   - XK-DOC-0033
   - XK-DOC-0041
@@ -33,14 +34,14 @@ indexable: true
 
 ## 1. 四大交付類型之實測與證據留存標準
 
-下表實測義務完整適用；證據依 [XK-DOC-0068 v1.0](engineering-persistence.md) 保存足以支持結論的必要結果、失敗與重測、版本及驗收摘要。原始輸出、測試報告與操作畫面依驗收、診斷或額外保全需要留存，不要求永久保存全部歷史 CI Artifact，也不強制日常 Mirror、Bundle、ZIP 或 Google Drive 雙重備份；必要摘要不得僅依賴即將到期的 Artifact URL。原失敗、未執行與不可證實項目須如實記錄，不以保存簡化補認通過。
+下表實測義務完整適用；證據依 [XK-DOC-0068 v1.1](engineering-persistence.md) 保存足以支持結論的必要結果、失敗與重測、版本及驗收摘要。原始輸出、測試報告與操作畫面依驗收、診斷或額外保全需要留存，不要求永久保存全部歷史 CI Artifact，也不強制日常 Mirror、Bundle、ZIP 或 Google Drive 雙重備份；必要摘要不得僅依賴即將到期的 Artifact URL。原失敗、未執行與不可證實項目須如實記錄，不以保存簡化補認通過。
 
 | 交付類型      | 必須執行的實測動作                                                                                                                                                               | 強制留存證據（Evidence）                                        |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------- |
 | **網站展示**  | 以約定的手機與桌面寬度檢查導覽、鍵盤焦點與主要按鈕；完整操作一次合法輸入、錯誤輸入與返回修改。若約定僅產生摘要（無後端收件），須核對無異常網路請求及重新整理後的記憶體清空狀態。 | 實測視窗尺寸、操作步驟、實際結果、對應 `commit SHA`。           |
 | **業務 API**  | 核對成功與失敗的 HTTP 狀態碼、業務 `code` 與欄位錯誤明細；聯合啟動前後端，檢查 `/actuator/health`、瀏覽器呼叫 `/api/v1/status`、CORS 跨來源設定與前端失敗提示畫面。              | API 契約測試紀錄、前後端整合測試結果。                          |
 | **資料與 AI** | 在獨立測試資料庫執行 Flyway 遷移；使用向量儲存的產品須實際載入 Spring Context 並查詢 `pgvector`；先用測試替身與合成文件跑自動測試，再記錄真實模型試用結果。                      | Flyway Migration 版本號、測試報告、真實問答題目與來源引文紀錄。 |
-| **純文件** | 公司及純文件庫依現行 XK-DEC-0005 驗收規範衝突及 GitHub 保存／讀回；其他格式、連結與索引問題使用時修正，不要求全庫自動化或遠端 CI。其他文件任務依實際授權範圍檢查必要項目。 | 固定受驗版本、實際檢查範圍及結果、遠端 SHA／Tree 讀回；不得將未執行項目填為通過。 |
+| **純文件** | 公司及純文件庫依現行 XK-DEC-0005 及 V8 XK-DEC-0006 驗收規範衝突、獨立覆核及 GitHub 保存／讀回；其他格式、連結與索引問題使用時修正，不要求全庫自動化或遠端 CI。其他文件任務依實際授權範圍檢查必要項目。 | 固定受驗版本、實際檢查範圍及結果、遠端 SHA／Tree 讀回；不得將未執行項目填為通過。 |
 
 ## 2. 正式客戶網站頁尾與署名規範
 
@@ -67,10 +68,11 @@ indexable: true
 - **發布完成留存項目**：每次發布必須完整記錄**發布環境、精確 `commit SHA`、部署執行紀錄（CI/CD Run）、公開或測試網址與主要流程實測結果**；容器交付須記錄映像 `digest`，涉及資料庫變更須一併記錄 Flyway `migration` 版本及相容的 Rollback 回復方式。
 - **必要產物與營運備份**：不可重建交付物、合約要求、重大遷移及必要營運備份依 XK-DOC-0068 額外保全；發布所需已驗收映像必須實際可取回，正式資料庫備份與還原演練依 [APP 維運規範](../07_operations/app-operations-standard.md) 執行。僅有原始碼、Commit 或 Tag，不能代替實際映像、資料庫備份或還原／回滾實測。
 - **保存與發布分別判定**：GitHub 受控保存與遠端讀回完成，只代表對應工程成果已持久保存；不等於 CI、客戶 UAT 或發布通過。可選歷史封存未完成不得單獨阻擋一般工程；必要測試、安全、隔離、來源／產物、Migration、備份還原、回滾或發布授權未滿足，仍保留實際發布阻擋，不得改列可選封存後解除。
+- **DEV 整合與發布驗收分離**：依 [XK-DOC-0046 v1.8](development-workflow.md)，一般 DEV 完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，使用持續授權 PR／Squash Merge 至 dev 並讀回遠端 SHA／Tree，不再逐案請示。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過成果安全保存於工作分支，不冒稱 DEV 整合通過；產品安全、法律、合約及發布限制獨立判定，不因 DEV 整合解除，也不一律作為所有 DEV 整合禁令。此授權不包括任何 release 晉升、CI/CD、套件發布或部署。
 
 ## 關聯文件與決議
 
-- [APP 測試規範](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`） · [任務、分支與合併](development-workflow.md)（`XK-DOC-0046`） · [工程持久化與證據保存 v1.0](engineering-persistence.md)（`XK-DOC-0068`）
+- [APP 測試規範](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`） · [任務、分支與合併 v1.8](development-workflow.md)（`XK-DOC-0046`） · [工程持久化與證據保存 v1.1](engineering-persistence.md)（`XK-DOC-0068`）
 - [部署決議](../10_decisions/2026-11-20.md) · [APP 決議](../10_decisions/2026-11-25.md)
 
 ## AI 交付前自檢清單（Release & Footer Checklist）
@@ -83,8 +85,10 @@ indexable: true
 
 雲端 UAT 候選及執行前門檻見 [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`）；不改變既有發布與驗收要求。
 
-## INFRA-002 V7 發布門檻
+## INFRA-002 V8 發布門檻
 
-依 [XK-DOC-0046 v1.7](development-workflow.md) 僅四個明確 release 分支具 CI/CD 資格，main 純文件；DEV/SIT 已核准啟用才自動部署，UAT/PROD 獨立核准。AQG 須等效驗證、獨立覆核、核准及正式相容的 required checks 機制；不得將 AQG 當遠端 CI PASS。平台支援時分支強制保護必須啟用；免費私有庫受方案限制時只可依第 1.1 節的 13 項補償控制核准及驗收，不能以補償取代 AQG 或 required checks。正式 Tag、產物、部署與驗收綁定，成功後以 doc PR 更新 main 索引。手動發布同樣適用。既有產品安全與發布阻擋維持。
+依 [XK-DOC-0046 v1.8](development-workflow.md) 與 [XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，main 純文件；main、dev、sit、uat 及一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格，晉升及執行仍須取得對應環境的獨立管理授權；日常 DEV 整合或環境已核准啟用均不自動授權 release/dev 或其他 release，UAT／PROD 維持各自人工發布核准。此條取代 V7「DEV/SIT 已核准啟用即自動部署」的授權推定；原文及歷史授權由 Git 保留。
+
+AQG 須等效驗證、獨立覆核、核准及正式相容的 required checks 機制；不得將 AQG 當遠端 CI PASS。平台支援時分支強制保護必須啟用；免費私有庫受方案限制時只可依第 1.1 節的 13 項補償控制核准及驗收，不能以補償取代 AQG 或 required checks。正式 Tag、產物、部署與驗收綁定，成功後以 doc PR 更新 main 索引。手動發布同樣適用。既有產品安全與發布阻擋維持。
 
 補償驗收分兩階段：合併前核對平台限制、管理權限、Repository／分支／責任人／有效期限與複核條件，固定最新 Base SHA、Head SHA 及實際候選 Merge Tree，依 XK-DOC-0068 保存必要工程成果、驗收及回滾證據並完成獨立覆核及管理授權；合併後讀回遠端 SHA／Tree 比對。只有兩階段皆通過才記 `COMPENSATING_CONTROL_PASS`。沒有實測的前後驗收不得預填 PASS；例外到期、條件或來源變動、非預期結果一律停止並重新驗收。這只驗收有限範圍的流程補償，不代表平台強制保護、CI_PASS、Cloud V、客戶 UAT 或發布通過；L0～L4、AQG、CI、安全、必要證據保存及發布門檻不變。
