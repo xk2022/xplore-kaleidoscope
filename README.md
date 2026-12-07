@@ -3,8 +3,8 @@ id: XK-DOC-0001
 kind: document
 title: 探索萬象科技公司知識庫
 status: confirmed
-version: "2.2"
-source: "XK-DEC-0005"
+version: "2.3"
+source: "XK-DEC-0006; XK-DEC-0005 未被取代部分"
 ---
 
 # 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
@@ -15,7 +15,7 @@ source: "XK-DEC-0005"
 本儲存庫為**探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）**之唯一正式規範庫（Single Source of Truth, SSOT）。所有 AI Agent（如 Codex）與協作者在本庫維護文件，或於其他程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）進行開發、設計與提案時，一律以本庫確認（`confirmed`）文件為最高執行準則。
 
 > **AI 進入本庫第一步（Mandatory First Step）**：  
-> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。現行 Git 與發布治理以 [INFRA-002 V7](06_engineering/development-workflow.md) 為準；歷史指令及舊入口不作執行依據。
+> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。本次 [INFRA-002 V8](06_engineering/development-workflow.md) 依 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md) 完成公司文件 PR 合併後生效；生效後下次工程啟動強制讀取。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／Squash Merge為持續授權；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
 
 ---
 
@@ -57,3 +57,7 @@ source: "XK-DEC-0005"
 1. **資料與隔離**：範例一律使用合成資料（`example.com`），真實客戶資料與憑證嚴禁進入本庫或公開 Repo（見 [資料保護](00_governance/security-policy.md)）。
 2. **歷史與原稿**：早期 M1／M2 原始中英文文件集中封存於 `doc/99_archive/`，僅供歷史溯源，AI 嚴禁直接引用作為現行規範；`12_data/` 與 `13_automation/` 保留為結構化參考資料。
 3. **事實誠實原則**：部署成功、展示預覽或本機測試通過，均不等於正式商業上線或全部驗收關閉；任何指標與狀態必須具備可核對之實測證據。
+
+## INFRA-002 V8 執行入口
+
+[任務、分支與合併 v1.8](06_engineering/development-workflow.md) 定義強制GitHub保存、一般DEV持續整合及Release獨立管理授權；[工程持久化 v1.1](06_engineering/engineering-persistence.md) 定義必要工程／驗收紀錄。已確認、未變且有效的外部整合基線沿用，未知不冒充PASS。工作區不是唯一交付，WIP／FAIL／BLOCKED也須在安全條件成立後保存。V8不自動解除產品安全、法律、合約或發布阻擋，不批次觸發全庫CI/CD；正式生效以實際公司PR合併及遠端讀回為據。

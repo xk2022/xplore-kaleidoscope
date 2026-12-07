@@ -3,8 +3,8 @@ id: XK-DOC-0056
 kind: document
 title: Codex 任務單
 status: confirmed
-version: "1.1"
-source: "doc/06_templates/codex-task.md"
+version: "1.2"
+source: "XK-DEC-0006; doc/06_templates/codex-task.md"
 related:
   - XK-DOC-0017
   - XK-DOC-0046
@@ -17,7 +17,7 @@ indexable: false
 
 [原始文件](../doc/06_templates/codex-task.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/codex-task.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
-> **AI 使用提示**：本文件為標準唯讀派工母版，**嚴禁直接修改本檔案填入個案任務**。執行派工時若「操作授權」表中有任何欄位留白（`＿＿`），**除一般工程工作分支的安全持久化外，AI 必須視為「略過」**（安全持久化依 INFRA-002 V7 方案 C 預設授權；明確禁止或存在意外觸發風險則停止請示），嚴禁自行推論授權。
+> **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；符合0046 §2.1的普通 DEV PR／Squash Merge 至 dev 亦為持續授權，不因 Push／PR／Merge 欄位留白而禁止或重問。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。
 
@@ -48,15 +48,16 @@ indexable: false
 
 ## 操作授權
 
-逐項填「執行」或「略過」，並填寫適用目標。
+逐項記錄授權來源、範圍及適用目標。一般保存／符合V8條件的DEV整合填「V8持續授權」；其他動作填明確核准或略過，明確禁令不能由持續授權覆蓋。
 
 | 動作     | 本次授權 | 目標                   |
 | -------- | -------- | ---------------------- |
 | 本機預覽 | ＿＿     | 啟動方式與預覽環境＿＿ |
-| Push     | ＿＿     | 遠端與工作分支＿＿     |
-| 建立 PR  | ＿＿     | base／head ＿＿        |
-| Merge    | ＿＿     | 目標分支與合併條件＿＿ |
-| 部署     | ＿＿     | 平台、環境與網址＿＿   |
+| Push     | V8一般安全保存持續授權；個案禁令＿＿ | 遠端與獨立工作分支＿＿ |
+| 建立 PR  | 普通DEV依V8；其他授權＿＿ | base／head＿＿ |
+| Merge    | 符合V8 §2.1的dev Squash預先授權；其他＿＿ | 固定Base／Head／Merge Tree、獨立覆核、適用驗收／保護及整合禁令＿＿ |
+| Release／CI／套件發布 | 對應環境管理核准＿＿；日常DEV授權不含release/dev | 候選／版本／產物／ref＿＿ |
+| 部署     | 各環境獨立核准＿＿ | 平台、環境、候選及網址＿＿ |
 
 交付時回報主要變更、實際執行的 lint／型別檢查／測試／建置與結果、受測 SHA、預覽方式及待確認事項。以[驗收與交接單](acceptance-and-handoff.md)記錄證據。[工程交付流程](../06_engineering/development-workflow.md)
 
@@ -65,8 +66,12 @@ indexable: false
 
 ## AI 開發與 CI 資源治理（必填）
 
-先讀[公司 INFRA-001／002](../06_engineering/development-workflow.md)。填寫風險等級、L0–L4 適用範圍、本機命令與結果、遠端觸發時機、Artifact 保存期限、正式證據位置與 SHA、未執行原因。Draft 不反覆觸發完整 CI；release 必要遠端檢查未通過不得驗收或合併，AQG 依正式規範。以降低遠端用量 80% 為目標，不得降低品質門檻。
+先讀[公司 INFRA-002 V8](../06_engineering/development-workflow.md)。填寫風險等級、L0–L4 適用範圍、本機命令與結果、遠端觸發時機、Artifact 保存期限、正式證據位置與 SHA、未執行原因。Draft 不反覆觸發完整 CI；release 必要遠端檢查未通過不得驗收或合併，AQG 依正式規範。以降低遠端用量 80% 為目標，不得降低品質門檻。
 
 ## GitHub 持久化（必填）
 
-記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般安全保存依公司方案 C 及任務授權；若明確禁止 Push 或有意外觸發風險，停止請示。main/dev/sit/uat 與工作分支無 CI/CD；release 正式 PR 才執行。未保存標記 REMOTE_PERSISTENCE_BLOCKED。
+記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般保存不逐案請示，普通DEV依V8條件自動PR／Squash Merge並讀回dev SHA／Tree；失敗成果標WIP／FAIL／BLOCKED留工作分支。main/dev/sit/uat／工作分支的Push、PR、Merge不跑CI/CD；所有release另取對應環境管理授權。外部一次性有效基線可沿用，只有設定／權限變更、證據失效或異常時重核；403不等於無整合。具體未保存成果記ENGINEERING_PERSISTENCE_BLOCKED（相容REMOTE_PERSISTENCE_BLOCKED），列缺少證據與最小補救，不重問已成立授權。
+
+## V8 必要工程紀錄（沿用此任務單，不新增管理平台）
+
+Task ID／需求及範圍＿＿；主要修改與原因＿＿；Base／Head／Tree／實際候選Merge Tree＿＿；工作分支及Commit URL＿＿；實際測試命令／環境／結果＿＿；原始失敗／修正版本／有效重測＿＿；獨立覆核＿＿；PR／Merge及遠端讀回＿＿；Artifact Hash（適用時）＿＿；明確整合禁令與獨立發布hold＿＿；阻擋／未執行／後續工作＿＿；回滾方式＿＿。必要紀錄持久保存於GitHub或授權位置，不僅留對話／本機／即將到期Artifact；沿用DOC0068必要範圍，不要求全部重複日誌永久或日常全庫雙備份。
