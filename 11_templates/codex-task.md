@@ -3,8 +3,8 @@ id: XK-DOC-0056
 kind: document
 title: Codex 任務單
 status: confirmed
-version: "1.3"
-source: "XK-DEC-0007 候選; XK-DEC-0006; doc/06_templates/codex-task.md"
+version: "1.4"
+source: "XK-DEC-0007; XK-DEC-0006; doc/06_templates/codex-task.md"
 related:
   - XK-DOC-0017
   - XK-DOC-0046
@@ -66,7 +66,7 @@ indexable: false
 
 ## AI 開發與 CI 資源治理（必填）
 
-先讀[公司現行品質契約](../06_engineering/development-workflow.md#41-l3-正式發布證據驗收)。本 v1.3 為 [V9 候選](../10_decisions/2026-12-08-infra-002-v9.md)，實際合併 main／讀回前仍按 V8；不是本輪產品發布授權。填寫風險等級、L0～L4 適用範圍、實際命令／環境／結果、固定 Base／Head／Merge Tree、產物 Hash、原失敗／有效重測、安全 finding、環境適用、獨立覆核、必要核准、實際強制 Checks／保護或有限補償、備份／Migration／回滾及 GitHub 固定證據。V9 生效後 L3 不限工具，Actions 可選；實際 Required Checks 未滿足仍阻擋，不新增 AQG Publisher／App／PAT／Checks寫入依賴。歷史 AQG 不映射為 L3_PASS。分別填 L3_PASS／RELEASE_READY／L4_PASS／RELEASED 的實際證據；CI 未跑不得 CI_PASS，BLOCKED_CI 保留並按具體缺失判斷。Draft 不執行非必要 CI；80% 用量目標不是成果，不降低品質門檻。
+先讀[公司現行品質契約](../06_engineering/development-workflow.md#41-l3-正式發布證據驗收)。V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 本文件不是產品發布授權。填寫風險等級、L0～L4 適用範圍、實際命令／環境／結果、固定 Base／Head／Merge Tree、產物 Hash、原失敗／有效重測、安全 finding、環境適用、獨立覆核、必要核准、實際強制 Checks／保護或有限補償、備份／Migration／回滾及 GitHub 固定證據。V9 生效後 L3 不限工具，Actions 可選；實際 Required Checks 未滿足仍阻擋，不新增 AQG Publisher／App／PAT／Checks寫入依賴。歷史 AQG 不映射為 L3_PASS。分別填 L3_PASS／RELEASE_READY／L4_PASS／RELEASED 的實際證據；CI 未跑不得 CI_PASS，BLOCKED_CI 保留並按具體缺失判斷。Draft 不執行非必要 CI；80% 用量目標不是成果，不降低品質門檻。
 
 ## GitHub 持久化（必填）
 

@@ -3,8 +3,8 @@ id: XK-DOC-0047
 kind: document
 title: 測試、交付與發布
 status: confirmed
-version: "1.5"
-source: "XK-DEC-0007 INFRA-002 V9候選; XK-DEC-0006; XK-DEC-0005; doc/04_engineering/testing-and-release.md"
+version: "1.6"
+source: "XK-DEC-0007 INFRA-002 V9; XK-DEC-0006; XK-DEC-0005; doc/04_engineering/testing-and-release.md"
 decision:
   - XK-DEC-0002
   - XK-DEC-0003
@@ -23,7 +23,7 @@ indexable: true
 
 # 測試、交付與發布
 
-> **V9 候選**：本輪已核准規範修訂，未授權公司 main 合併；本候選經公司文件 PR 實際合併並遠端讀回後才生效，之前仍遵守 V8。精確取代範圍見 [XK-DEC-0007](../10_decisions/2026-12-08-infra-002-v9.md)。
+> V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 精確取代範圍見 [XK-DEC-0007](../10_decisions/2026-12-08-infra-002-v9.md)。
 
 [原始文件](../doc/04_engineering/testing-and-release.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/testing-and-release.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
@@ -37,7 +37,7 @@ indexable: true
 
 ## 1. 四大交付類型之實測與證據留存標準
 
-下表實測義務完整適用；證據依 [XK-DOC-0068 v1.2](engineering-persistence.md) 保存足以支持結論的必要結果、失敗與重測、版本及驗收摘要。原始輸出、測試報告與操作畫面依驗收、診斷或額外保全需要留存，不要求永久保存全部歷史 CI Artifact，也不強制日常 Mirror、Bundle、ZIP 或 Google Drive 雙重備份；必要摘要不得僅依賴即將到期的 Artifact URL。原失敗、未執行與不可證實項目須如實記錄，不以保存簡化補認通過。
+下表實測義務完整適用；證據依 [XK-DOC-0068 v1.3](engineering-persistence.md) 保存足以支持結論的必要結果、失敗與重測、版本及驗收摘要。原始輸出、測試報告與操作畫面依驗收、診斷或額外保全需要留存，不要求永久保存全部歷史 CI Artifact，也不強制日常 Mirror、Bundle、ZIP 或 Google Drive 雙重備份；必要摘要不得僅依賴即將到期的 Artifact URL。原失敗、未執行與不可證實項目須如實記錄，不以保存簡化補認通過。
 
 | 交付類型      | 必須執行的實測動作                                                                                                                                                               | 強制留存證據（Evidence）                                        |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------- |
@@ -88,9 +88,9 @@ indexable: true
 
 雲端 UAT 候選及執行前門檻見 [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`）；不改變既有發布與驗收要求。
 
-## INFRA-002 V9 候選發布門檻
+## INFRA-002 V9發布門檻
 
-依 [XK-DOC-0046 v1.10](development-workflow.md)、[V8 決議](../10_decisions/2026-12-08-infra-002-v8.md) 及 [V9 候選決議](../10_decisions/2026-12-08-infra-002-v9.md)，main 純文件；main、dev、sit、uat 及一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格，晉升及執行仍須取得對應環境的獨立管理授權；日常 DEV 整合或環境已核准啟用均不自動授權 release/dev 或其他 release，UAT／PROD 維持各自人工發布核准。此條取代 V7「DEV/SIT 已核准啟用即自動部署」的授權推定；原文及歷史授權由 Git 保留。
+依 [XK-DOC-0046 v1.10](development-workflow.md)、[V8 決議](../10_decisions/2026-12-08-infra-002-v8.md) 及 [V9決議](../10_decisions/2026-12-08-infra-002-v9.md)，main 純文件；main、dev、sit、uat 及一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格，晉升及執行仍須取得對應環境的獨立管理授權；日常 DEV 整合或環境已核准啟用均不自動授權 release/dev 或其他 release，UAT／PROD 維持各自人工發布核准。此條取代 V7「DEV/SIT 已核准啟用即自動部署」的授權推定；原文及歷史授權由 Git 保留。
 
 L3 改為正式發布證據驗收，完整清單與狀態契約以 [XK-DOC-0046 §4.1](development-workflow.md#41-l3-正式發布證據驗收) 及 [§4.2](development-workflow.md#42-狀態契約與發布判定) 為權威；不限定 GitHub Actions，亦可採 Codex Cloud／Desktop、本機 Docker、NAS 或其他核准隔離環境。全部適用 L0～L2、安全、來源／產物與目標環境適用性、原失敗／有效重測、獨立覆核、必要管理核准及 GitHub 固定證據仍須實際滿足。GitHub Actions 為可選執行方式；本案不恢復 Actions、不更改任何保護設定。平台實際強制 Required Checks 仍須通過，不得停用、刪除、繞過或偽造；無法滿足時保留具體阻擋，另提管理決策。
 

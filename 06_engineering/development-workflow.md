@@ -4,7 +4,7 @@ kind: document
 title: 任務、分支與合併
 status: confirmed
 version: "1.10"
-source: "XK-DEC-0007 候選; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.2"
+source: "XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
 decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007]
 related:
   - XK-DOC-0008
@@ -15,9 +15,9 @@ related:
   - XK-DOC-0068
 ---
 
-# 任務、分支與合併｜INFRA-002 V9 候選
+# 任務、分支與合併｜INFRA-002 V9
 
-依 [XK-DEC-0007 候選](../10_decisions/2026-12-08-infra-002-v9.md)，負責人已核准品質驗收去工具依賴化方案 C。**本 v1.9 為 V9 候選，僅已核准候選修訂與安全保存，未取得公司 main 正式合併授權；實際合併並遠端讀回前，仍以 [V8 正式快照 v1.8](https://github.com/xk2022/xplore-kaleidoscope/blob/e0c6c6fadedf897463291f8dc8cf82a515de15e1/06_engineering/development-workflow.md) 執行。** 後續正式生效時間以實際公司文件 PR 的 merged_at（Asia/Taipei）及讀回記錄為據，不預填發布。
+V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 品質驗收去工具依賴化方案 C 維持；本次 Merge 策略補充以 PR #44 實際合併為生效條件。
 
 V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 寫入依賴，改以 §4.1 正式發布證據驗收承接品質門檻；不建立 Publisher、GitHub App、PAT 或其他憑證。V8 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 生效的保存、DEV 持續授權、分支、Release 分權與 Release-only 文件同步保持不變。下表沿用 V8；歷史決議及結果均保留。
 
@@ -99,7 +99,7 @@ SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、
 
 開始時核對正確 Repository、GitHub 分支／Base SHA及 §3.1 的有效遠端安全基線，保存前檢查 staged／unstaged／untracked 與待推送歷史的敏感內容。禁止提交憑證、敏感資料或未授權客戶資料。具體安全保存阻擋或明確禁令仍適用；一般 Push 授權與 §2.1 DEV 整合授權不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 等產品限制，也不授權 Release、部署、採購或整合設定變更。
 
-依 [XK-DOC-0068 v1.2](engineering-persistence.md)，GitHub 為主要工程持久化平台。安全保存不以完整測試全綠為前置，也不另強制 Mirror、Bundle、ZIP 或 Google Drive 日常雙備份；必要紀錄須保存在 GitHub 或已授權持久位置，不能只留對話、工作區或即將到期 Artifact。Tag 用於核准版本里程碑，不要求每次保存建 Tag。
+依 [XK-DOC-0068 v1.3](engineering-persistence.md)，GitHub 為主要工程持久化平台。安全保存不以完整測試全綠為前置，也不另強制 Mirror、Bundle、ZIP 或 Google Drive 日常雙備份；必要紀錄須保存在 GitHub 或已授權持久位置，不能只留對話、工作區或即將到期 Artifact。Tag 用於核准版本里程碑，不要求每次保存建 Tag。
 
 必要成果尚未遠端保存時，記 ENGINEERING_PERSISTENCE_BLOCKED（相容舊 REMOTE_PERSISTENCE_BLOCKED），列具體對象、影響及補救；不得稱該成果已交付，但不連帶停止其他安全獨立工程。僅在不可重建內容或工作區失效風險等必要情況，採最小範圍且已授權的替代保存，不預設全庫打包或 Drive。額外保全只適用不可重建交付物、合約要求、重大遷移及必要營運備份，依其敏感性選授權媒介、完整性與必要還原檢查。
 
