@@ -3,8 +3,8 @@ id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
 status: confirmed
-version: "1.4"
-source: "XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.1"
+version: "1.5"
+source: "XK-DEC-0007 候選; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.2"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
@@ -29,18 +29,22 @@ source: "XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.1
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **重大變更須有管理依據**：涉及 `R01～R06` 服務定義、新政策、未核准 pending 轉正式或跨庫架構遷移時先取得核准；已明確核准決策直接落文，不重複審批。
 
-## 3. INFRA-002 V8 強制執行
+## 3. V9 候選品質契約與 V8 持續治理
 
-依 [XK-DOC-0046 v1.8](06_engineering/development-workflow.md) 與 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md)，V8 於本次公司文件 PR 實際合併 main 時生效。所有任務從 GitHub 已保存來源開發；結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 遠端獨立工作分支並讀回 SHA／Tree、提供 URL。WIP／FAIL／BLOCKED 在安全條件成立後也須保存；不把本機、對話或即將到期 Artifact 當唯一紀錄。一般保存不逐案請示，禁止憑證、敏感及未授權客戶資料入 Git。
+**V9 方向及候選修訂已核准，尚未取得本次公司 main 正式合併授權。** V9 公司文件 PR 實際合併並遠端讀回前，仍依 [V8 正式快照](https://github.com/xk2022/xplore-kaleidoscope/blob/e0c6c6fadedf897463291f8dc8cf82a515de15e1/AGENTS.md) 執行。後續生效後依 [XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 停止獨立 AQG／Publisher 義務，不新增 App、PAT 或憑證；保留歷史 AQG、403、失敗及核准紀錄，不批次改為 L3_PASS。L3 為[工具無關正式發布證據驗收](06_engineering/development-workflow.md#41-l3-正式發布證據驗收)，適用測試、安全、獨立覆核、實際強制 Checks、保護／有效有限補償、管理核准、產物／環境／回滾證據均須具備。Actions 可選不等於可繞過平台 Required Checks；PR 文字不是原生 Checks。
+
+依[狀態契約](06_engineering/development-workflow.md#42-狀態契約與發布判定)區分 L3_PASS／RELEASE_READY／L4_PASS／RELEASED；CI_PASS 僅限實際 CI。BLOCKED_CI 事實保留，逐產品判實際缺失是否阻擋；L3 通過但未執行 L4 不能稱發布完成。以下 V8 治理繼續保留：
+
+依 [XK-DOC-0046 v1.9 候選](06_engineering/development-workflow.md) 與 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md)，V8 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 正式生效；V9 候選不改此既有事實。所有任務從 GitHub 已保存來源開發；結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 遠端獨立工作分支並讀回 SHA／Tree、提供 URL。WIP／FAIL／BLOCKED 在安全條件成立後也須保存；不把本機、對話或即將到期 Artifact 當唯一紀錄。一般保存不逐案請示，禁止憑證、敏感及未授權客戶資料入 Git。
 
 一般 DEV 完成適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，自動 Push、PR 至 dev、Squash Merge 及遠端 dev SHA／Tree 讀回；任務單 Merge 留白不推翻此持續授權。禁止直接 Push dev、Force Push、改寫共享歷史或刪工作分支。Base／Head 改變先重核候選與受影響驗收；不合格成果保存工作分支，不稱 DEV PASS。發布或法律 hold 與 DEV 整合分別判斷，明確整合禁令及實際安全問題不略過。
 
 main／dev／sit／uat／一般工作分支的 Push、PR、Merge 均不觸發 CI/CD。日常 DEV 授權不含 release/dev；四個 release 的晉升、CI/CD、套件與各環境部署須對應管理授權，UAT／PROD 分別人工核准，不因環境曾啟用而自動發布。保存不等於 Release 授權。
 
-每庫一次性外部安全基線依0046 §3.1；已確認、未變且有效證據沿用，僅設定／權限變更、失效或異常觸發時重驗。403不等於不存在整合，未知不改PASS；具體保存阻擋列缺少管理證據及最小補救，不重問已成立授權。依 [XK-DOC-0068 v1.1](06_engineering/engineering-persistence.md) 保存必要任務、測試、失敗／重測、覆核、PR／Merge、適用Hash及回滾，不強制日常全部歷史雙備份。ENGINEERING_PERSISTENCE_BLOCKED 只限定未保存成果，安全／合約／產品發布門檻分別維持。
+每庫一次性外部安全基線依0046 §3.1；已確認、未變且有效證據沿用，僅設定／權限變更、失效或異常觸發時重驗。403不等於不存在整合，未知不改PASS；具體保存阻擋列缺少管理證據及最小補救，不重問已成立授權。依 [XK-DOC-0068 v1.2 候選](06_engineering/engineering-persistence.md) 保存必要任務、測試、失敗／重測、覆核、PR／Merge、適用Hash及回滾，不強制日常全部歷史雙備份。ENGINEERING_PERSISTENCE_BLOCKED 只限定未保存成果，安全／合約／產品發布門檻分別維持。
 
 產品 main 僅在 release/dev、release/sit、release/uat、release/prod 發布里程碑完成後同步必要文件；日常異動留原分支，不合併程式分支、不觸發 CI/CD。公司及純文件庫仍依授權文件 PR 更新。
 
-平台支援時 main／release/* 必須啟用強制分支保護。免費私有庫確因方案限制無法啟用時，僅依 XK-DOC-0046 第 1.1 節的 13 項控制，經管理者核准並完成前後驗收後登記 `COMPENSATING_CONTROL_PASS`；須保存適用 Repository、分支、責任人、期限及複核條件。禁止直接 Push main／release/*，一律 PR、固定 Base／Head／候選 Merge Tree、獨立覆核及管理授權、合併後遠端 SHA／Tree 讀回；平台保護可用或條件改變時停止沿用例外並重新驗收。流程補償不等同平台保護，不降低產品安全、L0～L4、AQG、CI、發布門檻，也不把未執行項目或既有阻擋標記為通過。
+平台支援時 main／release/* 必須啟用強制分支保護。免費私有庫確因方案限制無法啟用時，僅依 XK-DOC-0046 第 1.1 節的 13 項控制，經管理者核准並完成前後驗收後登記 `COMPENSATING_CONTROL_PASS`；須保存適用 Repository、分支、責任人、期限及複核條件。禁止直接 Push main／release/*，一律 PR、固定 Base／Head／候選 Merge Tree、獨立覆核及管理授權、合併後遠端 SHA／Tree 讀回；平台保護可用或條件改變時停止沿用例外並重新驗收。流程補償不等同平台保護，不降低產品安全、L0～L4、適用 CI／平台強制檢查及發布門檻，也不把未執行項目或既有阻擋標記為通過。
 
 V8 正式合併後，各產品於下次工程啟動強制讀取；不批次觸發全庫 CI/CD。原 V7 日常保存逐次授權、一般 DEV 逐案 Merge 及 DEV／SIT 由日常開發自動 release 的衝突解讀由 V8 取代，歷史來源保留。一般 DEV 整合依上述持續授權，其餘產品合併／發布與敏感原件複製、證據清理均不自動授權。

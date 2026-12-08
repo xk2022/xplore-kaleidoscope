@@ -3,7 +3,8 @@ id: XK-DOC-0018
 kind: document
 title: 知識庫變更紀錄
 status: confirmed
-version: "2.0"
+version: "2.1"
+source: "XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
 ---
 
 # 知識庫變更紀錄
@@ -13,6 +14,10 @@ version: "2.0"
 > **AI 階段判讀提示**：本知識庫自 **XK-KS-M6** 起已正式轉型為**「純 Markdown 企業規範庫（SSOT）」**，專供 AI Agent（如 Codex）跨儲存庫閱讀與遵守。早期 `M3`～`M5` 建立的 Python 檢索腳本、`12_data/` 結構與自動化 CI 已停用並保留為歷史紀錄，**AI 維護本庫時無須執行 Python 建庫、重算雜湊或觸發自動化檢查**。
 
 ---
+
+## INFRA-002 V9 候選（2026-12-08）
+
+方案 C 方向與候選修訂已核准：[DEC0007](10_decisions/2026-12-08-infra-002-v9.md) 將 L3 改為工具無關正式發布證據驗收，停止獨立 AQG／Publisher 依賴；保留完整品質／安全／實際 Required Checks、V8 保存與 DEV 授權及歷史結果。僅公司文件候選、另待 main 合併核准及讀回；未生效前維持 V8，不代表產品發布或阻擋解除。以下各輪為歷史紀錄，不全域改寫。
 
 ## XK-KS-M6（2026-12｜純 Markdown 規範庫轉型與 AI 跨庫對齊）
 
