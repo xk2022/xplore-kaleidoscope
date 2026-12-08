@@ -3,8 +3,8 @@ id: XK-DOC-0060
 kind: document
 title: 公司文件工作索引
 status: confirmed
-version: "1.0"
-source: "doc/README.md"
+version: "1.1"
+source: "XK-DEC-0007 候選; doc/README.md"
 visibility: internal
 indexable: true
 ---
@@ -31,3 +31,7 @@ indexable: true
 | **交辦 Codex 開發任務**    | [Codex 任務單](../11_templates/codex-task.md) · [全部範本](../11_templates/README.md)                                             | 複製後明確填入允許修改範圍、素材、互動邊界、交付層級與驗收指令。         |
 | **系統上線與維運（R05）**  | [APP 維運規範](../07_operations/app-operations-standard.md) · [APP 部署規範](../06_engineering/app-deployment-standard.md)          | 核對健康檢查、日誌無憑證規範、每日加密備份與上線前還原演練。             |
 | **查正式決議及歷史版本**   | [決議總覽](../10_decisions/README.md) · [歷史快照](../doc/99_archive/README.md)                                                   | 從現行採用方案回查原始決議依據與歷史版本紀錄。                           |
+
+## 品質驗收候選路由
+
+[DOC0046 §4.1 L3 證據契約](../06_engineering/development-workflow.md#41-l3-正式發布證據驗收)／[§4.2 狀態](../06_engineering/development-workflow.md#42-狀態契約與發布判定)與[DEC0007 精確部分取代](../10_decisions/2026-12-08-infra-002-v9.md)為本 V9 候選；另行公司 main 合併核准、實際合併及讀回前維持 V8。GitHub 證據、實際 Required Checks、產品安全、環境及發布授權分開核對，歷史 AQG／CI／403 結果不可改寫。

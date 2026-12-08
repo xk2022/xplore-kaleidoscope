@@ -3,8 +3,8 @@ id: XK-DOC-0001
 kind: document
 title: 探索萬象科技公司知識庫
 status: confirmed
-version: "2.3"
-source: "XK-DEC-0006; XK-DEC-0005 未被取代部分"
+version: "2.4"
+source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 ---
 
 # 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
@@ -15,7 +15,7 @@ source: "XK-DEC-0006; XK-DEC-0005 未被取代部分"
 本儲存庫為**探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）**之唯一正式規範庫（Single Source of Truth, SSOT）。所有 AI Agent（如 Codex）與協作者在本庫維護文件，或於其他程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）進行開發、設計與提案時，一律以本庫確認（`confirmed`）文件為最高執行準則。
 
 > **AI 進入本庫第一步（Mandatory First Step）**：  
-> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。本次 [INFRA-002 V8](06_engineering/development-workflow.md) 依 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md) 完成公司文件 PR 合併後生效；生效後下次工程啟動強制讀取。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／Squash Merge為持續授權；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
+> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。本分支 [V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 為已核准方案 C 的文件候選，尚無本次 main 合併授權；實際合併及讀回前仍遵守 V8。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／Squash Merge為持續授權；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
 
 ---
 
@@ -33,7 +33,7 @@ source: "XK-DEC-0006; XK-DEC-0005 未被取代部分"
 | **`07_operations/`**  | [營運作業](07_operations/README.md)（`XK-DOC-0009`）       | [APP 維運規範 v1.0](07_operations/app-operations-standard.md)（`XK-DOC-0043`，健康檢查、無憑證日誌、每日加密備份與還原演練）。                                                                                                                                                                                                                                                                                                                                                                     |
 | **`08_projects/`**    | [專案總覽與索引](08_projects/README.md)（`XK-DOC-0010`）   | [XK 公司官網](08_projects/official-website/overview.md)（`XK-PRJ-0001`）、[技術案例](08_projects/case-studies/overview.md)與[作品展示對照表](08_projects/case-studies/landing-pages.md)（`XK-DOC-0052`，對應 Showcase Hub 23 件作品）。                                                                                                                                                                                                                                                            |
 | **`09_knowledge/`**   | [知識條目](09_knowledge/README.md)（`XK-DOC-0011`）        | [公司文件工作索引](09_knowledge/work-index.md)（`XK-DOC-0060`，依具體工作場景快速查找唯一對應規範）。                                                                                                                                                                                                                                                                                                                                                                                              |
-| **`10_decisions/`**   | [決議紀錄](10_decisions/README.md)（`XK-DOC-0012`）        | `Confirmed` / `TODO Pending` 狀態規則與正式決議文件（`XK-DEC-0001`～`XK-DEC-0004`；**同一議題以後續決議為準**）。                                                                                                                                                                                                                                                                                                                                                                                  |
+| **`10_decisions/`**   | [決議紀錄](10_decisions/README.md)（`XK-DOC-0012`）        | `Confirmed` / `TODO Pending` 狀態規則與正式決議文件（`XK-DEC-0001`～`XK-DEC-0006`，另有 V9 候選 `XK-DEC-0007`；**同一議題以後續決議為準**）。                                                                                                                                                                                                                                                                                                                                                                                  |
 | **`11_templates/`**   | [工作範本](11_templates/README.md)（`XK-DOC-0013`）        | 接案串接總表、[網站需求單](11_templates/website-brief.md)、[提案與報價單](11_templates/proposal-and-quotation.md)、[Codex 任務單](11_templates/codex-task.md)與[驗收與交接單](11_templates/acceptance-and-handoff.md)（**唯讀母版，複製至個案庫後填寫**）。                                                                                                                                                                                                                                        |
 
 ---
@@ -58,6 +58,8 @@ source: "XK-DEC-0006; XK-DEC-0005 未被取代部分"
 2. **歷史與原稿**：早期 M1／M2 原始中英文文件集中封存於 `doc/99_archive/`，僅供歷史溯源，AI 嚴禁直接引用作為現行規範；`12_data/` 與 `13_automation/` 保留為結構化參考資料。
 3. **事實誠實原則**：部署成功、展示預覽或本機測試通過，均不等於正式商業上線或全部驗收關閉；任何指標與狀態必須具備可核對之實測證據。
 
-## INFRA-002 V8 執行入口
+## V8 正式治理與 V9 候選入口
 
-[任務、分支與合併 v1.8](06_engineering/development-workflow.md) 定義強制GitHub保存、一般DEV持續整合及Release獨立管理授權；[工程持久化 v1.1](06_engineering/engineering-persistence.md) 定義必要工程／驗收紀錄。已確認、未變且有效的外部整合基線沿用，未知不冒充PASS。工作區不是唯一交付，WIP／FAIL／BLOCKED也須在安全條件成立後保存。V8不自動解除產品安全、法律、合約或發布阻擋，不批次觸發全庫CI/CD；正式生效以實際公司PR合併及遠端讀回為據。
+[任務、分支與合併 v1.9 候選](06_engineering/development-workflow.md) 定義強制GitHub保存、一般DEV持續整合及Release獨立管理授權；[工程持久化 v1.2 候選](06_engineering/engineering-persistence.md) 定義必要工程／驗收紀錄。已確認、未變且有效的外部整合基線沿用，未知不冒充PASS。工作區不是唯一交付，WIP／FAIL／BLOCKED也須在安全條件成立後保存。V8不自動解除產品安全、法律、合約或發布阻擋，不批次觸發全庫CI/CD；正式生效以實際公司PR合併及遠端讀回為據。
+
+V9 候選只將 L3 改為工具無關正式發布證據驗收，停止獨立 AQG／Publisher 依賴；實際 Required Checks、完整測試、安全、發布授權與 L4 保留。[差異及精確部分取代](10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異) 不代表已生效或產品已發布。

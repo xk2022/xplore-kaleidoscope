@@ -3,8 +3,8 @@ id: XK-DOC-0012
 kind: document
 title: 決議紀錄
 status: confirmed
-version: "1.3"
-source: "doc/98_decisions/README.md"
+version: "1.4"
+source: "XK-DEC-0007 候選; doc/98_decisions/README.md"
 related:
   - XK-DEC-0001
   - XK-DEC-0002
@@ -12,6 +12,7 @@ related:
   - XK-DEC-0004
   - XK-DEC-0005
   - XK-DEC-0006
+  - XK-DEC-0007
 ---
 
 # 決議紀錄
@@ -37,7 +38,8 @@ related:
 | **`XK-DEC-0004`** | [2026-11-26 Logo V2.0 母稿決議](2026-11-26.md) | XK Logo V2.0 母稿、色彩（黑／金／藍）、字標及數位尺寸（取代 V1.0）               |
 
 | **`XK-DEC-0005`** | [2026-12-06 INFRA-002 V7](2026-12-06.md) | 八分支、方案C、純文件與補償控制；衝突授權部分由V8後決議取代 |
-| **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 強制GitHub保存、一般DEV持續整合預授權、Release各自核准、有效基線復用 |
+| **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 已依 PR #42 生效；強制GitHub保存、一般DEV持續整合預授權、Release各自核准、有效基線復用 |
+| **`XK-DEC-0007`** | [INFRA-002 V9 候選](2026-12-08-infra-002-v9.md) | 方案 C 已核准；工具無關 L3、停止獨立 AQG；候選待公司 main 合併核准，未生效 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 
@@ -49,4 +51,8 @@ related:
 
 ## INFRA-002 V8 正式管理核准與發布狀態
 
-[DEC0006](2026-12-08-infra-002-v8.md) 為本輪新正式管理決議，管理核准已成立；公司文件正式生效以本次PR實際合併main的merged_at（Asia/Taipei）及遠端讀回記錄，不預填未發生時間。只部分取代DEC0005衝突授權，不整份廢止V7／補償／安全規則；尚未滿足遠端安全Gate時如實保留未發布，不把政策核准冒稱已上線。
+[DEC0006](2026-12-08-infra-002-v8.md) 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 合併並完成遠端讀回，V8 於 2026-12-08T01:03:42+08:00 正式生效。其只部分取代 DEC0005 衝突授權，不整份廢止 V7／補償／安全規則；本輪 V9 的候選及尚未取得 main 合併授權狀態另列下節，不回改 V8 已完成事實。
+
+## V9 候選與生效邊界
+
+DEC0007 配號已核對正式索引、全庫及 Git 歷史，未與既有1～6衝突；本分支僅登記候選。V8 已於 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 合併並讀回；V9 須另取得公司 main 合併授權，實際合併及讀回前維持 V8。DEC0005／0006 歷史正文不改，精確部分取代僅列於新決議，不整份標 superseded。
