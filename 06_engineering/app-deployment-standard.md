@@ -1,13 +1,14 @@
 ---
 id: XK-DOC-0041
 kind: document
-title: APP 部署規範 v1.3
+title: APP 部署規範 v1.4
 status: confirmed
-version: "1.3"
-source: "XK-DEC-0006; doc/04_engineering/app-deployment-standard.md"
+version: "1.4"
+source: "XK-DEC-0007; XK-DEC-0006; doc/04_engineering/app-deployment-standard.md"
 decision:
   - XK-DEC-0003
   - XK-DEC-0006
+  - XK-DEC-0007
 related:
   - XK-DOC-0023
   - XK-DOC-0040
@@ -16,7 +17,7 @@ visibility: internal
 indexable: true
 ---
 
-# APP 部署規範 v1.3
+# APP 部署規範 v1.4
 
 [原始文件](../doc/04_engineering/app-deployment-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-deployment-standard.md)
 
@@ -51,11 +52,11 @@ indexable: true
 
 ## 3. 標準發布與驗收流程（Release Gate）
 
-1. **CI 與分支觸發**：依 [XK-DOC-0046 v1.8](development-workflow.md)／INFRA-002 V8，main、dev、sit、uat 與一般工作分支的 Push／PR／Merge 不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格；每次晉升、執行遠端 CI/CD、套件發布與部署，須有對應環境的獨立管理授權並鎖定候選 SHA／Tree／適用 Digest。一般 DEV 持續整合授權及環境已啟用不代表 release/dev 或其他 release 授權；UAT／PROD 必須分別人工核准。核准範圍內才可自動化執行，main 不部署。本條取代 V7 僅依 DEV/SIT 環境啟用即自動部署的推定，原文及歷史授權由 Git 保留。
+1. **發布證據、CI 與分支觸發**：依 [XK-DOC-0046 v1.9](development-workflow.md)／INFRA-002 V9，L3 為正式發布證據驗收，依適用證據及獨立覆核判定，不以 GitHub Actions 或 AQG Publisher 為通用必要工具。平台實際強制 Required Checks 仍須通過，不得關閉、刪除、繞過或偽造；無法滿足時保留具體阻擋並另提管理決策。main、dev、sit、uat 與一般工作分支的 Push／PR／Merge 不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格；每次晉升、實際執行遠端 CI/CD、套件發布與部署，須有對應環境的獨立管理授權並鎖定候選 SHA／Tree／適用 Digest。一般 DEV 持續整合授權及環境已啟用不代表 release/dev 或其他 release 授權；UAT／PROD 必須分別人工核准。核准範圍內才可自動化執行，main 不部署。本條保留 V8 對 V7 自動晉升推定的修正，原文及歷史授權由 Git 保留；V9 補正僅於公司文件 PR 實際合併 main 並遠端讀回後生效，之前繼續遵守 V8。
 2. **容器與網路隔離**：容器映像鎖定 `commit SHA` 或 `digest`；`PROD` 採用 Docker Compose，由反向代理統一處理 HTTPS 與路由，應用與資料庫置於內部私有網路（**資料庫嚴禁對公網開放**）。
 3. **機密管理**：各環境獨立設定檔與機密，連線字串及 API 金鑰一律透過平台機密管理（Secrets）注入，嚴禁寫入程式碼庫。
 4. **發布前檢查與發布後驗證**：發布前須先確認備份狀態、Flyway Migration 相容性與 Rollback 回復方案；發布後必須依序執行 `/actuator/health`、`/api/v1/status` 及核心業務流程 Smoke Test。
-5. **留存交付紀錄**：完整記錄部署版本、環境、時間、驗收結果及回復方式。未通過驗證前，不得標示正式上線。
+5. **留存交付紀錄**：完整記錄部署版本、環境、時間、驗收結果及回復方式；依 [測試與發布](testing-and-release.md) 分開記錄 L3、發布就緒與實際 L4／發布結果。`L3_PASS` 不等於 `L4_PASS` 或 `RELEASED`，未通過適用 L4 驗收不得標示發布完成或正式上線。正式 L3 結果與固定證據保存於對應 PR 或授權 GitHub 驗收紀錄；文字紀錄不得冒稱平台原生 Checks。
 6. **子網域命名建議**：依個案確認，建議各環境獨立主機名稱（例如 `<app>-demo.xplorekaleidoscope.com`，**此為命名示例，非已開通網址**）。
 
 ## 關聯文件與決議

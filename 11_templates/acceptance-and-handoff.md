@@ -3,8 +3,8 @@ id: XK-DOC-0055
 kind: document
 title: 驗收與交接單
 status: confirmed
-version: "1.0"
-source: "doc/06_templates/acceptance-and-handoff.md"
+version: "1.1"
+source: "XK-DEC-0007; doc/06_templates/acceptance-and-handoff.md"
 related:
   - XK-DOC-0047
   - XK-DOC-0043
@@ -30,7 +30,7 @@ indexable: false
 | 正式頁尾內容與署名           | 款式、品牌名稱、年份及署名回連符合需求單；正式產物已移除展示標示、方案代碼與返回 Showcase 入口         | ＿＿           | ＿＿           |
 | 正式頁尾操作                 | 桌面與手機逐一點選本款連結，確認地圖指向正確門市、聯絡及導覽抵達約定目的地；手機署名獨立一行且清晰可讀 | ＿＿           | ＿＿           |
 
-[正式客戶網站頁尾規格](../06_engineering/testing-and-release.md#正式客戶網站頁尾)
+[正式客戶網站頁尾規格](../06_engineering/testing-and-release.md#2-正式客戶網站頁尾與署名規範)
 
 | 工程檢查       | 實際指令／工作流程 | 結果／紀錄 |
 | -------------- | ------------------ | ---------- |
@@ -40,10 +40,13 @@ indexable: false
 
 各項分別記錄通過、失敗、未執行或未配置；後兩者補上原因。
 
+發布驗收依 [XK-DOC-0046 第4.1節 L3 正式發布證據契約](../06_engineering/development-workflow.md)，必要證據以固定連結保存於 PR 或授權 GitHub 驗收紀錄；不強制指定工具，文字不冒稱平台原生 Checks。本 V9 補正於公司文件 PR 合併 main 並讀回後生效，之前依 V8。
+
 ## 交接紀錄
 
 - 本機啟動指令與預覽網址：＿＿。
-- 提交、PR、合併版本與 CI 證據：＿＿。
+- 提交、PR、合併版本與正式驗收證據（實際 CI 若有，另記結果；未執行不得填 `CI_PASS`）：＿＿。
+- 分別記錄 `L3_PASS`、`RELEASE_READY`、`L4_PASS`、`RELEASED` 的適用性與實際結果：＿＿。L3 通過但 L4 未執行時不得稱發布完成；歷史 AQG 狀態不得直接改列 `L3_PASS`。
 - 實際發布環境、版本、網址及發布後檢查：＿＿。
 - 尚待處理項目、影響、負責人與期限：＿＿。
 - 驗收結論、確認人與日期：＿＿。接手人與後續維護入口：＿＿。

@@ -3,9 +3,9 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.8"
-source: "XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未被取代條文; XK-DOC-0068 v1.1"
-decision: [XK-DEC-0005, XK-DEC-0006]
+version: "1.9"
+source: "XK-DEC-0007 候選; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.2"
+decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007]
 related:
   - XK-DOC-0008
   - XK-DOC-0017
@@ -15,9 +15,11 @@ related:
   - XK-DOC-0068
 ---
 
-# 任務、分支與合併｜INFRA-002 V8
+# 任務、分支與合併｜INFRA-002 V9 候選
 
-依 [XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，負責人正式核准 V8 強制 GitHub 持久化及一般 DEV 持續整合預先授權。本版於本次公司文件 PR 實際合併 main 時正式生效，以 GitHub merged_at 換算 Asia/Taipei 記錄；管理核准已成立，未合併不得冒稱正式發布。V7、方案 C 及歷史授權由 [XK-DEC-0005](../10_decisions/2026-12-06.md) 與 Git 歷史保留，未被下表取代的分支、安全、驗收及 Release-only 文件同步規則繼續有效。
+依 [XK-DEC-0007 候選](../10_decisions/2026-12-08-infra-002-v9.md)，負責人已核准品質驗收去工具依賴化方案 C。**本 v1.9 為 V9 候選，僅已核准候選修訂與安全保存，未取得公司 main 正式合併授權；實際合併並遠端讀回前，仍以 [V8 正式快照 v1.8](https://github.com/xk2022/xplore-kaleidoscope/blob/e0c6c6fadedf897463291f8dc8cf82a515de15e1/06_engineering/development-workflow.md) 執行。** 後續正式生效時間以實際公司文件 PR 的 merged_at（Asia/Taipei）及讀回記錄為據，不預填發布。
+
+V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 寫入依賴，改以 §4.1 正式發布證據驗收承接品質門檻；不建立 Publisher、GitHub App、PAT 或其他憑證。V8 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 生效的保存、DEV 持續授權、分支、Release 分權與 Release-only 文件同步保持不變。下表沿用 V8；歷史決議及結果均保留。
 
 | 被取代的現行解讀 | V8 執行規則 |
 | --- | --- |
@@ -61,13 +63,15 @@ related:
 12. 補償控制不得宣稱平台強制保護。
 13. 不降低產品安全、L0～L4、AQG、CI、發布驗收要求。
 
+以上十三項控制正文與 V8 逐字保留；第13項的歷史「AQG」制度名稱在 V9 生效後，品質義務由 §4.1 的 L3 證據門檻承接，不再另設 AQG／Publisher 義務；「CI」仍指適用且實際執行或平台強制的檢查，不推定每次 Release 必跑 Actions。不得以此解讀降低任何適用品質門檻或改變補償範圍／期限。
+
 每次例外須保存可稽核紀錄：平台與方案限制的原生回應及時間、權限核對、Repository／可見性、適用分支、責任人與管理者、核准來源、起訖時間、複核條件，以及每筆 PR 的 Base／Head／候選 Merge Tree、獨立覆核、授權、必要原始證據索引、合併後遠端 Commit／Tree。一般 403、未登入或權限不足不能單獨當作方案限制；必須核對實際管理權限及平台功能／方案限制。敏感資料、客戶程式與原始工程證據留在各自授權的私有庫或隔離保存位置，公司庫僅登記必要治理範圍與索引。
 
 合併前先驗收限制證據、範圍、有效期限、固定來源、獨立覆核、管理授權及所有適用品質／安全門檻；全部通過後，僅得在已核准範圍執行該次 PR 合併。合併後必須從遠端重新讀取精確 SHA／Tree 並比對預期結果；前後驗收都通過才成立 `COMPENSATING_CONTROL_PASS`。未執行、證據不足、到期或任一不符不得先填 PASS；讀回不符立即停止後續合併及發布，保留失敗證據並交管理者處理。
 
 一般例外必填有限期限，核准後 30 日內且到期前複核，較短期限從其較短；不得自動續期。方案、可見性、權限、平台限制改變或發生非預期變更時，停止合併及發布並提前複核；Base／Head／候選 Merge Tree 或適用範圍改變，須重新驗收及核對授權。平台恢復支援時必須啟用保護並重新驗收，不能沿用補償狀態。此次公司與 Little Me 的範圍、責任人及更嚴期限登記於 [XK-DEC-0005](../10_decisions/2026-12-06.md)。
 
-`COMPENSATING_CONTROL_PASS` 只表示該次有限範圍的補償控制已驗收；流程控制不等同平台強制保護，不是 CI_PASS、AQG_PASS、客戶 UAT、Cloud V 或發布通過，也不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 等既有阻擋。既有 L0～L4、AQG、required checks、安全及發布規則繼續分別適用。
+`COMPENSATING_CONTROL_PASS` 只表示該次有限範圍的補償控制已驗收；流程控制不等同平台強制保護，不是 CI_PASS、L3_PASS、L4_PASS、客戶 UAT、Cloud V 或發布通過，也不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 等既有阻擋。L0～L4、平台實際強制 required checks、安全及發布規則繼續分別適用，補償不能替代 L3 證據驗收。
 
 ## 2. 版本晉升與修復
 
@@ -95,7 +99,7 @@ SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、
 
 開始時核對正確 Repository、GitHub 分支／Base SHA及 §3.1 的有效遠端安全基線，保存前檢查 staged／unstaged／untracked 與待推送歷史的敏感內容。禁止提交憑證、敏感資料或未授權客戶資料。具體安全保存阻擋或明確禁令仍適用；一般 Push 授權與 §2.1 DEV 整合授權不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 等產品限制，也不授權 Release、部署、採購或整合設定變更。
 
-依 [XK-DOC-0068 v1.1](engineering-persistence.md)，GitHub 為主要工程持久化平台。安全保存不以完整測試全綠為前置，也不另強制 Mirror、Bundle、ZIP 或 Google Drive 日常雙備份；必要紀錄須保存在 GitHub 或已授權持久位置，不能只留對話、工作區或即將到期 Artifact。Tag 用於核准版本里程碑，不要求每次保存建 Tag。
+依 [XK-DOC-0068 v1.2](engineering-persistence.md)，GitHub 為主要工程持久化平台。安全保存不以完整測試全綠為前置，也不另強制 Mirror、Bundle、ZIP 或 Google Drive 日常雙備份；必要紀錄須保存在 GitHub 或已授權持久位置，不能只留對話、工作區或即將到期 Artifact。Tag 用於核准版本里程碑，不要求每次保存建 Tag。
 
 必要成果尚未遠端保存時，記 ENGINEERING_PERSISTENCE_BLOCKED（相容舊 REMOTE_PERSISTENCE_BLOCKED），列具體對象、影響及補救；不得稱該成果已交付，但不連帶停止其他安全獨立工程。僅在不可重建內容或工作區失效風險等必要情況，採最小範圍且已授權的替代保存，不預設全庫打包或 Drive。額外保全只適用不可重建交付物、合約要求、重大遷移及必要營運備份，依其敏感性選授權媒介、完整性與必要還原檢查。
 
@@ -110,18 +114,60 @@ SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、
 若仍有具體安全保存阻擋，明列未保存成果、缺少的管理證據、受影響事件及最小補救；必要時採已授權的最小替代保存，避免工作區回收造成成果遺失。不擴大停住其他安全獨立工程，不以未知副作用為由擅改設定或增加費用。
 
 ## 4. 品質與 CI/CD
-L0 語法/Lint/型別、L1 單元/API 契約、L2 完整適用測試/Build/整合、L3 正式發布 PR 遠端品質門檻、L4 環境發布驗收。一般工作及異動分支可自行執行 L0–L2，但完整通過不再是 Push 前置條件；提交前安全檢查仍強制。release PR 必須完成適用 L0–L3，發布完成 L4。付款、退款、庫存、權限、派工、證照、Migration、共用模組、安全設定不得省略完整適用測試。公司純文件僅依 XK-DEC-0005 驗收規範衝突及遠端保存；格式、連結、索引使用時修正，不跑遠端 CI。
 
-四個明確 release ref 是 CI/CD 技術白名單，不是持續發布授權。僅在對應環境管理授權成立後，正式非 Draft release PR 才可依 opened/synchronize/reopened/ready_for_review 觸發必要 CI；合併後僅必要驗證及已核准部署。main、dev、sit、uat、一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD；Draft、Tag Push、schedule 不執行。workflow_dispatch 僅核准 release ref，須在 job 執行前檢查白名單、授權與成本；若平台要求預設分支存在 Workflow 才能 dispatch，不能為此擅自將 Workflow 放回 main，須採已核准 release PR／Push 或另核准控制方案。PR 驗證綁定最新 Head 與實際候選 Merge Tree，變更後重驗受影響範圍；不得偽造成功、繞過 required checks 或讓必要檢查因純文件排除永久等待。CI cancel-in-progress:true，CD false，最小權限並隔離 Secrets；不可信 PR 不得取得部署憑證，外部平台不得監聽非 release 分支自動部署。DEV／SIT 部署亦須該次對應 Release／部署核准、環境已啟用、成本可控且品質通過，不能只因日常 DEV 預先授權就啟動；UAT／PROD 各自人工核准。未對齊庫保留既有阻擋。
+L0 語法／Lint／型別、L1 單元／API 契約、L2 完整適用測試／Build／整合、**L3 正式發布證據驗收**、L4 實際目標環境發布驗收。L0～L2、L4 完整適用範圍不變。一般工作及異動分支可自行執行 L0～L2，但完整通過不是安全 Push 的前置條件；一般 DEV 整合仍須滿足 §2.1。release 驗收須完成適用 L0～L3；發布完成須有 L4。付款、退款、庫存、權限、派工、證照、Migration、共用模組、安全設定不得省略完整適用測試。公司純文件按授權驗收規範衝突、必要差異及遠端保存，不跑非必要遠端 CI；不將公司文件候選審查當產品 L3／L4 通過。
 
-AQG：CI 額度或環境阻擋時記錄 BLOCKED_CI，申請等效隔離驗證，保存命令、原始結果、SHA/Tree/Digest、環境與 checksum，獨立覆核、負責人核准；AQG_PASS 不等於 CI_PASS，須有正式相容 required checks 機制，禁止繞過保護、掩蓋失敗或安全阻擋。未滿足必要門檻不得發布。
+### 4.1 L3 正式發布證據驗收
+
+L3 不限定測試執行工具。GitHub Actions、Codex Cloud、Codex Desktop、本機 Docker、NAS 或其他核准隔離環境均可產生證據；須證明實際執行、來源與產物一致、安全隔離，以及對發布目標的適用性。缺少目標差異驗證不能以「在另一環境成功」代替。對同一固定候選，逐項核對：
+
+| 必核項目 | 必要證據與阻擋判定 |
+| --- | --- |
+| 適用 L0～L2 | 全部適用測試／Build／整合已通過；列適用範圍及不適用理由，測試缺失或失敗仍阻擋。 |
+| 固定來源 | 最新 Base SHA、Head SHA、實際候選 Merge Tree；來源改變重核候選及受影響驗收，不沿用浮動 HEAD。 |
+| 實際執行 | 測試命令、環境／工具版本、原始結果、時間、固定證據位置及適用 Hash；不能只寫結論。 |
+| 安全與隔離 | 掃描範圍、實際結果、未解決 finding 與適用性；未解除 HIGH 或既有安全阻擋仍阻擋，不以換工具解除。 |
+| 環境適用性 | 測試環境對發布目標的資源、架構、資料庫／權限／隔離及差異驗證；個別 CLOUD-V、容量及客戶 UAT 門檻依原要求。 |
+| 產物與失敗連續性 | 產物 SHA-256／Digest 與來源綁定、原始失敗、修正版本及有效重測；不適用產物須寫明理由，不能只省略。 |
+| 覆核與核准 | 獨立覆核及必要管理核准，對應精確候選與環境；日常 DEV 授權不等於 Release 授權。 |
+| 平台強制檢查 | 查明實際強制 Required Checks，全部符合；無法讀取為 UNKNOWN，不能視為未設定。無法滿足則記具體阻擋、另提管理決策，不關閉、刪除、繞過或偽造檢查。 |
+| 保護與補償 | 有效分支保護，或既有已核准且在有限範圍／期限內、完成前後驗收的十三項控制；流程補償不能冒稱平台強制保護或代替測試。 |
+| 發布風險 | 回滾、必要備份／還原證據及 Migration 相容性；明確不適用須有依據，重大風險未核准仍阻擋。 |
+| GitHub 持久化 | 正式 L3 結果保存在對應 PR 或授權 GitHub 驗收紀錄，連結固定 Commit／Tree／必要證據與產物 Hash；不可僅留對話、工作區或到期 Artifact。 |
+
+使用須合併後讀回的有限補償時，L3 分為合併前證據審查及合併後最終確認：先完成全部適用測試、安全、實際強制 Checks、獨立覆核、合併前控制及明確條件式合併授權，才可依授權合併；再核對合併後 SHA／Tree 與原候選、完成其餘補償驗收。兩階段皆符合才記最終 L3_PASS／RELEASE_READY，不預填合併後 PASS，也不將任何必要測試或平台強制檢查延到合併後。讀回不符立即保留失敗、停止發布並處理，不以文字紀錄代替實際控制。
+
+上述結果可記在 PR、留言或文件，但**不能宣稱這些文字就是平台原生 Checks／Statuses**。停止以 AQG 作為獨立正式發布驗收制度，不強制通用 AQG Publisher、AQG_PASS、`checks:write`／`statuses:write` 寫入機制，也不為此新增 App、PAT 或任何憑證。歷史 AQG 決議、核准、403、測試、失敗及結果原樣保留，不能批次映射或補認為 L3_PASS。
+
+### 4.2 狀態契約與發布判定
+
+以下狀態須綁定固定版本、證據範圍及實際發生的動作，不因文件撰寫完成或工具切換自動成立。
+
+| 狀態 | 唯一可表達的事實與限制 |
+| --- | --- |
+| PASS_LOCAL | 指定範圍本機驗證通過，不代表 DEV 整合、L3、平台 CI 或發布。 |
+| DEV_INTEGRATION_PASS | V8 §2.1 的適用驗收、PR／Squash 及 dev 遠端 SHA／Tree 讀回已完成；不授權 Release。 |
+| CI_PASS | 只有實際 CI 執行且通過才能使用，須連 Run／來源；未執行 CI 記 NOT_RUN，不得補成 CI_PASS。 |
+| COMPENSATING_CONTROL_PASS | 僅該次有限平台流程補償前後驗收通過，不能代替 CI、L3、L4 或發布授權。 |
+| L3_PASS | §4.1 全部適用證據、獨立覆核、必要核准、實際強制檢查與保護／有效補償均滿足；不是已部署或客戶驗收完成。 |
+| RELEASE_READY | L3_PASS，且精確候選／產物／目標環境的 Release 及部署等必要授權、備份／Migration／回滾與其他發布前置條件均已具備；尚未執行發布。 |
+| L4_PASS | 已在實際授權目標環境完成全部適用發布驗收，含健康／Smoke／主要流程及該環境必要門檻；測試環境或紙上推演不能代替。 |
+| RELEASED | 已完成對應核准範圍的實際發布操作，且 L4_PASS，保存版本／來源／產物／環境／時間／驗收與回滾紀錄；L3_PASS 單獨不成立。 |
+| BLOCKED_CI | 保留實際 CI 額度／環境／執行阻擋事實；是否阻擋發布逐項依缺失測試、適用 L3、平台強制檢查及個別產品條件判定，不能抹除或一律推定解除。 |
+| BLOCKED_SECURITY／RELEASE_HOLD | 保留具體安全或發布阻擋；無有效解除依據不得標 RELEASE_READY／RELEASED，也不因移除 AQG 解除。 |
+
+### 4.3 可選 CI 的技術白名單與授權
+
+GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工具。若個別產品／合約或平台實際強制檢查要求 CI，仍須滿足；無法滿足保留阻擋並另提管理決策。CI 停用但適用證據完整、符合 §4.1 及全部實際強制條件時，可判 L3_PASS，同時 CI 仍為 NOT_RUN／原 BLOCKED_CI，不冒稱 CI_PASS。本輪不恢復 Actions、不改保護／Workflow／整合設定。
+
+沿用 V8：四個明確 release ref 是 CI/CD 技術白名單，不是持續發布授權。選用遠端 CI 時，對應環境管理授權成立後，正式非 Draft release PR 才可依 opened/synchronize/reopened/ready_for_review 觸發必要檢查；合併後僅必要驗證及已核准部署。main、dev、sit、uat、一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD；Draft、Tag Push、schedule 不執行。workflow_dispatch 僅核准 release ref，須在 job 執行前檢查白名單、授權與成本；平台要求預設分支放 Workflow 時不能擅自放回 main，依已核准方案處理。PR 驗證綁定最新 Head／實際候選 Merge Tree；改變即重驗受影響範圍。CI cancel-in-progress:true、CD false、最小權限與 Secrets 隔離保持；不可信 PR 不得取得部署憑證，外部平台不監聽非 release 分支自動部署。DEV／SIT 亦須該次 Release／部署核准、環境啟用、成本可控且品質通過，UAT／PROD 各自人工核准。未對齊庫保留實際阻擋，不偽造 Checks 或以純文件排除使必要檢查永久等待。
 
 ## 5. 成本、證據與交付
 新增現金支出 NT$0，禁止自動升級、採購、修改計費；依核准額度設定熔斷，具體百分比另核准，無法確認零支出則停止非必要遠端運算。延續 INFRA-001 三項各降至少 80% 目標（非已達標）。一般 CI 報告/Build Artifact 1 天，PR/失敗 trace 3 天的既有設定沿用，不要求永久保存全部歷史 Artifact。必要結果、失敗與有效重測對應、來源版本及驗收摘要留在 GitHub Commit／PR／版本紀錄；必要摘要不得只依賴即將到期 URL。依 XK-DOC-0068，額外保全限不可重建交付物、合約要求、重大遷移與必要營運備份；實際發布需可取回的已驗收產物、備份與回滾，不以 Git Tag 代替。既有原件、失敗或不可重建產物不因本次修訂自動刪除；受合約、法律保留及營運規範要求者依原要求辦理。
 
 每次任務必須保存 Task ID、需求與修改範圍、主要修改及原因、Base／Head／Tree、工作分支及 Commit URL、實際測試命令／環境／結果、原始失敗／修正／有效重測、獨立覆核、PR／Merge 紀錄、Artifact Hash（適用時）、阻擋／未執行／後續工作及回滾方式。必要紀錄不得只存在對話、工作區或即將到期 Artifact；依 DOC0068 必要範圍，不無差別永久保存重複日誌。
 
-保存、DEV 整合、其他合併、Release／CI／部署仍為不同授權；一般保存與符合 §2.1 的 DEV 整合依 V8 持續授權直接執行，其餘取得適用明確授權後才執行。公司文件 PR 不跑 CI/CD，僅驗收規範衝突與遠端保存／讀回；公司 main 仍需公司文件合併授權，本次 V8 文件發布已取得該授權。既有庫遷移不刪歷史、不改寫 Git、不自動解除產品阻擋。
+保存、DEV 整合、其他合併、Release／CI／部署仍為不同授權；一般保存與符合 §2.1 的 DEV 整合依 V8 持續授權直接執行，其餘取得適用明確授權後才執行。公司文件 PR 不跑 CI/CD，僅驗收規範衝突與遠端保存／讀回；公司 main 仍需公司文件合併授權；V8 原發布授權不延伸為本次 V9 main 合併授權，V9 須另取得正式發布核准。既有庫遷移不刪歷史、不改寫 Git、不自動解除產品阻擋。
 
 相關：[工程入口](README.md)、[部署](app-deployment-standard.md)、[測試發布](testing-and-release.md)、[雲端候選](cloud-hosting-standard.md)、[AGENTS](../AGENTS.md)。
 
