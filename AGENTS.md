@@ -24,7 +24,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部�
 
 ## 2. 跨庫執行最高紅線
 
-1. **最小權限與授權邊界**：僅修改任務授權範圍；一般安全保存與符合 [V8 DEV 條件](06_engineering/development-workflow.md#21-一般-dev-持續整合預先授權) 的 PR／Squash Merge 至 dev 已有持續授權，不重問。公司 main、其他異動分支、所有 Release／CI／部署／採購仍依各自授權，明確整合禁令不得繞過。
+1. **最小權限與授權邊界**：僅修改任務授權範圍；一般安全保存與符合 [V8 DEV 條件](06_engineering/development-workflow.md#21-一般-dev-持續整合預先授權) 的 PR／Merge Commit 至 dev 已有持續授權，不重問。公司 main、其他異動分支、所有 Release／CI／部署／採購仍依各自授權，明確整合禁令不得繞過。
 2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **重大變更須有管理依據**：涉及 `R01～R06` 服務定義、新政策、未核准 pending 轉正式或跨庫架構遷移時先取得核准；已明確核准決策直接落文，不重複審批。
@@ -37,7 +37,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部�
 
 依 [XK-DOC-0046 v1.9 候選](06_engineering/development-workflow.md) 與 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md)，V8 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 正式生效；V9 候選不改此既有事實。所有任務從 GitHub 已保存來源開發；結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 遠端獨立工作分支並讀回 SHA／Tree、提供 URL。WIP／FAIL／BLOCKED 在安全條件成立後也須保存；不把本機、對話或即將到期 Artifact 當唯一紀錄。一般保存不逐案請示，禁止憑證、敏感及未授權客戶資料入 Git。
 
-一般 DEV 完成適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，自動 Push、PR 至 dev、Squash Merge 及遠端 dev SHA／Tree 讀回；任務單 Merge 留白不推翻此持續授權。禁止直接 Push dev、Force Push、改寫共享歷史或刪工作分支。Base／Head 改變先重核候選與受影響驗收；不合格成果保存工作分支，不稱 DEV PASS。發布或法律 hold 與 DEV 整合分別判斷，明確整合禁令及實際安全問題不略過。
+一般 DEV 完成適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，自動 Push、PR 至 dev、Merge Commit 及遠端 dev SHA／Tree 讀回；任務單 Merge 留白不推翻此持續授權。禁止直接 Push dev、Force Push、改寫共享歷史或刪工作分支。Base／Head 改變先重核候選與受影響驗收；不合格成果保存工作分支，不稱 DEV PASS。發布或法律 hold 與 DEV 整合分別判斷，明確整合禁令及實際安全問題不略過。
 
 main／dev／sit／uat／一般工作分支的 Push、PR、Merge 均不觸發 CI/CD。日常 DEV 授權不含 release/dev；四個 release 的晉升、CI/CD、套件與各環境部署須對應管理授權，UAT／PROD 分別人工核准，不因環境曾啟用而自動發布。保存不等於 Release 授權。
 

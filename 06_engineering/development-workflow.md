@@ -3,7 +3,7 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.9"
+version: "1.10"
 source: "XK-DEC-0007 候選; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.2"
 decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007]
 related:
@@ -24,7 +24,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | 被取代的現行解讀 | V8 執行規則 |
 | --- | --- |
 | 每次工程 Push 都要人工核准 | 一般工程安全 Commit／工作分支 Push 為持續授權且強制執行；具體安全或明確個案禁令仍須處理。 |
-| 一般 DEV PR／Merge 逐案請示，任務單 Merge 空白即禁止 | 符合 §2.1 的普通 DEV 整合依本決議預先授權，自動 PR／Squash Merge 至 dev。 |
+| 一般 DEV PR／Merge 逐案請示，任務單 Merge 空白即禁止 | 符合 §2.1 的普通 DEV 整合依本決議預先授權，自動 PR／Merge Commit 至 dev。 |
 | DEV／SIT 只要環境啟用且 CI 通過就可由日常開發自動晉升 | 所有 release 晉升及 CI/CD 須先取得對應環境管理授權；日常 DEV 授權不含 release/dev。 |
 | 每輪重新查全部外部整合 | 依 §3.1 建一次性管理基線；已確認、未變更且有效的證據沿用。 |
 | 本機路徑或即將到期 Artifact 可作唯一交付 | GitHub 保存並讀回 SHA／Tree及 URL，必要紀錄持久保存；依 DOC0068 保留必要範圍。 |
@@ -77,16 +77,16 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 
 分支路徑是版本模型，不是 Release 授權。一般 DEV 持續整合只涵蓋工作分支到 dev；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
 
-正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。工作分支到異動分支或 doc 到 main 採 Squash；環境晉升採 Merge Commit。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
+正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採 Merge Commit（保留來源祖先關係）；doc/* 至 main 維持 Squash Merge。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
 
 ### 2.1 一般 DEV 持續整合預先授權
 
-本決議持續授權一般 DEV 工程，不再逐案請示工作分支 Push、dev PR 或 Squash Merge；本授權不涵蓋公司 main、sit／uat、release 或產品發布。執行條件與順序：
+本決議持續授權一般 DEV 工程，不再逐案請示工作分支 Push、dev PR 或 Merge Commit；本授權不涵蓋公司 main、sit／uat、release 或產品發布。執行條件與順序：
 
 1. 明確任務、Repository、修改範圍及工作分支；完成全部適用本機 L0～L2及必要安全檢查，保存實際命令、環境、結果與原失敗／有效重測。
 2. 完成獨立覆核，固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。
-3. 自動 Commit、受控 Push 獨立工作分支並讀回；建立 PR 至 dev，以本決議作持續合併授權來源，核對必要 checks 後自動 Squash Merge。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。
-4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Squash Merge、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。
+3. 自動 Commit、受控 Push 獨立工作分支並讀回；建立 PR 至 dev，以本決議作持續合併授權來源，核對必要 checks 後自動 Merge Commit。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。
+4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Merge Commit、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。
 
 未通過適用驗收的成果仍依 §3 安全保存於工作分支，標 WIP／FAIL／BLOCKED，不稱 DEV 整合通過。產品安全、法律、合約及發布阻擋與 DEV 整合分別判定：發布 hold 不自動等於 DEV 整合禁令，也不因 DEV 合併自動解除；若 finding 實際影響本次整合安全或存在明確整合禁令，禁止自動合併，保留原因與最小補救。不得以標籤重新分類掩蓋安全問題。
 
@@ -146,7 +146,7 @@ L3 不限定測試執行工具。GitHub Actions、Codex Cloud、Codex Desktop、
 | 狀態 | 唯一可表達的事實與限制 |
 | --- | --- |
 | PASS_LOCAL | 指定範圍本機驗證通過，不代表 DEV 整合、L3、平台 CI 或發布。 |
-| DEV_INTEGRATION_PASS | V8 §2.1 的適用驗收、PR／Squash 及 dev 遠端 SHA／Tree 讀回已完成；不授權 Release。 |
+| DEV_INTEGRATION_PASS | V8 §2.1 的適用驗收、PR／Merge Commit 及 dev 遠端 SHA／Tree 讀回已完成；不授權 Release。 |
 | CI_PASS | 只有實際 CI 執行且通過才能使用，須連 Run／來源；未執行 CI 記 NOT_RUN，不得補成 CI_PASS。 |
 | COMPENSATING_CONTROL_PASS | 僅該次有限平台流程補償前後驗收通過，不能代替 CI、L3、L4 或發布授權。 |
 | L3_PASS | §4.1 全部適用證據、獨立覆核、必要核准、實際強制檢查與保護／有效補償均滿足；不是已部署或客戶驗收完成。 |
@@ -178,3 +178,7 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
 各 release 完成後，從 main 建立 doc/任務編號-主題，僅帶入該次發布必要文件（需求、架構、API、測試、驗收、版本、來源 SHA/Tree、Digest 如適用、部署與回滾），經授權 PR Squash Merge。doc/* 為文件同步載體，不是獨立的產品發布同步觸發條件。禁止整支程式分支合併 main，禁止帶入程式、Workflow、憑證、客戶個資或建置產物。各環境紀錄獨立，禁止覆蓋已驗收 PROD 紀錄；未發布候選及失敗紀錄留在原分支，不冒充發布成功。main 不執行 CI/CD；既有安全、發布阻擋與授權不變。
 
 完整 APP 文件目錄沿用 v1.4 建議，簡單專案按需裁減。公司正式規範庫及純文件庫不具產品 release 流程，仍依文件 PR 與負責人授權更新 main；不為此建立 release 分支。公司文件僅驗收規範衝突及遠端保存。
+
+## Merge 策略補充（2026-12-08）
+
+依負責人核准，程式工作分支至 dev、sit、uat 使用 PR Merge Commit（雙親，非 fast-forward），環境晉升維持 Merge Commit，doc/* 至 main 維持 Squash Merge。此規則取代歷史決議中程式整合採 Squash 的要求，不追溯重做已合併 PR、不改寫歷史、不刪分支。合併後核對固定候選 Tree、兩個父提交及來源 Head 可達性；既有授權、安全、品質、回同步及 Release-only 規則不變。回同步仍採選擇性 Cherry-pick 或獨立 PR，不整支反向合併。

@@ -28,7 +28,7 @@ related:
 
 修正前基線 [XK-DOC-0046 v1.6](https://github.com/xk2022/xplore-kaleidoscope/blob/2ce2aa497bc9b5eb75b113dd0f98afb67ecdada4/06_engineering/development-workflow.md) 已以 GitHub 為工程持久化來源，並有一般 CI 報告／Build Artifact 1 日、PR／失敗 trace 3 日的短期保存設定。本案不是取消一項既有通用 Drive 強制規定，而是限縮「完整原始工程」「重大交付」「原始證據持久封存」及遠端保存失敗替代方案的適用範圍，避免其被擴張成日常全部歷史檔案雙重備份。
 
-V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為強制義務，並預先授權符合條件的一般 DEV PR／Squash Merge；取代先前將其一律解讀為逐案核准的條文。八分支治理、main 純文件、release-only CI/CD、分支保護／已核准補償控制、必要證據與額外保全範圍及產品驗收門檻保留；所有 release 晉升、CI/CD、套件發布與部署仍須取得對應環境的獨立管理授權。
+V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為強制義務，並預先授權符合條件的一般 DEV PR／Merge Commit；取代先前將其一律解讀為逐案核准的條文。八分支治理、main 純文件、release-only CI/CD、分支保護／已核准補償控制、必要證據與額外保全範圍及產品驗收門檻保留；所有 release 晉升、CI/CD、套件發布與部署仍須取得對應環境的獨立管理授權。
 
 ## 二、正式統一條文
 
@@ -81,7 +81,7 @@ V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為�
 
 同一問題可能同時涉及保存、整合及發布，必須分別列明原因。例如，必要回滾映像或正式 DB 備份缺失，同時構成相應保存與發布阻擋；真實憑證、未釐清安全 finding 或客戶資料問題仍按 [資料保護](../00_governance/security-policy.md) 處理，不能改列「可選歷史封存」後解除。產品安全、法律、合約與發布限制須獨立判定，不因一般 DEV 整合解除，也不一律等同所有 DEV 整合禁令；明確禁止整合或影響適用整合驗收的成果不得合併。
 
-一般 DEV 成果完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，依 V8 持續授權自動 PR／Squash Merge 至 dev，讀回遠端 dev SHA／Tree；不得直接 Push dev、改寫共享歷史或刪除工作分支。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過者保存於工作分支；DEV 整合不授權晉升 release/dev 或其他 release 環境。
+一般 DEV 成果完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，依 V8 持續授權自動 PR／Merge Commit 至 dev，讀回遠端 dev SHA／Tree；不得直接 Push dev、改寫共享歷史或刪除工作分支。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過者保存於工作分支；DEV 整合不授權晉升 release/dev 或其他 release 環境。
 
 歷史來源無法回收仍誠實記為 `SOURCE_RECOVERY_BLOCKED`／NOT ATTESTED；新實作不得冒充舊原件。只有當目前工作或必要驗收確實依賴該缺失來源時，才阻擋相應工作；不擴大為所有產品或所有工程的通用停止條件。
 

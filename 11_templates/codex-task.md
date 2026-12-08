@@ -17,7 +17,7 @@ indexable: false
 
 [原始文件](../doc/06_templates/codex-task.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/codex-task.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
-> **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；符合0046 §2.1的普通 DEV PR／Squash Merge 至 dev 亦為持續授權，不因 Push／PR／Merge 欄位留白而禁止或重問。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
+> **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；符合0046 §2.1的普通 DEV PR／Merge Commit 至 dev 亦為持續授權，不因 Push／PR／Merge 欄位留白而禁止或重問。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。
 
@@ -55,7 +55,7 @@ indexable: false
 | 本機預覽 | ＿＿     | 啟動方式與預覽環境＿＿ |
 | Push     | V8一般安全保存持續授權；個案禁令＿＿ | 遠端與獨立工作分支＿＿ |
 | 建立 PR  | 普通DEV依V8；其他授權＿＿ | base／head＿＿ |
-| Merge    | 符合V8 §2.1的dev Squash預先授權；其他＿＿ | 固定Base／Head／Merge Tree、獨立覆核、適用驗收／保護及整合禁令＿＿ |
+| Merge    | 符合V8 §2.1的dev Merge Commit預先授權；其他＿＿ | 固定Base／Head／Merge Tree、獨立覆核、適用驗收／保護及整合禁令＿＿ |
 | Release／CI／套件發布 | 對應環境管理核准＿＿；日常DEV授權不含release/dev | 候選／版本／產物／ref＿＿ |
 | 部署     | 各環境獨立核准＿＿ | 平台、環境、候選及網址＿＿ |
 
@@ -70,7 +70,7 @@ indexable: false
 
 ## GitHub 持久化（必填）
 
-記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般保存不逐案請示，普通DEV依V8條件自動PR／Squash Merge並讀回dev SHA／Tree；失敗成果標WIP／FAIL／BLOCKED留工作分支。main/dev/sit/uat／工作分支的Push、PR、Merge不跑CI/CD；所有release另取對應環境管理授權。外部一次性有效基線可沿用，只有設定／權限變更、證據失效或異常時重核；403不等於無整合。具體未保存成果記ENGINEERING_PERSISTENCE_BLOCKED（相容REMOTE_PERSISTENCE_BLOCKED），列缺少證據與最小補救，不重問已成立授權。
+記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般保存不逐案請示，普通DEV依V8條件自動PR／Merge Commit並讀回dev SHA／Tree；失敗成果標WIP／FAIL／BLOCKED留工作分支。main/dev/sit/uat／工作分支的Push、PR、Merge不跑CI/CD；所有release另取對應環境管理授權。外部一次性有效基線可沿用，只有設定／權限變更、證據失效或異常時重核；403不等於無整合。具體未保存成果記ENGINEERING_PERSISTENCE_BLOCKED（相容REMOTE_PERSISTENCE_BLOCKED），列缺少證據與最小補救，不重問已成立授權。
 
 ## V8 必要工程紀錄（沿用此任務單，不新增管理平台）
 

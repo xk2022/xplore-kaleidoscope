@@ -71,11 +71,11 @@ indexable: true
 - **發布完成留存項目**：每次發布必須完整記錄**發布環境、精確 `commit SHA`、實際部署執行紀錄（採用 CI/CD 時附 Run URL）、公開或測試網址與主要流程實測結果**；容器交付須記錄映像 `digest`，涉及資料庫變更須一併記錄 Flyway `migration` 版本及相容的 Rollback 回復方式。
 - **必要產物與營運備份**：不可重建交付物、合約要求、重大遷移及必要營運備份依 XK-DOC-0068 額外保全；發布所需已驗收映像必須實際可取回，正式資料庫備份與還原演練依 [APP 維運規範](../07_operations/app-operations-standard.md) 執行。僅有原始碼、Commit 或 Tag，不能代替實際映像、資料庫備份或還原／回滾實測。
 - **保存與發布分別判定**：GitHub 受控保存與遠端讀回完成，只代表對應工程成果已持久保存；不等於 CI、客戶 UAT 或發布通過。可選歷史封存未完成不得單獨阻擋一般工程；必要測試、安全、隔離、來源／產物、Migration、備份還原、回滾或發布授權未滿足，仍保留實際發布阻擋，不得改列可選封存後解除。
-- **DEV 整合與發布驗收分離**：依 [XK-DOC-0046 v1.9](development-workflow.md)，一般 DEV 完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，使用持續授權 PR／Squash Merge 至 dev 並讀回遠端 SHA／Tree，不再逐案請示。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過成果安全保存於工作分支，不冒稱 DEV 整合通過；產品安全、法律、合約及發布限制獨立判定，不因 DEV 整合解除，也不一律作為所有 DEV 整合禁令。此授權不包括任何 release 晉升、CI/CD、套件發布或部署。
+- **DEV 整合與發布驗收分離**：依 [XK-DOC-0046 v1.10](development-workflow.md)，一般 DEV 完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，使用持續授權 PR／Merge Commit 至 dev 並讀回遠端 SHA／Tree，不再逐案請示。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過成果安全保存於工作分支，不冒稱 DEV 整合通過；產品安全、法律、合約及發布限制獨立判定，不因 DEV 整合解除，也不一律作為所有 DEV 整合禁令。此授權不包括任何 release 晉升、CI/CD、套件發布或部署。
 
 ## 關聯文件與決議
 
-- [APP 測試規範](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`） · [任務、分支與合併 v1.9](development-workflow.md)（`XK-DOC-0046`） · [工程持久化與證據保存 v1.2](engineering-persistence.md)（`XK-DOC-0068`）
+- [APP 測試規範](app-testing-standard.md)（`XK-DOC-0044`） · [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`） · [任務、分支與合併 v1.10](development-workflow.md)（`XK-DOC-0046`） · [工程持久化與證據保存 v1.2](engineering-persistence.md)（`XK-DOC-0068`）
 - [部署決議](../10_decisions/2026-11-20.md) · [APP 決議](../10_decisions/2026-11-25.md)
 
 ## AI 交付前自檢清單（Release & Footer Checklist）
@@ -90,7 +90,7 @@ indexable: true
 
 ## INFRA-002 V9 候選發布門檻
 
-依 [XK-DOC-0046 v1.9](development-workflow.md)、[V8 決議](../10_decisions/2026-12-08-infra-002-v8.md) 及 [V9 候選決議](../10_decisions/2026-12-08-infra-002-v9.md)，main 純文件；main、dev、sit、uat 及一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格，晉升及執行仍須取得對應環境的獨立管理授權；日常 DEV 整合或環境已核准啟用均不自動授權 release/dev 或其他 release，UAT／PROD 維持各自人工發布核准。此條取代 V7「DEV/SIT 已核准啟用即自動部署」的授權推定；原文及歷史授權由 Git 保留。
+依 [XK-DOC-0046 v1.10](development-workflow.md)、[V8 決議](../10_decisions/2026-12-08-infra-002-v8.md) 及 [V9 候選決議](../10_decisions/2026-12-08-infra-002-v9.md)，main 純文件；main、dev、sit、uat 及一般工作分支的 Push／PR／Merge 均不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格，晉升及執行仍須取得對應環境的獨立管理授權；日常 DEV 整合或環境已核准啟用均不自動授權 release/dev 或其他 release，UAT／PROD 維持各自人工發布核准。此條取代 V7「DEV/SIT 已核准啟用即自動部署」的授權推定；原文及歷史授權由 Git 保留。
 
 L3 改為正式發布證據驗收，完整清單與狀態契約以 [XK-DOC-0046 §4.1](development-workflow.md#41-l3-正式發布證據驗收) 及 [§4.2](development-workflow.md#42-狀態契約與發布判定) 為權威；不限定 GitHub Actions，亦可採 Codex Cloud／Desktop、本機 Docker、NAS 或其他核准隔離環境。全部適用 L0～L2、安全、來源／產物與目標環境適用性、原失敗／有效重測、獨立覆核、必要管理核准及 GitHub 固定證據仍須實際滿足。GitHub Actions 為可選執行方式；本案不恢復 Actions、不更改任何保護設定。平台實際強制 Required Checks 仍須通過，不得停用、刪除、繞過或偽造；無法滿足時保留具體阻擋，另提管理決策。
 
