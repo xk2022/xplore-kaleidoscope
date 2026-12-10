@@ -45,6 +45,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 | 儲存庫                                | 定位與公開網址                                             | 狀態與管理邊界                                                       |
 | :------------------------------------ | :--------------------------------------------------------- | :------------------------------------------------------------------- |
 | **`xk2022/xplore-kaleidoscope`**      | 公司規範庫與品牌資產（本庫）                               | 唯讀規範基準（SSOT），嚴禁寫入真實客戶資料或憑證。                   |
+| **`xk2022/company-brain-docs`**       | AI 部門團隊派工與日常文件（派工路由、員工名冊、SOP、範本） | 依[公司文件存放分工](00_governance/repository-authority-split.md)（`XK-DOC-0070`）分工；兩庫衝突時以本庫 `confirmed` 文件為準。 |
 | **`xk2022/xk-website`**               | 官方企業形象網站（`https://xplorekaleidoscope.com`）       | `production` 持續維護（保留既有 Repo 名稱，不觸發改名或 DNS 變更）。 |
 | **`xk2022/xk-website-showcase`**      | 中央作品展示中心（`https://xplorekaleidoscope.com`）       | 集中託管 23 件展示作品（採公開來源與 SHA-256 靜態快照雙軌發布）。    |
 | **`xk2022/xk-ai-business-assistant`** | 自有產品：企業文件問答助理（`XK-PRJ-0002` / `R06`）        | 內部試辦與問答驗收階段，尚未開放正式商業訂閱。                       |

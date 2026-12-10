@@ -1,0 +1,51 @@
+---
+id: XK-DOC-0070
+kind: document
+title: 公司文件存放分工（company-brain-docs 與 xplore-kaleidoscope）
+status: confirmed
+version: "1.0"
+source: "董事長陳祿元 2026-12-11 指示"
+approved_by: "董事長陳祿元"
+approved_on: "2026-12-11"
+effective_on: "2026-12-11"
+related:
+  - XK-DOC-0001
+  - XK-DOC-0002
+  - XK-DOC-0017
+  - XK-DOC-0022
+  - XK-DOC-0023
+visibility: internal
+---
+
+# 公司文件存放分工
+
+> **生效日期**：2026-12-11（Asia/Taipei）｜**核准人**：董事長陳祿元
+> 本文件記錄董事長 2026-12-11 指示：AI 部門團隊的派工與日常文件，以 [xk2022/company-brain-docs](https://github.com/xk2022/company-brain-docs) 為準；所有開發準則與公司規範，以 xk2022/xplore-kaleidoscope（本庫）為準。
+
+## 1. 分工原則
+
+1. **AI 部門團隊的派工與日常文件**：以 `xk2022/company-brain-docs` 為準。
+2. **所有開發準則與公司規範**：以 `xk2022/xplore-kaleidoscope` 為準。
+
+## 2. 各庫存放內容
+
+| 儲存庫 | 存放內容 | 代表文件（現行） |
+| :-- | :-- | :-- |
+| **[xk2022/company-brain-docs](https://github.com/xk2022/company-brain-docs)** | AI 部門團隊派工路由、員工名冊與角色職責、日常作業 SOP、部門子手冊與工作範本（含合約範本樣板） | `CONSTITUTION.md`、`GM_ROUTING_MANUAL.md`、`AGENTS.md`（IT 開發鐵律）、`STAFF_ROSTER.md`、`AI_TEAM_STRUCTURE.md`、`sales-dept/`、`marketing-dept/`、`ops-dept/` |
+| **xk2022/xplore-kaleidoscope（本庫）** | 工程準則、發布規範、定價決策、資料保護、AI 使用規範，及其他正式公司規範與決議 | [AGENTS.md](../AGENTS.md)、[任務、分支與合併](../06_engineering/development-workflow.md)、[測試、交付與發布](../06_engineering/testing-and-release.md)、[定價策略](../03_services/pricing.md)、[資料保護](security-policy.md)、[AI 使用](ai-usage-policy.md)、[決議紀錄](../10_decisions/README.md) |
+
+## 3. 衝突時的優先順序
+
+- 兩庫文件內容衝突時，以 **xk2022/xplore-kaleidoscope 內 `status: confirmed` 之文件為準**。
+- `company-brain-docs` 的草稿或待確認文件，不得覆寫本庫 confirmed 規範。
+- 本庫內部同一議題有先後決議時，仍依[決議紀錄](../10_decisions/README.md)「後決議優先原則」判斷。
+- 發現衝突無法判定時，不自行裁決，標註待確認並請示董事長。
+
+## 4. 共通紅線（不變）
+
+- 兩庫皆不得寫入憑證、密碼或權杖；客戶個資依[資料保護](security-policy.md)及董事長指定位置存放。
+- 本分工只決定文件存放位置與依據來源，不改變合併、發布、部署及支出的既有核准權限。
+
+## 5. 對應連結
+
+- `company-brain-docs` 於 `GM_ROUTING_MANUAL.md` 與 `AGENTS.md` 同步加註本分工及本文件連結。
