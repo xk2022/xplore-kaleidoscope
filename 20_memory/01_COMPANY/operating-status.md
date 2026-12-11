@@ -1,16 +1,16 @@
 # XKSYSTEM 公司即時營運狀態快照 (operating-status.md)
 
-* **最後更新時間**：2026-12-11 17:57 (Asia/Taipei)
+* **最後更新時間**：2026-12-11 18:29 (Asia/Taipei)
 * **更新者**：GROK GM
 * **系統狀態**：🟢 雙庫重構完成，正式進入營運就緒狀態（Ready for Production Tasks）
 
 ---
 
 ## 一、 營運與財務健康快報 (Executive Snapshot)
-* **進行中專案數**：1 案（合成測試案）
-* **進行中工單 (`02_TASKS/active`)**：1 件（XKS-2026-0001）
+* **進行中專案數**：2 案（合成測試案 1、真實客戶售前 1）
+* **進行中工單 (`02_TASKS/active`)**：2 件（XKS-2026-0001、XKS-2026-0002）
 * **待仲裁收件匣 (`00_INBOX/pending`)**：0 件
-* **待董事長簽核 (`04_APPROVALS/pending`)**：0 件
+* **待董事長簽核 (`04_APPROVALS/pending`)**：1 件（APR-2026-0002 Little Me 三階粗估報價）
 * **本月累計 AI 成本**：$0.00 USD
 * **營運觀察指標**：並行追蹤「`0031` 有效時薪」與「AI 專案毛利率（觀察紅線 ≥ 75%）」
 
@@ -21,15 +21,17 @@
 | 編號 | 專案／任務名稱 | 來源 | 當前狀態 | 主責角色 | 下一步關鍵動作 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `XKS-2026-0001` ／ `PROJ-2026-001-yongsheng-cnc` | 永盛精密官網改版（**合成測試案**，嚴禁外寄） | direct | **Stage 3B 進行中（已建倉 xk-corp-yongsheng-cnc，正透過 gpt-relay 派交 Codex）** | GM（DESIGN／ARCHITECT 視角） | 董事長裁示：建倉與倉名、詢價車儲存方式、pageSize／rfqs 差異、是否派工 Codex；客戶版草案仍待檢視 |
+| `XKS-2026-0002` ／ `PROJ-2026-002-little-me` | Little Me 品牌官網＋B2C 購物商城＋營運後台（全新客戶，聯絡人張芷菱） | secretary（首席私人管家轉交） | **售前 Stage 1／2 草案完成，APR-2026-0002 待批示（APPROVAL_PENDING）** | GM（SALES／DESIGN／OPS 視角） | 董事長批示主推方案（建議 B）與 Q1–Q4（含 2027-01-05 後開發載體）；核准前不寄送、不建倉 |
 
 ---
 
 ## 三、 近期重要治理決議 (Recent Governance Decisions)
+* **[2026-12-11]** Little Me 依董事長指示以全新客戶立案（`XKS-2026-0002`），不引用歷史紀錄；子手冊 `/ops-dept/pricing-and-legal.md`、`/marketing-dept/proposal-template.md` 缺漏，報價採 80% 草稿，待董事長確認。
 * **[2026-12-11]** 完成 `company-brain-docs`（v2.0.0）與 `xplore-kaleidoscope` 雙庫重構定案：確立 `XK-DOC-0070 v1.1` 兩庫＋獨立專案倉架構、`XK-DOC-0023` 方案 B 憑證存 Drive 留連結、以及 `XK-DOC-0046 v1.11` 授權 GM 直接寫入 `20_memory/**`。
 
 ---
 
 ## 四、 跨對話工作記憶摘要 (GM Session Handover Checkpoint)
-* **已完成事項**：完成企業法典重構、雙庫衝突決斷與 `20_memory/` 初始化；`XKS-2026-0001` 立案、Stage 1、Stage 2、APR-2026-0001 核准（方案 B）與客戶版草案；Stage 3A 設計規格、API 契約與 Stage 3B Codex 派工單已入庫（合成測試演練）。
-* **未完成事項**：Stage 3B 前置裁示（建倉、倉名、詢價車儲存方式、命名差異、Codex 派工）；客戶版草案檢視；簽核單 Q1–Q6；客戶 12 項待確認清單。
-* **下一步工作**：等待董事長裁示；核准前不建立專案 Repo、不啟動 Codex。
+* **已完成事項**：完成企業法典重構、雙庫衝突決斷與 `20_memory/` 初始化；`XKS-2026-0001` 立案、Stage 1、Stage 2、APR-2026-0001 核准（方案 B）與客戶版草案；Stage 3A 設計規格、API 契約與 Stage 3B Codex 派工單已入庫（合成測試演練）。另完成 `XKS-2026-0002`（Little Me）立案、Stage 1 PRD 草案、Stage 2 三階報價與 APR-2026-0002 呈核。
+* **未完成事項**：Stage 3B 前置裁示（建倉、倉名、詢價車儲存方式、命名差異、Codex 派工）；客戶版草案檢視；簽核單 Q1–Q6；客戶 12 項待確認清單。APR-2026-0002 與 Q1–Q4 批示；Little Me 客戶 16 項待確認。
+* **下一步工作**：等待董事長裁示；核准前不建立專案 Repo、不啟動 Codex。Little Me 待批示後起草客戶版提案（不寄出）。
