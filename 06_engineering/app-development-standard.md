@@ -1,13 +1,14 @@
 ---
 id: XK-DOC-0042
 kind: document
-title: APP 開發規範 v1.2
+title: APP 開發規範 v1.3
 status: confirmed
-version: "1.2"
-source: "XK-DEC-0006; doc/04_engineering/app-development-standard.md"
+version: "1.3"
+source: "XK-DEC-0009; XK-DEC-0006; doc/04_engineering/app-development-standard.md"
 decision:
   - XK-DEC-0003
   - XK-DEC-0006
+  - XK-DEC-0009
 related:
   - XK-DOC-0023
   - XK-DOC-0040
@@ -17,7 +18,7 @@ related:
   - XK-DOC-0066
 ---
 
-# APP 開發規範 v1.2
+# APP 開發規範 v1.3
 
 [原始文件](../doc/04_engineering/app-development-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-development-standard.md)
 
@@ -54,7 +55,7 @@ xk-app-<topic>/
 ├── infrastructure/
 ├── tests/e2e/
 ├── docs/
-├── .github/workflows/
+├── .github/workflows/        # 選配：骨架階段可省略，授權後由 ci/* 加入（XK-DEC-0009 R4）
 ├── compose.yaml
 ├── compose.dev.yaml
 ├── compose.prod.yaml
@@ -97,3 +98,7 @@ xk-app-<topic>/
 - [ ] 是否優先沿用 `xk-base`、`xk-upms` 與 `xk-adm` 底座，且業務程式碼內無散落的 `@Value` 硬編碼？
 - [ ] 是否維持單租戶優先，且未在未經審議的情況下自行實作微服務或自建 JWT 認證？
 - [ ] `.env` 與任何真實 API Key、密碼是否已排除於 Git 版控之外（僅保留 `.env.example`）？
+
+## 版本修訂紀錄｜v1.3（2026-12-11）
+
+- 依董事長 2026-12-11 拍板（[XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md) R4）：第 2 節目錄結構中 `.github/workflows/` 改為骨架階段選配（可省略，授權後由 `ci/*` 加入），並依 [XK-DOC-0048 v1.3 §2.1](website-project-readme-template.md) 專案類型目錄適用表辦理；其餘不變。

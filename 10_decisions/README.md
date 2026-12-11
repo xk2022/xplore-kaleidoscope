@@ -3,8 +3,8 @@ id: XK-DOC-0012
 kind: document
 title: 決議紀錄
 status: confirmed
-version: "1.5"
-source: "XK-DEC-0007 候選; doc/98_decisions/README.md"
+version: "1.6"
+source: "XK-DEC-0009; XK-DEC-0007 候選; doc/98_decisions/README.md"
 related:
   - XK-DEC-0001
   - XK-DEC-0002
@@ -14,6 +14,7 @@ related:
   - XK-DEC-0006
   - XK-DEC-0007
   - XK-DEC-0008
+  - XK-DEC-0009
 ---
 
 # 決議紀錄
@@ -41,6 +42,7 @@ related:
 | **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 已依 PR #42 生效；強制GitHub保存、一般DEV持續整合預授權、Release各自核准、有效基線復用 |
 | **`XK-DEC-0007`** | [INFRA-002 V9 候選](2026-12-08-infra-002-v9.md) | 方案 C 已核准；工具無關 L3、停止獨立 AQG；候選待公司 main 合併核准，未生效 |
 | **`XK-DEC-0008`** | [2026-11-30 共用模組架構決議](2026-11-30-shared-modules.md) | 共用模組沿用 BASE／UPMS／ADM、版本化 Library、產品獨立部署與資料隔離、LeadFlow 首案驗證、SSO 暫緩（SM-001／SM-002；原誤編 `XK-DEC-0005`，2026-12-11 重編） |
+| **`XK-DEC-0009`** | [2026-12-11 GitHub 與分支治理修訂](2026-12-11-git-governance-fixes.md) | 三級寫入矩陣、Stage 3 順序、單帳號覆核格式、骨架 workflows 選配、目錄適用表、九卡 SOP 邊界、三庫關閉 Squash／Rebase、分支與 Commit 命名統一、兩邊並記；追認當日 9 筆 B 級直推；索引並轉正 DEC-2026-1211-01～05；R8 跳過未改；候選，待 PR 合併生效 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 
@@ -57,3 +59,7 @@ related:
 ## V9 候選與生效邊界
 
 DEC0007 配號已核對正式索引、全庫及 Git 歷史，未與既有1～6衝突；本分支僅登記候選。V8 已於 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 合併並讀回；V9 須另取得公司 main 合併授權，實際合併及讀回前維持 V8。DEC0005／0006 歷史正文不改，精確部分取代僅列於新決議，不整份標 superseded。
+
+## 2026-12-11 GitHub 與分支治理修訂與 20_memory 裁示轉正
+
+[DEC0009](2026-12-11-git-governance-fixes.md) 記錄董事長 2026-12-11 逐題拍板的 GitHub 與分支治理修訂（R1–R7、R9–R10、延伸確認 1–2；**R8 跳過、DEC0005 未改**），並依 R10「兩邊並記」索引及轉正 `20_memory/01_COMPANY/decisions/` 之 `DEC-2026-1211-01`～`05`。DEC0009 配號已核對正式索引與全庫，無衝突（既有為 0001～0008）；本分支僅登記候選，須取得董事長 `CHAIRMAN-APPROVED <SHA>` 並以 `--merge` 實際合併讀回後生效，生效前維持現行 XK-DOC-0046 v1.11。

@@ -3,16 +3,19 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.11"
-source: "XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
-decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007]
+version: "1.12"
+source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
+decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0009]
 related:
   - XK-DOC-0008
   - XK-DOC-0017
   - XK-DOC-0023
   - XK-DOC-0041
   - XK-DOC-0047
+  - XK-DOC-0048
+  - XK-DOC-0049
   - XK-DOC-0068
+  - XK-DOC-0071
 ---
 
 # 任務、分支與合併｜INFRA-002 V9
@@ -41,9 +44,9 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | release/uat | UAT 發布 | 對應管理授權後才可執行 | UAT 當次人工發布核准及品質通過後 |
 | release/prod | Production 發布 | 對應管理授權後才可執行 | PROD 當次人工發布核准及品質通過後 |
 
-完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND、Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
+完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND 採精簡版（main + dev + feat/*）；Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD（專案類型對照見 §1.4）。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
 
-工作分支採 feat/任務編號-主題、fix/任務編號-主題、doc/任務編號-主題、ci/任務編號-主題、hotfix/任務編號-主題；舊 docs/* 保留歷史、不觸發 CI/CD。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 在平台支援強制分支保護時必須啟用；免費私有庫確因方案限制不能啟用時，僅得依下列 1.1 節經管理者核准並驗收補償控制。dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；所有分支禁止 Rebase 與 Force Push（依董事長 2026-12-11 裁示禁用 Rebase）。Commit 使用 Conventional Commits（feat:, fix:, docs:, ci:）。
+工作分支統一採 `<type>/<XS或XKS編號>-<slug>`（type 限 feat、fix、doc、ci、hotfix；XS 為工單編號，如 doc/XS-62-git-governance-fixes；XKS 為客戶案編號，如 feat/XKS-2026-0002-auth-skeleton；slug 為小寫英數與連字號之簡短主題）；舊 docs/*、feature/* 及舊「任務編號-主題」命名保留歷史、不觸發 CI/CD，不追溯改名。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 在平台支援強制分支保護時必須啟用；免費私有庫確因方案限制不能啟用時，僅得依下列 1.1 節經管理者核准並驗收補償控制。dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；所有分支禁止 Rebase 與 Force Push（依董事長 2026-12-11 裁示禁用 Rebase）。Commit 統一使用 Conventional Commits（`<type>(<scope>): <摘要>`，type 為 feat、fix、docs、ci、chore、refactor、test；scope 與工單編號可置於括號或句尾，如 `docs(governance): …（XS-62）`）；舊「[任務編號][狀態] 說明」格式停用，不追溯改寫歷史。
 
 ### 1.1 免費私有庫平台保護補償（本次新方案 B）
 
@@ -73,6 +76,50 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 
 `COMPENSATING_CONTROL_PASS` 只表示該次有限範圍的補償控制已驗收；流程控制不等同平台強制保護，不是 CI_PASS、L3_PASS、L4_PASS、客戶 UAT、Cloud V 或發布通過，也不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 等既有阻擋。L0～L4、平台實際強制 required checks、安全及發布規則繼續分別適用，補償不能替代 L3 證據驗收。
 
+### 1.2 三級寫入矩陣與新倉初始化例外（XK-DEC-0009 R1／R9）
+
+依董事長 2026-12-11 裁示，寫入路徑分三級；本節為 `xplore-kaleidoscope/20_memory/**` 直推 `main` 的正式依據，解除 v1.11 註記之「另案處理」。
+
+| 級別 | 範圍 | 寫入方式 | 條件 |
+| --- | --- | --- | --- |
+| **A 級** | `xplore-kaleidoscope` 的 `20_memory/**` 動態記憶區 | 授權 GM 直推 `main` | 僅限 `20_memory/**`；Commit 採 Conventional Commits；不得夾帶任何 B 級檔案；既有凍結範圍（如 `02_TASKS/legacy/`）非董事長另行裁示不得修改；零憑證、零個資、零華威／遠雄資料 |
+| **B 級** | 本庫 `status: confirmed` 規範（`20_memory/**` 以外之全部文件，含 `10_decisions/`）、`company-brain-docs` 全庫、其他純文件庫 | 一律 `doc/<XS或XKS編號>-<slug>` 分支 → PR → `main` | 獨立覆核依 §1.3；董事長核准後以標準 Merge Commit（`--merge`）合併；AI 代理不得自行合併；禁止直推、Force Push |
+| **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（§2.1 預先授權範圍內） | 符合 §2.1；禁止直推 `dev`／`main`；`main` 維持純文件，release 另依 §2 與環境管理授權 |
+
+**追認**：2026-12-11 當日 9 筆 B 級直推（`xplore-kaleidoscope`：`a27bc1d`、`208c61d`；`company-brain-docs`：`1bc6046`、`6f5628a`、`3a4bc76`、`175d2c2`、`ad6dfa6`、`0c486cf`、`ace7d98`）由董事長於本輪補追認（後 3 筆於 22:05 追加），明細見 [XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；自本版生效後 B 級不再有直推例外。
+
+**新倉初始化 1 次直推例外（R9）**：新建專案倉（空倉）於建倉當下，建倉者得對預設分支直推**僅 1 次**初始化提交，內容限 `README.md`、`AGENTS.md`、LICENSE、`.gitignore` 等文件類檔案；程式骨架一律經 PR #1 進 `dev`（精簡版同）。須記錄該初始 Commit SHA；不適用既有倉、不得夾帶程式功能、不得觸發 CI/CD、仍禁 Force Push，其後一律依 A／B／C 級路徑。
+
+### 1.3 單帳號 PR 覆核格式（XK-DEC-0009 R3）
+
+所有 AI 角色共用單一 GitHub 帳號 `xk2022`，平台不允許作者自按 Approved，且免費私有庫無法強制分支保護；因此「獨立覆核」以 PR COMMENT 為依據，不以 GitHub Approved 綠勾為依據：
+
+1. **覆核留言固定首行**：`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`。ROLE 為覆核角色（如 QA、SECURITY、ARCHITECT）；Head SHA 為被覆核的 PR Head 完整 SHA；結論僅 PASS 或 FAIL；「GATE2 隔離」表示覆核角色與撰寫角色隔離、非自審。其後各行列硬證據（指令、結果、檢查項）。
+2. **Head SHA 變動即失效**：PR Head 變更後，舊覆核留言不再適用，須就新 Head 重新留言。
+3. **董事長核准**：董事長核准以 PR COMMENT `CHAIRMAN-APPROVED <SHA>` 記錄，`<SHA>` 須等於合併時的 PR Head SHA。
+4. **合併條件**：B 級 PR 須有對應該 Head SHA 的 PASS 覆核與 `CHAIRMAN-APPROVED <SHA>`，並以 `--merge` 合併；AI 代理不得自行合併。
+
+### 1.4 專案類型分支對照表（XK-DEC-0009 R9／延伸確認 2）
+
+| 專案類型 | 預設分支集 | 說明 |
+| --- | --- | --- |
+| APP、SHOP、SAAS | 完整八分支（`main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod`）＋工作分支 | 依 §1、§2 版本晉升 |
+| LP、CORP、BRAND | 精簡版：`main` + `dev` + `feat/*`（工作分支，type 仍依 §1 之 `<type>/<編號>-<slug>`） | 無預設 sit／uat／release 分支；若需 CI/CD 發布，須另經管理授權補建對應 release 分支，不得由精簡版推定發布授權 |
+| Showcase、BASE、ENGINE、共用庫 | 依核准需求裁減；共用庫另依 [XK-DOC-0071](shared-module-development-standard.md) | 套件發布須指定 release 分支與核准 |
+| 純文件庫（含本庫、`company-brain-docs`） | `main` + `doc/*` | 無 CI/CD；寫入依 §1.2 B 級 |
+
+### 1.5 骨架階段 workflows 選配（XK-DEC-0009 R4）
+
+骨架階段 `.github/workflows/` 為**選配**，可由網頁或建倉範本建立；不為 CLI Token 補開 `workflow` scope（維持最小權限），亦不得因骨架缺 workflow 檔阻擋 PR #1。真正 CI 僅在對應環境管理授權後，由 `ci/<XS或XKS編號>-<slug>` 分支加入，仍受 §4.3 技術白名單（僅 release ref）約束。
+
+### 1.6 Stage 3 專案倉與規格落點順序（XK-DEC-0009 R2）
+
+Stage 3 以後依序：**① 先開專案倉**（既有倉沿用，如 Little Me 沿用 `xk-shop-little-me`）→ **② 技術規格（PRD／架構／API／DB）移入專案倉 `docs/`**，總部庫（`xplore-kaleidoscope`）只留索引、不雙頭維護；商務報價、毛利核算、合約與審批單留總部庫 → **③ 工程師對著真實 repo 拆卡**。
+
+### 1.7 重大裁示兩邊並記（XK-DEC-0009 R10）
+
+重大裁示於 `20_memory` 保留日常討論過程（A 級）；定案後再經 B 級 PR 以 `XK-DEC-NNNN` 正式寫入 `10_decisions/`。`20_memory` 的 `DEC-2026-MMDD-NN` 為討論／執行紀錄，不單獨作為 confirmed 規範依據。
+
 ## 2. 版本晉升與修復
 
 分支路徑是版本模型，不是 Release 授權。一般 DEV 持續整合只涵蓋工作分支到 dev；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
@@ -84,7 +131,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 本決議持續授權一般 DEV 工程，不再逐案請示工作分支 Push、dev PR 或 Merge Commit；本授權不涵蓋公司 main、sit／uat、release 或產品發布。執行條件與順序：
 
 1. 明確任務、Repository、修改範圍及工作分支；完成全部適用本機 L0～L2及必要安全檢查，保存實際命令、環境、結果與原失敗／有效重測。
-2. 完成獨立覆核，固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。
+2. 完成獨立覆核（單帳號格式見 §1.3），固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。
 3. 自動 Commit、受控 Push 獨立工作分支並讀回；建立 PR 至 dev，以本決議作持續合併授權來源，核對必要 checks 後自動 Merge Commit。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。
 4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Merge Commit、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。
 
@@ -189,3 +236,14 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
 - §1 分支規則同步改為所有分支禁止 Rebase。
 - 本次僅修訂合併策略，不改動既有授權、安全、品質、回同步及 Release-only 規則；不追溯重做已合併 PR、不改寫歷史。
 - 本版未包含 `xplore-kaleidoscope/20_memory/**` 寫入權限之註記，該事項另案處理。
+
+## 版本修訂紀錄｜v1.12（2026-12-11）
+
+- 依董事長 2026-12-11 拍板（[XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；R1–R7、R9–R10、延伸確認 1–2；**R8 跳過，補償控制 §1.1 與 XK-DEC-0005 正文未改動**）：
+  - R1：新增 §1.2 三級寫入矩陣並追認當日 9 筆 B 級直推，補 v1.11 所註「20_memory 寫入權限另案處理」。
+  - R2：新增 §1.6 Stage 3 專案倉與規格落點順序。
+  - R3：新增 §1.3 單帳號 PR 覆核固定首行格式與 `CHAIRMAN-APPROVED <SHA>`；§2.1 第 2 項加註引用。
+  - R4：新增 §1.5 骨架階段 `.github/workflows/` 選配、不補開 `workflow` scope。
+  - R9：§1 分支命名統一為 `<type>/<XS或XKS編號>-<slug>`、Commit 統一 Conventional Commits；新增 §1.2 新倉初始化 1 次直推例外與 §1.4 專案類型分支對照表（延伸確認 2：CORP／LP／BRAND 精簡版、APP／SHOP／SAAS 八分支）。
+  - R10：新增 §1.7 兩邊並記。
+- 本版為 B 級文件，須經 `doc/XS-62-git-governance-fixes` PR 並由董事長留 `CHAIRMAN-APPROVED <SHA>` 後以 `--merge` 合併生效；不追溯改名既有分支或改寫歷史。
