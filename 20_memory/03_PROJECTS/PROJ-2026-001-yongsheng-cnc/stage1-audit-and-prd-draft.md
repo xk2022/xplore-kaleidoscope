@@ -98,7 +98,7 @@
 
 ## 八、 後續流程與紅線
 
-- **Stage 2（粗估報價與時程）**：**已於 2026-12-11 啟動並草擬完成**（`stage2-quote-and-schedule-draft.md`、簽核單 `04_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md`）；原規劃由 `OPS_AGENT` 依凍結版 PRD 草擬；**報價單與時程承諾一律進 `20_memory/04_APPROVALS/pending/`，標註【草稿】【待董事長核准後執行】**；財務基準 `XK-DOC-0031`（50/40/10），並行觀察 DEC-08（毛利 ≥ 75%、AI 成本 3%/5%）暫不硬熔斷。本階段**未產生任何金額**。
+- **Stage 2（粗估報價與時程）**：**已於 2026-12-11 啟動並草擬完成**（`stage2-quote-and-schedule-draft.md`、簽核單 `05_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md`）；原規劃由 `OPS_AGENT` 依凍結版 PRD 草擬；**報價單與時程承諾一律進 `20_memory/05_APPROVALS/pending/`，標註【草稿】【待董事長核准後執行】**；財務基準 `XK-DOC-0031`（50/40/10），並行觀察 DEC-08（毛利 ≥ 75%、AI 成本 3%/5%）暫不硬熔斷。本階段**未產生任何金額**。
 - 寄予傳產老闆的高單價提案書屬高價值正式提案，Stage 2 將另附【外部 AI 專家派工單】供董事長轉交。
 - 嚴禁對外寄送；客戶資料（電話、Email、地址、統編）嚴禁入庫。
 
@@ -110,7 +110,7 @@
 flowchart TD
   subgraph STAGE["階段推進（逐關簽核）"]
     S1["Stage 1 商機評估與 PRD 草案（已完成）"] --> D1{"董事長檢視裁示"}
-    D1 -->|"核准"| S2["Stage 2 報價與時程草擬（T4，進 04_APPROVALS/pending）"]
+    D1 -->|"核准"| S2["Stage 2 報價與時程草擬（T4，進 05_APPROVALS/pending）"]
     D1 -->|"退回補充"| S1
     S2 --> D2{"董事長核准報價與合約"}
     D2 -->|"核准"| S3["Stage 3 視覺與前端 Next.js"]

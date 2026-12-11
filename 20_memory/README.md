@@ -17,5 +17,5 @@
 | `02_TASKS/active/`、`blocked/`、`completed/` | 工單狀態機追蹤區（`XKS-YYYY-NNNN.yaml`） |
 | `02_TASKS/README.md`、`02_TASKS/legacy/` | 工單索引與歷史舊工單整併歸檔（`XS-N`，依專案分子資料夾；2026-12-11 XS-56） |
 | `03_PROJECTS/_TEMPLATE_PROJ-YYYY-NNN-slug/` | 客戶專案記憶夾與環境／Drive 憑證連結範本 |
-| `04_APPROVALS/pending/`、`history/` | 董事長待簽核事項與歷史簽核憑證 |
+| `05_APPROVALS/pending/`、`history/` | 董事長待簽核事項與歷史簽核憑證 |
 | `04_DAILY_LOG/` | 公司每日日誌（`YYYY-MM-DD.md`：日期、通話／對齊時段、拍板決策含 DEC 編號、派工與部門交接、進行中任務狀態、待辦事項；2026-12-11 XS-56 建立） |

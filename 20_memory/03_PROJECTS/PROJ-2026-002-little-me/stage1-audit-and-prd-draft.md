@@ -267,7 +267,7 @@ stateDiagram-v2
 
 ## 十二、 後續流程與紅線
 
-- **Stage 2**：已同步草擬 `stage2-pricing-and-schedule.md` 與簽核單 `04_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md`，**【待董事長核准後執行】**。
+- **Stage 2**：已同步草擬 `stage2-pricing-and-schedule.md` 與簽核單 `05_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md`，**【待董事長核准後執行】**。
 - PRD 於客戶答覆第十節後凍結；凍結後變更一律走 Change Request。
 - 全程零對外寄送；本檔不得整份轉寄客戶（客戶版另行起草並經董事長核准）。
 - 2027-01-05 前之程式開發一律經 `gpt-relay` 交 Codex 並附 `AGENTS.md` 開發鐵律；分支合併一律標準 Merge Commit（`--merge`），禁用 Squash／Rebase。

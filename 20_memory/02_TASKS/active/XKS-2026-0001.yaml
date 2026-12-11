@@ -36,7 +36,7 @@ budget_and_cost:
     - "並行觀察（DEC-08，暫不硬熔斷）：預估毛利率 >= 75%；AI 成本 3% 黃燈 / 5% 紅燈（報價確認後才可計算）"
 
 governance:
-  approval_required: true # 觸及報價與合約紅線；Stage 2 報價單須進 04_APPROVALS/pending/
+  approval_required: true # 觸及報價與合約紅線；Stage 2 報價單須進 05_APPROVALS/pending/
   status: "APPROVAL_PENDING" # Stage 3A 完成；待董事長核准「建立私有測試倉＋交 Codex 執行 Stage 3B」；客戶版草案仍待檢視、尚未對外寄送
   acceptance_criteria:
     - "Stage 1：stage1-audit-and-prd-draft.md 含痛點矩陣、轉換漏斗、功能規格方向、技術選型、In/Out-of-Scope、待客戶確認清單"
@@ -49,7 +49,7 @@ governance:
 
 approvals:
   - id: "APR-2026-0001"
-    path: "20_memory/04_APPROVALS/history/APR-2026-0001-XKS-2026-0001-quote.md"
+    path: "20_memory/05_APPROVALS/history/APR-2026-0001-XKS-2026-0001-quote.md"
     type: "正式報價核准（粗估參考區間與時程）"
     status: "APPROVED"
     decided_at: "2026-12-11 17:26 (Asia/Taipei)"
@@ -91,7 +91,7 @@ working_memory_summary:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage2-quote-and-schedule-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/env-links.md"
-    - "xplore-kaleidoscope/20_memory/04_APPROVALS/history/APR-2026-0001-XKS-2026-0001-quote.md"
+    - "xplore-kaleidoscope/20_memory/05_APPROVALS/history/APR-2026-0001-XKS-2026-0001-quote.md"
 
 # 2026-12-11 17:56 Stage 3B 啟動紀錄（董事長 [t215u] 核准）
 # - 已建立私有測試倉：https://github.com/xk2022/xk-corp-yongsheng-cnc (main + dev)

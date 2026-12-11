@@ -230,7 +230,7 @@ erDiagram
 | 經營與交付情境 | 對應核心實體 | 主責部門與員工 | 獨立覆核人 | 必備交底門檻 |
 | :--- | :--- | :--- | :--- | :--- |
 | **新客進件** | CLIENT、PROJECT、WORK_ORDER、DISPATCH_HANDOFF | SALES 部 `SALES_AGENT`（傳產名單可由 `傳產客戶獵頭專員` Bot 提供） | GM；PRD 另須 `ARCHITECT_AGENT` 確認技術可行性 | 需求訪談與 PRD 草案；客戶敏感資料僅存 `drive_vault_url`；名單本體不入 Repo |
-| **報價合約** | WORK_ORDER（T4）、APPROVAL_RECORD、DELIVERABLE_ARTIFACT（報價草案） | OPERATIONS 部 `OPS_AGENT` | GM；**董事長核准（A）** | 簽核單 `APR-YYYY-NNNN` 進 `04_APPROVALS/pending/`，標註【待董事長核准後執行】；零報價底價；對外寄送須另行核准 |
+| **報價合約** | WORK_ORDER（T4）、APPROVAL_RECORD、DELIVERABLE_ARTIFACT（報價草案） | OPERATIONS 部 `OPS_AGENT` | GM；**董事長核准（A）** | 簽核單 `APR-YYYY-NNNN` 進 `05_APPROVALS/pending/`，標註【待董事長核准後執行】；零報價底價；對外寄送須另行核准 |
 | **架構選型** | PROJECT、SHARED_MODULE、PROJECT_SHARED_MODULE、DELIVERABLE_ARTIFACT（ER／API 規格） | ARCHITECTURE 部 `ARCHITECT_AGENT` | `SECURITY_AGENT` ＋ GM | 依 `XK-DOC-0045` 選型；藍圖先行三張 Mermaid（ER、狀態圖、時序圖）；共通 4 欄位 |
 | **視覺與 Wireframe** | PROJECT、DISPATCH_HANDOFF（DESIGN）、DELIVERABLE_ARTIFACT | DESIGN 部 `DESIGN_AGENT`（行銷 SEO 結構由 MARKETING 模式協作） | GM；對外提案簡報呈董事長 | 凍結 PRD；視覺系統、Sitemap、Wireframe；揭露客戶名稱前須確認 |
 | **Stage 3+ 開發派工** | WORK_ORDER、DISPATCH_HANDOFF（DEVELOPER → Codex） | ENGINEERING 部 `DEVELOPER_AGENT` 接收與交底後轉派 `Codex`（外部載體） | `QA_AGENT` ＋ `SECURITY_AGENT` | **必經 DEVELOPER 交底（`DEC-2026-1211-01`）**；含 `XK-DOC-0048` 八項首層目錄、`XK-DOC-0046` 標準 Merge Commit、`XK-DOC-0023` 方案 B；禁止 GM 略過 DEVELOPER 直派 |

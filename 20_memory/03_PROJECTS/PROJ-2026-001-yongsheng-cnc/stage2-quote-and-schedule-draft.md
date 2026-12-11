@@ -2,7 +2,7 @@
 
 > 【草稿】【合成測試資料】【待董事長核准後執行】【嚴禁對外寄送】
 
-- **工單／專案／簽核單**：`XKS-2026-0001` ／ `PROJ-2026-001-yongsheng-cnc` ／ `APR-2026-0001`（`20_memory/04_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md`）
+- **工單／專案／簽核單**：`XKS-2026-0001` ／ `PROJ-2026-001-yongsheng-cnc` ／ `APR-2026-0001`（`20_memory/05_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md`）
 - **草擬角色**：OPS 角色視角草擬、GM 審；**版本**：v0.1｜2026-12-11（Asia/Taipei）
 - **層級／狀態**：T4 高風險對外承諾｜`APPROVAL_PENDING`
 - **董事長裁示（2026-12-11，[t208u]）**：① 啟動 Stage 2；② 架構定案：Next.js 官網產品頁採 **Spring Boot API 動態取資料**（產品／分類／詢價 API），後台上架即時生效，**不採純靜態匯出**。
@@ -163,4 +163,4 @@
 ## 七、 紅線與後續
 
 - 本草稿**未對外寄送**；核准後客戶版信件亦先由 GM 起草，仍須董事長核准後由董事長授權寄出。
-- 簽核單：`20_memory/04_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md`，狀態 `APPROVAL_PENDING`，**【待董事長核准後執行】**。
+- 簽核單：`20_memory/05_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md`，狀態 `APPROVAL_PENDING`，**【待董事長核准後執行】**。

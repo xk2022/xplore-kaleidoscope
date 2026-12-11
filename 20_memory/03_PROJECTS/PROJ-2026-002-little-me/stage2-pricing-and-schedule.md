@@ -2,7 +2,7 @@
 
 > 【草稿】【待董事長核准後執行】【嚴禁對外寄送】
 
-- **工單／專案／簽核單**：`XKS-2026-0002` ／ `PROJ-2026-002-little-me` ／ `APR-2026-0002`（`20_memory/04_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md`）
+- **工單／專案／簽核單**：`XKS-2026-0002` ／ `PROJ-2026-002-little-me` ／ `APR-2026-0002`（`20_memory/05_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md`）
 - **草擬角色**：OPS 視角草擬（報價、排程、法務檢核），IT／DESIGN 協作估算，GM 審；**版本**：v0.1｜2026-12-11（Asia/Taipei）
 - **層級／狀態**：T4 高風險對外承諾｜`APPROVAL_PENDING`
 - **部分拍板（2026-12-11）**：三骨架倉回填成本研發資產化 `APPROVED`（`DEC-2026-1211-02`）；董事長監督費每工作日 NT$ 1,000 `APPROVED`（`DEC-2026-1211-03`）。方案 B 報價與時程定案、2027-01-05 後開發載體仍 `APPROVAL_PENDING`。
@@ -185,5 +185,5 @@
 ## 七、 紅線與後續
 
 - 本草稿**未對外寄送**；正式報價金額、簽約、客戶版提案一律 **【待董事長核准後執行】**。
-- 簽核單：`20_memory/04_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md`（`APPROVAL_PENDING`）。
+- 簽核單：`20_memory/05_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md`（`APPROVAL_PENDING`）。
 - 核准後：GM 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆後凍結 PRD → 簽約與第一期款 → 建立專案私有倉（命名依網站 Repo 命名規範，待裁示）→ 開發載體依 2027-01-05 後裁示交辦（附 `AGENTS.md`、標準 Merge Commit `--merge`、禁 Squash／Rebase、方案 B 零憑證、零華威／遠雄資料）。
