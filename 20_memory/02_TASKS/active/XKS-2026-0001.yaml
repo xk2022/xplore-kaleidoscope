@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0001"
 project_id: "PROJ-2026-001-yongsheng-cnc"
 created_at: "2026-12-11T17:07:36+08:00"
-updated_at: "2026-12-11T17:27:39+08:00"
+updated_at: "2026-12-11T17:39:20+08:00"
 synthetic_test_case: true # 合成測試案例（客戶、聯絡人皆為合成資料），嚴禁對外寄送任何衍生文件
 
 source:
@@ -37,7 +37,7 @@ budget_and_cost:
 
 governance:
   approval_required: true # 觸及報價與合約紅線；Stage 2 報價單須進 04_APPROVALS/pending/
-  status: "REVIEW" # APR-2026-0001 已核准（方案 B），客戶版草案已產出，待董事長檢視並決定是否核准對外寄送
+  status: "APPROVAL_PENDING" # Stage 3A 完成；待董事長核准「建立私有測試倉＋交 Codex 執行 Stage 3B」；客戶版草案仍待檢視、尚未對外寄送
   acceptance_criteria:
     - "Stage 1：stage1-audit-and-prd-draft.md 含痛點矩陣、轉換漏斗、功能規格方向、技術選型、In/Out-of-Scope、待客戶確認清單"
     - "全程零對外寄送、零底價（粗估區間僅存於 Stage 2 草案與 APR，標註待核准）、零明文憑證"
@@ -57,30 +57,38 @@ approvals:
     decision: "核准主推方案 B；僅授權產出客戶版提案與粗估報價草案，對外寄送仍須另行核准"
     open_questions: "Q1–Q6 未批示，保留待後續確認"
 
+stage3:
+  mode: "合成測試演練（不代表時程承諾；董事長 2026-12-11 [t214u] 指示繼續演練 Stage 3）"
+  stage3a: "完成（2026-12-11T17:39:20+08:00）：stage3-design-and-api-spec.md、stage3-codex-handoff.md 已入庫；GATE 1 規格自檢為撰寫者自檢，非獨立審查"
+  stage3b: "尚未啟動：待董事長核准建立私有測試倉與交辦 Codex（gpt-relay /codex）；未建倉、未派工"
+  repo_name_recommended: "xk-corp-yongsheng-cnc（交辦原擬 xk-corp-yongsheng-cnc-demo 含 XK-DOC-0049 禁用保留字 demo，待董事長裁示）"
+  open_decisions:
+    - "是否建立私有測試倉及倉名"
+    - "詢價車儲存方式（sessionStorage 僅存品項 vs 純記憶體；與 XK-DOC-0045 §2 範例有差異）"
+    - "接受 pageSize 與 /api/v1/public/rfqs（對齊 XK-DOC-0040，與交辦原文不同）"
+    - "是否核准派工給 Codex"
+
 working_memory_summary:
-  current_state_desc: "董事長已於 2026-12-11 17:26 (Asia/Taipei) 核准 APR-2026-0001 主推方案 B，簽核單已歸檔至 04_APPROVALS/history/。方案 B 客戶版草案 client-proposal-plan-b-draft.md 已產出（與內部數據隔離），尚未對外寄送；待董事長檢視。"
+  current_state_desc: "Stage 3A（設計規格、API 契約、Codex 派工單）已完成並入庫；尚未建立專案 Repo、尚未啟動 Codex。APR-2026-0001 已核准並歸檔；客戶版草案待董事長檢視，尚未對外寄送。"
   completed_items:
-    - "入口仲裁：無重複工單，產生唯一編號 XKS-2026-0001"
-    - "Stage 1：健檢重點與 PRD 草案入庫"
-    - "董事長 2026-12-11 裁示：啟動 Stage 2；架構定案 Next.js 官網採 Spring Boot API 動態取資料（非純靜態匯出）"
-    - "Stage 2：粗估報價方案 A／B、50/40/10 請款、時程（簽約後約 12 週）、DEC-08 並行觀察欄位、外部 AI 專家派工單已草擬"
-    - "董事長 2026-12-11 17:26 核准 APR-2026-0001 主推方案 B（僅授權起草客戶版，寄送須另行核准）並歸檔至 04_APPROVALS/history/"
-    - "產出純淨客戶版草案 03_PROJECTS/PROJ-2026-001-yongsheng-cnc/client-proposal-plan-b-draft.md"
+    - "入口仲裁、Stage 1、Stage 2 與 APR-2026-0001 核准歸檔（方案 B）"
+    - "客戶版草案 client-proposal-plan-b-draft.md 已產出（待董事長檢視，未外寄）"
+    - "Stage 3A：stage3-design-and-api-spec.md（視覺、API 契約、快取策略、GATE 1 自檢）與 stage3-codex-handoff.md（Stage 3B Codex 派工單）已入庫"
   pending_items:
-    - "董事長檢視 client-proposal-plan-b-draft.md，決定是否核准對外寄送（或進入 Stage 3 測試／結束合成測試案）"
-    - "簽核單 Q1–Q6 未批示：監督工時折算口徑、每週投入上限、外部成本、條款、稅務幣別、外部 AI 審校"
-    - "客戶 12 項待確認清單答覆後，由 ARCHITECT_AGENT 覆核並凍結 PRD"
-    - "正式報價單與合約另案簽核（有效期 14 天、須董事長核准後才可寄出）"
+    - "董事長裁示：建立私有測試倉與倉名、詢價車儲存方式、pageSize／rfqs 命名差異、是否派工 Codex"
+    - "核准後：GM 建倉（main 僅文件、dev）→ 經 gpt-relay /codex 交辦 Stage 3B → QA_AGENT 獨立審查 GATE 2"
+    - "客戶版草案檢視與是否核准對外寄送；簽核單 Q1–Q6 未批示；客戶 12 項待確認清單"
   key_decisions:
-    - "任務編號 XKS-2026-0001；專案編號 PROJ-2026-001-yongsheng-cnc"
-    - "架構定案（2026-12-11）：Next.js 官網＋Spring Boot API（產品／分類／詢價）＋獨立 React + Vite 精簡後台（評估沿用 xk-adm 裁切）；不採純靜態匯出"
-    - "報價方案：董事長核准主推方案 B（NT$ 141,000 – 214,000 粗估區間）"
-    - "請款基準 XK-DOC-0031：50 簽約啟動 / 40 UAT 驗收 / 10 上線結案；4-4-2 為未轉正提案，不套用"
-    - "時程避開負載控管期（至 2027-02-16）：2/1–2/16 不設董事長決策點"
-  next_step: "董事長檢視客戶版草案，決定是否核准對外寄送、是否演練 Stage 3 或結束合成測試案"
+    - "架構定案（2026-12-11）：Next.js 官網以 Spring Boot API 動態取資料，非純靜態匯出；Stage 3B 以 Mock API 獨立驗證，可切真實 API"
+    - "API 契約對齊 XK-DOC-0040：pageSize、/api/v1/public/rfqs（與交辦原文差異已揭露）"
+    - "Codex 派工必須告知 XK 開發鐵律：Next.js+TS+Tailwind、分支 feat/* 自 dev、標準 Merge Commit、禁 Squash/Rebase、方案 B 零憑證、零華威/遠雄資料、GATE 2 硬證據與獨立審查"
+    - "報價方案：董事長核准主推方案 B；請款 50/40/10；時程避開負載控管期（至 2027-02-16）"
+  next_step: "等待董事長裁示 Stage 3B 前置事項；核准前不建倉、不啟動 Codex"
   related_files:
-    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage1-audit-and-prd-draft.md"
-    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage2-quote-and-schedule-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage3-design-and-api-spec.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage3-codex-handoff.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/client-proposal-plan-b-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage2-quote-and-schedule-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/env-links.md"
     - "xplore-kaleidoscope/20_memory/04_APPROVALS/history/APR-2026-0001-XKS-2026-0001-quote.md"
