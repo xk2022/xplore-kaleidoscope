@@ -1,0 +1,55 @@
+# 2026-12-11 GitHub 與分支治理修訂討論過程與拍板紀錄（R1–R7、R9–R10、延伸確認 1–2）
+
+- **決議編號**：`DEC-2026-1211-06`（日常討論過程；定案後之正式決議為 `XK-DEC-0009`，經 `doc/XS-62-git-governance-fixes` PR 寫入 `10_decisions/`——依 R10 兩邊並記）
+- **日期**：2026-12-11（Asia/Taipei，20:30 前後）
+- **裁示者**：董事長 陳祿元（逐題拍板；R10 為董事長自訂裁示）
+- **執行與維護**：XK SYSTEM 總經理（GROK GM）幕僚（治理文書，工單 `XS-62`）
+- **狀態**：`APPROVED`（董事長拍板）；B 級條文**待 PR 合併後生效**【待董事長核准後執行】
+- **關聯文件**：Canvas「XK SYSTEM GitHub 與分支規範實務盤點與調整提案（2026-12-11）」、`DEC-2026-1211-01`～`05`
+- **明確不處理**：**R8**（補償控制 `XK-DEC-0005` 2027-01-05 到期複核）董事長本輪跳過／暫緩，本案不改動 `XK-DEC-0005` 或任何補償控制條文。
+
+---
+
+## 一、 討論過程摘要
+
+1. GM 幕僚盤點雙庫（`xplore-kaleidoscope`、`company-brain-docs`）實務與條文，提出 10 項矛盾／放寬建議（R1–R10）與 2 題延伸確認，經 Canvas 提案。
+2. 董事長先確認 Stage 3 順序「1 → 2 → 3 比現況更好」，並建議第 2 步「分流搬移、不直接全刪」（技術規格移入專案倉 `docs/`；報價、毛利、合約留總部庫防商業機密外流進開發倉）。
+3. 第一批（R1–R5）全數「照建議」；第二批（R6、R7、R9、延伸確認 1–2）「照建議／沿用既有」；R8 跳過；R10 由董事長自訂為「重大裁示兩邊並記」。
+
+## 二、 拍板結果
+
+| 題號 | 拍板內容 |
+| :-- | :-- |
+| R1 | 三級寫入矩陣：A 級 `20_memory/**` 授權直推；B 級 `confirmed` 規範與 `company-brain-docs` 一律 `doc/*` PR；C 級程式倉 PR 進 `dev`；補追認今日 6 筆 B 級直推 |
+| R2 | Stage 3 順序改為 1) 先開專案倉 → 2) 技術規格（PRD／架構／API／DB）移入專案倉 `docs/`（總部庫留索引），商務報價、毛利核算、合約與審批單留總部庫 → 3) 工程師對著真實 repo 拆卡 |
+| R3 | 單帳號（`xk2022`）覆核＝固定首行 PR COMMENT：`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據；董事長核准留 `CHAIRMAN-APPROVED <SHA>` |
+| R4 | 骨架階段 `.github/workflows/` 選配（網頁或建倉範本建立），不補開 CLI `workflow` scope；真正 CI 經授權後由 `ci/*` 加入 |
+| R5 | `XK-DOC-0048` 新增專案類型目錄適用表：APP／SHOP 八項必備；LP／CORP／BRAND README 可標 N/A；共用庫依 `XK-DOC-0071`；純文件倉不適用 |
+| R6 | `DEC-2026-1211-05` 補明邊界：單一功能小修補可單 PR；hotfix 與 doc 走原路徑；PR #1／#9 不自動建 CI 或部署；`05_APPROVALS` 僅階段驗收／核准點寫入 |
+| R7 | 三座核心倉免費關閉 `allow_squash_merge`／`allow_rebase_merge`（保留 `allow_merge_commit=true`、`delete_branch_on_merge=false`）——**已執行並回讀** |
+| R8 | 董事長跳過，**不改動** |
+| R9 | 分支 `<type>/<XS或XKS編號>-<slug>`；Commit 採 Conventional Commits；`XK-DOC-0046` 補專案類型分支對照表＋新倉初始化 1 次直推例外；`XK-DOC-0049` 補共用／範本／文件倉類別 |
+| R10 | 重大裁示兩邊並記：`20_memory` 留日常討論過程，定案後經 PR 寫入 `10_decisions/XK-DEC-NNNN` |
+| 延伸 1 | Little Me 新案（`XKS-2026-0002`）沿用既有 `xk-shop-little-me` |
+| 延伸 2 | CORP／LP／BRAND 採精簡版（`main` + `dev` + `feat/*`）；APP／SHOP／SAAS 採完整八分支 |
+
+## 三、 R1 追認清單（2026-12-11 當日 B 級直推，6 筆）
+
+| 倉庫 | Commit | 內容 |
+| :-- | :-- | :-- |
+| xplore-kaleidoscope | `a27bc1d` | 強制 DEVELOPER_AGENT 交底（DEC-2026-1211-01，改 `11_templates/codex-task.md`） |
+| xplore-kaleidoscope | `208c61d` | DEC-2026-1211-04 DEVELOPER 專屬 Codex（`11_templates/codex-task.md` v1.6） |
+| company-brain-docs | `1bc6046` | ORG_AND_RACI／system_and_db_arch 加註核心 ER 藍圖連結 |
+| company-brain-docs | `6f5628a` | `04_APPROVALS` → `05_APPROVALS` 路徑引用更新 |
+| company-brain-docs | `3a4bc76` | DEC-2026-1211-04 DEVELOPER 專屬 Codex、GM 轉覆核 |
+| company-brain-docs | `175d2c2` | 引用 DEC-2026-1211-05 多 PR SOP |
+
+> **幕僚盤點註記**（以 `git log --first-parent` 對 2026-12-11 全日單親 commit 逐筆核對）：另有 company-brain-docs `ace7d98`（PRD 範本加 Mermaid）、`0c486cf`（7 部門手冊與 15 微技能）、`ad6dfa6`（v2.0 重構）三筆當日單親直推 `main`，不在上列 6 筆內；是否一併追認【待董事長確認】。
+
+## 四、 兩邊並記對照
+
+| 20_memory（日常討論／執行紀錄） | 10_decisions（正式決議，經 PR） |
+| :-- | :-- |
+| `DEC-2026-1211-01`～`05`、本檔 `DEC-2026-1211-06` | `XK-DEC-0009`（索引並轉正 01～06 之現行條文要旨） |
+
+> 本檔不含憑證、個資或華威／遠雄資料；`02_TASKS/legacy/` 未修改。

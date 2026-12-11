@@ -34,3 +34,5 @@
 ---
 
 > **後續補充（2026-12-11）**：詳 [`DEC-2026-1211-04`](2026-12-11-developer-codex-direct-authority.md)（Codex 直連與拆卡發送權限專屬授權 DEVELOPER、GM 轉覆核）。
+
+> **後續補充（2026-12-11 晚間，`DEC-2026-1211-06`／R4／R5）**：第 3 項「八項不可變首層目錄」改依 `XK-DOC-0048` v1.3 的**專案類型目錄適用表**：APP／SHOP 八項必備（其中 `.github/workflows/` 於骨架階段為選配，不擅自新增 workflow 檔、不為 CLI 補開 `workflow` scope）；LP／CORP／BRAND 不適用目錄可於 README 標 N/A；共用庫依 `XK-DOC-0071`；純文件倉不適用。必經 `DEVELOPER_AGENT` 交底之鐵律不變。
