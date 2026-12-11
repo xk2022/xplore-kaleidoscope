@@ -30,7 +30,7 @@
 | R8 | 董事長跳過，**不改動** |
 | R9 | 分支 `<type>/<XS或XKS編號>-<slug>`；Commit 採 Conventional Commits；`XK-DOC-0046` 補專案類型分支對照表＋新倉初始化 1 次直推例外；`XK-DOC-0049` 補共用／範本／文件倉類別 |
 | R10 | 重大裁示兩邊並記：`20_memory` 留日常討論過程，定案後經 PR 寫入 `10_decisions/XK-DEC-NNNN` |
-| 延伸 1 | Little Me 新案（`XKS-2026-0002`）沿用既有 `xk-shop-little-me` |
+| 延伸 1 | ~~Little Me 新案（`XKS-2026-0002`）沿用既有 `xk-shop-little-me`~~ **【2026-12-11 22:27 已被取代】**董事長改裁示（D3／D4）：為 Little Me 新建單倉 [`xk2022/xk-app-littleme`](https://github.com/xk2022/xk-app-littleme)（建倉即套 R7；`main`／`dev` 初始化於 `7998fa0`），舊兩倉 `xk-shop-little-me`、`xk-app-little-me` 保留不動僅作參考值、零資料移轉 |
 | 延伸 2 | CORP／LP／BRAND 採精簡版（`main` + `dev` + `feat/*`）；APP／SHOP／SAAS 採完整八分支 |
 
 ## 三、 R1 追認清單（2026-12-11 當日 B 級直推，6 筆）

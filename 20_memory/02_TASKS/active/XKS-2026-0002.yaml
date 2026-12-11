@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-11T19:57:00+08:00"
+updated_at: "2026-12-11T22:36:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -94,7 +94,7 @@ approvals:
 
 stage3a:
   work_order: "XS-61"
-  status: "DOCS_PREPARED_PENDING_CHAIRMAN_REVIEW" # 純文件備料完成；不含程式、未送 Codex、未建倉、未對外寄送、零費用
+  status: "DOCS_PREPARED_REPO_CREATED_PENDING_KICKOFF" # 純文件備料完成；專案倉 xk-app-littleme 已建（純文件、R7 已鎖）；不含程式、未送 Codex、未對外寄送、零費用
   completed_at: "2026-12-11T19:57:00+08:00"
   scope_note: "Stage 3A 純文件備料（董事長 2026-12-11 核准）；ARCHITECT＋DEVELOPER 產出架構與 PR 拆卡計畫，OPS＋SALES 產出報價單與合約草稿"
   outputs:
@@ -115,8 +115,28 @@ stage3a:
     - { card: "PR #8", scope: "整合／E2E 測試與安全稽核", window: "2027-03-11 – 03-16", status: "PLANNED" }
     - { card: "PR #9", scope: "部署與驗收文件", window: "2027-03-22 – 04-06", status: "PLANNED" }
   zero_decision_window_check: "2027-02-01 – 02-19 無任何需董事長拍板之卡或節點（PR #3／#4／#5／#6 為窗口內在途卡；首個董事長節點為 02-24 前端驗收）"
-  chairman_pre_sign_items: ["稅別（T-A 未稅另加 5%／T-B 含稅）", "付款比例（預設 50/40/10）", "保固月數（建議 3 個月）", "責任上限與違約金", "管轄法院（新北地院）"]
-  next_step: "2026-12-28 載體與 DEVELOPER 編制評估 → 董事長勾選報價／合約 5 項並核准 → GM 起草客戶版（不寄出）→ 專案倉命名與建倉核准（≤ 2027-01-15）→ 2027-01-11 開工（W1 PRD 凍結）→ 01-18 起 DEVELOPER 依拆卡計畫派 PR #1"
+  chairman_pre_sign_items: ["（稅別已於 D6 定案：未稅另加 5%）", "付款比例（預設 50/40/10）", "保固月數（建議 3 個月）", "責任上限與違約金", "管轄法院（新北地院）"]
+  next_step: "2026-12-28 載體與 DEVELOPER 編制評估 → 董事長勾選報價／合約其餘 4 項並核准 → GM 起草客戶版（不寄出）→ 專案倉命名與建倉核准（≤ 2027-01-15）→ 2027-01-11 開工（W1 PRD 凍結）→ 01-18 起 DEVELOPER 依拆卡計畫派 PR #1"
+
+project_repo:
+  name: "xk-app-littleme"
+  url: "https://github.com/xk2022/xk-app-littleme"
+  visibility: "private"
+  created_at: "2026-12-11T22:29:24+08:00"
+  init_commit: "7998fa0758b61e48200837a640ffc508c5be4f06" # main 與 dev 同一 commit；R9 新倉一次性純文件直推
+  r7_lock: { allow_merge_commit: true, allow_squash_merge: false, allow_rebase_merge: false, delete_branch_on_merge: false } # 建倉後回讀確認
+  content: "README.md、AGENTS.md、docs/prd-draft.md、docs/architecture-and-pr-plan.md（純文件，零程式碼、零商務資料）"
+  supersedes: "稍早 Q1／延伸確認 1 沿用 xk-shop-little-me 之裁示（2026-12-11 22:27 被取代）"
+  reference_only_repos: ["xk-shop-little-me", "xk-app-little-me"] # 保留不動；僅移植規則與測試；零資料移轉
+
+chairman_rulings_2026_12_11_2227:
+  D1: "後端定案 Spring Boot 4.2.x（對齊 xk-base@dev，免費支援至 2027-12-31）"
+  D2: "舊兩倉僅作參考值：移植業務規則與測試、重寫架構、零資料移轉"
+  D3_D4: "新建單倉 xk-app-littleme（八目錄／八分支標準，建倉即 R7 鎖倉）；舊兩倉不動、不封存"
+  D5: "合約明訂 XK 保留共用骨架 IP、授予客戶本案範圍使用權"
+  D6: "報價統一為未稅 NT$303,000（含 5% 營業稅 NT$318,150）；移除「稅別待確認」"
+  D7: "沿用 2026-12-28 統一評估點，屆時再定 PR #1 起 Codex 派送載體"
+  note: "xkRotaract 資安複查依董事長指示先略過；本工單不處理"
 
 working_memory_summary:
   current_state_desc: "售前 Stage 1 與 Stage 2 草案完成並入庫；APR-2026-0002 四項均已於 2026-12-11 經董事長處理：第 1 項定案方案 B 最高定價 NT$303,000 與 2027-01-11 開工、13 週時程；第 2 項開發載體保留彈性至 2026-12-28 前實測決定；第 3、4 項維持 DEC-2026-1211-02、DEC-2026-1211-03。尚未對客戶寄送任何文件、尚未建倉、尚未派工開發。"
@@ -128,7 +148,7 @@ working_memory_summary:
     - "Stage 3A 純文件備料（XS-61，2026-12-11 19:57）：stage3a-architecture-and-pr-plan.md、stage3a-quote-and-contract-draft.md"
   pending_items:
     - "2026-12-28 前：依實測表現最終決定開發載體（續訂 ChatGPT Pro／Codex 或全面轉 Grok Bot）與 DEVELOPER 編制方向"
-    - "正式報價單另案簽核時確認稅務（是否含 5% 營業稅）等商務條款"
+    - "正式報價單另案簽核（稅別已定案未稅另加 5%；發票開立主體與方式、保固、責任上限、管轄等仍待確認）"
     - "核准後：GM 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結"
     - "ARCHITECT_AGENT 獨立覆核狀態機與資料表"
   key_decisions:
@@ -147,6 +167,7 @@ working_memory_summary:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/env-links.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage3a-architecture-and-pr-plan.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage3a-quote-and-contract-draft.md"
+    - "xk2022/xk-app-littleme（專案倉：README.md、AGENTS.md、docs/prd-draft.md、docs/architecture-and-pr-plan.md）"
     - "xplore-kaleidoscope/20_memory/05_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md"
     - "xplore-kaleidoscope/20_memory/01_COMPANY/decisions/2026-12-11-shared-skeleton-rd-capitalization.md"
     - "xplore-kaleidoscope/20_memory/01_COMPANY/decisions/2026-12-11-chairman-supervision-daily-rate.md"

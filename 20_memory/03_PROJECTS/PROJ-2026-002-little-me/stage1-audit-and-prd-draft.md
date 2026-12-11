@@ -2,6 +2,8 @@
 
 > 【草稿】【內部文件｜嚴禁對外寄送】【待董事長核准後執行】
 
+> **【R2 分流索引｜2026-12-11 22:27 董事長核准】** 本檔第三至九節之**技術規格**（Sitemap、狀態機、功能分期、架構與資料表、複用邊界、合規檢核、待客戶提供清單）已分流移入專案倉 [`xk2022/xk-app-littleme`](https://github.com/xk2022/xk-app-littleme) 之 [`docs/prd-draft.md`](https://github.com/xk2022/xk-app-littleme/blob/main/docs/prd-draft.md)（v0.2；後端定案 Spring Boot 4.2.x），**以專案倉版本為準**；本檔保留商務脈絡、痛點與客戶資料，**不進專案倉**。
+
 - **工單／專案**：`XKS-2026-0002` ／ `PROJ-2026-002-little-me`
 - **來源**：首席私人管家轉發（`secretary`），董事長交辦「當作全新客戶從頭規劃」；GM 依 `TASK_INTAKE_GATE` 去重仲裁後立案（`20_memory` 內無同案工單）。
 - **依據**：`company-brain-docs` v2.0.0（`GM_ROUTING_MANUAL` 6 階段、`discovery_and_prd.md`）、`xplore-kaleidoscope` confirmed 規範（`XK-DOC-0045` v1.1 架構分流、`XK-DOC-0040` v1.1 API 契約、`XK-DOC-0066` v1.2 共用底座、`XK-DOC-0023` 資料保護／方案 B、`XK-DOC-0031` 定價）、共用技能 `skill-1796797476804`。
