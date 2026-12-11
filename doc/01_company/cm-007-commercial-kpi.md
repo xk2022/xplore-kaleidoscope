@@ -1,6 +1,6 @@
 # CM-007｜公司營收與商業化 KPI 管理 V1.0
 
-基準日 2026-11-30（Asia/Taipei）。狀態：管理機制與初始台帳已建立，持續營運。依據 [商業策略](business-model.md)、[CM-001](../05_projects/cm-001-little-me-commercial-delivery.md)、[CM-002](../05_projects/cm-002-rotaract-pilot.md)、[CM-003](../05_projects/cm-003-logistics-commercial-delivery.md)、[CM-004](../05_projects/products/leadflow.md) 及負責人 2026-11-30 跨工作區最新回報。公司庫已查核為 private。僅記必要商業摘要，不存銀行帳號、合約原件、個資、秘密。
+基準日 2026-11-30（Asia/Taipei）。狀態：管理機制與初始台帳已建立，持續營運。依據 [商業策略](business-model.md)、[CM-001](../05_projects/cm-001-little-me-commercial-delivery.md)、[CM-002](../05_projects/cm-002-rotaract-pilot.md)、[CM-003](../05_projects/cm-003-logistics-commercial-delivery.md)、[CM-004](../05_projects/products/leadflow.md) 及負責人 2026-11-30 跨工作區最新回報。公司庫已查核為 private。僅記必要商業摘要；合約金額與含金額之合約、報價草稿可存放（修訂日期 2026-12-11；修訂原因：董事長決定允許金額與含金額之報價、合約草稿進入 repo）；銀行帳號、個資、秘密仍不存（不變）。
 
 ## 1. 合約台帳（NTD）
 | ID | 方案 | 簽約額 | 回報已收 | 剩餘 | 維運月費 | 付款 |
