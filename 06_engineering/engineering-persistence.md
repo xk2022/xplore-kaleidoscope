@@ -56,7 +56,7 @@ V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為�
 
 原始日誌、JUnit XML、trace、截圖或影片，僅保留足以支持驗收、診斷、合約或下節額外保全需求的必要部分；不要求永久保存每次重複完整輸出或所有歷史 CI Artifact。重複輸出可依已核准保留期限到期，不得因而補造歷史紀錄、掩蓋仍未解決的失敗，或宣稱未執行項目通過。
 
-保存範圍簡化不等於測試執行範圍簡化。[APP 測試](app-testing-standard.md) 與 [測試發布](testing-and-release.md) 的完整適用測試、正反向／權限／交易／Migration／E2E、L0～L4、平台實際強制 Required Checks 及獨立核准要求仍有效。L3 依 [XK-DOC-0046 v1.10 §4.1](development-workflow.md#41-l3-正式發布證據驗收) 驗收正式發布證據，不限定執行工具；該節完整清單逐項適用。正式 L3 結果須保存於對應 PR 或授權 GitHub 驗收紀錄並連結固定證據，不能只存在對話、工作區或將到期 Artifact。
+保存範圍簡化不等於測試執行範圍簡化。[APP 測試](app-testing-standard.md) 與 [測試發布](testing-and-release.md) 的完整適用測試、正反向／權限／交易／Migration／E2E、L0～L4、平台實際強制 Required Checks 及獨立核准要求仍有效。L3 依 [XK-DOC-0046 v1.11 §4.1](development-workflow.md#41-l3-正式發布證據驗收) 驗收正式發布證據，不限定執行工具；該節完整清單逐項適用。正式 L3 結果須保存於對應 PR 或授權 GitHub 驗收紀錄並連結固定證據，不能只存在對話、工作區或將到期 Artifact。
 
 不要求通用 AQG Publisher、AQG_PASS 或外部 Checks／Statuses 寫入；不為此建立 App、PAT 或其他憑證。PR 文字、留言與文件不等於平台原生 Checks，不能代替實際強制檢查。歷史 AQG 決議、測試、失敗、403、核准及驗收紀錄完整保留，不改寫歷史結果，也不批次轉為 L3_PASS。L3_PASS、L4_PASS、RELEASE_READY、RELEASED 與既有 PASS_LOCAL／DEV_INTEGRATION_PASS／CI_PASS／COMPENSATING_CONTROL_PASS 等依 [0046 §4.2](development-workflow.md#42-狀態契約與發布判定) 分別判定，不因保存成功或工具移除互相替代。既有 1 日／3 日短期設定沿用，本案不新增未核准的保存天數；必要留存摘要不能只依賴即將到期的短期 Artifact URL。
 
