@@ -9,7 +9,7 @@
 ---
 
 ## 一、 專案倉庫與部署環境網址
-* **專案程式碼 Repository**：〔待開案後填入 `https://github.com/xk2022/{project-repo-name}`〕
+* **專案程式碼 Repository**：`https://github.com/xk2022/xk-corp-yongsheng-cnc`（Private 合成測試演練倉，已建 `main`/`dev` 與 `AGENTS.md`）
 * **本地／開發分支規範**：`feat/*`、`fix/*`（嚴禁直推 `dev` / `main`；合併一律標準 Merge Commit）
 * **客戶現行官網（公開網址）**：〔待客戶提供，用於健檢實測〕
 * **UAT 測試環境網址**：〔待填；發布須經董事長核准〕

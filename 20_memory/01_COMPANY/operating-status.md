@@ -1,6 +1,6 @@
 # XKSYSTEM 公司即時營運狀態快照 (operating-status.md)
 
-* **最後更新時間**：2026-12-11 17:39 (Asia/Taipei)
+* **最後更新時間**：2026-12-11 17:57 (Asia/Taipei)
 * **更新者**：GROK GM
 * **系統狀態**：🟢 雙庫重構完成，正式進入營運就緒狀態（Ready for Production Tasks）
 
@@ -20,7 +20,7 @@
 
 | 編號 | 專案／任務名稱 | 來源 | 當前狀態 | 主責角色 | 下一步關鍵動作 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `XKS-2026-0001` ／ `PROJ-2026-001-yongsheng-cnc` | 永盛精密官網改版（**合成測試案**，嚴禁外寄） | direct | **Stage 3A 完成（待核准建測試倉與 Codex 派工）** | GM（DESIGN／ARCHITECT 視角） | 董事長裁示：建倉與倉名、詢價車儲存方式、pageSize／rfqs 差異、是否派工 Codex；客戶版草案仍待檢視 |
+| `XKS-2026-0001` ／ `PROJ-2026-001-yongsheng-cnc` | 永盛精密官網改版（**合成測試案**，嚴禁外寄） | direct | **Stage 3B 進行中（已建倉 xk-corp-yongsheng-cnc，正透過 gpt-relay 派交 Codex）** | GM（DESIGN／ARCHITECT 視角） | 董事長裁示：建倉與倉名、詢價車儲存方式、pageSize／rfqs 差異、是否派工 Codex；客戶版草案仍待檢視 |
 
 ---
 
