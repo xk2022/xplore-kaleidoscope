@@ -3,13 +3,19 @@ id: XK-DOC-0066
 kind: document
 title: 共用技術資產與底座規範
 status: confirmed
-version: "1.0"
+version: "1.1"
 related:
   - XK-DOC-0008
   - XK-DOC-0040
   - XK-DOC-0042
   - XK-DOC-0045
   - XK-DOC-0065
+  - XK-DOC-0046
+  - XK-DOC-0069
+  - XK-DOC-0071
+  - XK-DOC-0072
+decision:
+  - XK-DEC-0008
 ---
 
 # 共用技術資產與底座規範
@@ -21,7 +27,7 @@ related:
 > 1. **共用底座優先原則**：新建任何具備權限控管、後台管理或資料庫 CRUD 的應用系統（如 `xk-app-*`）時，**嚴禁讓 AI 從零手寫統一回應封裝、RBAC 權限表或後台側邊欄框架**；必須優先基於 **`xk-base` ＋ `xk-upms` ＋ `xk-adm`** 進行擴充開發。
 > 2. **三振法則（Rule of Three）**：新功能在第一個專案直接實作於業務模組；第二個專案用到時可複製微調；**僅當第三個專案出現相同需求時，才允許抽離為共用技術資產**，嚴禁過早抽象化。
 > 3. **單體模組隔離優先（Modular Monolith）**：在單一專案內優先以獨立 Package 或內部子模組進行邏輯隔離，不預設架設私有遠端 Package Registry，避免 AI 陷入跨庫版本依賴衝突。
-> 4. **CI 節流同步約束**：共用資產庫須引用 AGENTS 與 XK-DOC-0046 v1.3；僅核准 release 分支執行 CI/CD 或套件發布，禁止 schedule；工作分支安全保存不受完整測試門檻限制。
+> 4. **CI 節流同步約束**：共用資產庫須引用 AGENTS 與 [XK-DOC-0046](development-workflow.md) 現行版本；僅核准 release 分支執行 CI/CD 或套件發布，禁止 schedule；工作分支安全保存不受完整測試門檻限制。
 
 ---
 
@@ -54,6 +60,23 @@ related:
 
 - **功能底座（本文件管理）**：`xk-base`、`xk-upms`、`xk-adm` 等負責「後端邏輯、權限控管與後台操作骨架」。
 - **視覺版型（`05_brand/` 與 `xk-website-showcase` 管理）**：一頁式行銷頁（`xk-lp-*`）與企業官網（`xk-corp-*`）之視覺設計與區塊元件，由 `xk-website-showcase`（`XK-DOC-0052`）集中展示管理，不混入後端功能底座。
+
+---
+
+## 4. 文件分工與索引（共用模組文件群）
+
+本文件為共用模組**總覽**；底座清單與模組藍圖只在本文件維護，其他文件以連結參照、不重複貼清單：
+
+| 文件 | 定位 |
+| :-- | :-- |
+| [共用模組開發規範](shared-module-development-standard.md)（`XK-DOC-0071`） | 責任與依賴、工程結構（Maven Multi-Module）、發布與整合、資料與安全 |
+| [共用模組 Repository 盤點](shared-module-inventory.md)（`XK-DOC-0072`） | 九庫現況證據快照（SM-002） |
+| [SM 任務卡](shared-module-roadmap.md)（`XK-DOC-0069`） | SM-001～012 依賴、驗收與狀態 |
+| [共用模組架構決議](../10_decisions/2026-11-30-shared-modules.md)（`XK-DEC-0008`） | 2026-11-30 負責人核准之決議依據 |
+
+兩邊文字有差異時，以本文件之底座定位與紅線為準；尚待釐清事項見 `XK-DOC-0071` 「待確認事項」。
+
+> **沿革**：v1.1（2026-12-11）新增本節；CI 約束改為引用 `XK-DOC-0046` 現行版本，避免版本號過時。
 
 ---
 

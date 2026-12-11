@@ -3,7 +3,7 @@ id: XK-DOC-0045
 kind: document
 title: 架構選擇與系統分工
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "doc/04_engineering/architecture.md"
 decision:
   - "2026-11-20.md"
@@ -12,6 +12,8 @@ related:
   - XK-DOC-0023
   - XK-DOC-0040
   - XK-DOC-0042
+  - XK-DOC-0066
+  - XK-DOC-0071
 visibility: internal
 indexable: true
 ---
@@ -62,7 +64,7 @@ indexable: true
 
 - [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`） · [網站 Repo 命名規範](website-repository-naming.md)
 - [技術決議](../10_decisions/2026-11-20.md) · [APP 決議](../10_decisions/2026-11-25.md)
-- 共用套件整合另見 [共用模組開發規範](shared-module-development-standard.md)
+- 共用底座總覽見 [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）；共用套件整合另見 [共用模組開發規範](shared-module-development-standard.md)（`XK-DOC-0071`）
 
 ## AI 交付前自檢清單（Architecture Checklist）
 
