@@ -3,7 +3,7 @@ id: XK-DOC-0056
 kind: document
 title: Codex 任務單
 status: confirmed
-version: "1.4"
+version: "1.5"
 source: "XK-DEC-0007; XK-DEC-0006; doc/06_templates/codex-task.md"
 related:
   - XK-DOC-0017
@@ -20,6 +20,15 @@ indexable: false
 > **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；符合0046 §2.1的普通 DEV PR／Merge Commit 至 dev 亦為持續授權，不因 Push／PR／Merge 欄位留白而禁止或重問。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。
+
+## 派工前置交底檢核（`DEC-2026-1211-01`｜`DEVELOPER_AGENT` 必填，缺一不得外派）
+
+> **強制規則**：所有 **Stage 3 及以上**程式開發任務，**嚴禁總經理（GROK GM）略過工程開發部（`DEVELOPER_AGENT`）直接派交 Codex 或外部代理**。必須先由 `DEVELOPER_AGENT` 接收規範並勾選下列全數項目完成交底後，方可送出本任務單。
+
+- [ ] **交底主責確認**：已由工程開發部 `DEVELOPER_AGENT` 審閱規格並完成派工包交底（交底日期／經手紀錄：＿＿）。
+- [ ] **固定首層目錄結構（`XK-DOC-0048`）**：已確認目標 Repo 程式分支具備（或要求本任務補齊）八項不可變首層目錄：`README.md`、`AGENTS.md`、`.github/workflows/`（未啟用留 `.gitkeep`，不擅自新增 workflow）、`docs/`、`frontend/`（含 `package.json`、`src/`、`public/`）、`backend/`、`infrastructure/`、`tests/e2e/`（未啟用目錄皆以 `.gitkeep` 保留）。
+- [ ] **分支與合併規則（`XK-DOC-0046`）**：已於指令與目標 `AGENTS.md` 明載禁止直推 `dev`/`main`、僅採標準兩親本 Merge Commit（`--merge`），嚴禁 Squash Merge／Rebase。
+- [ ] **資安與資料邊界（`XK-DOC-0023` 方案 B）**：已確認零憑證／金鑰／客戶敏感個資，且完全不含任何華威／遠雄資料。
 
 ## 本次要交付的功能
 
