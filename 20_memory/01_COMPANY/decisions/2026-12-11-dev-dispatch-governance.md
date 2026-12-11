@@ -30,3 +30,7 @@
 
 - 適用專案：自 2026-12-11 起所有進行中及新建專案（包含 `XKS-2026-0001` 永盛精密 Stage 3C 補救與 `XKS-2026-0002` Little Me 後續 Stage 3）。
 - 同步更新文件：`11_templates/codex-task.md`（`XK-DOC-0056` v1.5）、`20_memory/01_COMPANY/lessons-learned.md`（`LL-2026-002`）。
+
+---
+
+> **後續補充（2026-12-11）**：詳 [`DEC-2026-1211-04`](2026-12-11-developer-codex-direct-authority.md)（Codex 直連與拆卡發送權限專屬授權 DEVELOPER、GM 轉覆核）。

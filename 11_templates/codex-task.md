@@ -3,8 +3,8 @@ id: XK-DOC-0056
 kind: document
 title: Codex 任務單
 status: confirmed
-version: "1.5"
-source: "XK-DEC-0007; XK-DEC-0006; doc/06_templates/codex-task.md"
+version: "1.6"
+source: "XK-DEC-0007; XK-DEC-0006; DEC-2026-1211-01; DEC-2026-1211-04; doc/06_templates/codex-task.md"
 related:
   - XK-DOC-0017
   - XK-DOC-0046
@@ -25,7 +25,12 @@ indexable: false
 
 > **強制規則**：所有 **Stage 3 及以上**程式開發任務，**嚴禁總經理（GROK GM）略過工程開發部（`DEVELOPER_AGENT`）直接派交 Codex 或外部代理**。必須先由 `DEVELOPER_AGENT` 接收規範並勾選下列全數項目完成交底後，方可送出本任務單。
 
+> **發送主體（`DEC-2026-1211-04`，v1.6）**：本任務單由工程開發部 **`DEVELOPER_AGENT` 自行產出交底包**（含 `XK-DOC-0048` 八項固定首層目錄與本節 `XK-DOC-0056` 檢核）**並直接發送 Codex**；多 PR 階段性拆卡亦由 `DEVELOPER_AGENT` 執行。**總經理（GROK GM）改為覆核與監督角色**，覆核拆卡、交底包與 Codex 交付，**不再代 `DEVELOPER_AGENT` 轉派或發送 Codex 任務**。
+
+> **工具權限紅線（`DEC-2026-1211-04`）**：全公司**僅 `DEVELOPER`／`DEVELOPER_AGENT`** 獲准串接使用 Codex（透過 `gpt-relay`）。其餘 6 位法典按需員工（`SALES`、`DESIGN`、`ARCHITECT`、`QA`、`SECURITY`、`OPS`）與獨立常駐 Bot（傳產客戶獵頭專員）**一律禁用 Codex**，以確保職責分離（開發者不自驗；QA／資安獨立審查）。技術落地備註：現行背景按需代理不具獨立瀏覽器桌面，`DEVELOPER` 獨立透過 `gpt-relay` 送單之載體方案（升格獨立常駐 Bot 或改採 API／CLI 型開發載體）【待董事長核准後執行】。
+
 - [ ] **交底主責確認**：已由工程開發部 `DEVELOPER_AGENT` 審閱規格並完成派工包交底（交底日期／經手紀錄：＿＿）。
+- [ ] **發送與覆核確認（`DEC-2026-1211-04`）**：本任務由 `DEVELOPER_AGENT` 直接發送 Codex；總經理（GROK GM）覆核紀錄：＿＿。
 - [ ] **固定首層目錄結構（`XK-DOC-0048`）**：已確認目標 Repo 程式分支具備（或要求本任務補齊）八項不可變首層目錄：`README.md`、`AGENTS.md`、`.github/workflows/`（未啟用留 `.gitkeep`，不擅自新增 workflow）、`docs/`、`frontend/`（含 `package.json`、`src/`、`public/`）、`backend/`、`infrastructure/`、`tests/e2e/`（未啟用目錄皆以 `.gitkeep` 保留）。
 - [ ] **分支與合併規則（`XK-DOC-0046`）**：已於指令與目標 `AGENTS.md` 明載禁止直推 `dev`/`main`、僅採標準兩親本 Merge Commit（`--merge`），嚴禁 Squash Merge／Rebase。
 - [ ] **資安與資料邊界（`XK-DOC-0023` 方案 B）**：已確認零憑證／金鑰／客戶敏感個資，且完全不含任何華威／遠雄資料。
