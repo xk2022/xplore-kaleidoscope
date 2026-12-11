@@ -3,7 +3,7 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.10"
+version: "1.11"
 source: "XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
 decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007]
 related:
@@ -43,7 +43,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 
 完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND、Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
 
-工作分支採 feat/任務編號-主題、fix/任務編號-主題、doc/任務編號-主題、ci/任務編號-主題、hotfix/任務編號-主題；舊 docs/* 保留歷史、不觸發 CI/CD。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 在平台支援強制分支保護時必須啟用；免費私有庫確因方案限制不能啟用時，僅得依下列 1.1 節經管理者核准並驗收補償控制。dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；共享分支禁止 Rebase/Force Push，個人未共享分支可 Rebase。Commit 使用 Conventional Commits（feat:, fix:, docs:, ci:）。
+工作分支採 feat/任務編號-主題、fix/任務編號-主題、doc/任務編號-主題、ci/任務編號-主題、hotfix/任務編號-主題；舊 docs/* 保留歷史、不觸發 CI/CD。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 在平台支援強制分支保護時必須啟用；免費私有庫確因方案限制不能啟用時，僅得依下列 1.1 節經管理者核准並驗收補償控制。dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；所有分支禁止 Rebase 與 Force Push（依董事長 2026-12-11 裁示禁用 Rebase）。Commit 使用 Conventional Commits（feat:, fix:, docs:, ci:）。
 
 ### 1.1 免費私有庫平台保護補償（本次新方案 B）
 
@@ -77,7 +77,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 
 分支路徑是版本模型，不是 Release 授權。一般 DEV 持續整合只涵蓋工作分支到 dev；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
 
-正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採 Merge Commit（保留來源祖先關係）；doc/* 至 main 維持 Squash Merge。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
+正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
 
 ### 2.1 一般 DEV 持續整合預先授權
 
@@ -175,10 +175,17 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
 
 產品 main 為純文件管理中心，僅於 release/dev、release/sit、release/uat、release/prod 的發布里程碑完成後更新對應環境文件。dev、sit、uat 及其他工作分支的日常需求、設計、任務、測試與進度文件留在原程式分支，不因 Commit、任務完成、暫停或交接而同步 main；工程成果仍須依方案 C 安全保存 GitHub。
 
-各 release 完成後，從 main 建立 doc/任務編號-主題，僅帶入該次發布必要文件（需求、架構、API、測試、驗收、版本、來源 SHA/Tree、Digest 如適用、部署與回滾），經授權 PR Squash Merge。doc/* 為文件同步載體，不是獨立的產品發布同步觸發條件。禁止整支程式分支合併 main，禁止帶入程式、Workflow、憑證、客戶個資或建置產物。各環境紀錄獨立，禁止覆蓋已驗收 PROD 紀錄；未發布候選及失敗紀錄留在原分支，不冒充發布成功。main 不執行 CI/CD；既有安全、發布阻擋與授權不變。
+各 release 完成後，從 main 建立 doc/任務編號-主題，僅帶入該次發布必要文件（需求、架構、API、測試、驗收、版本、來源 SHA/Tree、Digest 如適用、部署與回滾），經授權 PR 以標準 Merge Commit（`--merge`）合併。doc/* 為文件同步載體，不是獨立的產品發布同步觸發條件。禁止整支程式分支合併 main，禁止帶入程式、Workflow、憑證、客戶個資或建置產物。各環境紀錄獨立，禁止覆蓋已驗收 PROD 紀錄；未發布候選及失敗紀錄留在原分支，不冒充發布成功。main 不執行 CI/CD；既有安全、發布阻擋與授權不變。
 
 完整 APP 文件目錄沿用 v1.4 建議，簡單專案按需裁減。公司正式規範庫及純文件庫不具產品 release 流程，仍依文件 PR 與負責人授權更新 main；不為此建立 release 分支。公司文件僅驗收規範衝突及遠端保存。
 
-## Merge 策略補充（2026-12-08）
+## Merge 策略補充（2026-12-08；2026-12-11 修訂）
 
-依負責人核准，程式工作分支至 dev、sit、uat 使用 PR Merge Commit（雙親，非 fast-forward），環境晉升維持 Merge Commit，doc/* 至 main 維持 Squash Merge。此規則取代歷史決議中程式整合採 Squash 的要求，不追溯重做已合併 PR、不改寫歷史、不刪分支。合併後核對固定候選 Tree、兩個父提交及來源 Head 可達性；既有授權、安全、品質、回同步及 Release-only 規則不變。回同步仍採選擇性 Cherry-pick 或獨立 PR，不整支反向合併。
+依負責人核准，程式工作分支至 dev、sit、uat 使用 PR Merge Commit（雙親，非 fast-forward），環境晉升維持 Merge Commit。2026-12-08 原補充中 `doc/*` 至 main 的合併方式，已由董事長 2026-12-11 裁示取代：全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。此規則取代歷史決議中程式整合採 Squash 的要求，不追溯重做已合併 PR、不改寫歷史、不刪分支。合併後核對固定候選 Tree、兩個父提交及來源 Head 可達性；既有授權、安全、品質、回同步及 Release-only 規則不變。回同步仍採選擇性 Cherry-pick 或獨立 PR，不整支反向合併。
+
+## 版本修訂紀錄｜v1.11（2026-12-11）
+
+- 依董事長 2026-12-11 裁示（「請不要使用 Squash Merge 我看不懂合併路線，簡化太多了」），修訂 §2 版本晉升、§6 Release-only 文件同步及「Merge 策略補充」：全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。
+- §1 分支規則同步改為所有分支禁止 Rebase。
+- 本次僅修訂合併策略，不改動既有授權、安全、品質、回同步及 Release-only 規則；不追溯重做已合併 PR、不改寫歷史。
+- 本版未包含 `xplore-kaleidoscope/20_memory/**` 寫入權限之註記，該事項另案處理。
