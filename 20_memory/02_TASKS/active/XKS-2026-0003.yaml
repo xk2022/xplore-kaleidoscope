@@ -6,7 +6,7 @@
 task_id: "XKS-2026-0003"
 project_id: "PROJ-2026-003-yupinyuan-bento"
 created_at: "2026-12-11T20:25:00+08:00"
-updated_at: "2026-12-11T21:05:00+08:00"
+updated_at: "2026-12-11T22:10:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -48,7 +48,7 @@ budget_and_cost:
 
 governance:
   approval_required: true
-  status: "CHAIRMAN_DECIDED_2026-12-11_2055" # 董事長 2026-12-11 20:55 拍板 9 項；對客內容仍待核准寄出；未建倉、未派工
+  status: "STAGE_3A_DOCS_PREPARED_2026-12-11_2146" # 董事長 20:55 拍板 9 項；21:46 核准依 R2 建倉並啟動 Stage 3A 純文件備料（已完成）；對客內容仍待核准寄出；未派工、未寫碼
   acceptance_criteria:
     - "stage1-audit-and-prd-draft.md：痛點拆解、受眾與 Sitemap、訂單／團訂／供應量狀態機、12 項客戶訪談問題與 GM 補充追問、技術架構與核心資料表、三骨架倉複用評估、個資法／消保法／食安合規檢核、待補素材清單、各部門疑慮"
     - "stage2-pricing-and-schedule.md：A/B/C 方案、50/40/10、監督費 NT$1,000/日、合理與最壞 AI 算力、毛利率與損益兩平、T1/T2 時程；第十節＝董事長 20:55 拍板與 T0 重算"
@@ -96,7 +96,13 @@ decisions_2026-12-11_2055:
   repo:
     name: "xk-app-yupinyuan-ordering"
     type: "APP（XK-DOC-0048 八目錄＋八分支）"
-    created: false # 本輪僅記錄定名，嚴禁建倉；建倉另案核准
+    created: true # 2026-12-11 21:46 董事長核准依新 R2 先建倉；私有倉已建立（純文件初始化，無程式碼）
+    url: "https://github.com/xk2022/xk-app-yupinyuan-ordering"
+    r7_settings: { allow_merge_commit: true, allow_squash_merge: false, allow_rebase_merge: false, delete_branch_on_merge: false }
+    main_initial_commit: "9426a3a80cdb342f2247bb9c79351ae56af2c8c3" # R9 新倉初始化 1 次直推例外（純文件：README／AGENTS／docs）
+    dev_branch: "dev @ 9426a3a80cdb342f2247bb9c79351ae56af2c8c3"
+    tech_specs_source_of_truth: "專案倉 docs/prd-draft.md、docs/architecture-and-pr-plan.md（R2 步驟 2；總部庫僅留索引）"
+    commercial_docs_location: "總部庫 stage3a-quote-and-contract-draft.md（不進專案倉）"
   commercial_terms: "請款 50/40/10；保固 3 個月；責任上限＝已收款項；遲延違約金 0.1%/日、上限 10%；管轄法院＝臺灣新北地方法院"
   dev_carrier: "維持併入 2026-12-28 統一評估；結論前不派工"
   product_line: "獨立客製案（不掛 FoodFlow；日後視成熟度再抽象）"
@@ -125,21 +131,26 @@ governance_applied:
   - "負載管控期至 2027-02-16；零決策窗口 2027-02-01 – 02-19"
 
 working_memory_summary:
-  current_state_desc: "董事長 2026-12-11 20:55 已拍板 9 項（第 8 項併入 12-28 評估）；T0 排程與毛利已重算（B／C 基準皆過 75% 紅線，破線情境已揭露）；對客訪談與參考區間草稿已落盤待核准寄出。未對客戶寄送任何文件、未建倉、未派工開發。"
+  current_state_desc: "董事長 20:55 已拍板 9 項；21:46 核准依新 R2 建倉並啟動 Stage 3A：私有專案倉 xk-app-yupinyuan-ordering 已建立（R7 免費鎖已套用；main／dev 純文件初始化），技術規格（PRD 與架構／九卡拆卡基準）已移入專案倉 docs/，商務報價與合約草稿（stage3a-quote-and-contract-draft.md）留總部庫。未對客戶寄送任何文件、未派工開發、未寫碼、未部署。"
   completed_items:
     - "TASK_INTAKE_GATE 去重仲裁並立案 XKS-2026-0003 / PROJ-2026-003-yupinyuan-bento（legacy 不動不引用）"
     - "Stage 1 需求審計、Stage 2 報價與排程草案"
     - "董事長 9 項拍板落盤；T0 工作日、監督費與毛利 Python 精算；APR-2026-0003 更新"
     - "client-interview-and-range-draft.md 對客草稿（未寄出）"
+    - "Stage 3A（R2 步驟 1–2，2026-12-11 晚間）：建立私有倉 xk-app-yupinyuan-ordering、R7 免費鎖、main／dev 純文件初始化；技術規格移入專案倉 docs/；總部庫新增 stage3a-quote-and-contract-draft.md 並於 stage1 檔頭加 R2 分流索引"
   pending_items:
     - "董事長審閱並核准對客草稿寄出（指定管道與收件人）【待董事長核准後寄出】"
     - "2026-12-28 開發載體與 DEVELOPER 編制評估；同日核准發出正式報價單"
     - "2027-01-08 Go/No-Go：簽約與第一期款（未達則 W1 順延並觸發破線風險）"
-    - "簽約後建倉 xk-app-yupinyuan-ordering 與 DEVELOPER 交底【待董事長核准後執行】"
+    - "審閱 stage3a-quote-and-contract-draft.md 與專案倉 docs/（含 PR #8 時程過緊校準項，建議 UAT 發布核准順延至約 03-11）【待董事長核准後執行】"
+    - "簽約與第一期款到位後，DEVELOPER_AGENT 對真實 repo 校準拆卡並交底（R2 步驟 3）【待董事長核准後執行】"
     - "ARCHITECT_AGENT 獨立覆核狀態機與資料表"
-  next_step: "董事長審閱對客草稿 → 核准寄出 → 客戶 12 月底前答覆 → 12-28 載體評估與報價單核准 → 01-08 簽約 → 01-11 W1 開工"
+  next_step: "董事長審閱客戶訪談與合約草稿＋專案倉 docs/ → 核准寄出訪談 → 客戶 12 月底前答覆 → 12-28 載體評估與報價單核准 → 01-08 簽約與第一期款 → DEVELOPER_AGENT 校準拆卡交底 → 01-11 W1 開工（Stage 3B）"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage2-pricing-and-schedule.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/client-interview-and-range-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage3a-quote-and-contract-draft.md"
     - "xplore-kaleidoscope/20_memory/05_APPROVALS/pending/APR-2026-0003-XKS-2026-0003-quote.md"
+    - "xk-app-yupinyuan-ordering/docs/prd-draft.md"
+    - "xk-app-yupinyuan-ordering/docs/architecture-and-pr-plan.md"

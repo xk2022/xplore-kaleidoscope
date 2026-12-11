@@ -2,6 +2,8 @@
 
 > 【草稿】【內部文件｜嚴禁對外寄送】【待董事長核准後執行】
 
+> **【R2 分流索引｜2026-12-11 21:46 董事長核准】** 本檔第四至十節之**技術規格**（Sitemap、狀態機、功能範圍、架構與資料表、複用評估、合規檢核、待客戶提供清單）已分流移入專案倉 [`xk2022/xk-app-yupinyuan-ordering`](https://github.com/xk2022/xk-app-yupinyuan-ordering) 之 [`docs/prd-draft.md`](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/main/docs/prd-draft.md) 與 [`docs/architecture-and-pr-plan.md`](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/main/docs/architecture-and-pr-plan.md)。**後續技術修訂以專案倉為唯一真相，本檔不再雙頭維護技術細節**；本檔僅保留審計脈絡、商務與內部觀察（方案分級、報價、承載評估），商務報價與合約見同目錄 `stage3a-quote-and-contract-draft.md`。若本檔技術內容與專案倉不一致，以專案倉為準。
+
 - **工單／專案**：`XKS-2026-0003` ／ `PROJ-2026-003-yupinyuan-bento`（簽核單 `APR-2026-0003`）
 - **來源**：首席私人管家轉交董事長交辦（`secretary`，派工單 XS-63），指示「當作全新客戶、乾淨從頭測試，比照 Little Me（`XKS-2026-0002`）模式」。
 - **立案去重仲裁（`TASK_INTAKE_GATE`）**：依董事長指示視為**全新客戶**；`20_memory/02_TASKS/legacy/` 內封存工單**維持原狀、不合併、不引用、不修改**。本檔**未讀取亦未沿用**任何歷史工時、報價或時程。
