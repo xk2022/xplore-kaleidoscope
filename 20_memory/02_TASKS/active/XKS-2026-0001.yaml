@@ -1,0 +1,69 @@
+# XKSYSTEM 任務工單 — XKS-2026-0001（合成測試案例，嚴禁外寄）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0001.yaml
+# 資安：本工單無任何帳密、憑證、Token、報價底價；環境資訊僅引用專案夾 env-links.md。
+
+task_id: "XKS-2026-0001"
+project_id: "PROJ-2026-001-yongsheng-cnc"
+created_at: "2026-12-11T17:07:36+08:00"
+updated_at: "2026-12-11T17:07:36+08:00"
+synthetic_test_case: true # 合成測試案例（客戶、聯絡人皆為合成資料），嚴禁對外寄送任何衍生文件
+
+source:
+  channel: "direct"
+  requester: "chairman"
+  inbox_ref: ""
+
+task:
+  title: "永盛精密工業官網全面改版 — Stage 1 商機評估與 PRD 草案（合成測試案）"
+  objective: "評估傳產 CNC 零組件廠官網改版（繁中／英文雙語、產品分類篩選、快速詢價車、後台自行上架產品），產出官網健檢重點與 PRD 規格草案，供董事長下週檢視並決定是否啟動 Stage 2 粗估報價與時程規劃。"
+  level: "T3" # 全案為標準開發鏈（PRD → 設計 → 開發 → QA）；本次實際執行的 Stage 1 為 T1 粒度（單一 SALES_AGENT）；Stage 2 報價為 T4（對外承諾，需董事長簽核）
+  tier_note: "Stage 1 = T1（1 位專才，載入 2 份微技能）｜Stage 2 報價草擬 = T4（APPROVAL_PENDING）｜Stage 3 起依 T3 依序接力，不盲目並行"
+  priority: "normal"
+
+assignment:
+  owner_role: "SALES_AGENT"
+  reviewer_role: "ARCHITECT_AGENT" # 技術可行性覆核（discovery_and_prd.md 要求），Stage 1 尚未喚醒，PRD 凍結前才載入
+  loaded_skills:
+    - "sales_marketing/website_audit.md"
+    - "sales_marketing/discovery_and_prd.md"
+
+budget_and_cost:
+  token_budget_usd: 1.50 # Stage 1 文件工作上限（沿用工單模板預設）
+  actual_cost_usd: 0.00 # 未精確計量，待月結用量統計回填；僅作並行觀察指標
+  rework_count: 0
+  observation_notes:
+    - "財務正式基準：XK-DOC-0031（有效時薪；請款 50/40/10）"
+    - "並行觀察（DEC-08，暫不硬熔斷）：預估毛利率 >= 75%；AI 成本 3% 黃燈 / 5% 紅燈（報價確認後才可計算）"
+
+governance:
+  approval_required: true # 觸及報價與合約紅線；Stage 2 報價單須進 04_APPROVALS/pending/
+  status: "ANALYZING" # Stage 1 完成，等待董事長檢視；尚未進入 APPROVAL_PENDING（報價單尚未草擬）
+  acceptance_criteria:
+    - "Stage 1：stage1-audit-and-prd-draft.md 含痛點矩陣、轉換漏斗、功能規格方向、技術選型、In/Out-of-Scope、待客戶確認清單"
+    - "全程零對外寄送、零報價金額、零底價、零明文憑證"
+    - "董事長檢視並明確核准後，才啟動 Stage 2（報價單草擬，進 04_APPROVALS/pending/，標註【待董事長核准後執行】）"
+  hard_evidence:
+    build_log_hash: ""
+    test_report_path: ""
+    screenshot_paths: []
+
+working_memory_summary:
+  current_state_desc: "XKS-2026-0001 已立案（合成測試案）。Stage 1 完成：健檢重點與 PRD 草案已入庫；健檢依客戶口述推估，尚未取得公開網址實測。停在 Stage 1，等待董事長檢視並決定是否啟動 Stage 2。"
+  completed_items:
+    - "入口仲裁：無重複工單、無關聯專案，產生唯一編號 XKS-2026-0001"
+    - "建立專案夾 PROJ-2026-001-yongsheng-cnc 與 env-links.md（零憑證）"
+    - "SALES_AGENT 完成 Stage 1 健檢重點與 PRD 草案（含 In/Out-of-Scope、待確認清單）"
+  pending_items:
+    - "董事長檢視 Stage 1 並裁示是否啟動 Stage 2"
+    - "取得客戶公開網址後以實測覆核健檢分數"
+    - "待客戶確認清單（見 PRD 草案 第七節）"
+    - "PRD 凍結前由 ARCHITECT_AGENT 覆核技術可行性（尤其 Next.js 與動態產品資料、xk-adm 裁切範圍）"
+  key_decisions:
+    - "任務編號 XKS-2026-0001；專案編號 PROJ-2026-001-yongsheng-cnc"
+    - "技術方向（草案）：官網 Next.js（XK-DOC-0045）；後台為獨立 React + TS + Vite 並評估沿用 xk-adm 精簡裁切，兩者分離選型"
+    - "Stage 2 報價單、時程承諾一律進 04_APPROVALS/pending/，【待董事長核准後執行】；本階段不含任何金額"
+    - "排程需考量全公司負載控管期（至 2027-02-16）"
+  next_step: "董事長檢視 Stage 1；若核准 → 喚醒 OPS_AGENT 草擬報價單（T4，進 04_APPROVALS/pending/）並於 PRD 凍結前喚醒 ARCHITECT_AGENT 覆核"
+  related_files:
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage1-audit-and-prd-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/env-links.md"
