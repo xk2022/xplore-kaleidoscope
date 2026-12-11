@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0001"
 project_id: "PROJ-2026-001-yongsheng-cnc"
 created_at: "2026-12-11T17:07:36+08:00"
-updated_at: "2026-12-11T17:07:36+08:00"
+updated_at: "2026-12-11T17:23:02+08:00"
 synthetic_test_case: true # 合成測試案例（客戶、聯絡人皆為合成資料），嚴禁對外寄送任何衍生文件
 
 source:
@@ -37,33 +37,41 @@ budget_and_cost:
 
 governance:
   approval_required: true # 觸及報價與合約紅線；Stage 2 報價單須進 04_APPROVALS/pending/
-  status: "ANALYZING" # Stage 1 完成，等待董事長檢視；尚未進入 APPROVAL_PENDING（報價單尚未草擬）
+  status: "APPROVAL_PENDING" # Stage 2（T4）：粗估報價與時程草案已送簽核 APR-2026-0001，待董事長批示
   acceptance_criteria:
     - "Stage 1：stage1-audit-and-prd-draft.md 含痛點矩陣、轉換漏斗、功能規格方向、技術選型、In/Out-of-Scope、待客戶確認清單"
-    - "全程零對外寄送、零報價金額、零底價、零明文憑證"
-    - "董事長檢視並明確核准後，才啟動 Stage 2（報價單草擬，進 04_APPROVALS/pending/，標註【待董事長核准後執行】）"
+    - "全程零對外寄送、零底價（粗估區間僅存於 Stage 2 草案與 APR，標註待核准）、零明文憑證"
+    - "Stage 2：stage2-quote-and-schedule-draft.md 與簽核單 APR-2026-0001 已建立並標註【待董事長核准後執行】（董事長 2026-12-11 已裁示啟動）"
   hard_evidence:
     build_log_hash: ""
     test_report_path: ""
     screenshot_paths: []
 
+approvals:
+  - id: "APR-2026-0001"
+    path: "20_memory/04_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md"
+    type: "正式報價核准（粗估參考區間與時程）"
+    status: "PENDING"
+
 working_memory_summary:
-  current_state_desc: "XKS-2026-0001 已立案（合成測試案）。Stage 1 完成：健檢重點與 PRD 草案已入庫；健檢依客戶口述推估，尚未取得公開網址實測。停在 Stage 1，等待董事長檢視並決定是否啟動 Stage 2。"
+  current_state_desc: "Stage 2（T4）粗估報價與時程草案完成，簽核單 APR-2026-0001 待董事長批示（APPROVAL_PENDING）。尚未寄出任何文件；PRD 仍為草案，客戶 12 項待確認清單待答覆。"
   completed_items:
-    - "入口仲裁：無重複工單、無關聯專案，產生唯一編號 XKS-2026-0001"
-    - "建立專案夾 PROJ-2026-001-yongsheng-cnc 與 env-links.md（零憑證）"
-    - "SALES_AGENT 完成 Stage 1 健檢重點與 PRD 草案（含 In/Out-of-Scope、待確認清單）"
+    - "入口仲裁：無重複工單，產生唯一編號 XKS-2026-0001"
+    - "Stage 1：健檢重點與 PRD 草案入庫"
+    - "董事長 2026-12-11 裁示：啟動 Stage 2；架構定案 Next.js 官網採 Spring Boot API 動態取資料（非純靜態匯出）"
+    - "Stage 2：粗估報價方案 A／B、50/40/10 請款、時程（簽約後約 12 週）、DEC-08 並行觀察欄位、外部 AI 專家派工單已草擬"
   pending_items:
-    - "董事長檢視 Stage 1 並裁示是否啟動 Stage 2"
-    - "取得客戶公開網址後以實測覆核健檢分數"
-    - "待客戶確認清單（見 PRD 草案 第七節）"
-    - "PRD 凍結前由 ARCHITECT_AGENT 覆核技術可行性（尤其 Next.js 與動態產品資料、xk-adm 裁切範圍）"
+    - "董事長批示 APR-2026-0001（核准／退回／暫緩）並回覆 Q1–Q6（監督工時折算口徑、每週投入上限、外部成本、條款、稅務幣別、外部 AI 審校）"
+    - "客戶 12 項待確認清單答覆後，由 ARCHITECT_AGENT 覆核並凍結 PRD"
+    - "正式報價單與合約另案簽核（有效期 14 天、須董事長核准後才可寄出）"
   key_decisions:
     - "任務編號 XKS-2026-0001；專案編號 PROJ-2026-001-yongsheng-cnc"
-    - "技術方向（草案）：官網 Next.js（XK-DOC-0045）；後台為獨立 React + TS + Vite 並評估沿用 xk-adm 精簡裁切，兩者分離選型"
-    - "Stage 2 報價單、時程承諾一律進 04_APPROVALS/pending/，【待董事長核准後執行】；本階段不含任何金額"
-    - "排程需考量全公司負載控管期（至 2027-02-16）"
-  next_step: "董事長檢視 Stage 1；若核准 → 喚醒 OPS_AGENT 草擬報價單（T4，進 04_APPROVALS/pending/）並於 PRD 凍結前喚醒 ARCHITECT_AGENT 覆核"
+    - "架構定案（2026-12-11）：Next.js 官網＋Spring Boot API（產品／分類／詢價）＋獨立 React + Vite 精簡後台（評估沿用 xk-adm 裁切）；不採純靜態匯出"
+    - "請款基準 XK-DOC-0031：50 簽約啟動 / 40 UAT 驗收 / 10 上線結案；4-4-2 為未轉正提案，不套用"
+    - "時程避開負載控管期（至 2027-02-16）：2/1–2/16 不設董事長決策點"
+  next_step: "等待董事長批示 APR-2026-0001；核准後由 GM 起草客戶版文件（仍不寄出，須另行授權）；若轉交 Claude 審校，使用 stage2 草案第六節去識別化派工單"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage1-audit-and-prd-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/stage2-quote-and-schedule-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-001-yongsheng-cnc/env-links.md"
+    - "xplore-kaleidoscope/20_memory/04_APPROVALS/pending/APR-2026-0001-XKS-2026-0001-quote.md"
