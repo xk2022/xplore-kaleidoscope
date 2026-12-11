@@ -62,6 +62,7 @@ indexable: true
 
 - [APP 開發規範 v1.0](app-development-standard.md)（`XK-DOC-0042`） · [網站 Repo 命名規範](website-repository-naming.md)
 - [技術決議](../10_decisions/2026-11-20.md) · [APP 決議](../10_decisions/2026-11-25.md)
+- 共用套件整合另見 [共用模組開發規範](shared-module-development-standard.md)
 
 ## AI 交付前自檢清單（Architecture Checklist）
 

@@ -75,6 +75,9 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 - [共用技術資產與底座規範 v1.0](shared-modules.md)（`XK-DOC-0066`）
 - [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`，INFRA-002，待驗證）
 - [工程持久化與證據保存 v1.2](engineering-persistence.md)（`XK-DOC-0068`，全產品適用）
+- [共用模組開發規範（SM-001）](shared-module-development-standard.md)
+- [共用模組盤點（SM-002）](shared-module-inventory.md)
+- [SM 任務卡](shared-module-roadmap.md)
 
 ## 關聯決議與歷史依據
 
