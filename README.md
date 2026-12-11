@@ -2,26 +2,65 @@
 id: XK-DOC-0001
 kind: document
 title: 探索萬象科技公司知識庫
-status: reference
+status: confirmed
+version: "2.4"
+source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 ---
 
-# 探索萬象科技｜XK SYSTEM
+# 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
 
-Xplore Kaleidoscope 提供網站建置、Java 企業系統、架構整合與 AI 服務。本庫維護公司的經營方向、服務條件、品牌規範、工程約定與展示案例。
+> **Explore Possibilities. Create Digital Value.**  
+> **Building Digital Solutions with Web, Java & AI.**
 
-新版知識庫採 Git 管理。維護者先讀[文件治理](00_governance/README.md)，提交前執行[文件驗證](13_automation/README.md)。既有內容的位置與盤點結果見[遷移計畫](migration-plan.md)。
+本儲存庫為**探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）**之唯一正式規範庫（Single Source of Truth, SSOT）。所有 AI Agent（如 Codex）與協作者在本庫維護文件，或於其他程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）進行開發、設計與提案時，一律以本庫確認（`confirmed`）文件為最高執行準則。
 
-**[依工作查找公司文件](doc/README.md)**
+> **AI 進入本庫第一步（Mandatory First Step）**：  
+> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。本分支 [V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 為已核准方案 C 的文件候選，尚無本次 main 合併授權；實際合併及讀回前仍遵守 V8。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／Squash Merge為持續授權；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
 
-| 現在要做的事       | 入口                                                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 準備報價           | [定價策略](doc/02_services/pricing.md) · [提案與報價範本](doc/06_templates/proposal-and-quotation.md)                                                        |
-| 開新網站或應用系統 | [架構選型](doc/04_engineering/architecture.md) · [Repo 命名](doc/04_engineering/website-repository-naming.md) · [開案與驗收範本](doc/06_templates/README.md) |
-| 交辦 Codex         | [Codex 任務單](doc/06_templates/codex-task.md)                                                                                                               |
-| 使用品牌素材       | [品牌規範](05_brand/README.md) · [Logo V2.0](assets/brand/logo/v2/)                                                                                         |
-| 查產品進度與驗收   | [專案總覽](doc/05_projects/README.md)                                                                                                                        |
-| 找對外展示案例     | [案例索引](doc/05_projects/case-studies/README.md)                                                                                                           |
-| 確認公司經營目標   | [經營里程碑](doc/01_company/roadmap.md)                                                                                                                      |
-| 確認採用方案       | [決議紀錄](doc/98_decisions/README.md)                                                                                                                       |
+---
 
-官網程式與實際部署由 [xk-website](https://github.com/xk2022/xk-website) 維護。歷次企劃與整理前的文件可由[原始資料索引](doc/99_archive/README.md)回查。
+## 1. 全庫目錄與 AI 任務導航總表
+
+| 目錄                  | 唯一正式入口（SSOT）                                       | 核心內容與 AI 使用邊界                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| :-------------------- | :--------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **`00_governance/`**  | [文件治理與架構](00_governance/README.md)（`XK-DOC-0002`） | 文件維護（`XK-DOC-0019`）、命名與編號（`XK-DOC-0020`）、欄位規格（`XK-DOC-0021`）、AI 使用紅線（`XK-DOC-0022`）與資料保護（`XK-DOC-0023`）。                                                                                                                                                                                                                                                                                                                                                       |
+| **`01_company/`**     | [公司資料](01_company/README.md)（`XK-DOC-0003`）          | 情境路由、[對外標準公司簡介](01_company/profile.md)（`XK-DOC-0026`，對外文案 SSOT）與[經營里程碑](01_company/roadmap.md)（`XK-DOC-0029`）。                                                                                                                                                                                                                                                                                                                                                        |
+| **`02_business/`**    | [經營與商業模式](02_business/README.md)（`XK-DOC-0004`）   | [商業模式與營收目標](02_business/business-model.md)（`XK-DOC-0027`，**限內部排程試算，嚴禁對外揭露**）與[客戶分類](02_business/customer-segmentation.md)（`pending`）。                                                                                                                                                                                                                                                                                                                            |
+| **`03_services/`**    | [服務目錄](03_services/README.md)（`XK-DOC-0005`）         | 六大服務分類 `R01～R06` 總覽、[定價策略](03_services/pricing.md)（`XK-DOC-0031`，嚴禁外洩底價）、[客戶開發與訪談](03_services/customer-development.md)與[R01 網站建置方案](03_services/website-packages.md)（`XK-SVC-0001`）。                                                                                                                                                                                                                                                                     |
+| **`04_products/`**    | [自有產品](04_products/README.md)（`XK-DOC-0006`）         | 產品進度總表、[AI Business Assistant](04_products/ai-assistant.md)（`XK-PRJ-0002`）與[服飾電商核心](04_products/fashion-commerce.md)（`XK-PRJ-0003`）。                                                                                                                                                                                                                                                                                                                                            |
+| **`05_brand/`**       | [品牌資產](05_brand/README.md)（`XK-DOC-0007`）            | [Logo V2.0 規範](05_brand/logo-guidelines.md)（`XK-DOC-0034`，**嚴禁使用 `v1/`**）、[品牌色票](05_brand/color-palette.md)、[品牌識別](05_brand/brand-identity.md)與[字體排版](05_brand/typography.md)。                                                                                                                                                                                                                                                                                            |
+| **`06_engineering/`** | [工程規範](06_engineering/README.md)（`XK-DOC-0008`）      | 開發閱讀順序與任務路由、[架構選型](06_engineering/architecture.md)、[API 與資料契約](06_engineering/api-and-data.md)、[APP 開發／測試／部署標準](06_engineering/app-development-standard.md)、[AI 整合](06_engineering/ai-integration.md)、[Git 工作流程與 CI 節流](06_engineering/development-workflow.md)、[測試與發布](06_engineering/testing-and-release.md)、[Repo 命名規範](06_engineering/website-repository-naming.md)與[README 範本](06_engineering/website-project-readme-template.md)。 |
+| **`07_operations/`**  | [營運作業](07_operations/README.md)（`XK-DOC-0009`）       | [APP 維運規範 v1.0](07_operations/app-operations-standard.md)（`XK-DOC-0043`，健康檢查、無憑證日誌、每日加密備份與還原演練）。                                                                                                                                                                                                                                                                                                                                                                     |
+| **`08_projects/`**    | [專案總覽與索引](08_projects/README.md)（`XK-DOC-0010`）   | [XK 公司官網](08_projects/official-website/overview.md)（`XK-PRJ-0001`）、[技術案例](08_projects/case-studies/overview.md)與[作品展示對照表](08_projects/case-studies/landing-pages.md)（`XK-DOC-0052`，對應 Showcase Hub 23 件作品）。                                                                                                                                                                                                                                                            |
+| **`09_knowledge/`**   | [知識條目](09_knowledge/README.md)（`XK-DOC-0011`）        | [公司文件工作索引](09_knowledge/work-index.md)（`XK-DOC-0060`，依具體工作場景快速查找唯一對應規範）。                                                                                                                                                                                                                                                                                                                                                                                              |
+| **`10_decisions/`**   | [決議紀錄](10_decisions/README.md)（`XK-DOC-0012`）        | `Confirmed` / `TODO Pending` 狀態規則與正式決議文件（`XK-DEC-0001`～`XK-DEC-0006`，另有 V9 候選 `XK-DEC-0007`；**同一議題以後續決議為準**）。                                                                                                                                                                                                                                                                                                                                                                                  |
+| **`11_templates/`**   | [工作範本](11_templates/README.md)（`XK-DOC-0013`）        | 接案串接總表、[網站需求單](11_templates/website-brief.md)、[提案與報價單](11_templates/proposal-and-quotation.md)、[Codex 任務單](11_templates/codex-task.md)與[驗收與交接單](11_templates/acceptance-and-handoff.md)（**唯讀母版，複製至個案庫後填寫**）。                                                                                                                                                                                                                                        |
+
+---
+
+## 2. 跨庫生態系統對照（Repositories）
+
+本知識庫僅維護公司級規範、公開公司簡介與展示索引；實際程式碼、CI/CD 紀錄、個案驗收證據與客戶私有資料一律留存在各獨立儲存庫中：
+
+| 儲存庫                                | 定位與公開網址                                             | 狀態與管理邊界                                                       |
+| :------------------------------------ | :--------------------------------------------------------- | :------------------------------------------------------------------- |
+| **`xk2022/xplore-kaleidoscope`**      | 公司規範庫與品牌資產（本庫）                               | 唯讀規範基準（SSOT），嚴禁寫入真實客戶資料或憑證。                   |
+| **`xk2022/company-brain-docs`**       | AI 部門團隊派工與日常文件（派工路由、員工名冊、SOP、範本） | 依[公司文件存放分工](00_governance/repository-authority-split.md)（`XK-DOC-0070`）分工；兩庫衝突時以本庫 `confirmed` 文件為準。 |
+| **`xk2022/xk-website`**               | 官方企業形象網站（`https://xplorekaleidoscope.com`）       | `production` 持續維護（保留既有 Repo 名稱，不觸發改名或 DNS 變更）。 |
+| **`xk2022/xk-website-showcase`**      | 中央作品展示中心（`https://xplorekaleidoscope.com`）       | 集中託管 23 件展示作品（採公開來源與 SHA-256 靜態快照雙軌發布）。    |
+| **`xk2022/xk-ai-business-assistant`** | 自有產品：企業文件問答助理（`XK-PRJ-0002` / `R06`）        | 內部試辦與問答驗收階段，尚未開放正式商業訂閱。                       |
+| **`xk2022/codex-xk-apparel-store`**   | 自有產品：服飾電商核心原型「衣序 SELECT」（`XK-PRJ-0003`） | 概念互動預覽與本機 Pilot 整合階段，非正式營運商城。                  |
+
+---
+
+## 3. 核心協作紅線摘要
+
+1. **資料與隔離**：範例一律使用合成資料（`example.com`），真實客戶資料與憑證嚴禁進入本庫或公開 Repo（見 [資料保護](00_governance/security-policy.md)）。
+2. **歷史與原稿**：早期 M1／M2 原始中英文文件集中封存於 `doc/99_archive/`，僅供歷史溯源，AI 嚴禁直接引用作為現行規範；`12_data/` 與 `13_automation/` 保留為結構化參考資料。
+3. **事實誠實原則**：部署成功、展示預覽或本機測試通過，均不等於正式商業上線或全部驗收關閉；任何指標與狀態必須具備可核對之實測證據。
+
+## V8 正式治理與 V9 候選入口
+
+[任務、分支與合併 v1.9 候選](06_engineering/development-workflow.md) 定義強制GitHub保存、一般DEV持續整合及Release獨立管理授權；[工程持久化 v1.2 候選](06_engineering/engineering-persistence.md) 定義必要工程／驗收紀錄。已確認、未變且有效的外部整合基線沿用，未知不冒充PASS。工作區不是唯一交付，WIP／FAIL／BLOCKED也須在安全條件成立後保存。V8不自動解除產品安全、法律、合約或發布阻擋，不批次觸發全庫CI/CD；正式生效以實際公司PR合併及遠端讀回為據。
+
+V9 候選只將 L3 改為工具無關正式發布證據驗收，停止獨立 AQG／Publisher 依賴；實際 Required Checks、完整測試、安全、發布授權與 L4 保留。[差異及精確部分取代](10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異) 不代表已生效或產品已發布。

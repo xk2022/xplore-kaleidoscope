@@ -2,13 +2,18 @@
 id: XK-DOC-0026
 kind: document
 title: 探索萬象科技｜公司簡介
-status: reference
-source: doc/01_company/profile.md
+status: confirmed
+version: "1.0"
+source: "doc/01_company/profile.md"
+visibility: public
+indexable: true
 ---
 
 # 探索萬象科技｜公司簡介
 
-文件版本 1.0 · [原始文件](../doc/01_company/profile.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md)
+[原始文件](../doc/01_company/profile.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md)
+
+> **AI 使用提示**：本文件為探索萬象科技對外介紹之**單一正式來源（SSOT）**。協助撰寫官網 `/about/`、客戶提案前言或業務開發信時，請直接引用以下定位與文案，保留務實、重驗證的溝通風格。
 
 ## 一句話定位
 
@@ -22,10 +27,13 @@ source: doc/01_company/profile.md
 
 ## 適合的合作對象
 
-| 對象 | 常見需求 | 初次討論重點 |
-| --- | --- | --- |
-| 中小企業與在地品牌 | 建立官網或服務介紹頁 | 訪客是誰、看完要完成什麼動作 |
-| 維運既有系統的企業 | Java 系統改寫、流程調整、資料交換 | 現行系統、人工步驟與驗收案例 |
-| 專業服務團隊 | 內部文件分散、查詢費時 | 可供試用的文件、常見問題及答案來源 |
+| 對象               | 常見需求                          | 初次討論重點                       |
+| :----------------- | :-------------------------------- | :--------------------------------- |
+| 中小企業與在地品牌 | 建立官網或服務介紹頁              | 訪客是誰、看完要完成什麼動作       |
+| 維運既有系統的企業 | Java 系統改寫、流程調整、資料交換 | 現行系統、人工步驟與驗收案例       |
+| 專業服務團隊       | 內部文件分散、查詢費時            | 可供試用的文件、常見問題及答案來源 |
 
-[公司介紹原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_company-profile-zh-tw.md) · [服務目錄](../03_services/overview.md) · [品牌與素材](../05_brand/overview.md)
+## 關聯與原稿
+
+- [公司介紹原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_company-profile-zh-tw.md)（歷史快照，僅供溯源，勿直接作為現行文案）
+- [服務目錄](../03_services/README.md) · [品牌與素材](../05_brand/README.md)

@@ -2,17 +2,42 @@
 id: XK-DOC-0021
 kind: document
 title: 文件欄位
-status: reference
+status: confirmed
+version: "1.1"
+source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 ---
 
 # 文件欄位
 
-新版 Markdown 檔首使用 YAML front matter。id 是固定識別碼，title 是繁中標題，kind 對應 document、decision、service 或 project。status 可填 reference（參考資料）、pending（待確認）或 confirmed（有依據的確認事項）。confirmed 需附 source。特定類型另填決議依據、服務代碼或實作來源，欄位見[結構與範例](../12_data/README.md)。
+所有新版 Markdown 檔首必須使用 YAML front matter。擴充欄位直接記於文件；服務代碼與文件 ID 分開。
 
-## M3 驗證欄位
+## 1. 核心必填與狀態欄位（M1–M3）
 
-新正式文件與 YAML 登錄須有字串版本，例如 `version: "1.0"`。沿用 `kind` 表示類型，如提供 `type`，兩者須一致。M1、M2 既有文件的版本例外以[路徑與 ID 清單](../13_automation/legacy-versions.json)核對。
+| 欄位          | 類型              | 必填條件                       | 允許值與格式規範                                                                                                                                                |
+| :------------ | :---------------- | :----------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **`id`**      | `string`          | 必填                           | 固定識別碼，格式為 `XK-{類型}-{四位流水號}`（如 `XK-DOC-0021`）。                                                                                               |
+| **`title`**   | `string`          | 必填                           | 繁體中文標題。                                                                                                                                                  |
+| **`kind`**    | `string`          | 必填                           | 僅限 `document`、`decision`、`service`、`project`。若同時提供 `type`，兩者值**必須一致**。                                                                      |
+| **`status`**  | `string`          | 必填                           | 現行有效：`reference`（參考）、`pending`（待確認）、`confirmed`（已確認）。<br>排除檢索：`superseded`（已取代）、`deprecated`（已棄用）、`archived`（已歸檔）。 |
+| **`version`** | `string`          | 新正式文件必填                 | 必須為字串格式（如 `"1.0"`）。歷史文件缺版本時標記 legacy，核對 Git 歷史，不猜測版本。                                                |
+| **`source`**  | `string` / `list` | **`status: confirmed` 時必填** | 標明確認依據之原始文件 ID、決議或外部來源。                                                                                                                     |
 
-`related` 引用其他文件，`decision` 引用決議，`supersedes` 僅用於決議。三者可填單一正式 ID 或 ID 清單。被取代的決議須經人工確認後標為 `superseded`，驗證工具只檢查狀態。
+## 2. 關聯與生命週期欄位（M3）
 
-M4 新增選用的 tags、visibility、indexable；檢索範圍與既有文件的處理方式見[本地知識搜尋](../13_automation/knowledge/README.md)。deprecated、archived 與 superseded 文件均排除於現行知識搜尋。
+| 欄位             | 類型              | 適用對象                  | 規範說明                                                                                                      |
+| :--------------- | :---------------- | :------------------------ | :------------------------------------------------------------------------------------------------------------ |
+| **`related`**    | `string` / `list` | 所有類型                  | 引用其他相關文件（單一正式 ID 或 ID 清單）。                                                                  |
+| **`decision`**   | `string` / `list` | 所有類型                  | 引用所依據的決議 ID（單一正式 ID 或 ID 清單）。                                                               |
+| **`supersedes`** | `string` / `list` | **僅限 `kind: decision`** | 標示本決議取代了哪份舊決議。被取代的舊決議須經**人工確認**後改標為 `superseded`（驗證工具僅檢查狀態一致性）。 |
+
+## 3. 檢索與可見性欄位（M4 選用）
+
+檢索以 [工作索引](../09_knowledge/work-index.md) 與各 README 為準。凡 `status` 為 `deprecated`、`archived` 或 `superseded` 之文件，**不得作為現行規範引用**。
+
+| 欄位             | 類型           | 預設／說明                                                 |
+| :--------------- | :------------- | :--------------------------------------------------------- |
+| **`tags`**       | `list[string]` | 選用。用於分類與關鍵字檢索。                               |
+| **`visibility`** | `string`       | 選用。控制存取與對外揭露層級（如 `internal` / `public`）。 |
+| **`indexable`**  | `boolean`      | 選用。明確指定是否可納入現行知識檢索，不要求維護向量索引。           |
+
+純文件治理不要求 Python、Registry、RAG 或 CI。可使用暫時性檢查工具，但須保存實際檢查範圍、結果及 SHA。既有特殊 ID、缺少來源或版本的歷史文件保留並標記待確認，不偽造依據。

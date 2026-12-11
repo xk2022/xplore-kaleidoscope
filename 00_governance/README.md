@@ -2,15 +2,31 @@
 id: XK-DOC-0002
 kind: document
 title: 文件治理
-status: reference
+status: confirmed
+version: "1.1"
+source: "XK-DEC-0005"
 ---
 
 # 文件治理
 
-日常查閱請從[公司文件工作索引](../09_knowledge/work-index.md)進入。來源、版本與待確認事項見 [M2 遷移報告](../migration-report.md)。
+本目錄定義探索萬象科技（XK SYSTEM）知識庫的維護標準、Metadata 結構與 AI 操作邊界。**所有 AI Agent 與維護者在新增或修改文件前，必須遵循以下子文件規範。**
 
-- [文件維護](documentation-policy.md)
-- [命名與編號](naming-conventions.md)
-- [文件欄位](metadata-schema.md)
-- [AI 使用](ai-usage-policy.md)
-- [資料保護](security-policy.md)
+## 治理規範清單（必讀）
+
+| 規範文件                            | 適用時機與核心內容                                                                                                |
+| :---------------------------------- | :---------------------------------------------------------------------------------------------------------------- |
+| [文件維護](documentation-policy.md) | 定義文件生命週期（`pending` / `reference` / `confirmed` / `deprecated`）、歷史保留原則與審核門檻（含 R01～R06 分級）。 |
+| [命名與編號](naming-conventions.md) | 規範資料夾層級、檔案命名（kebab-case）與 `XK-DOC-XXXX` 流水號配發規則。                                           |
+| [文件欄位](metadata-schema.md)      | 定義 YAML Frontmatter 的必填與選填欄位格式（`id`、`kind`、`title`、`status` 等）。                                |
+| [AI 使用](ai-usage-policy.md)       | 規範 AI（如 Codex）的讀取權限、事實查核紅線、跨庫（如 `xk-website`）同步與人工升級條件。                          |
+| [資料保護](security-policy.md)      | 規範機密資訊過濾、客戶資料隔離（嚴禁混入個案庫資料）與對外公開邊界。                                              |
+| [公司文件存放分工](repository-authority-split.md) | `XK-DOC-0070`：AI 部門團隊派工與日常文件以 `xk2022/company-brain-docs` 為準；開發準則與公司規範以本庫為準（董事長陳祿元 2026-12-11 核准，同日生效）。兩庫衝突時以本庫 `confirmed` 文件為準。 |
+
+## 導覽與遷移對照
+
+- **日常工作查找**：請從[公司文件工作索引](../09_knowledge/work-index.md)進入（若為遷移前舊路徑，請參照根目錄索引對應）。
+- **來源與遷移狀態**：歷史資料來源、版本盤點與待確認事項，統一見 [M2 遷移報告](../migration-report.md)。
+
+## 純文件治理
+
+依 [XK-DEC-0005](../10_decisions/2026-12-06.md)，以 Markdown、README、AGENTS、決議及工作索引管理；不要求 Python、Registry、RAG 或 GitHub Actions。歷史工具與報告不作現行執行依據。

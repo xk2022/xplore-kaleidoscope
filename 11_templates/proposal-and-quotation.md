@@ -2,13 +2,21 @@
 id: XK-DOC-0057
 kind: document
 title: 提案與報價單
-status: reference
-source: doc/06_templates/proposal-and-quotation.md
+status: confirmed
+version: "1.0"
+source: "doc/06_templates/proposal-and-quotation.md"
+related:
+  - XK-DOC-0031
+  - XK-SVC-0001
+visibility: internal
+indexable: false
 ---
 
 # 提案與報價單
 
-文件版本 1.0 · [原始文件](../doc/06_templates/proposal-and-quotation.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/proposal-and-quotation.md)
+[原始文件](../doc/06_templates/proposal-and-quotation.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/proposal-and-quotation.md)
+
+> **AI 協作與報價紅線**：本文件為標準唯讀母版，**嚴禁直接修改本檔案填入真實客戶報價**（遵循 `XK-DOC-0023`）。協助起草提案時，價格區間與預設條款一律依[定價策略](../03_services/pricing.md)（`XK-DOC-0031`，預設有效期限 **14 天**、預設付款比例 **50% 訂金／40% 階段交付／10% 驗收**），**嚴禁在文件中揭露內部工時成本或最低接案底價**。
 
 客戶／專案：＿＿　報價編號與版本：＿＿　報價日期：＿＿　有效至：＿＿  
 需求單版本：＿＿　提案窗口：＿＿　客戶確認人：＿＿
@@ -16,19 +24,19 @@ source: doc/06_templates/proposal-and-quotation.md
 本案目標：協助＿＿在＿＿情境完成＿＿。主要驗收流程為＿＿。
 
 | 交付項目 | 數量／範圍（頁面、功能或服務期間） | 驗收條件 | 金額 |
-| --- | --- | --- | ---: |
-| ＿＿ | ＿＿ | ＿＿ | ＿＿ |
+| -------- | ---------------------------------- | -------- | ---: |
+| ＿＿     | ＿＿                               | ＿＿     | ＿＿ |
 
 幣別：＿＿　小計：＿＿　稅額／含稅說明：＿＿　總額：＿＿  
 第三方費用、負擔方及續費方式：＿＿。後續維護範圍、期限與費用：＿＿。
 
-| 約定事項 | 本案條件 |
-| --- | --- |
-| 雙方分工 | 客戶於＿＿提供＿＿；XK 負責＿＿ |
-| 排程與交付 | 啟動條件＿＿；階段成果與日期＿＿；最終交付環境＿＿ |
+| 約定事項       | 本案條件                                               |
+| -------------- | ------------------------------------------------------ |
+| 雙方分工       | 客戶於＿＿提供＿＿；XK 負責＿＿                        |
+| 排程與交付     | 啟動條件＿＿；階段成果與日期＿＿；最終交付環境＿＿     |
 | 修改與新增需求 | 含＿＿輪修改；範圍外項目＿＿；變更由＿＿確認工期與費用 |
-| 付款節點 | 於＿＿支付＿＿；於＿＿支付＿＿ |
-| 驗收方式 | 由＿＿在＿＿環境驗收；回覆期限＿＿；缺失與複驗方式＿＿ |
+| 付款節點       | 於＿＿支付＿＿；於＿＿支付＿＿                         |
+| 驗收方式       | 由＿＿在＿＿環境驗收；回覆期限＿＿；缺失與複驗方式＿＿ |
 
 確認紀錄：雙方確認人＿＿／＿＿，日期＿＿，採用版本＿＿。
 

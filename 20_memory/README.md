@@ -1,0 +1,18 @@
+# XKSYSTEM 動態記憶與營運中心 (`20_memory/`)
+
+* **定位**：企業動態記憶區，由 GROK GM 依 `XK-DOC-0070 v1.1` 與 `XK-DOC-0046 v1.11` 授權直接讀寫維護。
+* **靜態法典位置**：公司憲章、制度、角色骨架與微技能統一存放於 `xk2022/company-brain-docs`。
+* **資安紅線（`XK-DOC-0023` 方案 B）**：客戶真實姓名、專案名稱、金額可入庫；正式與 UAT 憑證、Token、金鑰、銀行帳號、報價底價及姓名以外之個人資料嚴禁寫入，UAT／正式憑證一律存於公司受控 Google Drive，本區僅留連結。
+
+## 目錄導航
+
+| 目錄／檔案 | 用途 |
+| :--- | :--- |
+| `00_INBOX/pending/`、`processed/` | 私人管家轉發之待仲裁需求 YAML 與已建單歸檔 |
+| `01_COMPANY/operating-status.md` | GM 每次啟動必讀之即時營運快照與跨對話交接備忘 |
+| `01_COMPANY/ceo-dashboard.md` | 有效時薪（`XK-DOC-0031`）、預估毛利與 AI 成本追蹤總表 |
+| `01_COMPANY/lessons-learned.md` | 跨專案經驗沉澱與缺陷根因復盤庫 |
+| `01_COMPANY/decisions/` | 董事長重大拍板與制度變更決議紀錄 |
+| `02_TASKS/active/`、`blocked/`、`completed/` | 工單狀態機追蹤區（`XKS-YYYY-NNNN.yaml`） |
+| `03_PROJECTS/_TEMPLATE_PROJ-YYYY-NNN-slug/` | 客戶專案記憶夾與環境／Drive 憑證連結範本 |
+| `04_APPROVALS/pending/`、`history/` | 董事長待簽核事項與歷史簽核憑證 |

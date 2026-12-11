@@ -1,3 +1,7 @@
+# 相容入口｜Codex 任務單
+
+請使用 [現行 Codex 任務單](../../11_templates/codex-task.md)，下列歷史原稿不得直接派工。
+
 # Codex 任務單
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。
@@ -28,3 +32,8 @@
 | 部署 | ＿＿ | 平台、環境與網址＿＿ |
 
 交付時回報主要變更、實際執行的 lint／型別檢查／測試／建置與結果、受測 SHA、預覽方式及待確認事項。以[驗收與交接單](acceptance-and-handoff.md)記錄證據。[工程交付流程](../04_engineering/development-workflow.md)
+
+
+## CI 治理（必填）
+
+依[現行 Codex 任務單](../../11_templates/codex-task.md)及[INFRA-001](../../06_engineering/development-workflow.md)填寫驗證層級、遠端觸發時機、證據保存與未執行原因。
