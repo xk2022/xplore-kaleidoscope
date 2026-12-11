@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-11T18:40:00+08:00"
+updated_at: "2026-12-11T19:20:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -63,25 +63,50 @@ approvals:
     type: "正式報價核准（三階粗估區間與時程）"
     status: "APPROVAL_PENDING"
     open_questions: "Q1 主推方案與首期範圍；Q2 2027-01-05 後開發載體；Q3 負載控管排程與監督折算口徑；Q4 稅務／外部成本／底座回饋"
+    decisions:
+      - item: 1
+        topic: "方案 B 報價與時程定案"
+        status: "APPROVAL_PENDING"
+      - item: 2
+        topic: "2027-01-05 後開發載體"
+        status: "APPROVAL_PENDING"
+      - item: 3
+        topic: "三骨架倉（xk-base／xk-upms／xk-adm）通用化回填成本／投資回饋"
+        status: "APPROVED"
+        decided_at: "2026-12-11"
+        decision_ref: "DEC-2026-1211-02"
+        decision_path: "20_memory/01_COMPANY/decisions/2026-12-11-shared-skeleton-rd-capitalization.md"
+        summary: "公司吸收認列研發資產；不轉嫁首位客戶、不調降 Little Me 報價；額外回填工時與算力成本獨立記帳，後續專案複用時回收"
+      - item: 4
+        topic: "董事長監督費計價定案"
+        status: "APPROVED"
+        decided_at: "2026-12-11"
+        decision_ref: "DEC-2026-1211-03"
+        decision_path: "20_memory/01_COMPANY/decisions/2026-12-11-chairman-supervision-daily-rate.md"
+        summary: "每工作日 NT$1,000；方案 B 13 週 65 工作日＝NT$65,000；核算基礎報價 NT$300,000（尚未定案）下毛利率 76.4%–76.8%，符合 DEC-08 75% 紅線"
 
 working_memory_summary:
-  current_state_desc: "售前 Stage 1 與 Stage 2 草案完成並入庫；APR-2026-0002 待董事長批示。尚未對客戶寄送任何文件、尚未建倉、尚未派工開發。"
+  current_state_desc: "售前 Stage 1 與 Stage 2 草案完成並入庫；APR-2026-0002 第 3、4 項已於 2026-12-11 拍板（DEC-2026-1211-02、DEC-2026-1211-03），第 1、2 項與整單仍 APPROVAL_PENDING。尚未對客戶寄送任何文件、尚未建倉、尚未派工開發。"
   completed_items:
     - "TASK_INTAKE_GATE 去重仲裁並立案 XKS-2026-0002 / PROJ-2026-002-little-me"
     - "Stage 1 需求審計、IA 與 PRD 草案"
     - "Stage 2 A/B/C 三階報價、50/40/10、逐關簽核排程、法務資安檢核、外部 AI 專家派工單"
     - "env-links.md（方案 B，零憑證）"
   pending_items:
-    - "董事長批示 APR-2026-0002 與 Q1–Q4"
+    - "董事長批示 APR-2026-0002 第 1 項（方案 B 報價與時程定案）與第 2 項（2027-01-05 後開發載體）"
     - "核准後：GM 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結"
     - "ARCHITECT_AGENT 獨立覆核狀態機與資料表"
   key_decisions:
     - "GM 建議：首期納入商品搜尋／篩選與輕量會員（保留訪客結帳）；雙語、優惠券、會員分級點數、到貨通知列二期"
     - "架構：Next.js 官網商城（Spring Boot API 動態取資料，不採純靜態匯出）＋ React+Vite 營運後台 ＋ Spring Boot 模組化單體 ＋ PostgreSQL，單租戶"
     - "建單交易內預留庫存、條件式扣減防超賣；取消／退款依狀態回補"
-  next_step: "等待董事長批示；核准前不寄送、不建倉、不派工"
+    - "三骨架倉通用化回填成本研發資產化（DEC-2026-1211-02，APPROVED）"
+    - "董事長監督費每工作日 NT$1,000（DEC-2026-1211-03，APPROVED）"
+  next_step: "等待董事長批示第 1、2 項；整單核准前不寄送、不建倉、不派工"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/env-links.md"
     - "xplore-kaleidoscope/20_memory/04_APPROVALS/pending/APR-2026-0002-XKS-2026-0002-quote.md"
+    - "xplore-kaleidoscope/20_memory/01_COMPANY/decisions/2026-12-11-shared-skeleton-rd-capitalization.md"
+    - "xplore-kaleidoscope/20_memory/01_COMPANY/decisions/2026-12-11-chairman-supervision-daily-rate.md"
