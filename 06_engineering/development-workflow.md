@@ -86,7 +86,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | **B 級** | 本庫 `status: confirmed` 規範（`20_memory/**` 以外之全部文件，含 `10_decisions/`）、`company-brain-docs` 全庫、其他純文件庫 | 一律 `doc/<XS或XKS編號>-<slug>` 分支 → PR → `main` | 獨立覆核依 §1.3；董事長核准後以標準 Merge Commit（`--merge`）合併；AI 代理不得自行合併；禁止直推、Force Push |
 | **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（§2.1 預先授權範圍內） | 符合 §2.1；禁止直推 `dev`／`main`；`main` 維持純文件，release 另依 §2 與環境管理授權 |
 
-**追認**：2026-12-11 當日 6 筆 B 級直推（`xplore-kaleidoscope`：`a27bc1d`、`208c61d`；`company-brain-docs`：`1bc6046`、`6f5628a`、`3a4bc76`、`175d2c2`）由董事長於本輪補追認，明細見 [XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；自本版生效後 B 級不再有直推例外。
+**追認**：2026-12-11 當日 9 筆 B 級直推（`xplore-kaleidoscope`：`a27bc1d`、`208c61d`；`company-brain-docs`：`1bc6046`、`6f5628a`、`3a4bc76`、`175d2c2`、`ad6dfa6`、`0c486cf`、`ace7d98`）由董事長於本輪補追認（後 3 筆於 22:05 追加），明細見 [XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；自本版生效後 B 級不再有直推例外。
 
 **新倉初始化 1 次直推例外（R9）**：新建專案倉（空倉）於建倉當下，建倉者得對預設分支直推**僅 1 次**初始化提交，內容限 `README.md`、`AGENTS.md`、LICENSE、`.gitignore` 等文件類檔案；程式骨架一律經 PR #1 進 `dev`（精簡版同）。須記錄該初始 Commit SHA；不適用既有倉、不得夾帶程式功能、不得觸發 CI/CD、仍禁 Force Push，其後一律依 A／B／C 級路徑。
 
@@ -240,7 +240,7 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
 ## 版本修訂紀錄｜v1.12（2026-12-11）
 
 - 依董事長 2026-12-11 拍板（[XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；R1–R7、R9–R10、延伸確認 1–2；**R8 跳過，補償控制 §1.1 與 XK-DEC-0005 正文未改動**）：
-  - R1：新增 §1.2 三級寫入矩陣並追認當日 6 筆 B 級直推，補 v1.11 所註「20_memory 寫入權限另案處理」。
+  - R1：新增 §1.2 三級寫入矩陣並追認當日 9 筆 B 級直推，補 v1.11 所註「20_memory 寫入權限另案處理」。
   - R2：新增 §1.6 Stage 3 專案倉與規格落點順序。
   - R3：新增 §1.3 單帳號 PR 覆核固定首行格式與 `CHAIRMAN-APPROVED <SHA>`；§2.1 第 2 項加註引用。
   - R4：新增 §1.5 骨架階段 `.github/workflows/` 選配、不補開 `workflow` scope。

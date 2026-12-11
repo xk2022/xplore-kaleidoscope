@@ -4,7 +4,7 @@ kind: decision
 title: GitHub 與分支治理修訂（R1–R7、R9–R10、延伸確認 1–2）
 status: confirmed
 version: "1.0"
-source: "董事長 2026-12-11 逐題拍板（R1–R5、R6、R7、R9、R10、延伸確認 1–2）；20_memory DEC-2026-1211-06 討論過程"
+source: "董事長 2026-12-11 逐題拍板（R1–R5、R6、R7、R9、R10、延伸確認 1–2）；2026-12-11 22:05 追認 company-brain-docs ad6dfa6／0c486cf／ace7d98 共 3 筆；20_memory DEC-2026-1211-06 討論過程"
 publication_status: candidate
 recorded_at: "2026-12-11T21:00:00+08:00"
 effective_when: "doc/XS-62-git-governance-fixes PR 取得董事長 CHAIRMAN-APPROVED <SHA> 並以 --merge 實際合併 main、完成遠端讀回；以真實 merged_at（Asia/Taipei）記錄"
@@ -19,7 +19,7 @@ related: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0008, XK-DOC-0046, XK-DO
 
 | 題號 | 決議 | 落點 |
 | :-- | :-- | :-- |
-| R1 | 三級寫入矩陣：A 級 `20_memory/**` 授權直推 `main`；B 級 `confirmed` 規範與 `company-brain-docs` 一律 `doc/*` PR；C 級程式倉 PR 進 `dev`；追認 2026-12-11 當日 6 筆 B 級直推（見第二節） | [XK-DOC-0046 v1.12 §1.2](../06_engineering/development-workflow.md) |
+| R1 | 三級寫入矩陣：A 級 `20_memory/**` 授權直推 `main`；B 級 `confirmed` 規範與 `company-brain-docs` 一律 `doc/*` PR；C 級程式倉 PR 進 `dev`；追認 2026-12-11 當日 9 筆 B 級直推（`xplore-kaleidoscope` 2 筆＋`company-brain-docs` 7 筆，見第二節） | [XK-DOC-0046 v1.12 §1.2](../06_engineering/development-workflow.md) |
 | R2 | Stage 3 順序：① 先開專案倉 → ② 技術規格（PRD／架構／API／DB）移入專案倉 `docs/`（總部庫留索引、不雙頭維護；商務報價、毛利核算、合約與審批單留總部庫）→ ③ 工程師對著真實 repo 拆卡 | XK-DOC-0046 §1.6；XK-DOC-0056 v1.7 |
 | R3 | 單帳號 `xk2022` 覆核＝固定首行 PR COMMENT `Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據；董事長核准留 `CHAIRMAN-APPROVED <SHA>` | XK-DOC-0046 §1.3 |
 | R4 | 骨架階段 `.github/workflows/` 選配（網頁或建倉範本建立），不為 CLI Token 補開 `workflow` scope；真正 CI 僅經授權後由 `ci/*` 加入 | XK-DOC-0046 §1.5；[XK-DOC-0048 v1.3](../06_engineering/website-project-readme-template.md)；[XK-DOC-0042 v1.3](../06_engineering/app-development-standard.md) |
@@ -32,7 +32,7 @@ related: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0008, XK-DOC-0046, XK-DO
 | 延伸 1 | Little Me 新案（`XKS-2026-0002`）專案倉沿用既有 `xk-shop-little-me` | 20_memory Little Me Stage 3A 專案倉註記；XK-DOC-0049 §12 |
 | 延伸 2 | CORP／LP／BRAND 採精簡版（`main` + `dev` + `feat/*`）；APP／SHOP／SAAS 採完整八分支 | XK-DOC-0046 §1.4 |
 
-## 二、R1 追認：2026-12-11 當日 6 筆 B 級直推
+## 二、R1 追認：2026-12-11 當日 9 筆 B 級直推
 
 | 倉庫 | Commit | 內容 |
 | :-- | :-- | :-- |
@@ -42,8 +42,11 @@ related: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0008, XK-DOC-0046, XK-DO
 | company-brain-docs | `6f5628a` | `04_APPROVALS` → `05_APPROVALS` 路徑引用更新 |
 | company-brain-docs | `3a4bc76` | DEC-2026-1211-04 Codex 專屬授權與 GM 轉覆核 |
 | company-brain-docs | `175d2c2` | 引用 DEC-2026-1211-05 多 PR SOP |
+| company-brain-docs | `ad6dfa6` | 全庫重構為 v2.0.0 C-Type CEO＆模組化技能 OS（15:56） |
+| company-brain-docs | `0c486cf` | 補齊 7 部門手冊與 15 項模組化微技能（16:47） |
+| company-brain-docs | `ace7d98` | `PROJECT_BRIEF_AND_PRD.md` 範本加 Mermaid 網站地圖與轉換流程藍圖（17:03） |
 
-追認僅就已發生之直推補核准，不追溯改寫歷史；自 XK-DOC-0046 v1.12 生效後 B 級不再有直推例外。另盤點發現 `company-brain-docs` 當日尚有 `ace7d98`、`0c486cf`、`ad6dfa6` 三筆單親直推（不在 6 筆內），是否一併追認【待董事長確認】。
+追認僅就已發生之直推補核准，不追溯改寫歷史；自 XK-DOC-0046 v1.12 生效後 B 級不再有直推例外。另經幕僚以 `git log --first-parent` 對當日全部單親 commit 逐筆盤點，`company-brain-docs` 尚有 `ad6dfa6`、`0c486cf`、`ace7d98` 三筆單親直推；**董事長已於 2026-12-11 22:05（Asia/Taipei）裁示一併追認**，故當日追認範圍共 9 筆（`xplore-kaleidoscope` 2 筆＋`company-brain-docs` 7 筆）；追認僅補核准、不改寫歷史，並須經獨立 QA／SECURITY 覆核（XK-DOC-0046 §1.3）後送董事長核准合併。
 
 ## 三、DEC-2026-1211-01～05 索引與轉正（兩邊並記）
 
