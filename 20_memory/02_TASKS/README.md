@@ -1,0 +1,31 @@
+# `20_memory/02_TASKS/` 工單索引
+
+- **維護者**：XK SYSTEM 總經理（GROK GM）、營運與專案管理部（PM／文書）
+- **資安**：依 `XK-DOC-0023` 方案 B，零憑證、零底價、零姓名以外個資、零華威／遠雄資料。
+
+## 目錄結構與命名慣例
+
+| 目錄 | 用途 | 命名 |
+| :--- | :--- | :--- |
+| `active/` | 進行中工單（狀態機追蹤） | `XKS-YYYY-NNNN.yaml` |
+| `blocked/` | 受阻工單 | `XKS-YYYY-NNNN.yaml` |
+| `completed/` | 已結案工單 | `XKS-YYYY-NNNN.yaml` |
+| `legacy/` | 歷史舊工單整併歸檔（2026-12-11 XS-56 新增）：原散落於對話待審佇列、建立於 `XKS-` 編號制度之前，以舊編號 `XS-N` 保留，依專案分子資料夾 | `legacy/<專案>/XS-N-<slug>.md` |
+
+## 進行中工單（`active/`）
+
+| 工單 | 專案 | 檔案 |
+| :--- | :--- | :--- |
+| `XKS-2026-0001` | 永盛精密（`PROJ-2026-001-yongsheng-cnc`，合成測試案） | [active/XKS-2026-0001.yaml](./active/XKS-2026-0001.yaml) |
+| `XKS-2026-0002` | Little Me（`PROJ-2026-002-little-me`，全新客戶立案） | [active/XKS-2026-0002.yaml](./active/XKS-2026-0002.yaml) |
+
+## 歷史舊工單整併清單（`legacy/`，2026-12-11 歸檔）
+
+| 舊編號 | 專案資料夾 | 事項 | 對話待審狀態 | 待確認事項 | 檔案 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `XS-9` | `legacy/foodflow/`（御品園便當／FoodFlow） | MVP 進入 12/28 UAT | `FOR_REVIEW` | 待董事長確認最新進度與是否結案或重開 | [XS-9](./legacy/foodflow/XS-9-foodflow-mvp-uat.md) |
+| `XS-14` | `legacy/little-me-legacy/`（Little Me 舊線） | 上線前文件補齊與各部門疑慮 | `FOR_REVIEW` | 待確認是否併入 `XKS-2026-0002` | [XS-14](./legacy/little-me-legacy/XS-14-prelaunch-docs-and-dept-concerns.md) |
+| `XS-18` | `legacy/little-me-legacy/`（Little Me 舊線） | 委託開發合約初版 | `FOR_REVIEW` | 待確認是否沿用至 `XKS-2026-0002` | [XS-18](./legacy/little-me-legacy/XS-18-development-contract-draft.md) |
+| `XS-40` | `legacy/little-me-legacy/`（Little Me 舊線） | UAT 店主使用手冊草稿 | `FOR_REVIEW` | 待確認是否併入 `XKS-2026-0002` | [XS-40](./legacy/little-me-legacy/XS-40-uat-owner-manual-draft.md) |
+
+> Little Me 舊線工單與全新標準流程 `XKS-2026-0002` 區隔標註；董事長曾指示 `XKS-2026-0002` 當作全新客戶從頭規劃、不引用歷史對話或舊專案紀錄，故舊工單不自動併入，僅歸檔待確認。
