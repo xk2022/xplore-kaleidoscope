@@ -1,0 +1,100 @@
+# XKSYSTEM 任務工單 — XKS-2026-0003（御品園港式燒臘 全新客戶乾淨從頭立案）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0003.yaml
+# 資安（XK-DOC-0023 方案 B）：本工單僅含店名與聯絡人姓名、公開門市地址；無帳密、憑證、Token、統編、電話、Email、LINE ID、菜單售價、照片、報價最低接案金額或華威／遠雄資料。
+# 乾淨從頭：未引用 20_memory/02_TASKS/legacy/ 任何內容；legacy 區未修改。
+
+task_id: "XKS-2026-0003"
+project_id: "PROJ-2026-003-yupinyuan-bento"
+created_at: "2026-12-11T20:25:00+08:00"
+updated_at: "2026-12-11T20:25:00+08:00"
+synthetic_test_case: false
+
+source:
+  channel: "secretary" # 首席私人管家轉交董事長交辦（XS-63）
+  requester: "chairman"
+  inbox_ref: ""
+  intake_note: "董事長指示當作全新客戶乾淨從頭測試（比照 Little Me XKS-2026-0002）；已抽離歷史工程、工時、價格與時程；legacy 封存工單不動、不引用"
+
+client:
+  brand: "御品園港式燒臘（御品園便當）" # 正式商號登記名稱 [待客戶提供]
+  industry: "餐飲業（港式燒臘、便當、企業／團體訂餐），單店營運"
+  contact_name: "陳柏伸" # 店面主理人；方案 B 僅允許姓名入庫；統編／電話／Email／LINE 皆 [待客戶提供]，取得後存公司受控 Drive
+  location: "宜蘭縣羅東鎮南門路 107 號"
+  public_channel: "[待客戶提供]"
+
+task:
+  title: "御品園 品牌官網＋手機點餐＋LINE 入口＋企業團訂＋店家接單後台 — 售前 Stage 1（需求審計／IA／PRD）＋ Stage 2（三方案報價／排程／法務資安／併行評估）"
+  objective: "依公司 6 階段流程完成需求審計與 PRD 草案、A/B/C 三方案報價與 DEC-08 毛利率紅線精算、T1/T2 排程與 Little Me 併行承載評估、三骨架倉複用評估，呈董事長簽核。"
+  level: "T3" # Stage 2 報價為 T4（對外承諾，需董事長簽核）
+  service_codes: ["R01", "R02"]
+  priority: "normal"
+
+assignment:
+  owner_role: "GM" # 彙整；SALES（需求審計）、DESIGN（IA）、ARCHITECT（架構與複用）、OPS（報價／排程／法務）、SECURITY（資安）視角草擬
+  reviewer_role: "ARCHITECT_AGENT" # PRD 凍結前獨立覆核（尚未喚醒）
+  loaded_skills:
+    - "sales_marketing/discovery_and_prd.md"
+    - "operations/project_and_handover.md"
+
+budget_and_cost:
+  token_budget_usd: 2.00
+  actual_cost_usd: 0.00 # 未精確計量，待月結回填
+  rework_count: 0
+  observation_notes:
+    - "財務正式基準：XK-DOC-0031（有效時薪；請款 50/40/10）"
+    - "DEC-08：毛利率 >= 75% 紅線；DEC-2026-1211-03：董事長監督費 NT$1,000／工作日；毛利率＝(報價−監督費−AI 算力)÷報價"
+    - "方案 A（10 週／50 日）任何價位皆破線（損益兩平價 NT$216,640，高於區間上緣 204,000）；B 建議價 NT$300,000 毛利率 78.6%／78.0%（合理／最壞 AI），損益兩平 NT$264,320；C 建議價 NT$398,000 毛利率 80.9%／80.2%，損益兩平 NT$314,560"
+    - "T2 輕量併行使 B 工期延至 16 週，毛利率 71.9%／71.3% 破線；GM 建議 T1 錯峰（2027-04-12 開工）"
+
+governance:
+  approval_required: true
+  status: "STAGE2_DRAFT_PENDING_CHAIRMAN" # Stage 1–2 草案完成，待董事長拍板；未對外寄送、未建倉、未派工
+  acceptance_criteria:
+    - "stage1-audit-and-prd-draft.md：痛點拆解、受眾與 Sitemap、訂單／團訂／供應量狀態機、12 項客戶訪談問題與 GM 補充追問、技術架構與核心資料表、三骨架倉複用評估、個資法／消保法／食安合規檢核、待補素材清單、各部門疑慮"
+    - "stage2-pricing-and-schedule.md：A/B/C 方案、50/40/10、監督費 NT$1,000/日、合理與最壞 AI 算力、毛利率與損益兩平、T1/T2 時程與零決策窗口避開、Little Me 併行承載評估"
+    - "APR-2026-0003 進 05_APPROVALS/pending，標註【待董事長核准後執行】"
+    - "全程零對外寄送、零最低接案金額、零明文憑證、零華威／遠雄資料、legacy 零變動"
+  sub_manual_gaps: "子手冊缺漏，待董事長確認：/ops-dept/pricing-and-legal.md、/marketing-dept/proposal-template.md、/sales-dept/lead-gen-sop.md；三骨架倉資產回收比率與入帳口徑"
+  hard_evidence:
+    build_log_hash: ""
+    test_report_path: ""
+    screenshot_paths: []
+
+approvals:
+  - id: "APR-2026-0003"
+    path: "20_memory/05_APPROVALS/pending/APR-2026-0003-XKS-2026-0003-quote.md"
+    type: "正式報價核准＋時程策略＋建倉命名預審＋客戶訪談核准"
+    status: "APPROVAL_PENDING"
+    open_questions: "Q1 方案與金額；Q2 T1/T2 時程；Q3 專案倉命名（xk-food- 不符 XK-DOC-0049）；Q4 訪談與提案寄送授權；Q5 商務條款與管轄法院；Q6 載體併入 2026-12-28 評估；ER 產品線歸屬"
+    items:
+      - { item: 1, topic: "方案與報價", status: "APPROVAL_PENDING", gm_recommendation: "B 建議成交價 NT$300,000（對客區間 265,000–365,000）；不對客提供 A；C 398,000 分兩約" }
+      - { item: 2, topic: "開工時程策略", status: "APPROVAL_PENDING", gm_recommendation: "T1 錯峰：2027-04-12 開工、12 週、2027-07-02 結案" }
+      - { item: 3, topic: "專案倉命名預審", status: "APPROVAL_PENDING", gm_recommendation: "xk-shop-yupinyuan-ordering（xk-food- 不符 XK-DOC-0049）" }
+      - { item: 4, topic: "客戶訪談與提案寄送授權", status: "APPROVAL_PENDING", gm_recommendation: "授權起草；寄出前逐次核准" }
+      - { item: 5, topic: "監督費口徑（僅 T2）", status: "APPROVAL_PENDING", gm_recommendation: "維持日曆工作日口徑" }
+      - { item: 6, topic: "商務條款與管轄法院", status: "APPROVAL_PENDING", gm_recommendation: "比照 Little Me 建議；法院請裁示" }
+      - { item: 7, topic: "開發載體連動", status: "DEFERRED_TO_2026-12-28", gm_recommendation: "併入同日載體與 DEVELOPER 編制評估" }
+      - { item: 8, topic: "ER 產品線歸屬", status: "APPROVAL_PENDING", gm_recommendation: "預設客戶案（留空）" }
+
+governance_applied:
+  - "DEC-2026-1211-02：三骨架倉複用評估與資產回收追蹤（本案為第 2 個使用者，三振 2/3）"
+  - "DEC-2026-1211-03：監督費 NT$1,000／工作日；DEC-08 毛利率 >= 75%"
+  - "DEC-2026-1211-05：Stage 3+ 九卡 SOP、XK-DOC-0046 標準 --merge、XK-DOC-0048 八項頂層目錄、20_memory 五點連動"
+  - "負載管控期至 2027-02-16；零決策窗口 2027-02-01 – 02-19"
+
+working_memory_summary:
+  current_state_desc: "Stage 1 與 Stage 2 草案完成並入庫；APR-2026-0003 全部待董事長拍板。尚未對客戶寄送任何文件、尚未建倉、尚未派工開發。"
+  completed_items:
+    - "TASK_INTAKE_GATE 去重仲裁並立案 XKS-2026-0003 / PROJ-2026-003-yupinyuan-bento（legacy 不動不引用）"
+    - "Stage 1 需求審計、IA、狀態機、資料表、三骨架複用評估、合規檢核、12 項訪談問題"
+    - "Stage 2 A/B/C 報價、紅線精算、T1/T2 排程、Little Me 併行承載評估、外部 AI 專家派工單"
+  pending_items:
+    - "董事長拍板 APR-2026-0003 八項"
+    - "2026-12-28 載體與 DEVELOPER 編制評估"
+    - "核准後：客戶訪談提綱與提案（不寄出）→ 逐次核准寄出 → 客戶答覆 → PRD 凍結"
+    - "ARCHITECT_AGENT 獨立覆核狀態機與資料表"
+  next_step: "董事長批示 APR-2026-0003 → GM 依批示起草客戶訪談提綱（不寄出）→ 董事長核准寄出；建倉與派工須簽約後並依 2026-12-28 載體評估結論"
+  related_files:
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage1-audit-and-prd-draft.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage2-pricing-and-schedule.md"
+    - "xplore-kaleidoscope/20_memory/05_APPROVALS/pending/APR-2026-0003-XKS-2026-0003-quote.md"
