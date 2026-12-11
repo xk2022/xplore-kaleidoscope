@@ -6,7 +6,7 @@
 task_id: "XKS-2026-0003"
 project_id: "PROJ-2026-003-yupinyuan-bento"
 created_at: "2026-12-11T20:25:00+08:00"
-updated_at: "2026-12-11T22:10:00+08:00"
+updated_at: "2026-12-11T22:15:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -48,7 +48,7 @@ budget_and_cost:
 
 governance:
   approval_required: true
-  status: "STAGE_3A_DOCS_PREPARED_2026-12-11_2146" # 董事長 20:55 拍板 9 項；21:46 核准依 R2 建倉並啟動 Stage 3A 純文件備料（已完成）；對客內容仍待核准寄出；未派工、未寫碼
+  status: "STAGE_3A_CHAIRMAN_LOCKED_AWAITING_CLIENT_REPLY_2026-12-11_2205" # 董事長 20:55 拍板 9 項；21:46 核准依 R2 建倉並啟動 Stage 3A 純文件備料（已完成）；21:56 董事長確認已自行寄出客戶訪談／範圍確認；22:05 核定 Stage 3A 三項細節；等待客戶答覆、12-28 載體評估、01-08 簽約與第一期款 Go/No-Go；未派工、未寫碼
   acceptance_criteria:
     - "stage1-audit-and-prd-draft.md：痛點拆解、受眾與 Sitemap、訂單／團訂／供應量狀態機、12 項客戶訪談問題與 GM 補充追問、技術架構與核心資料表、三骨架倉複用評估、個資法／消保法／食安合規檢核、待補素材清單、各部門疑慮"
     - "stage2-pricing-and-schedule.md：A/B/C 方案、50/40/10、監督費 NT$1,000/日、合理與最壞 AI 算力、毛利率與損益兩平、T1/T2 時程；第十節＝董事長 20:55 拍板與 T0 重算"
@@ -107,6 +107,17 @@ decisions_2026-12-11_2055:
   dev_carrier: "維持併入 2026-12-28 統一評估；結論前不派工"
   product_line: "獨立客製案（不掛 FoodFlow；日後視成熟度再抽象）"
 
+stage3a_chairman_lock_2026-12-11:
+  client_interview_sent_by_chairman_at: "2026-12-11T21:56:00+08:00" # 董事長確認已自行寄出客戶訪談／範圍確認
+  decided_at: "2026-12-11T22:05:00+08:00"
+  decided_by: "chairman"
+  items:
+    - { item: 1, topic: "PR #8 整合測試緩衝／UAT 發布核准日", result: "維持原 2027-03-09（不順延至 03-11）" }
+    - { item: 2, topic: "報價分項分攤", result: "照草稿採用：B 一期 M1–M12 未稅 300000（含稅 315000）；C 二期 N1–N4 未稅 98000；兩約合計未稅 398000（含稅 417900）" }
+    - { item: 3, topic: "T0 與 Little Me 併行下骨架複用", result: "先預設倉內自建最小骨架；Stage 3B 開工前由 DEVELOPER_AGENT 校準複用時機" }
+  project_repo_consistency: "xk-app-yupinyuan-ordering docs/architecture-and-pr-plan.md 關卡日列 03-09、§2.4 預設本倉自建最小骨架，與核定一致，未修改專案倉"
+  remaining_contract_legal: "發票開立主體與方式、保密年限、簽署方式、智財授權範圍、AI 揭露措辭等仍待正式簽約／客戶答覆"
+
 approvals:
   - id: "APR-2026-0003"
     path: "20_memory/05_APPROVALS/pending/APR-2026-0003-XKS-2026-0003-quote.md"
@@ -131,21 +142,22 @@ governance_applied:
   - "負載管控期至 2027-02-16；零決策窗口 2027-02-01 – 02-19"
 
 working_memory_summary:
-  current_state_desc: "董事長 20:55 已拍板 9 項；21:46 核准依新 R2 建倉並啟動 Stage 3A：私有專案倉 xk-app-yupinyuan-ordering 已建立（R7 免費鎖已套用；main／dev 純文件初始化），技術規格（PRD 與架構／九卡拆卡基準）已移入專案倉 docs/，商務報價與合約草稿（stage3a-quote-and-contract-draft.md）留總部庫。未對客戶寄送任何文件、未派工開發、未寫碼、未部署。"
+  current_state_desc: "董事長 21:56 確認已自行寄出客戶訪談／範圍確認，22:05 核定 Stage 3A 三項細節（UAT 發布核准維持 2027-03-09、分項 B 30 萬／C 二期 9.8 萬照草稿、預設倉內自建最小骨架）；等待客戶答覆。先前：董事長 20:55 已拍板 9 項；21:46 核准依新 R2 建倉並啟動 Stage 3A：私有專案倉 xk-app-yupinyuan-ordering 已建立（R7 免費鎖已套用；main／dev 純文件初始化），技術規格（PRD 與架構／九卡拆卡基準）已移入專案倉 docs/，商務報價與合約草稿（stage3a-quote-and-contract-draft.md）留總部庫。客戶訪談由董事長本人於 21:56 寄出，XK 系統未代寄；未派工開發、未寫碼、未部署。"
   completed_items:
     - "TASK_INTAKE_GATE 去重仲裁並立案 XKS-2026-0003 / PROJ-2026-003-yupinyuan-bento（legacy 不動不引用）"
     - "Stage 1 需求審計、Stage 2 報價與排程草案"
     - "董事長 9 項拍板落盤；T0 工作日、監督費與毛利 Python 精算；APR-2026-0003 更新"
-    - "client-interview-and-range-draft.md 對客草稿（未寄出）"
+    - "client-interview-and-range-draft.md 對客草稿（XK 系統未代寄；董事長 2026-12-11 21:56 確認已自行寄出客戶訪談／範圍確認）"
+    - "董事長 2026-12-11 22:05 核定 Stage 3A 三項細節並落盤 stage3a-quote-and-contract-draft.md"
     - "Stage 3A（R2 步驟 1–2，2026-12-11 晚間）：建立私有倉 xk-app-yupinyuan-ordering、R7 免費鎖、main／dev 純文件初始化；技術規格移入專案倉 docs/；總部庫新增 stage3a-quote-and-contract-draft.md 並於 stage1 檔頭加 R2 分流索引"
   pending_items:
-    - "董事長審閱並核准對客草稿寄出（指定管道與收件人）【待董事長核准後寄出】"
+    - "等待客戶答覆訪談問題與範圍確認（董事長 21:56 已寄出）"
     - "2026-12-28 開發載體與 DEVELOPER 編制評估；同日核准發出正式報價單"
     - "2027-01-08 Go/No-Go：簽約與第一期款（未達則 W1 順延並觸發破線風險）"
-    - "審閱 stage3a-quote-and-contract-draft.md 與專案倉 docs/（含 PR #8 時程過緊校準項，建議 UAT 發布核准順延至約 03-11）【待董事長核准後執行】"
+    - "stage3a 其餘合約法務細節（發票開立主體與方式、保密年限、簽署方式等）待正式簽約／客戶答覆；PR #8 整合測試緩衝在維持 03-09 前提下由 DEVELOPER_AGENT 於 Stage 3B 拆卡校準"
     - "簽約與第一期款到位後，DEVELOPER_AGENT 對真實 repo 校準拆卡並交底（R2 步驟 3）【待董事長核准後執行】"
     - "ARCHITECT_AGENT 獨立覆核狀態機與資料表"
-  next_step: "董事長審閱客戶訪談與合約草稿＋專案倉 docs/ → 核准寄出訪談 → 客戶 12 月底前答覆 → 12-28 載體評估與報價單核准 → 01-08 簽約與第一期款 → DEVELOPER_AGENT 校準拆卡交底 → 01-11 W1 開工（Stage 3B）"
+  next_step: "客戶訪談已由董事長寄出（21:56）→ 等待客戶答覆 → 12-28 載體評估與報價單核准 → 01-08 簽約與第一期款 → DEVELOPER_AGENT 校準拆卡交底 → 01-11 W1 開工（Stage 3B）"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage2-pricing-and-schedule.md"
