@@ -3,7 +3,7 @@ id: XK-DOC-0008
 kind: document
 title: 工程規範
 status: confirmed
-version: "1.9"
+version: "1.10"
 source: "XK-DEC-0007; XK-DEC-0006; XK-DEC-0005 未取代部分; doc/04_engineering/README.md"
 decision:
   - XK-DEC-0002
@@ -11,6 +11,7 @@ decision:
   - XK-DEC-0005
   - XK-DEC-0006
   - XK-DEC-0007
+  - XK-DEC-0008
 ---
 
 # 工程規範
@@ -50,6 +51,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 | 當前開發工作                | 必讀規範（SSOT）                                                                                                                                                                                 | 核心檢查重點                                                                                                           |
 | :-------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------- |
 | **開新專案與建立 Repo**     | [Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）<br>[README 範本](website-project-readme-template.md)（`XK-DOC-0048`）<br>[共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`） | 確認五種前綴分類、統一首層結構（`frontend/`）；APP 專案優先沿用 `xk-base`、`xk-upms` 與 `xk-adm`；既有舊庫不觸發改名。 |
+| **共用模組擴充、抽離與整合** | [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）<br>[共用模組開發規範](shared-module-development-standard.md)（`XK-DOC-0071`）<br>[Repository 盤點](shared-module-inventory.md)（`XK-DOC-0072`）<br>[SM 任務卡](shared-module-roadmap.md)（`XK-DOC-0069`） | 先看 0066 總覽與三振法則；開發規則看 0071；現況證據看 0072；進度看 0069；不重複貼清單。 |
 | **技術選型與系統分工**      | [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`）<br>[APP 開發規範 v1.2](app-development-standard.md)（`XK-DOC-0042`）                                                                      | SEO 公開頁用 Next.js、權限互動系統用 React + Vite + Spring Boot；單應用與模組隔離優先。                                |
 | **撰寫程式碼與命名**        | [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）                                                                                                                                | TypeScript 零 `any`、React 元件 `PascalCase`、Java DTO 隔離 `@Entity`、布林屬性禁加 `is` 前綴、資源單複數規則。        |
 | **後端 API 與資料庫變更**   | [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）                                                                                                                                      | `/api/v1`、統一 JSON 四欄位封裝、分頁與批次字典契約、Flyway 不可修改已套用版本、舊系統 `stg_*` 資轉隔離。              |
@@ -72,16 +74,16 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 - [XK SYSTEM 網站專案 README 範本](website-project-readme-template.md)（`XK-DOC-0048`）
 - [XK SYSTEM 網站專案 Repo 命名規範](website-repository-naming.md)（`XK-DOC-0049`）
 - [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）
-- [共用技術資產與底座規範 v1.0](shared-modules.md)（`XK-DOC-0066`）
+- [共用技術資產與底座規範 v1.1](shared-modules.md)（`XK-DOC-0066`，共用模組總覽）
 - [雲端主機與部署平台規範候選](cloud-hosting-standard.md)（`XK-DOC-0067`，INFRA-002，待驗證）
 - [工程持久化與證據保存 v1.2](engineering-persistence.md)（`XK-DOC-0068`，全產品適用）
-- [共用模組開發規範（SM-001）](shared-module-development-standard.md)
-- [共用模組盤點（SM-002）](shared-module-inventory.md)
-- [SM 任務卡](shared-module-roadmap.md)
+- [SM 任務卡](shared-module-roadmap.md)（`XK-DOC-0069`，SM-001～012 進度）
+- [共用模組開發規範 v1.1](shared-module-development-standard.md)（`XK-DOC-0071`，SM-001）
+- [共用模組 Repository 盤點 v1.1](shared-module-inventory.md)（`XK-DOC-0072`，SM-002）
 
 ## 關聯決議與歷史依據
 
-- **現行技術決議**：[2026-11-20 文件對齊決議](../10_decisions/2026-11-20.md)（`XK-DEC-0002`） · [2026-11-25 APP 工程規範決議](../10_decisions/2026-11-25.md)（`XK-DEC-0003`） · [2026-12-06 INFRA 與工程持久化決議](../10_decisions/2026-12-06.md)（`XK-DEC-0005`）
+- **現行技術決議**：[2026-11-20 文件對齊決議](../10_decisions/2026-11-20.md)（`XK-DEC-0002`） · [2026-11-25 APP 工程規範決議](../10_decisions/2026-11-25.md)（`XK-DEC-0003`） · [2026-12-06 INFRA 與工程持久化決議](../10_decisions/2026-12-06.md)（`XK-DEC-0005`） · [2026-11-30 共用模組架構決議](../10_decisions/2026-11-30-shared-modules.md)（`XK-DEC-0008`）
 - **歷史原稿（僅供溯源，勿直接引用）**：[Week 03 技術原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-03)
 
 產品 main 僅在 release/dev、release/sit、release/uat、release/prod 發布里程碑完成後同步必要文件；日常異動留原分支，不合併程式分支、不觸發 CI/CD。公司及純文件庫仍依授權文件 PR 更新。

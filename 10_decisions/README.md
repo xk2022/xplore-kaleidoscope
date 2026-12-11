@@ -3,7 +3,7 @@ id: XK-DOC-0012
 kind: document
 title: 決議紀錄
 status: confirmed
-version: "1.4"
+version: "1.5"
 source: "XK-DEC-0007 候選; doc/98_decisions/README.md"
 related:
   - XK-DEC-0001
@@ -13,6 +13,7 @@ related:
   - XK-DEC-0005
   - XK-DEC-0006
   - XK-DEC-0007
+  - XK-DEC-0008
 ---
 
 # 決議紀錄
@@ -20,10 +21,6 @@ related:
 [原始文件](../doc/98_decisions/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/98_decisions/README.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
 本目錄保存探索萬象科技（XK SYSTEM）之正式經營、架構、工程與品牌決議（`kind: decision`）。
-
-## 共用模組決議（PR #33 補登）
-
-- [2026-11-30 共用模組架構決議](2026-11-30-shared-modules.md)（SM-001 / SM-002；檔內編號 `XK-DEC-0005` 與本目錄 INFRA-002 V7 之 `XK-DEC-0005` 重複，待董事長確認重編）
 
 > **AI 決議判讀與狀態最高規則**：
 >
@@ -40,10 +37,10 @@ related:
 | **`XK-DEC-0002`** | [2026-11-20 文件對齊決議](2026-11-20.md)       | Roadmap、官網託管、單應用優先、API 格式、技術選型狀態與商業文件數字              |
 | **`XK-DEC-0003`** | [2026-11-25 APP 工程規範決議](2026-11-25.md)   | APP 架構、技術棧、展示／正式部署（修正並定案 APP PRD 採 VPS Docker）、測試與維運 |
 | **`XK-DEC-0004`** | [2026-11-26 Logo V2.0 母稿決議](2026-11-26.md) | XK Logo V2.0 母稿、色彩（黑／金／藍）、字標及數位尺寸（取代 V1.0）               |
-
 | **`XK-DEC-0005`** | [2026-12-06 INFRA-002 V7](2026-12-06.md) | 八分支、方案C、純文件與補償控制；衝突授權部分由V8後決議取代 |
 | **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 已依 PR #42 生效；強制GitHub保存、一般DEV持續整合預授權、Release各自核准、有效基線復用 |
 | **`XK-DEC-0007`** | [INFRA-002 V9 候選](2026-12-08-infra-002-v9.md) | 方案 C 已核准；工具無關 L3、停止獨立 AQG；候選待公司 main 合併核准，未生效 |
+| **`XK-DEC-0008`** | [2026-11-30 共用模組架構決議](2026-11-30-shared-modules.md) | 共用模組沿用 BASE／UPMS／ADM、版本化 Library、產品獨立部署與資料隔離、LeadFlow 首案驗證、SSO 暫緩（SM-001／SM-002；原誤編 `XK-DEC-0005`，2026-12-11 重編） |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 

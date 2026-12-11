@@ -1,15 +1,25 @@
 ---
-id: "XK-DOC-0068"
-kind: "document"
-title: "共用模組 Repository 盤點"
-status: "confirmed"
-source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核"
-version: "1.0"
+id: XK-DOC-0072
+kind: document
+title: 共用模組 Repository 盤點
+status: confirmed
+version: "1.1"
+source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）"
+decision:
+  - XK-DEC-0008
+related:
+  - XK-DOC-0066
+  - XK-DOC-0071
+  - XK-DOC-0069
 ---
 
 # 共用模組 Repository 盤點
 
-截至 2026-12-01，指定九庫皆有成功讀取紀錄。以下為 main 檔案樹級證據，不代表逐行審查或套件已發布。
+> **沿革**：原編號 `XK-DOC-0068` 與 [工程持久化與證據保存](engineering-persistence.md) 撞號，2026-12-11 重編為 `XK-DOC-0072`；內容不變，僅補充快照說明與連結。
+
+本文件只記錄**現況證據**（SM-002）；底座定位與模組藍圖見 [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`），開發規則見 [共用模組開發規範](shared-module-development-standard.md)（`XK-DOC-0071`），進度見 [SM 任務卡](shared-module-roadmap.md)（`XK-DOC-0069`）。
+
+**快照時間：2026-12-01**（SHA 為當時 main；之後異動須重新盤點，不得視為現況）。指定九庫皆有成功讀取紀錄。以下為 main 檔案樹級證據，不代表逐行審查或套件已發布。
 
 | Repository | SHA 前八碼 | 現況 |
 | --- | --- | --- |
