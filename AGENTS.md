@@ -3,8 +3,8 @@ id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
 status: confirmed
-version: "1.6"
-source: "XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
+version: "1.7"
+source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
@@ -28,6 +28,7 @@ source: "XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-
 2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **重大變更須有管理依據**：涉及 `R01～R06` 服務定義、新政策、未核准 pending 轉正式或跨庫架構遷移時先取得核准；已明確核准決策直接落文，不重複審批。
+5. **寫入分級、覆核與合併（`XK-DEC-0009`，2026-12-11 董事長拍板）**：依 [XK-DOC-0046 v1.12](06_engineering/development-workflow.md) §1.2 三級寫入矩陣——A 級 `20_memory/**` 授權直推 `main`；B 級（`confirmed` 規範、`10_decisions/`、`company-brain-docs`）一律 `doc/<XS或XKS編號>-<slug>` PR；C 級程式倉 PR 進 `dev`。單帳號覆核採 §1.3 固定首行 PR COMMENT，董事長核准留 `CHAIRMAN-APPROVED <SHA>`；一律標準 Merge Commit（`--merge`），AI 不得自行合併 B 級 PR。分支統一 `<type>/<XS或XKS編號>-<slug>`、Commit 採 Conventional Commits。
 
 ## 3. V9品質契約與 V8 持續治理
 
@@ -35,7 +36,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 
 依[狀態契約](06_engineering/development-workflow.md#42-狀態契約與發布判定)區分 L3_PASS／RELEASE_READY／L4_PASS／RELEASED；CI_PASS 僅限實際 CI。BLOCKED_CI 事實保留，逐產品判實際缺失是否阻擋；L3 通過但未執行 L4 不能稱發布完成。以下 V8 治理繼續保留：
 
-依 [XK-DOC-0046 v1.11](06_engineering/development-workflow.md) 與 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md)，V8 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 正式生效；V9不改此既有事實。所有任務從 GitHub 已保存來源開發；結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 遠端獨立工作分支並讀回 SHA／Tree、提供 URL。WIP／FAIL／BLOCKED 在安全條件成立後也須保存；不把本機、對話或即將到期 Artifact 當唯一紀錄。一般保存不逐案請示，禁止憑證、敏感及未授權客戶資料入 Git。
+依 [XK-DOC-0046 v1.12](06_engineering/development-workflow.md) 與 [XK-DEC-0006](10_decisions/2026-12-08-infra-002-v8.md)，V8 已依 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 正式生效；V9不改此既有事實。所有任務從 GitHub 已保存來源開發；結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 遠端獨立工作分支並讀回 SHA／Tree、提供 URL。WIP／FAIL／BLOCKED 在安全條件成立後也須保存；不把本機、對話或即將到期 Artifact 當唯一紀錄。一般保存不逐案請示，禁止憑證、敏感及未授權客戶資料入 Git。
 
 一般 DEV 完成適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，自動 Push、PR 至 dev、Merge Commit 及遠端 dev SHA／Tree 讀回；任務單 Merge 留白不推翻此持續授權。禁止直接 Push dev、Force Push、改寫共享歷史或刪工作分支。Base／Head 改變先重核候選與受影響驗收；不合格成果保存工作分支，不稱 DEV PASS。發布或法律 hold 與 DEV 整合分別判斷，明確整合禁令及實際安全問題不略過。
 

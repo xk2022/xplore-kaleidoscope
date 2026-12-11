@@ -3,11 +3,14 @@ id: XK-DOC-0049
 kind: document
 title: XK SYSTEM 網站專案 Repo 命名規範
 status: confirmed
-version: "1.0"
-source: "doc/04_engineering/website-repository-naming.md"
+version: "1.1"
+source: "XK-DEC-0009; doc/04_engineering/website-repository-naming.md"
+decision: [XK-DEC-0009]
 related:
   - XK-DOC-0045
+  - XK-DOC-0046
   - XK-DOC-0048
+  - XK-DOC-0071
 visibility: internal
 indexable: true
 ---
@@ -18,7 +21,7 @@ indexable: true
 
 > **AI 開案與儲存庫命名最高紅線**：
 >
-> 1. **新建專案強制套用**：凡新建網站或應用專案 Repo，**必須嚴格符合正則表達式 `^xk-(lp|corp|brand|shop|app)-[a-z0-9]+(-[a-z0-9]+)*$`**，嚴禁包含客戶代碼、年份、狀態、框架、版本號或環境名稱。
+> 1. **新建專案強制套用**：凡新建**網站或應用專案** Repo（共用庫、範本庫與文件庫等非網站倉類別見 §12），**必須嚴格符合正則表達式 `^xk-(lp|corp|brand|shop|app)-[a-z0-9]+(-[a-z0-9]+)*$`**，嚴禁包含客戶代碼、年份、狀態、框架、版本號或環境名稱。
 > 2. **既有歷史庫不觸發改名**：既有儲存庫（如 `xk-website`、`codex-xk-apparel-store`、`xk-ai-business-assistant`）保留原名，**嚴禁 AI 因套用本分類規範而擅自執行 Repo 改名或變更 DNS**。
 > 3. **用途唯一原則**：一個 Repo 原則上對應一個獨立網站或系統交付物；分類依「主要交付目的」決定，嚴禁混用多個前綴。
 
@@ -174,7 +177,7 @@ xk-<類型>-<主題>
 本文件**僅定義網站與應用專案 GitHub Repo 的命名**，不負責定義其他管理項目（以下項目一律依各自專屬規範處理，服務方案與報價亦維持既有代碼，不因 Repo 命名而更動）：
 
 - 客戶編號、服務方案代碼（`R01～R06` / `W01`）、報價單編號
-- Git Branch 與 Git Tag 命名（見 [任務、分支與合併](development-workflow.md)）
+- Git Branch 與 Git Tag 命名（見 [任務、分支與合併](development-workflow.md)；分支統一為 `<type>/<XS或XKS編號>-<slug>`，XKS 客戶案編號只可出現在分支與 PR，不得進入 Repo 名稱）
 - 部署環境名稱（`DEV` / `DEMO` / `STG` / `PRD`）
 - 程式碼套件及程式模組命名、內部專案識別碼（`XK-PRJ-XXXX`）
 
@@ -182,13 +185,30 @@ xk-<類型>-<主題>
 
 ## 11. 規範維護原則
 
-- **五種前綴鎖定原則**：`xk-lp-`、`xk-corp-`、`xk-brand-`、`xk-shop-`、`xk-app-` 為目前全公司統一採用的五種分類，**AI 與維護者嚴禁因個別專案特殊需求而擅自新增類型前綴**。
+- **五種前綴鎖定原則**（僅適用網站與應用專案倉；非網站倉類別見 §12，不因此新增網站類型前綴）：`xk-lp-`、`xk-corp-`、`xk-brand-`、`xk-shop-`、`xk-app-` 為目前全公司統一採用的五種分類，**AI 與維護者嚴禁因個別專案特殊需求而擅自新增類型前綴**。
 - **模糊案例擴充方式**：遇到分類模糊的案例，優先補充至第 4 節「容易混淆情境對照」，不輕易新增分類；僅當出現穩定、獨立且完全無法歸入既有分類的交付目的時，才提交決議評估新增。規範異動時須同步檢查所有範例與關聯文件。
 
 > **核心總結**：Repo 名稱代表專案的長期身份；`README.md` 負責說明專案用途、交付狀態、技術架構與維護資訊。維持五種前綴穩定，確保 XK SYSTEM 專案結構長期一致、清晰且易於治理。
+
+## 12. 共用庫、範本庫與文件庫類別（XK-DEC-0009 R9）
+
+本節補充**非網站專案倉**的類別與命名原則；這些類別**不套用五種網站前綴與第 2.1 節正則**，也不新增網站類型。既有名稱依第 9 節一律保留，不因本節改名。
+
+| 類別 | 用途 | 既有名稱（實際盤點，唯讀） | 命名與管理原則 |
+| :-- | :-- | :-- | :-- |
+| **共用庫** | 可重用的後端／前端共用底座與套件 | `xk-base`、`xk-upms`、`xk-adm` | 沿用 `xk-<模組>` 既有形式；結構與發布依 [XK-DOC-0071](shared-module-development-standard.md) 及 `XK-DOC-0066`；新增共用庫須依 0071 流程核准 |
+| **範本／骨架庫** | 新專案初始化用的範本倉 | `xk-template-lp`、`xk-template-app` | 沿用 `xk-template-<專案類型>` 既有形式，專案類型取自第 2.1 節五種前綴；範本內不得含客戶資料、憑證或華威／遠雄資料；新增範本庫名稱【待董事長核准後執行】 |
+| **文件庫** | 公司規範、AI 派工與記憶、純文件 | `xplore-kaleidoscope`、`company-brain-docs` | 沿用既有名稱；僅 `main` + `doc/*`、無 CI/CD；寫入分級依 [XK-DOC-0046](development-workflow.md) §1.2；目錄適用見 [XK-DOC-0048](website-project-readme-template.md) §2.1（純文件倉不適用） |
+
+- 以上類別不得用於規避第 2 節網站／應用專案倉命名；新建網站或應用專案仍須先完成第 7 節八步驟。
+- 沿用既有倉的專案（例如 Little Me 新案 `XKS-2026-0002` 沿用既有 `xk-shop-little-me`）不因本節或第 9 節觸發改名。
 
 ## AI 交付前自檢清單（Repo & README Checklist）
 
 - [ ] 新建 Repo 名稱是否完全符合 `^xk-(lp|corp|brand|shop|app)-[a-z0-9]+(-[a-z0-9]+)*$`，且不包含客戶代碼、年份、狀態或框架名稱？
 - [ ] 既有歷史 Repo（如 `xk-website`、`codex-xk-rotaract`）是否保持原名未觸發改名或 DNS 變更？
 - [ ] 專案首層目錄是否符合標準結構（前端套件與資產集中於 `frontend/`），且 `README.md` 無任何未驗證網址或機密資訊？
+
+## 版本修訂紀錄｜v1.1（2026-12-11）
+
+- 依董事長 2026-12-11 拍板（[XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md) R9）：新增 §12 共用庫、範本庫與文件庫類別；紅線 1、§10、§11 加註適用範圍；其餘規範不變。須經 B 級 PR 與董事長核准合併後生效。

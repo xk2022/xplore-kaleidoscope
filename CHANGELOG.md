@@ -3,8 +3,8 @@ id: XK-DOC-0018
 kind: document
 title: 知識庫變更紀錄
 status: confirmed
-version: "2.1"
-source: "XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
+version: "2.2"
+source: "XK-DEC-0009 候選; XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
 ---
 
 # 知識庫變更紀錄
@@ -14,6 +14,10 @@ source: "XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
 > **AI 階段判讀提示**：本知識庫自 **XK-KS-M6** 起已正式轉型為**「純 Markdown 企業規範庫（SSOT）」**，專供 AI Agent（如 Codex）跨儲存庫閱讀與遵守。早期 `M3`～`M5` 建立的 Python 檢索腳本、`12_data/` 結構與自動化 CI 已停用並保留為歷史紀錄，**AI 維護本庫時無須執行 Python 建庫、重算雜湊或觸發自動化檢查**。
 
 ---
+
+## GitHub 與分支治理修訂候選（2026-12-11）
+
+董事長 2026-12-11 逐題拍板（[DEC0009](10_decisions/2026-12-11-git-governance-fixes.md)；R8 跳過未改）：[XK-DOC-0046 v1.12](06_engineering/development-workflow.md) 新增三級寫入矩陣、單帳號覆核格式、專案類型分支對照表與骨架 workflows 選配；[XK-DOC-0048 v1.3](06_engineering/website-project-readme-template.md) 新增專案類型目錄適用表；[XK-DOC-0049 v1.1](06_engineering/website-repository-naming.md) 補共用／範本／文件庫類別；XK-DOC-0056 v1.7、XK-DOC-0042 v1.3 同步。僅公司文件候選，待董事長核准合併 `main` 並讀回後生效。
 
 ## INFRA-002 V9 候選（2026-12-08）
 

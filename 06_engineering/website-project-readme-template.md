@@ -3,12 +3,15 @@ id: XK-DOC-0048
 kind: document
 title: XK SYSTEM 網站專案 README 範本
 status: confirmed
-version: "1.2"
-source: "doc/04_engineering/website-project-readme-template.md"
+version: "1.3"
+source: "XK-DEC-0009; doc/04_engineering/website-project-readme-template.md"
+decision: [XK-DEC-0009]
 related:
   - XK-DOC-0023
   - XK-DOC-0046
   - XK-DOC-0047
+  - XK-DOC-0049
+  - XK-DOC-0071
 visibility: internal
 indexable: true
 ---
@@ -19,7 +22,7 @@ indexable: true
 
 > **AI 網站初始化與 Showcase Hub 規範紅線**：
 >
-> 1. **結構不可變原則**：所有新建網站專案的程式分支（`LP`、`CORP`、`BRAND`、`SHOP`、`APP`）**一律採用統一首層目錄結構**，前端套件與資產集中於 `frontend/`；純前端靜態專案亦須保留 `frontend/index.html`。
+> 1. **結構統一、依類型適用原則**：所有新建網站專案的程式分支（`LP`、`CORP`、`BRAND`、`SHOP`、`APP`）**採用統一的首層目錄命名**，前端套件與資產集中於 `frontend/`；純前端靜態專案亦須保留 `frontend/index.html`。各目錄是否必備依 [§2.1 專案類型目錄適用表](#21-專案類型目錄適用表xk-dec-0009-r5r4)：`APP`／`SHOP` 全端倉八項必備；`LP`／`CORP`／`BRAND` 不適用之目錄可於 README 標 `N/A`、免塞空目錄；`.github/workflows/` 於骨架階段為選配（R4）。
 > 2. **展示部署雙軌隔離**：作品集展示統一由中央 Hub（`xk2022/xk-website-showcase`）發布，個別專案原則上不自行開啟 GitHub Pages。**私有儲存庫（Private Repo）必須交付經審查且鎖定 SHA-256 的靜態成品 ZIP（`staticArtifact`）**，嚴禁將私有 Repo 設為公開或要求跨庫讀取憑證。
 > 3. **概念提案（`proposal`）防誤認紅線**：凡狀態為 `proposal` 的案件，必須設定 `indexable: false`（保留 `noindex` 並排除於 Sitemap），且畫面與文案必須明確標示「概念提案・非官方網站，未代表正式客戶委託」。
 
@@ -130,7 +133,7 @@ _(僅列出本專案實際使用的技術，不適用之項目請刪除)_
 
 ```text
 <repo-name>/
-├── .github/workflows/
+├── .github/workflows/        # 選配：骨架階段可省略，授權後由 ci/* 加入
 ├── docs/
 ├── frontend/
 │   ├── package.json
@@ -143,7 +146,7 @@ _(僅列出本專案實際使用的技術，不適用之項目請刪除)_
 └── README.md
 ```
 
-- `LP`、`CORP`、`BRAND`、`SHOP`、`APP` 統一採用相同首層目錄（未啟用目錄可用 `.gitkeep` 保留）。
+- 首層目錄適用依專案類型（見下方 XK-DOC-0048 §2.1 適用表）：`APP`／`SHOP` 八項必備（未啟用目錄可用 `.gitkeep` 保留）；`LP`／`CORP`／`BRAND` 不適用目錄可在本 README 標 `N/A`，不必建立空目錄；`.github/workflows/` 骨架階段選配。
 - 純前端專案亦保留 `frontend/`（靜態 HTML 入口置於 `frontend/index.html`）；工作流程與跨元件文件留於根目錄。
 
 ## 本機開發與驗證
@@ -184,6 +187,21 @@ npm run build
 - `website-project-readme-template.md`：XK SYSTEM 網站專案 README 範本
 - `xk2022/xk-website-showcase`：中央展示與部署 Repository
 ````
+
+---
+
+## 2.1 專案類型目錄適用表（XK-DEC-0009 R5／R4）
+
+| 專案類型 | `README.md` | `AGENTS.md` | `docs/` | `frontend/` | `backend/` | `infrastructure/` | `tests/e2e/` | `.github/workflows/` |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `APP`、`SHOP`（全端倉） | 必備 | 必備 | 必備 | 必備 | 必備 | 必備 | 必備 | 必備（骨架階段選配，見下） |
+| `LP`、`CORP`、`BRAND` | 必備 | 必備 | 必備 | 必備 | 無後端可標 N/A | 無部署資產可標 N/A | 無 E2E 可標 N/A | 選配 |
+| 共用庫（`xk-base`、`xk-upms`、`xk-adm` 等） | 依 [XK-DOC-0071](shared-module-development-standard.md) 工程結構（沿用公司首層 `frontend`、`backend`、`infrastructure`、`docs`），不適用本表 | | | | | | | |
+| 純文件倉（`xplore-kaleidoscope`、`company-brain-docs` 等） | 不適用本表 | | | | | | | |
+
+- **標 N/A 的方式**：在 README 增列「目錄適用性」小節，逐項寫明 `N/A` 與原因（例如：「`backend/`：N/A，純靜態頁無後端」）；**實際有後端、部署資產或 E2E 測試者仍須建立並維護對應目錄**，不得以 N/A 規避。
+- **`.github/workflows/`（R4）**：骨架階段為選配，可由網頁或建倉範本建立；不為 CLI Token 補開 `workflow` scope；真正 CI 僅經授權後由 `ci/*` 分支加入（依 [XK-DOC-0046](development-workflow.md) §1.5、§4.3）；骨架階段不因缺少 workflow 檔阻擋 PR #1。
+- 預設分支集依 [XK-DOC-0046](development-workflow.md) §1.4：`APP`／`SHOP`／`SAAS` 八分支；`LP`／`CORP`／`BRAND` 精簡版（`main` + `dev` + `feat/*`）。
 
 ---
 
@@ -275,3 +293,7 @@ AI 或工程師在為不同前綴的儲存庫初始化 `README.md` 時，必須�
 ## INFRA-002 V7 分支導航
 
 main 為純文件入口；上列程式目錄及啟動指令適用 dev 或核准程式分支，不適用 main。README 必須列出實際分支連結、環境、版本 Tag/SHA、驗收及發布索引；AGENTS 在 main 與程式分支均提供適用導航。只有 release 分支可執行 CI/CD；依 [開發規範](development-workflow.md) 裁減環境。Showcase 既有發布綁定須另行遷移核准。
+
+## 版本修訂紀錄｜v1.3（2026-12-11）
+
+- 依董事長 2026-12-11 拍板（[XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md) R4、R5）：紅線 1 由「一體適用」改為依專案類型適用；新增 §2.1 專案類型目錄適用表；`.github/workflows/` 骨架階段改選配。其餘章節不變；須經 B 級 PR 與董事長核准合併後生效。
