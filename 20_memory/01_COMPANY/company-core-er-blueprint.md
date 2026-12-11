@@ -7,7 +7,9 @@
 | **主責角色** | `ARCHITECT_AGENT`（第 3 層架構部） |
 | **審核** | GROK GM（公司總經理）；`ARCHITECT_AGENT` 產出依 `XK-ORG-002` 須經 `SECURITY_AGENT` ＋ `GM` 覆核 |
 | **核准來源** | 董事長 2026-12-11 裁示：指派架構部補畫公司級核心 ER 藍圖並入庫 |
-| **文件狀態** | `DRAFT_FOR_GM_REVIEW`（架構部已產出並入庫；GM 審核與 SECURITY 覆核紀錄待補登） |
+| **文件狀態** | `APPROVED`（正式版，生效日 2026-12-11） |
+| **審核紀錄** | GM 審核：通過（董事長 2026-12-11 語音授權）｜SECURITY 獨立覆核：PASS（2026-12-11） |
+| **覆核摘要（XS-54）** | 方案 B 全文掃描：零憑證／Token／密碼、零報價金額、零姓名以外個資、零 lookbook 照片，華威／遠雄僅見於紅線聲明；`CLIENT` 以 `drive_vault_url` 外連隔離。11 實體皆具 `id`／`created_at`／`updated_at`／`is_deleted`；19 條關聯與 SALES／DEVELOPER_AGENT／Codex／QA／SECURITY／OPS 權責分離符合最小權限與三層指揮鏈。`DEC-2026-1211-01`、`XK-DOC-0048` 八項首層目錄、`XK-DOC-0046` 標準 Merge Commit（`--merge`）記載正確。Mermaid erDiagram 以 mermaid-cli 實測渲染通過。 |
 | **依據規範** | `03_SKILLS/architecture/system_and_db_arch.md`（資料庫設計鐵律）、`XK-ORG-001`、`XK-ORG-002`、`XK-DOC-0023` 方案 B、`XK-DOC-0048`、`DEC-2026-1211-01` |
 | **資安聲明** | 遵循 `XK-DOC-0023` 方案 B：**零憑證、零報價底價、零敏感個資、零華威／遠雄資料**。客戶僅存品牌與聯絡人姓名；電話、Email、地址、憑證一律以 `drive_vault_url` 外連公司受控 Google Drive。本文件僅為邏輯模型，不含任何真實客戶聯絡資料或金額。 |
 

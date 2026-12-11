@@ -13,7 +13,7 @@
 | `01_COMPANY/ceo-dashboard.md` | 有效時薪（`XK-DOC-0031`）、預估毛利與 AI 成本追蹤總表 |
 | `01_COMPANY/lessons-learned.md` | 跨專案經驗沉澱與缺陷根因復盤庫 |
 | `01_COMPANY/decisions/` | 董事長重大拍板與制度變更決議紀錄 |
-| `01_COMPANY/company-core-er-blueprint.md` | 公司級核心 ER 藍圖（ARCHITECT_AGENT 產出，XS-53）：核心實體與關聯、PM 快速派工判定矩陣、組織／產品線／共用模組盤點快照 |
+| `01_COMPANY/company-core-er-blueprint.md` | 公司級核心 ER 藍圖【正式版 `APPROVED`，2026-12-11；XS-54 SECURITY 覆核 PASS】（ARCHITECT_AGENT 產出，XS-53）：核心實體與關聯、PM 快速派工判定矩陣、組織／產品線／共用模組盤點快照 |
 | `02_TASKS/active/`、`blocked/`、`completed/` | 工單狀態機追蹤區（`XKS-YYYY-NNNN.yaml`） |
 | `03_PROJECTS/_TEMPLATE_PROJ-YYYY-NNN-slug/` | 客戶專案記憶夾與環境／Drive 憑證連結範本 |
 | `04_APPROVALS/pending/`、`history/` | 董事長待簽核事項與歷史簽核憑證 |
