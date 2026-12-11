@@ -3,7 +3,7 @@ id: XK-DOC-0045
 kind: document
 title: 架構選擇與系統分工
 status: confirmed
-version: "1.1"
+version: "1.2"
 source: "doc/04_engineering/architecture.md"
 decision:
   - "2026-11-20.md"
@@ -26,7 +26,7 @@ indexable: true
 >
 > 1. **前端框架嚴格分流**：公開內容與 SEO 導向（`LP`、`BRAND`、`CORP`）一律採用 **Next.js**（純前端部署採靜態匯出）；需登入與角色權限控管的互動系統（`APP`、AI 文件助理、管理後台）一律採用 **React + TypeScript + Vite** 搭配 Spring Boot。若企業同時需要公開官網與作業後台，**兩者必須分離選型**，嚴禁混用或用純 SPA 承載公開 SEO 頁面。
 > 2. **後端零信任權限檢查**：前端僅依權限控制選單與按鈕顯示；**後端必須對每一次 API 請求獨立驗證操作權限與資料存取範圍**。AI 文件問答系統在執行檢索與生成回答前，**必須先驗證使用者對目標文件的讀取權限**。
-> 3. **Pending 版本基準誠實原則**：下表標註為 `TODO Pending` 的軟體版本（Java 21、Spring Boot 3.5.14 等）為設計基準，**實際開案或修改既有 Repo 時，必須以該目標儲存庫的 `pom.xml` / `package.json` 實測驗證版本為準**。
+> 3. **Pending 版本基準誠實原則**：後端版本已固定為 **Spring Boot 4.2.x（Java 21，OSS 支援至 2027/12/31；2026-12-12 董事長裁示固定為後續所有專案標準版本，取代已於 2026/06/30 結束免費支援的 3.5.x）**，不得回退 3.x；下表標註為 `TODO Pending` 的軟體版本（Spring AI、PostgreSQL、pgvector 等）為設計基準，**實際開案或修改既有 Repo 時，必須以該目標儲存庫的 `pom.xml` / `package.json` 實測驗證版本為準**。
 
 ---
 
@@ -53,8 +53,8 @@ indexable: true
 
 | 決策狀態                         | 工程基準與限制                                                                                                                                                                                           |
 | :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **`Confirmed`（已核准）**        | 產品架構先採**單應用（Modular Monolith）、單租戶**；工具鏈採用 **Maven、Flyway、`pgvector` 及 GitHub Actions**；**Node.js 24.x** 已於官網正式採用。                                                      |
-| **`TODO Pending`（待實作驗證）** | **Java 21、Spring Boot 3.5.14、Spring AI 1.1.7、PostgreSQL 17、`pgvector` 0.8.5** 為產品文件基準，須在實作庫驗證依賴與整合相容性；認證方案與實際託管驗證仍待確認（APP 部署方向依 2026-11-25 決議執行）。 |
+| **`Confirmed`（已核准）**        | 產品架構先採**單應用（Modular Monolith）、單租戶**；工具鏈採用 **Maven、Flyway、`pgvector` 及 GitHub Actions**；**Node.js 24.x** 已於官網正式採用。<br>**後端版本固定**：**Spring Boot 4.2.x（Java 21，OSS 支援至 2027/12/31；2026-12-12 董事長裁示固定為後續所有專案標準版本，取代已於 2026/06/30 結束免費支援的 3.5.x）**（對齊 `xk-base@dev`）。                                                      |
+| **`TODO Pending`（待實作驗證）** | **Spring AI 1.1.7、PostgreSQL 17、`pgvector` 0.8.5** 為產品文件基準，須在實作庫驗證依賴與整合相容性（Spring AI 須驗證與 Spring Boot 4.2.x 相容，必要時升版）；認證方案與實際託管驗證仍待確認（APP 部署方向依 2026-11-25 決議執行）。 |
 
 ## 4. 多租戶升級評估門檻
 
@@ -70,5 +70,6 @@ indexable: true
 
 - [ ] 公開內容與 SEO 頁面（`LP`、`BRAND`、`CORP`）是否採用 Next.js 並檢查輸出 HTML 包含完整文案與 Meta 資訊？
 - [ ] 需登入與角色權限控管的互動系統（`APP`、管理後台）是否採用 React + Vite + Spring Boot？
+- [ ] 後端是否採固定版本 Spring Boot 4.2.x（Java 21），未回退 3.x？
 - [ ] 後端是否對每一次 API 請求獨立驗證操作權限與資料讀取範圍（零信任原則）？
 - [ ] 單純產生前端摘要的表單，是否已確認未發送無效網路請求且重新整理後草稿清空？
