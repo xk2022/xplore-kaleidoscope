@@ -34,7 +34,7 @@ MVP 不做 LINE/IG 自動讀取、AI 評分、電子簽約、金流、自動寄�
 
 ## 4. 技術與部署
 
-遵循公司單應用單租戶優先：Monorepo /frontend React+TS+Vite、/backend Java21/Spring Boot（公司候選3.5.14，開工驗證）、PostgreSQL17/Flyway、Docker、GitHub Actions。UPMS/ADM 只在授權及相容性確認後重用，不強制接入共用服務。初期 XK 單 workspace、外部試用各自獨立 DB/部署；workspace_id 為未來遷移準備，不宣稱已支援共享多租戶。共享部署需另核准並通過跨租戶負例、匯出/刪除/備份隔離與遷移驗收。候選 Render/Neon 或核准 Docker，實際成本及商用條款待查。Showcase 靜態合成資料獨立，不連真實 API。官網 Next.js 保持 SEO，正式表單對接另行核准，不修改官網現有入口。
+遵循公司單應用單租戶優先：Monorepo /frontend React+TS+Vite、/backend Java21/Spring Boot 4.2.x（2026-12-12 董事長裁示固定為公司標準，開工以 pom.xml 實測）、PostgreSQL17/Flyway、Docker、GitHub Actions。UPMS/ADM 只在授權及相容性確認後重用，不強制接入共用服務。初期 XK 單 workspace、外部試用各自獨立 DB/部署；workspace_id 為未來遷移準備，不宣稱已支援共享多租戶。共享部署需另核准並通過跨租戶負例、匯出/刪除/備份隔離與遷移驗收。候選 Render/Neon 或核准 Docker，實際成本及商用條款待查。Showcase 靜態合成資料獨立，不連真實 API。官網 Next.js 保持 SEO，正式表單對接另行核准，不修改官網現有入口。
 
 ## 5. 試行定價與單位經濟
 

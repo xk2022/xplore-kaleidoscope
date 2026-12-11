@@ -36,9 +36,9 @@ related:
 - **適用對象**：所有 `xk-app-*` 新建專案一律強制套用；既有系統採漸進式導入（依 [2026-11-25 決議](../10_decisions/2026-11-25.md) `XK-DEC-0003` 執行）。
 - **核心技術棧**：
   - **前端**：React + TypeScript + Vite（Tailwind CSS + shadcn/ui + Lucide）
-  - **後端**：Java 21 + Spring Boot + Maven（單一專案內以 Package 邏輯分層）
+  - **後端**：Java 21 + **Spring Boot 4.2.x（Java 21，OSS 支援至 2027/12/31；2026-12-12 董事長裁示固定為後續所有專案標準版本，取代已於 2026/06/30 結束免費支援的 3.5.x）** + Maven（單一專案內以 Package 邏輯分層）
   - **資料庫與遷移**：PostgreSQL + Flyway（統一由後端維護唯一資料庫來源）
-  - **版本基準**：沿用 [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`），並於首案驗證通過後記錄實際採用版本。
+  - **版本基準**：沿用 [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`），後端版本固定 Spring Boot 4.2.x，並於各案驗證通過後記錄實際採用版本。
 
 ## 2. 標準 Monorepo 目錄結構
 
