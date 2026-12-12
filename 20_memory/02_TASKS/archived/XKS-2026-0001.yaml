@@ -1,6 +1,15 @@
 # XKSYSTEM 任務工單 — XKS-2026-0001（合成測試案例，嚴禁外寄）
-# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0001.yaml
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/archived/XKS-2026-0001.yaml（2026-12-12 自 active/ 移入）
 # 資安：本工單無任何帳密、憑證、Token、報價底價；環境資訊僅引用專案夾 env-links.md。
+
+# ===== 封存紀錄（XS-93）=====
+status: archived
+archive_note: "2026-12-12 董事長裁示封存（合成測試案），以後不再更新"
+archived_at: "2026-12-12T13:12:00+08:00"
+archived_by_ruling: "董事長 2026-12-12 13:12「永盛精密（測試用）封存！以後不更新」"
+previous_path: "20_memory/02_TASKS/active/XKS-2026-0001.yaml"
+project_repo: "xk2022/xk-corp-yongsheng-cnc（GitHub Archived 唯讀）"
+# 以下為封存前原始工單內容，僅保留歷史紀錄，不再更新
 
 task_id: "XKS-2026-0001"
 project_id: "PROJ-2026-001-yongsheng-cnc"
@@ -37,7 +46,7 @@ budget_and_cost:
 
 governance:
   approval_required: true # 觸及報價與合約紅線；Stage 2 報價單須進 05_APPROVALS/pending/
-  status: "APPROVAL_PENDING" # Stage 3A 完成；待董事長核准「建立私有測試倉＋交 Codex 執行 Stage 3B」；客戶版草案仍待檢視、尚未對外寄送
+  status: "archived" # 2026-12-12 董事長裁示封存（合成測試案），以後不再更新；封存前狀態 APPROVAL_PENDING。原註記：Stage 3A 完成；待董事長核准「建立私有測試倉＋交 Codex 執行 Stage 3B」；客戶版草案仍待檢視、尚未對外寄送
   acceptance_criteria:
     - "Stage 1：stage1-audit-and-prd-draft.md 含痛點矩陣、轉換漏斗、功能規格方向、技術選型、In/Out-of-Scope、待客戶確認清單"
     - "全程零對外寄送、零底價（粗估區間僅存於 Stage 2 草案與 APR，標註待核准）、零明文憑證"

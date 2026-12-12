@@ -10,14 +10,15 @@
 | `active/` | 進行中工單（狀態機追蹤） | `XKS-YYYY-NNNN.yaml` |
 | `blocked/` | 受阻工單 | `XKS-YYYY-NNNN.yaml` |
 | `completed/` | 已結案工單 | `XKS-YYYY-NNNN.yaml` |
+| `archived/` | 已封存工單（董事長裁示封存、以後不再更新；2026-12-12 XS-93 新增） | `XKS-YYYY-NNNN.yaml` |
 | `legacy/` | 歷史舊工單整併歸檔（2026-12-11 XS-56 新增）：原散落於對話待審佇列、建立於 `XKS-` 編號制度之前，以舊編號 `XS-N` 保留，依專案分子資料夾 | `legacy/<專案>/XS-N-<slug>.md` |
 
 ## 進行中工單（`active/`）
 
 | 工單 | 專案 | 檔案 |
 | :--- | :--- | :--- |
-| `XKS-2026-0001` | 永盛精密（`PROJ-2026-001-yongsheng-cnc`，合成測試案） | [active/XKS-2026-0001.yaml](./active/XKS-2026-0001.yaml) |
 | `XKS-2026-0002` | Little Me（`PROJ-2026-002-little-me`，全新客戶立案） | [active/XKS-2026-0002.yaml](./active/XKS-2026-0002.yaml) |
+| `XKS-2026-0003` | 御品園便當（`PROJ-2026-003-yupinyuan-bento`，全新客戶立案） | [active/XKS-2026-0003.yaml](./active/XKS-2026-0003.yaml) |
 
 ## 歷史舊工單整併清單（`legacy/`，2026-12-11 歸檔）
 
@@ -29,3 +30,9 @@
 | `XS-40` | `legacy/little-me-legacy/`（Little Me 舊線） | UAT 店主使用手冊草稿 | `FOR_REVIEW` | 待確認是否併入 `XKS-2026-0002` | [XS-40](./legacy/little-me-legacy/XS-40-uat-owner-manual-draft.md) |
 
 > Little Me 舊線工單與全新標準流程 `XKS-2026-0002` 區隔標註；董事長曾指示 `XKS-2026-0002` 當作全新客戶從頭規劃、不引用歷史對話或舊專案紀錄，故舊工單不自動併入，僅歸檔待確認。
+
+## 已封存工單（`archived/`）
+
+| 工單 | 專案 | 狀態 | 檔案 |
+| :--- | :--- | :--- | :--- |
+| `XKS-2026-0001` | 永盛精密（`PROJ-2026-001-yongsheng-cnc`，合成測試案） | **已封存（測試用，不再更新）** — 2026-12-12 董事長裁示封存 | [archived/XKS-2026-0001.yaml](./archived/XKS-2026-0001.yaml) |
