@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-11T22:36:00+08:00"
+updated_at: "2026-12-12T14:50:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -94,7 +94,7 @@ approvals:
 
 stage3a:
   work_order: "XS-61"
-  status: "DOCS_PREPARED_REPO_CREATED_PENDING_KICKOFF" # 純文件備料完成；專案倉 xk-app-littleme 已建（純文件、R7 已鎖）；不含程式、未送 Codex、未對外寄送、零費用
+  status: "STAGE3_DOCS_COMPLETE_STAGE4_IN_PROGRESS" # Stage 3A 純文件備料已完成並進入 Stage 4（九卡 PR #1、疊加 5 頁、C3 路由＋R1–R5 已合入專案倉 dev）；Stage 3 規格補齊 repo PR #14（XS-106）待 GATE 2 與董事長核准；未部署、未對外寄送、零費用
   completed_at: "2026-12-11T19:57:00+08:00"
   scope_note: "Stage 3A 純文件備料（董事長 2026-12-11 核准）；ARCHITECT＋DEVELOPER 產出架構與 PR 拆卡計畫，OPS＋SALES 產出報價單與合約草稿"
   outputs:
@@ -105,7 +105,7 @@ stage3a:
       owner: "OPS + SALES"
       summary: "方案 B NT$303,000 正式報價單草稿、委託開發合約草稿、董事長簽核前 5 項確認清單（全文待董事長核准後執行）"
   pr_cards: # 計畫排程（W1 = 2027-01-11）；全部 PLANNED，尚未建倉／派工；開發中逐卡回填 PR 連結、SHA、QA 判定、合併狀態（五點連動節點 1）
-    - { card: "PR #1", scope: "Repo 骨架與 CI/CD", window: "2027-01-18 – 01-22", status: "PLANNED" }
+    - { card: "PR #1", scope: "Repo 骨架（CI 選配）", window: "2027-01-18 – 01-22", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #4，Merge 2214a36）；持續推進裁示
     - { card: "PR #2", scope: "基礎資料模型與 DB Migration", window: "2027-01-25 – 01-29", status: "PLANNED" }
     - { card: "PR #3", scope: "認證與權限骨架", window: "2027-02-01 – 02-05", status: "PLANNED" }
     - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "PLANNED" }
@@ -139,7 +139,7 @@ chairman_rulings_2026_12_11_2227:
   note: "xkRotaract 資安複查依董事長指示先略過；本工單不處理"
 
 working_memory_summary:
-  current_state_desc: "售前 Stage 1 與 Stage 2 草案完成並入庫；APR-2026-0002 四項均已於 2026-12-11 經董事長處理：第 1 項定案方案 B 最高定價 NT$303,000 與 2027-01-11 開工、13 週時程；第 2 項開發載體保留彈性至 2026-12-28 前實測決定；第 3、4 項維持 DEC-2026-1211-02、DEC-2026-1211-03。尚未對客戶寄送任何文件、尚未建倉、尚未派工開發。"
+  current_state_desc: "售前 Stage 1 與 Stage 2 草案完成並入庫；APR-2026-0002 四項均已於 2026-12-11 經董事長處理：第 1 項定案方案 B 最高定價 NT$303,000 與 2027-01-11 開工、13 週時程；第 2 項開發載體保留彈性至 2026-12-28 前實測決定；第 3、4 項維持 DEC-2026-1211-02、DEC-2026-1211-03。尚未對客戶寄送任何文件。（2026-12-12 更新：專案倉 xk-app-littleme 已建，Stage 4 九卡開發進行中；C1–C5 已全數裁示，詳見 stage4_multi_pr_tracking。）"
   completed_items:
     - "TASK_INTAKE_GATE 去重仲裁並立案 XKS-2026-0002 / PROJ-2026-002-little-me"
     - "Stage 1 需求審計、IA 與 PRD 草案"
@@ -147,6 +147,7 @@ working_memory_summary:
     - "env-links.md（方案 B，零憑證）"
     - "Stage 3A 純文件備料（XS-61，2026-12-11 19:57）：stage3a-architecture-and-pr-plan.md、stage3a-quote-and-contract-draft.md"
   pending_items:
+    - "2026-12-12：repo PR #14（Stage 3 規格補齊，XS-106）待 QA／SECURITY GATE 2 與董事長核准合併；repo PR #10／#13 補 GATE 2 獨立審查留痕（GM 審查 F-04）；店主依 C4 確認清單回填（PRD 凍結前）"
     - "2026-12-28 前：依實測表現最終決定開發載體（續訂 ChatGPT Pro／Codex 或全面轉 Grok Bot）與 DEVELOPER 編制方向"
     - "正式報價單另案簽核（稅別已定案未稅另加 5%；發票開立主體與方式、保固、責任上限、管轄等仍待確認）"
     - "核准後：GM 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結"
@@ -160,7 +161,7 @@ working_memory_summary:
     - "方案 B 最高定價 NT$303,000、2027-01-11 開工、13 週時程（2026-12-11 董事長定案）"
     - "開發載體與 DEVELOPER 編制方向：2026-12-28 前依實測決定（2026-12-11 董事長裁示）"
     - "多 PR 階段性開發拆卡原則入庫為全公司標準 SOP（DEC-2026-1211-05），本案 Stage 3+ 適用"
-  next_step: "2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；開發載體待 2026-12-28 評估；寄送、建倉、派工仍須董事長核准"
+  next_step: "（2026-12-12 14:50 更新）repo PR #14 核准合併 → 補 repo PR #10／#13 GATE 2 留痕 → DEVELOPER 交底檢核 → 啟動九卡 PR #2；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；開發載體待 2026-12-28 評估；寄送、建倉、派工仍須董事長核准"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
@@ -184,11 +185,11 @@ stage4_multi_pr_tracking:
     - card: "PR #1"
       title: "Repo 骨架（CI 選配，不自動建 workflow）"
       branch: "feat/XKS-2026-0002-pr1-repo-skeleton"
-      status: "IN_PROGRESS"
-      pr_url: ""
-      head_sha: ""
-      gate1_evidence: "pending"
-      gate2_qa_security: "pending"
+      status: "MERGED"
+      pr_url: "https://github.com/xk2022/xk-app-littleme/pull/4"
+      head_sha: "bfe7c0cee3832905a8b5c3f9b4233657b8e89449"
+      gate1_evidence: "docs/evidence/pr1-gate1.md"
+      gate2_qa_security: "PASS（QA＋SECURITY；董事長核准 2026-12-12T10:27:50+08:00）"
     - card: "PR #2"
       title: "基礎資料模型與 DB Migration"
       status: "QUEUED"
@@ -217,3 +218,28 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
+  updated_at: "2026-12-12T14:50:00+08:00"
+  continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
+  c_rulings_2026_12_12:
+    C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
+    C2: "方案 A：疊加 5 頁（/products、/search、/account、/size-guide、/policy）首期一次啟用，2027-01-22 PRD 凍結前完成"
+    C3: "方案 C：全面採 PRD 路由 /cart、/checkout、/orders/lookup，訂單編號＋手機／Email 雙重比對"
+    C4: "方案 A：先依舊倉零遺漏與預設示意值推進；店主確認中（PRD 凍結前回填）"
+    C5: "方案 A：頁尾小字加深至 WCAG AA、保留後台暖白底；已過關"
+  repo_prs_merged_to_dev:
+    - { repo_pr: 4, scope: "九卡 PR #1 Repo 骨架", head_sha: "bfe7c0c", merge_sha: "2214a36" }
+    - { repo_pr: 6, scope: "Stage 1–2 補件", head_sha: "117884f", merge_sha: "5c8358d" }
+    - { repo_pr: 7, scope: "九卡對齊 Stage 1–2 與 Figma 基準檔（XS-94）", head_sha: "b463e48", merge_sha: "bacda3b" }
+    - { repo_pr: 8, scope: "R1–R5 與 C1 裁示（XS-95）", head_sha: "ddf5a27", merge_sha: "3ff2b9e" }
+    - { repo_pr: 9, scope: "C2 裁示（XS-95）", head_sha: "66e6c16", merge_sha: "3efea58" }
+    - { repo_pr: 10, scope: "疊加新功能 5 頁實作（XS-97）", head_sha: "fd78faf", merge_sha: "df28b34" }
+    - { repo_pr: 11, scope: "C3 裁示（XS-98）", head_sha: "b9164da", merge_sha: "d81f166" }
+    - { repo_pr: 12, scope: "C4／C5 裁示與店主確認清單（XS-99）", head_sha: "5821e5f", merge_sha: "e02cf95" }
+    - { repo_pr: 13, scope: "C3 路由＋R1–R5 購物規則實作（XS-101）；CHAIRMAN-APPROVED 7481a7e", head_sha: "7481a7e", merge_sha: "f5677a6" }
+  stage3_spec_completion:
+    work_order: "XS-106"
+    repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
+    head_sha: "e3134420d6dad1779cbf1ba9d0b7d29783aaf5e6"
+    status: "OPEN_PENDING_GATE2_AND_CHAIRMAN_APPROVAL"
+    scope: "architecture-and-db-spec v0.2、ui-ux-figma-spec（新）、stage3-gm-prd-review（新）、developer-handoff-checklist（新）、AGENTS.md §二與基準檔／stage1-2／索引同步"
+    gm_review: "有條件通過（F-04：repo PR #10／#13 缺 GATE 2 獨立審查留痕；F-01～F-03、F-05、F-06 追蹤）"
