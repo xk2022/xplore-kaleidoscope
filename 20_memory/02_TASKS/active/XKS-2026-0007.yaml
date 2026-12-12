@@ -1,0 +1,100 @@
+# XKSYSTEM 任務工單 — XKS-2026-0007（廣海軟體 統編 60668777 官網委製正式立案）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0007.yaml
+# 資安（XK-DOC-0023 方案 B）：本工單僅含公司名稱、統編（公開商工登記識別碼）與公開區域；無帳密、憑證、Token、代表人姓名、電話、Email、地址、銀行帳號、成本底價或華威／遠雄資料。
+
+task_id: "XKS-2026-0007"
+project_id: "PROJ-2026-007-guanghai-software"
+created_at: "2026-12-12T14:30:00+08:00"
+updated_at: "2026-12-12T14:30:00+08:00"
+synthetic_test_case: false
+
+source:
+  channel: "direct" # 董事長於總經理對話直接裁示；前置為首席私人管家轉發「新客戶啟動規劃 4/4」
+  requester: "chairman"
+  inbox_ref: ""
+  intake_note: "董事長 2026-12-12 正式裁示：廣海軟體採方案 A——分軌處理，現在正式立案官網委製（XKS-2026-0007）並補 LP 倉 R7 鎖倉，策略合作與 MOU 留 2027/02/20 後洽談；依 XK-DEC-0010 GM 接案強制 SOP 辦理"
+
+client:
+  brand: "廣海軟體有限公司"
+  tax_id: "60668777" # 公開商工登記識別碼
+  industry: "軟體／資訊服務（登記項目 F218010／I301010／I301020）"
+  contact_name: "[待董事長確認]" # 不在 Git 列名；電話／Email／地址存受控 Drive
+  location: "桃園市大園區"
+  public_channel: "[待客戶提供]"
+
+task:
+  title: "廣海軟體 官網委製（W01 一頁式，展示轉正式）— XK-DEC-0010 立案（專案資料夾＋立項評估檔）＋基礎方案報價草稿＋策略軌備忘"
+  objective: "依 XK-DEC-0010 完成新專案資料夾與《新案件立項評估檔》，產出官網委製基礎方案（未稅 NT$15,000–30,000）報價草稿，並將策略合作／MOU 另軌備忘留 2027/02/20 後；不對外聯繫、不報價、不部署。"
+  level: "T2"
+  service_codes: ["R01"]
+  priority: "low"
+
+assignment:
+  owner_role: "GM"
+  reviewer_role: "ARCHITECT_AGENT"
+  loaded_skills:
+    - "sales_marketing/discovery_and_prd.md"
+    - "sales_marketing/website_audit.md"
+
+budget_and_cost:
+  token_budget_usd: 1.00
+  actual_cost_usd: 0.00 # 未精確計量，待月結回填
+  rework_count: 0
+  observation_notes:
+    - "財務正式基準：XK-DOC-0031（有效時薪；請款 50/40/10）"
+    - "友喬×廣海合約為廣海對第三方之合約，非 XK 報價依據"
+    - "基礎方案毛利尚未試算，正式報價前建議 OPS 補算有效時薪"
+
+governance:
+  approval_required: true
+  status: "INITIATED_ASSESSMENT_AND_QUOTE_DRAFT_PR_OPEN" # 已立案並開 B 級 doc/* PR；PR 待董事長核准合併；報價草稿未核定
+  acceptance_criteria:
+    - "XK-DEC-0010 步驟一：建立 20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/"
+    - "XK-DEC-0010 步驟二：project-initiation-assessment.md 依已核准模板完整填寫（含統編 60668777、官網獨立簽約、展示倉現況與 R7、友喬合約排除、策略分軌）"
+    - "quote-draft-website-plan-a.md：頁首標示【待董事長核准後執行】——草稿未核定，不可對外報價"
+    - "strategic-mou-memo-deferred.md：所有條款標明 [待書面定案]，無真實憑證或個資"
+    - "全程零對外聯繫、零成本底價、零明文憑證、零華威／遠雄資料"
+  sub_manual_gaps: "子手冊缺漏，待董事長確認：/ops-dept/pricing-and-legal.md、/marketing-dept/proposal-template.md、/sales-dept/lead-gen-sop.md"
+  hard_evidence:
+    build_log_hash: ""
+    test_report_path: ""
+    screenshot_paths: []
+
+existing_showcase_repo:
+  repo: "xk2022/xk-lp-guanghai-software"
+  main_head: "775579a"
+  latest_ci: "failure (Source validation run 47551104864, 2026-12-06 02:00 Asia/Taipei)"
+  r7_lock_before: { allow_merge_commit: true, allow_squash_merge: true, allow_rebase_merge: true, delete_branch_on_merge: false }
+  r7_lock_after: { allow_merge_commit: true, allow_squash_merge: false, allow_rebase_merge: false, delete_branch_on_merge: false }
+  r7_applied_by: "XS-73（董事長 2026-12-12 裁示方案 A）"
+  files_modified_by_this_task: false
+
+tracks:
+  website_commission: "官網委製線：本案範圍，獨立簽約、獨立計價"
+  strategic_mou: "策略夥伴／股權／MOU：延後至 2027-02-20 後洽談；所有條款 [待書面定案]"
+
+schedule:
+  load_control_until: "2027-02-16"
+  zero_decision_window: ["2027-02-01", "2027-02-19"]
+  recommended_website_kickoff: "2027-02-20 之後（委託成立後；不承諾交期）"
+  strategic_talks_earliest: "2027-02-20"
+
+index_note: "共用索引 20_memory/02_TASKS/README.md 未修改，避免與並行 XS-70／XS-71／XS-72 撞行；各案合併後統一補列 XKS-2026-0004～0007。"
+
+working_memory_summary:
+  current_state_desc: "董事長 2026-12-12 裁示廣海軟體分軌正式立案官網委製；已補套 LP 倉 R7，建立專案資料夾、立項評估檔、官網報價草稿、策略備忘與工單，以 doc/XS-73-guanghai-initiation PR 送審（未合併）。"
+  completed_items:
+    - "配號 XKS-2026-0007 / PROJ-2026-007-guanghai-software（核對全遠端分支無重複）"
+    - "xk-lp-guanghai-software 補套 R7 並讀回驗證"
+    - "專案資料夾、立項評估檔、官網委製報價草稿、策略 MOU 備忘、工單"
+  pending_items:
+    - "董事長核准本 PR 以標準 --merge 合併 main"
+    - "立項評估檔 §8 待確認項"
+    - "合併後統一補 02_TASKS/README.md 索引"
+  next_step: "董事長審閱 PR → 核准後以標準 --merge 合併（保留分支）→ 2027/01/31 前內部備料 → 2027/02/20 後官網正式訪談與策略軌洽談"
+  related_files:
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/project-initiation-assessment.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/quote-draft-website-plan-a.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/strategic-mou-memo-deferred.md"
+    - "xplore-kaleidoscope/10_decisions/XK-DEC-0010-gm-intake-mandatory-sop.md"
+    - "xplore-kaleidoscope/11_templates/project-initiation-assessment.md"
