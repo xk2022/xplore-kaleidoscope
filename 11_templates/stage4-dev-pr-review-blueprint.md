@@ -31,5 +31,10 @@ flowchart TD
 
     S4_Chair --> S4_Merge["4. 標準雙親合併（--merge）<br/>依核准執行 two-parent merge commit 合入目標分支<br/>嚴禁 Squash／Rebase、保留原分支<br/>【角色：GM 或 DEVELOPER】"]
 
-    S4_Merge --> S4_Mem["5. 20_memory 五點連動更新<br/>① 任務卡 YAML ② 專案進度檔 ③ QA 審查報告<br/>④ 每日日誌 ⑤ 05_APPROVALS（僅階段驗收／核准點）<br/>【角色：DEVELOPER ＋ GM】"]
+    S4_Merge --> S4_Mem["5. 20_memory 五點連動更新<br/>① 任務卡 YAML ② 專案進度檔 ③ QA／資安審查報告（自動填入董事長核准時間 ISO 8601）<br/>④ 每日日誌 ⑤ 05_APPROVALS（僅階段驗收／核准點）<br/>【角色：DEVELOPER ＋ GM】"]
 ```
+
+### 五點連動：董事長核准時間戳回填規範（2026-12-12 新增）
+
+- 董事長於 PR 留下 `CHAIRMAN-APPROVED <SHA>` 並執行標準雙親 `--merge` 後，五點連動第 ③ 項（QA／資安審查報告，對應 `company-brain-docs` `07_TEMPLATES/QA_AND_SECURITY_REPORT.md`）**必須自動填入表頭「董事長核准時間」欄位**。
+- 時間格式統一採**帶時區 ISO 8601**（`YYYY-MM-DDTHH:MM:SS+08:00`，例：`2026-12-12T10:30:00+08:00`），以 GitHub `CHAIRMAN-APPROVED` 評論時間換算為 `Asia/Taipei`（UTC+8）為準。
