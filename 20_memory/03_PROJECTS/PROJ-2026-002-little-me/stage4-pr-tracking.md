@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 15:50 (Asia/Taipei)｜九卡 PR #2 合入 dev（repo PR #16）
+- **最後更新**：2026-12-12 16:06 (Asia/Taipei)｜九卡 PR #5 合入 dev（repo PR #17）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -14,7 +14,7 @@
 | **PR #2** | 基礎資料模型與 Flyway V1–V3（21 表） | `feat/XKS-2026-0002-pr2-db-schema-flyway` | [PR #16](https://github.com/xk2022/xk-app-littleme/pull/16) | `1049b9b` ➔ merge `7c954ee` | PASS（`docs/evidence/pr2-gate1.md`；48 測試 0 失敗） | QA+SEC 雙 PASS（含 ARCH v0.2 新增表 SECURITY 補審） | `MERGED` |
 | **PR #3** | 認證與權限骨架（前置：`SEC-F01` JDBC SCA） | 待切 | — | — | — | — | `QUEUED` |
 | **PR #4** | 核心領域 API | 待切 | — | — | — | — | `QUEUED` |
-| **PR #5** | 前端基礎框架與設計系統 | 待切 | — | — | — | — | `QUEUED` |
+| **PR #5** | 前端基礎框架與設計系統（Figma token＋ui 元件庫＋Storefront／Admin Shell＋API client） | `feat/XKS-2026-0002-pr5-frontend-design-system` | [PR #17](https://github.com/xk2022/xk-app-littleme/pull/17) | `e25d6c9` ➔ merge `3fa7592` | PASS（`docs/evidence/pr5-gate1.md`；46 測試 0 失敗） | QA+SEC 雙 PASS | `MERGED` |
 | **PR #6** | 核心使用者流程前台 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #7** | 管理後台與設定 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #8** | 整合／E2E 測試與安全稽核 | 待切 | — | — | — | — | `QUEUED` |
@@ -77,6 +77,7 @@
 | #14 | Stage 3 規格補齊 XS-106（ARCH v0.2、Figma UI/UX 規格、GM 審查、交底檢核表；`CHAIRMAN-APPROVED`） | `70ca40e` | `b79866c` | 15:08 |
 | #15 | 九卡明細優化 v0.8 XS-107（`CHAIRMAN-APPROVED 0af6978`） | `0af6978` | `0c42326` | 15:23 |
 | #16 | **九卡 PR #2 基礎資料模型與 Flyway V1–V3**（QA＋SECURITY GATE 2 雙 PASS；依 [t500u]／[t503u] Stage 4 授權由 GM 主動 `--merge`，`GM-AUTHORIZED-MERGE 1049b9b`） | `1049b9b` | `7c954ee` | 15:47 |
+| #17 | **九卡 PR #5 前端基礎框架與設計系統**（QA＋SECURITY GATE 2 雙 PASS；依 [t500u]／[t503u] Stage 4 授權由 GM 主動 `--merge`，`GM-AUTHORIZED-MERGE e25d6c9`） | `e25d6c9` | `3fa7592` | 16:04 |
 
 > GM 審查 F-04 **已結案**：repo PR #10（`fd78faf`）、#13（`7481a7e`）、#14（`70ca40e`）均已補留 R3 首行格式 `Reviewer: QA+SECURITY｜<SHA>｜PASS｜GATE2 隔離` 回溯審查留言。
 
@@ -96,3 +97,13 @@
 - **Q-A4 定案**：舊 `ig_order` DRAFT／CONFIRMED → `PENDING_PAYMENT`（以 `inventory_confirmed_at` 區分未／已確認扣庫）、CANCELLED → `CANCELLED`；`payment_status` NULL → `payment_state` NULL（付款狀態空白）、UNPAID／PAID 同名、TEST_ONLY 僅 DEMO；揀貨欄位延至 PR #4c 增量 migration。
 - **SECURITY 補審（ARCH v0.2 新增表）**：`checkout_groups`／`shipment_items`／`preorder_batches`／`product_fit_records` 皆無個資、PASS；後續追蹤 S-01（PR #4b：`*_enc` AES-GCM＋HMAC 雜湊）、S-02（PR #3：密碼雜湊演算法與後台帳號 FK）、S-03（PR #9：DB 帳號非 owner、`audit_logs.ip` 保存期限）。
 - **下一張卡**：九卡 PR #3（認證與權限骨架；前置 `SEC-F01` JDBC SCA 已維持 `42.7.15`）。
+
+## 九卡 PR #5 前端基礎框架與設計系統（2026-12-12 16:04 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme PR #17](https://github.com/xk2022/xk-app-littleme/pull/17)（`feat/XKS-2026-0002-pr5-frontend-design-system` → `dev`；Head `e25d6c9`；Merge `3fa7592`，parents＝`7c954ee`＋`e25d6c9`；Merge tree＝預期合併 tree；來源分支保留）。
+- **授權**：董事長 [t500u]／[t503u]；QA、SECURITY 以 R3 首行各留 GATE 2 PASS（獨立乾淨 clone 重跑），GM 留 `GM-AUTHORIZED-MERGE e25d6c9` 後 `gh pr merge --merge --match-head-commit`（未 Squash／Rebase／刪分支）。
+- **內容**：Figma 15 色＋占位色 token、字級、商城 0px／後台 5·8·11px 圓角、4:5；`components/ui/` 14 類元件；`StorefrontShell`（DemoModeBar S-09＋SiteHeader／SiteFooter S-07）與後台 `AdminShell`（242px）；`lib/api/` 統一 fetch client（四欄位 `ApiResponse<T>`、`ApiError`、timeout、Auth 注入點、`NEXT_PUBLIC_API_BASE_URL`）；Metadata／JSON-LD 輔助、字串集中。
+- **GATE 1**：storefront lint 0／typecheck 0／test 46 pass（含既有 R1–R5 7 項）／build OK；admin lint 0／build OK；PR #10／#13 路由 200、舊路由 308 照常；WCAG AA 自動測試全過（頁尾 10.91:1）。
+- **規格偏離**：派工單色票（#FAF8F5／霧玫瑰焦糖、圓角、陰影）屬已廢止 `ui-ux-design-spec.md`，依現行 `ui-ux-figma-spec.md`＋Figma 實作；Mobile Bottom Nav Figma 未繪製，不自創。
+- **邊界**：僅 `frontend/` 與 `docs/evidence/pr5-gate1.md`；未動 `backend/`（與 PR #3 零衝突）；無新套件、未部署、零費用、零敏資。
+- **下一步**：前端線 F → 九卡 PR #6（核心使用者流程前台，Mock 依 PR #4 契約）。
