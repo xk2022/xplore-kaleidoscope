@@ -44,6 +44,7 @@ related:
 | **`XK-DEC-0008`** | [2026-11-30 共用模組架構決議](2026-11-30-shared-modules.md) | 共用模組沿用 BASE／UPMS／ADM、版本化 Library、產品獨立部署與資料隔離、LeadFlow 首案驗證、SSO 暫緩（SM-001／SM-002；原誤編 `XK-DEC-0005`，2026-12-11 重編） |
 | **`XK-DEC-0009`** | [2026-12-11 GitHub 與分支治理修訂](2026-12-11-git-governance-fixes.md) | 三級寫入矩陣、Stage 3 順序、單帳號覆核格式、骨架 workflows 選配、目錄適用表、九卡 SOP 邊界、三庫關閉 Squash／Rebase、分支與 Commit 命名統一、兩邊並記；追認當日 9 筆 B 級直推；索引並轉正 DEC-2026-1211-01～05；R8 跳過未改；候選，待 PR 合併生效 |
 | **`XK-DEC-0010`** | [GM 接案強制 SOP 條文（2026-12-12）](XK-DEC-0010-gm-intake-mandatory-sop.md) | GM 收到新案後必須製作①新專案資料夾②《新案件立項評估檔》（套用 `11_templates/project-initiation-assessment.md`），不得省略或延後；方案 A 已核准，候選待 PR 合併生效 |
+| **`XK-DEC-0011`** | [PostgreSQL 17.x 鎖版與資料庫 TLS 標準（2026-12-12）](XK-DEC-0011-postgresql-17-and-db-tls-standard.md) | 技術公版正式鎖定 PostgreSQL 17.x（支援至 2029/11/08，小版本隨官方修補；2027 下半年新案評估 18.x；19.0 不採用）、對齊 Spring Boot 4.2.x（Java 21）、DB 連線強制 `sslmode=verify-full`＋`channelBinding=require`、DB TLS 憑證限 RSA／ECDSA 禁用 Ed25519；候選，待 PR 合併生效 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 
