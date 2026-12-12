@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 17:17 (Asia/Taipei)｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
+- **最後更新**：2026-12-12 17:38 (Asia/Taipei)｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -13,8 +13,9 @@
 | **PR #1** | Repo 骨架（XK-DOC-0048 八項，CI 選配） | `feat/XKS-2026-0002-pr1-repo-skeleton` | [PR #4](https://github.com/xk2022/xk-app-littleme/pull/4) | `bfe7c0c` ➔ merge `2214a36` | PASS（`docs/evidence/pr1-gate1.md`） | QA+SEC 雙 PASS（核准：`2026-12-12T10:27:50+08:00`） | `MERGED` |
 | **PR #2** | 基礎資料模型與 Flyway V1–V3（21 表） | `feat/XKS-2026-0002-pr2-db-schema-flyway` | [PR #16](https://github.com/xk2022/xk-app-littleme/pull/16) | `1049b9b` ➔ merge `7c954ee` | PASS（`docs/evidence/pr2-gate1.md`；48 測試 0 失敗） | QA+SEC 雙 PASS（含 ARCH v0.2 新增表 SECURITY 補審） | `MERGED` |
 | **PR #3** | 認證與權限骨架（upms-min 單租戶＋member；Flyway V4 7 表＋S-02 外鍵） | `feat/XKS-2026-0002-pr3-auth-upms-member` | [PR #18](https://github.com/xk2022/xk-app-littleme/pull/18) | `58e6dbd` ➔ merge `4a28a96` | PASS（`docs/evidence/pr3-gate1.md`；97 測試 0 失敗，含 PR #2 48 項零回歸） | QA PASS；SECURITY 原 FAIL（JDBC SCA 例外）→ 董事長 t504s2036 核准方案 A、`docs/security/sca-exceptions.md` 入庫後改判 PASS | `MERGED` |
-| **PR #4**（4a） | 核心領域 API：商品／規格／尺寸表／試穿紀錄／預購批號／庫存異動／Lookbook（公開＋後台；Flyway V5） | `feat/XKS-2026-0002-pr4a-catalog-inventory-lookbook-api` | [PR #20](https://github.com/xk2022/xk-app-littleme/pull/20) | `006cae0` ➔ merge `cc1242f` | PASS（`docs/evidence/pr4a-gate1.md`；114 測試 0 失敗，含 PR #2＋#3 97 項零回歸） | QA PASS；SECURITY PASS（R3 首行、獨立乾淨 clone） | `MERGED`（4c、4a-2 待續） |
+| **PR #4**（4a） | 核心領域 API：商品／規格／尺寸表／試穿紀錄／預購批號／庫存異動／Lookbook（公開＋後台；Flyway V5） | `feat/XKS-2026-0002-pr4a-catalog-inventory-lookbook-api` | [PR #20](https://github.com/xk2022/xk-app-littleme/pull/20) | `006cae0` ➔ merge `cc1242f` | PASS（`docs/evidence/pr4a-gate1.md`；114 測試 0 失敗，含 PR #2＋#3 97 項零回歸） | QA PASS；SECURITY PASS（R3 首行、獨立乾淨 clone） | `MERGED`（4a-2 待續） |
 | **PR #4**（4b） | 購物車檢核、結帳建單（R1–R5 混單雙運費）、訂單查詢、匯款回報、S-01 欄位加密（Flyway V6） | `feat/XKS-2026-0002-pr4b-checkout-orders-payment-s01` | [PR #21](https://github.com/xk2022/xk-app-littleme/pull/21) | `6d0cd3d` ➔ merge `6282c9f` | PASS（`docs/evidence/pr4b-gate1.md`；149 測試 0 失敗，含既有 114 項零回歸） | QA PASS；SECURITY PASS（R3 首行、獨立乾淨 clone） | `MERGED` |
+| **PR #4**（4c） | 出貨、取消／逾期釋放、退款、IG 手動單、預購到貨入庫、公開／後台商店設定（Flyway V7） | `feat/XKS-2026-0002-pr4c-fulfillment-refunds-ig-settings` | [PR #22](https://github.com/xk2022/xk-app-littleme/pull/22) | `184af7b` ➔ merge `6f9b404` | PASS（`docs/evidence/pr4c-gate1.md`；170 測試 0 失敗，含既有 149 項零回歸） | QA PASS；SECURITY PASS（R3 首行、獨立乾淨 clone） | `MERGED` |
 | **PR #5** | 前端基礎框架與設計系統（Figma token＋ui 元件庫＋Storefront／Admin Shell＋API client） | `feat/XKS-2026-0002-pr5-frontend-design-system` | [PR #17](https://github.com/xk2022/xk-app-littleme/pull/17) | `e25d6c9` ➔ merge `3fa7592` | PASS（`docs/evidence/pr5-gate1.md`；46 測試 0 失敗） | QA+SEC 雙 PASS | `MERGED` |
 | **PR #6** | 核心使用者流程前台（首頁、商品列表分頁、商品詳情規格／試穿／尺寸表、Lookbook 僅供搭配、手機 Drawer、storefront adapter） | `feat/XKS-2026-0002-pr6-storefront-pages` | [PR #19](https://github.com/xk2022/xk-app-littleme/pull/19) | `46a917c` ➔ merge `4792c5b` | PASS（`docs/evidence/pr6-gate1.md`；62 測試 0 失敗，含既有 46 項） | QA+SEC 雙 PASS（獨立 clone；後端實接待 PR #4a–#4c） | `MERGED` |
 | **PR #7** | 管理後台與設定 | 待切 | — | — | — | — | `QUEUED` |
@@ -112,6 +113,7 @@
 | #18 | **九卡 PR #3 認證與權限骨架**（董事長 t504s2036 核准 pgJDBC 42.7.15 風險接受單；QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 58e6dbd`） | `58e6dbd` | `4a28a96` | 16:26 |
 | #20 | **九卡 PR #4a 商品、規格、尺寸表、試穿紀錄、預購批號、庫存與 Lookbook 核心 API**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 006cae0`） | `006cae0` | `cc1242f` | 16:46 |
 | #21 | **九卡 PR #4b 購物車檢核、結帳建單 R1–R5、訂單查詢、匯款回報與 S-01 欄位加密**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 6d0cd3d`） | `6d0cd3d` | `6282c9f` | 17:15 |
+| #22 | **九卡 PR #4c 出貨、取消／逾期釋放、退款、IG 手動單、預購到貨入庫與商店設定 API**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 184af7b`） | `184af7b` | `6f9b404` | 17:37 |
 
 ## SCA 例外追蹤
 
@@ -134,4 +136,12 @@
 - **S-01（SEC-03）**：AES-256-GCM＋HMAC-SHA256 盲索引，JDK 內建、零新相依；金鑰只走環境變數、缺漏 fail fast；DB 僅存遮罩姓名與密文
 - **驗證**：獨立乾淨 clone `mvn -B verify` 149／0／0／0（新增 35，含併發超賣、IDOR、防列舉、401／403）；gitleaks no leaks；pom 未變更
 - **後續**：4c（IG 手動訂單、取消／逾期釋放、出貨、退款、設定 API）、PR #8（共用限流、XFF、日誌遮罩、金鑰輪替、OpenAPI）、PR #6b 前台串接；運費與付款期限金額待店主於後台設定
+
+## 九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定（2026-12-12 17:37 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme #22](https://github.com/xk2022/xk-app-littleme/pull/22)｜Head `184af7b`｜Merge `6f9b404`（parents＝`6282c9f`、`184af7b`，雙親 `--merge`，保留遠端分支）
+- **端點**：取消 `/admin/orders/{id}/cancel`、`/member/orders/{orderNo}/cancel`、逾期 `/admin/orders/release-overdue`；出貨 `/admin/orders/{id}/shipments`、`/admin/shipments/{id}/status`、`complete`、`ready-to-ship`；退款 `/admin/orders/{id}/refunds`、`/admin/refunds/{id}/complete`（OWNER）；IG `/admin/manual-orders`（confirm-stock／cancel-restore）；到貨 `/admin/preorder-batches/{id}/arrival`；設定 `/public/store-settings`、`/admin/settings/*`（OWNER）
+- **Flyway V7**：shipments 狀態、refund_items、退款防超付觸發器、預購防重複轉入欄、兩個 OWNER 專屬權限
+- **驗證**：獨立乾淨 clone `mvn -B verify` 170／0／0／0（新增 21，含 8 執行緒併發取消、6 執行緒併發退款、DB 無明文 PII）；gitleaks no leaks；pom 未變更
+- **後續**：PR #7（IG 收款與出貨、多批號預購配貨、後台頁面）、PR #8（匯款帳號設定、逾期排程啟用、限流／日誌遮罩、OpenAPI）、4a-2
 

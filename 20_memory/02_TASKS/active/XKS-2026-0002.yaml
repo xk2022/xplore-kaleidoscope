@@ -258,7 +258,22 @@ stage4_multi_pr_tracking:
           scope_note: "僅 backend/ 與 docs/evidence/pr4b-gate1.md；frontend/ 0 檔；pom 未變更、零新增相依；無部署、零費用"
           deliverables: ["Flyway V6：orders.buyer_name_enc／buyer_phone_bidx／buyer_email_bidx／lookup_key_hash、payment_reports.remit_time／reported_by／reject_reason＋有效回報部分唯一索引、p_manage_orders 授 OWNER/STAFF", "S-01（SEC-03）：JDK javax.crypto AES-256-GCM＋HMAC-SHA256 盲索引，金鑰僅環境變數、缺漏 fail fast", "POST /api/v1/public/cart/quote、/public/orders（R1）、/member/checkouts（R2／R4／R5 雙運費）、/public/orders/lookup（C3）、/member/orders[/{orderNo}]", "匯款回報 public／member 端點（末五碼）＋後台 /admin/orders、/admin/payment-reports、confirm-payment／reject-payment", "運費與付款期限讀店主 system_params（shipping_rules／payment_terms），未設定 503"]
           followups: "4c：IG 手動訂單、取消／逾期釋放、出貨、退款、公開／後台設定 API；PR #8：共用限流、XFF、日誌 PII 遮罩、金鑰輪替、OpenAPI；PR #6b 前台 adapter 對接；店主待定 shipping_rules／payment_terms 金額"
-        - { sub: "4c", title: "會員訂單、預購到貨與出貨", status: "QUEUED" }
+        - sub: "4c"
+          title: "出貨、取消／逾期釋放、退款、IG 手動單、預購到貨入庫與商店設定 API"
+          branch: "feat/XKS-2026-0002-pr4c-fulfillment-refunds-ig-settings"
+          status: "MERGED"
+          pr_url: "https://github.com/xk2022/xk-app-littleme/pull/22"
+          head_sha: "184af7b0018c8774548f6e5b288ba651774ea31d"
+          merge_sha: "6f9b404c97961c82554c7ea1c9b13b0961bc68f1"
+          merged_at: "2026-12-12T17:37:18+08:00"
+          merge_parents: ["6282c9f", "184af7b"]
+          branch_retained: true
+          gate1_evidence: "docs/evidence/pr4c-gate1.md（mvn -B verify 170／0／0／0；新增 21＋既有 149 零回歸；gitleaks no leaks）"
+          gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；獨立乾淨 clone 重跑 170／0；零敏資）"
+          merge_authority: "董事長 [t500u]／[t503u] Stage 4 主動合併 dev 授權＋t504s2036 續推 PR #4（GM-AUTHORIZED-MERGE 184af7b）"
+          scope_note: "僅 backend/ 與 docs/evidence/pr4c-gate1.md；frontend/ 0 檔；pom 未變更、零新增相依；無部署、零費用"
+          deliverables: ["Flyway V7：shipments 狀態欄、refund_items、退款防超付觸發器、preorder_batches.stock_converted_at、p_manage_refunds／p_manage_settings 僅授 OWNER", "取消／逾期釋放：後台／會員取消、原子冪等回補（併發僅一次）、逾期排程預設關閉", "出貨：分批出貨、DELIVERED、COMPLETED、預購 READY_TO_SHIP", "退款：全額／部分、退貨回補、服務層＋DB 雙層防超付", "IG 手動單：PII 密文＋盲索引、payment_state 空白、冪等、確認扣庫、取消回補", "預購到貨 FIFO 配貨、剩餘入庫、重複 409", "公開／後台商店設定（運費、付款期限、公告；白名單、稽核）"]
+          followups: "PR #7：IG 收款與出貨（Q-A4）、多批號預購配貨、後台頁面串接；PR #8：匯款帳號設定（SECURITY 審查）、逾期排程啟用、共用限流與日誌遮罩、OpenAPI；4a-2：盤點 CSV／圖片上傳"
     - card: "PR #5"
       title: "前端基礎框架與設計系統"
       branch: "feat/XKS-2026-0002-pr5-frontend-design-system"
@@ -331,6 +346,7 @@ stage4_multi_pr_tracking:
     - { repo_pr: 18, scope: "九卡 PR #3 認證與權限骨架；董事長 t504s2036 核准 pgJDBC 風險接受單後 QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "58e6dbd", merge_sha: "4a28a96" }
     - { repo_pr: 20, scope: "九卡 PR #4a 商品／規格／尺寸表／試穿紀錄／預購批號／庫存／Lookbook 核心 API；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "006cae0", merge_sha: "cc1242f" }
     - { repo_pr: 21, scope: "九卡 PR #4b 購物車檢核／結帳建單 R1–R5／訂單查詢／匯款回報／S-01 欄位加密；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "6d0cd3d", merge_sha: "6282c9f" }
+    - { repo_pr: 22, scope: "九卡 PR #4c 出貨／取消與逾期釋放／退款／IG 手動單／預購到貨入庫／商店設定 API；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "184af7b", merge_sha: "6f9b404" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
