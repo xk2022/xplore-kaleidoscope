@@ -5,7 +5,7 @@ status: draft
 version: v0.1
 created_at: 2026-12-12
 work_order: XS-73
-location: xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/
+location: xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0007-guanghai-software/
 visibility: internal
 ---
 
@@ -19,7 +19,7 @@ visibility: internal
 
 ## 1. 專案編號與基本識別
 - **任務編號（`task_id`）**：`XKS-2026-0007`（董事長裁示指定；並行案 `XKS-2026-0004` 青雲商店、`XKS-2026-0005` 太陽國際物流、`XKS-2026-0006` 隆通；已核對 `origin/main` 與全遠端分支無重複）
-- **專案編號（`project_id`）**：`PROJ-2026-007-guanghai-software`（依 `XK-DEC-0010` 與既有資料夾命名格式 `PROJ-YYYY-NNN-<slug>`，與 Little Me、御品園、青雲、太陽一致；工單指定之 `XKS-2026-0007-guanghai-software` 資料夾名未採用，以免同一總部庫出現兩種資料夾命名）
+- **專案編號（`project_id`）**：`PROJ-2026-007-guanghai-software`（專案編號；資料夾名稱依 XS-73 工單指定採 `XKS-2026-0007-guanghai-software`，與並行 XS-72 隆通 `XKS-2026-0006-longtong` 一致；XS-70 青雲、XS-71 太陽則採 `PROJ-YYYY-NNN-<slug>`，`XK-DEC-0010` 條文亦寫 `PROJ-YYYY-NNN-<slug>`——資料夾命名格式待統一，見 §8）
 - **進件來源**：`direct`（董事長於總經理對話直接裁示；前置為首席私人管家轉發「新客戶啟動規劃 4/4」）
 - **評估日期**：2026-12-12（Asia/Taipei）｜**評估人**：XK SYSTEM 總經理
 - **6+3 表單來源**：尚未取得客戶填寫之 6+3 表單（`XK-DOC-0073`）；本檔 §3 依既有展示倉與內部盤點整理，客戶訪談後補齊
@@ -100,7 +100,7 @@ visibility: internal
    1. 由誰、何時接觸廣海確認官網正式委託意向。
    2. 正式窗口確認（個資不入 Git）。
    3. 官網委製基礎方案報價草稿之區間、稅別、付款比例是否核定（見 `quote-draft-website-plan-a.md`）。
-   4. 專案資料夾命名採 `PROJ-2026-007-guanghai-software`（依 `XK-DEC-0010` 格式）是否同意。
+   4. 專案資料夾命名：本案與隆通採 `XKS-2026-NNNN-<slug>`，青雲與太陽採 `PROJ-YYYY-NNN-<slug>`，是否統一為一種格式。
    5. 展示倉 `main` 最新 Source validation 失敗原因另查（見 §9）。
    6. 雲端 NAS 憑證移轉與換密由董事長親辦【待董事長核准後執行】。
    7. 子手冊 `/ops-dept/pricing-and-legal.md`、`/marketing-dept/proposal-template.md`、`/sales-dept/lead-gen-sop.md` 缺漏——**子手冊缺漏，待董事長確認**。

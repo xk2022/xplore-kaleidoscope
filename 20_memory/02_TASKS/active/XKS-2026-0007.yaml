@@ -49,7 +49,7 @@ governance:
   approval_required: true
   status: "INITIATED_ASSESSMENT_AND_QUOTE_DRAFT_PR_OPEN" # 已立案並開 B 級 doc/* PR；PR 待董事長核准合併；報價草稿未核定
   acceptance_criteria:
-    - "XK-DEC-0010 步驟一：建立 20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/"
+    - "XK-DEC-0010 步驟一：建立 20_memory/03_PROJECTS/XKS-2026-0007-guanghai-software/"
     - "XK-DEC-0010 步驟二：project-initiation-assessment.md 依已核准模板完整填寫（含統編 60668777、官網獨立簽約、展示倉現況與 R7、友喬合約排除、策略分軌）"
     - "quote-draft-website-plan-a.md：頁首標示【待董事長核准後執行】——草稿未核定，不可對外報價"
     - "strategic-mou-memo-deferred.md：所有條款標明 [待書面定案]，無真實憑證或個資"
@@ -93,8 +93,8 @@ working_memory_summary:
     - "合併後統一補 02_TASKS/README.md 索引"
   next_step: "董事長審閱 PR → 核准後以標準 --merge 合併（保留分支）→ 2027/01/31 前內部備料 → 2027/02/20 後官網正式訪談與策略軌洽談"
   related_files:
-    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/project-initiation-assessment.md"
-    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/quote-draft-website-plan-a.md"
-    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-007-guanghai-software/strategic-mou-memo-deferred.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0007-guanghai-software/project-initiation-assessment.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0007-guanghai-software/quote-draft-website-plan-a.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0007-guanghai-software/strategic-mou-memo-deferred.md"
     - "xplore-kaleidoscope/10_decisions/XK-DEC-0010-gm-intake-mandatory-sop.md"
     - "xplore-kaleidoscope/11_templates/project-initiation-assessment.md"
