@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-12T18:28:00+08:00"
+updated_at: "2026-12-12T18:45:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -114,6 +114,7 @@ stage3a:
     - { card: "PR #6b", scope: "前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI（串接 PR #3／#4b／#4c）", window: "提前", status: "MERGED" } # 2026-12-12 合入 dev（repo PR #23，Merge 796749e）；契約缺口已由 PR #4d 補齊
     - { card: "PR #4d", scope: "契約補丁：公開商品 API 補齊數值 variantId 並接通前台 storefront.ts", window: "提前", status: "MERGED" } # 2026-12-12 合入 dev（repo PR #24，Merge 3069157）
     - { card: "PR #7", scope: "管理後台 UI（frontend/admin：認證、總覽、商品、庫存、Lookbook、訂單作業、IG 手動單、設定）", window: "提前", status: "MERGED" } # 2026-12-12 合入 dev（repo PR #25，Merge 868adf3）
+    - { card: "PR #4e", scope: "契約補丁：後台契約缺口 G1–G4（orderItemId、訂單 keyword／source／inventoryConfirmed、總覽摘要、全規格庫存）後端端點與後台接通", window: "提前", status: "MERGED" } # 2026-12-12 合入 dev（repo PR #26，Merge 3d73e1a）
     - { card: "PR #8", scope: "整合／E2E 測試與安全稽核", window: "2027-03-11 – 03-16", status: "PLANNED" }
     - { card: "PR #9", scope: "部署與驗收文件", window: "2027-03-22 – 04-06", status: "PLANNED" }
   zero_decision_window_check: "2027-02-01 – 02-19 無任何需董事長拍板之卡或節點（PR #3／#4／#5／#6 為窗口內在途卡；首個董事長節點為 02-24 前端驗收）"
@@ -163,7 +164,7 @@ working_memory_summary:
     - "方案 B 最高定價 NT$303,000、2027-01-11 開工、13 週時程（2026-12-11 董事長定案）"
     - "開發載體與 DEVELOPER 編制方向：2026-12-28 前依實測決定（2026-12-11 董事長裁示）"
     - "多 PR 階段性開發拆卡原則入庫為全公司標準 SOP（DEC-2026-1211-05），本案 Stage 3+ 適用"
-  next_step: "（2026-12-12 18:28 更新）九卡 PR #7 管理後台 UI（repo PR #25，Merge 868adf3）已合入 dev；發現後端契約缺口 G1–G4（orderItemId、訂單 keyword、全規格庫存、IG 篩選）→ 下一步：後端小卡 PR #4e 補契約、PR #8 整合／E2E 與安全稽核；以下為 18:06 紀錄：契約補丁 PR #4d（repo PR #24，Merge 3069157）已合入 dev，公開 VariantView.variantId 缺口補齊、前後端契約接通 → 下一步：九卡 PR #7 管理後台與設定；以下為 17:58 紀錄：九卡 PR #4b（repo PR #21）、PR #4c（repo PR #22）、PR #6b 前台交易流程（repo PR #23，Merge 796749e）已合入 dev → 下一步：後端小卡補公開 VariantView.variantId（解鎖真實端到端結帳）、九卡 PR #7 管理後台與設定；以下為 16:48 紀錄：九卡 PR #4a 商品／庫存／Lookbook 核心 API（repo PR #20，Merge cc1242f）已合入 dev，下一步 4b 建單／4a-2 CSV 與圖片上傳；九卡 PR #3（repo PR #18，Merge 4a28a96）已合入 dev；九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 下一步：九卡 PR #4 核心領域 API（後端線 B；前置 PR #2、#3 已合入）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
+  next_step: "（2026-12-12 18:45 更新）契約補丁 PR #4e（repo PR #26，Merge 3d73e1a）已合入 dev，後台契約缺口 G1–G4 補齊並接通、後台全模組無降級 → 下一步：九卡 PR #8 整合／E2E 與安全稽核；以下為 18:28 紀錄：九卡 PR #7 管理後台 UI（repo PR #25，Merge 868adf3）已合入 dev；發現後端契約缺口 G1–G4（orderItemId、訂單 keyword、全規格庫存、IG 篩選）→ 下一步：後端小卡 PR #4e 補契約、PR #8 整合／E2E 與安全稽核；以下為 18:06 紀錄：契約補丁 PR #4d（repo PR #24，Merge 3069157）已合入 dev，公開 VariantView.variantId 缺口補齊、前後端契約接通 → 下一步：九卡 PR #7 管理後台與設定；以下為 17:58 紀錄：九卡 PR #4b（repo PR #21）、PR #4c（repo PR #22）、PR #6b 前台交易流程（repo PR #23，Merge 796749e）已合入 dev → 下一步：後端小卡補公開 VariantView.variantId（解鎖真實端到端結帳）、九卡 PR #7 管理後台與設定；以下為 16:48 紀錄：九卡 PR #4a 商品／庫存／Lookbook 核心 API（repo PR #20，Merge cc1242f）已合入 dev，下一步 4b 建單／4a-2 CSV 與圖片上傳；九卡 PR #3（repo PR #18，Merge 4a28a96）已合入 dev；九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 下一步：九卡 PR #4 核心領域 API（後端線 B；前置 PR #2、#3 已合入）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
@@ -358,6 +359,22 @@ stage4_multi_pr_tracking:
       scope_note: "僅 frontend/admin/** 與 docs/evidence/pr7-gate1.md；backend 0 檔、storefront 0 檔；執行期相依零新增，新增 6 個 devDependencies（vitest、@testing-library/*、jsdom，對齊 xk-adm@dev）；無部署、零費用"
       deliverables: ["38 支 /api/v1/admin/** 端點型別逐欄對齊 DTO（契約測試）", "登入／me／Refresh 自動換發／登出完整清除、未登入導向 /login、側欄依 p_* 權限", "總覽、商品＋規格＋開放預購、庫存異動（不可負數）＋預購到貨轉單、Lookbook、訂單核帳／出貨／取消／退款防超退／備貨完成、IG 手動單（冪等重試）、商店設定"]
       contract_gaps: "G1 OrderLineView 缺 orderItemId（分批出貨／逐品項退款回補）；G2 訂單列表無 keyword、無 orderNo 查詳情；G3 無全規格庫存／總覽端點；G4 無 IG 單篩選與 inventoryConfirmed；G5 設定無營業時間／匯款說明（刻意）；G6 Refresh Token 非 HttpOnly Cookie → 建議後端小卡 PR #4e（G1–G4）、G6 列 PR #8"
+    - card: "PR #4e"
+      title: "契約補丁：後台契約缺口 G1–G4 後端端點／欄位補齊並接通 frontend/admin"
+      branch: "feat/XKS-2026-0002-pr4e-admin-contract-gaps"
+      status: "MERGED"
+      pr_url: "https://github.com/xk2022/xk-app-littleme/pull/26"
+      head_sha: "19ec938c1b44367247026e35e8134c563f66cf88"
+      merge_sha: "3d73e1a9e9644fa15b5be8504c90f36d8a65990b"
+      merged_at: "2026-12-12T18:41:27+08:00"
+      merge_parents: ["868adf3", "19ec938"]
+      branch_retained: true
+      gate1_evidence: "docs/evidence/pr4e-gate1.md（backend mvn -B verify 185/185（既有 172＋新增 13）；admin lint 0／typecheck 0／Vitest 152 pass（15 檔；基準 141，移除 1 個被後端 keyword 取代之 filterByKeyword 測試，其餘改寫／新增）／build OK）"
+      gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；獨立乾淨 clone 重跑；gitleaks git＋dir no leaks；npm audit --omit=dev 0、含 dev 0；零敏資、零新增套件）"
+      merge_authority: "董事長 [t500u]／[t503u]／t504s2036 Stage 4 主動合併 dev 授權（GM-AUTHORIZED-MERGE 19ec938）"
+      scope_note: "僅 backend／frontend/admin／docs/evidence/pr4e-gate1.md；storefront 0 檔、Flyway V1–V7 與 pom.xml／package.json／lock 未變更；無部署、零費用"
+      deliverables: ["AdminOrderDetail／ManualOrderView 明細 AdminOrderLineView（原欄位＋orderItemId；前台／會員／訪客回應不含）", "GET /admin/orders 新增 keyword（訂單編號；Email／手機僅 HMAC 盲索引精準比對）與 source；詳情新增 inventoryConfirmed", "GET /admin/dashboard/summary（待核帳／待出貨／預購待轉單／低庫存；缺權限欄位 null）", "GET /admin/inventory/variants（分頁＋低庫存／關鍵字／預購批號篩選）", "後台：逐品項分批出貨與退款回補、訂單 keyword／source、IG 扣庫狀態、總覽與庫存直呼新端點（移除前 100 款降級）"]
+      followups: "PR #8：整合／E2E、手機／Email 精準搜尋稽核與限流評估、G6 Refresh Token HttpOnly Cookie、商品照片／尺寸表／試穿紀錄管理畫面、Figma 視覺回歸"
     - card: "PR #8"
       title: "整合／E2E 測試與安全稽核"
       status: "QUEUED"
@@ -368,7 +385,7 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
-  updated_at: "2026-12-12T18:28:00+08:00"
+  updated_at: "2026-12-12T18:45:00+08:00"
   continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
   c_rulings_2026_12_12:
     C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
@@ -398,6 +415,7 @@ stage4_multi_pr_tracking:
     - { repo_pr: 23, scope: "九卡 PR #6b 前台購物車／R1–R5 混單結帳／訪客與會員查單／匯款回報 UI；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "1f8e3c1", merge_sha: "796749e" }
     - { repo_pr: 24, scope: "契約補丁 PR #4d 公開商品 API 補齊數值 variantId 並接通前台 storefront.ts；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "013a3a8", merge_sha: "3069157" }
     - { repo_pr: 25, scope: "九卡 PR #7 管理後台 UI（frontend/admin）；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "37d6547", merge_sha: "868adf3" }
+    - { repo_pr: 26, scope: "契約補丁 PR #4e 後台契約缺口 G1–G4 後端端點／欄位補齊並接通 frontend/admin；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "19ec938", merge_sha: "3d73e1a" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
