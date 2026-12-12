@@ -218,33 +218,71 @@ flowchart TD
 
 ---
 
-## 五、規格凍結簽核（預留 `ARCHITECT_AGENT` 技術可行性簽核）
+## 五、規格凍結簽核（`ARCHITECT_AGENT` 技術可行性簽核）
 
-> **本節由 `ARCHITECT_AGENT` 填寫，SALES_AGENT 不得代填。目前狀態：初稿待審（DRAFT），尚未凍結。**
+> **本節由 `ARCHITECT_AGENT` 填寫（2026-12-12，Asia/Taipei），SALES_AGENT 不得代填。目前狀態：ARCHITECT 判定 `PASS（附條件）`；規格仍為 DRAFT，尚待 `SECURITY_AGENT`／`QA_AGENT` 檢核、GM 凍結確認與董事長核准，本節不代表已凍結。**
 
-### 5.1 待架構部確認事項
+**審查基準（唯讀核對，未修改任何受檢倉庫）**：PR #73 Head `8806869`（本節填寫前）；`xk-app-logistics` `dev` @ `863ab60`（`backend/pom.xml`、`application.yaml`、`infrastructure/railway/*`、`infrastructure/cloud/*`、`.github/workflows/release-ci.yml`、`UatIsolatedSyntheticGate`、`MvpUatFlowIT`、`docs/09_testing/longtong-mvp-l3-evidence.md`、`docs/10_deployment/railway-uat.md`）；`xk-lp-longtong-logistics` `main` @ `a9cbb6f`；規範 `ARCHITECT_AGENT.md`、`ENGINEERING_STANDARDS.md`、`XK-DOC-0045／0046／0048`、`SECURITY_AND_PRIVACY.md`（`XK-DOC-0023` 方案 B）。**未實機部署、未連線任何資料庫、未執行任何測試**；下列「通過」均指文件與原始碼層級之可行性，不等同 L3／L4。
+
+### 5.1 待架構部確認事項（架構部意見）
 
 | # | 確認事項 | 背景 | 架構部意見 |
 | :-: | :-- | :-- | :-- |
-| A-01 | 12/28 最小路徑（4.4 U1～U7）於 `dev` @ `863ab60` 之技術可行性與 L3 前置缺口 | `NOT L3_PASS` | ＿＿＿＿ |
-| A-02 | Railway 免費方案（2 服務、512 MB、`-Xmx300m`）作為隔離 UAT 之可行性與風險；替代方案 | 未實測 | ＿＿＿＿ |
-| A-03 | 合成派工啟用條件（環境旗標＋資料庫名稱）之隔離充分性 | 誤用同名庫風險 | ＿＿＿＿ |
-| A-04 | Spring Boot 4.1.3 例外保留至驗收、維運期升 4.2.x 之可行性 | 例外決議編號待確認 | ＿＿＿＿ |
-| A-05 | CI 綁 `main` 與 XK-DOC-0046 V9 衝突之處置時機（UAT 前／後） | 發布風險 | ＿＿＿＿ |
-| A-06 | S-IN-09 後續工作包（拖板、推薦、例外、照片、釋放、結案）拆卡順序與 LG-Q 依賴 | 政策未核准 | ＿＿＿＿ |
-| A-07 | 照片儲存 Provider 與三年保存之容量評估（LG-PRD-003B 情境值） | 非實測 | ＿＿＿＿ |
-| A-08 | STG／PRD 主機選型前置（NAS 換密完成前不得列候選） | 資安檢核表 §2.3 | ＿＿＿＿ |
-| A-09 | 官網線基礎方案維持純前端靜態匯出之可行性；舊預設網址清理 | 低風險 | ＿＿＿＿ |
-| A-10 | 4.3 欄位規格與 `first-slice-fields.csv`／OpenAPI 一致性 | — | ＿＿＿＿ |
+| A-01 | 12/28 最小路徑（4.4 U1～U7）於 `dev` @ `863ab60` 之技術可行性與 L3 前置缺口 | `NOT L3_PASS` | **可行（附條件）**。`dev` 已有 UPMS（`AuthController`、`UpmsSecurityConfiguration`）、ADM／CRM／FMS／TOM／TMS 控制器、`tms/driver` 與 `V18__driver_execution.sql`，`UatIsolatedSyntheticGate` 已實作；`MvpUatFlowIT`（真實 HTTPS＋Session＋CSRF＋PostgreSQL 17.12 Testcontainers）涵蓋 U1～U7 之 **API 層**，前端 Vitest 1,250 項通過（`longtong-mvp-l3-evidence.md`）。缺口：①僅 1 支 API 層 IT，**無最小路徑 UI E2E／實體手機驗證**（4.4 之「隔離測試通過」不應解讀為 UI 已驗）；②U8 未部署；③完整 `mvnw verify`、E2E、獨立覆核、備份還原皆未執行；④ADMIN 初始化需互動式 console（`OfflineAccounts`），見 C-04。→ 條件 C-03、C-04。 |
+| A-02 | Railway 免費方案（2 服務、512 MB、`-Xmx300m`）作為隔離 UAT 之可行性與風險；替代方案 | 未實測 | **風險：高；可行性：須預演後才能確認**。`start.sh` 設 `-Xms64m -Xmx300m -MaxMetaspaceSize=128m -ReservedCodeCacheSize=64m`，三者上限合計 492 MiB，尚未計入 Tomcat 執行緒堆疊（最多 20 條）、直接記憶體、JVM 原生與同容器 nginx；理論峰值可逾 512 MiB。容器層級 OOM-kill 為 SIGKILL，`-XX:+ExitOnOutOfMemoryError` 無法攔截。另 Session Registry 與登入限流為單 instance 記憶體實作（`backend/README.md`），重啟即全員登出，`numReplicas` 必須維持 1。建議：以 `docker run --memory=512m --memory-swap=512m` 預演最小路徑與重啟，量測穩態 RSS；視結果降 `-Xmx`（約 256m）、加 `-Xss512k`、`-XX:MaxDirectMemorySize`、改 SerialGC、限縮 nginx worker；仍不穩則升級付費規格或改走 repo 已備之 `infrastructure/cloud`（Render＋Neon）。→ 條件 C-02、C-06。 |
+| A-03 | 合成派工啟用條件（環境旗標＋資料庫名稱）之隔離充分性 | 誤用同名庫風險 | **對「誤開」足夠，對「蓄意／誤配」不足；UAT 期可接受**。`UatIsolatedSyntheticGate.open()` 需 `xk.uat.synthetic=isolated` **且** `current_database()=xk_logistics_uat`，另限司機編號 `UAT-SYN-` 前綴、車種 `UAT_SYN_TRUCK`、不得有拖板；`DispatchEligibilityPolicy` 預設 fail-closed。弱點：兩因子皆同一操作者可控之組態，且合成性靠命名慣例。建議：①正式／STG／PRD 之部署清單明列禁止設定 `XK_UAT_SYNTHETIC`；②UAT 庫與帳號專用，禁匯入真實客戶資料；③進入正式派工前（S-IN-09 之後）以 profile／建置排除該閘門，並以測試斷言正式 artifact 不含有效合成路徑。→ Stage 3 追蹤 T-04。 |
+| A-04 | Spring Boot 4.1.3 例外保留至驗收、維運期升 4.2.x 之可行性 | 例外決議編號待確認 | **PASS（附條件）**。`backend/pom.xml` parent 為 `spring-boot-starter-parent 4.1.3`、`java.version 21`；Boot BOM 管理 JDBC 42.7.14、Flyway 12.4.0、Hibernate 7.4.15（`m1-versions.md`）。與公司標準 4.2.x（2026-12-12 董事長裁示固定）之差距屬同一 4.x 主線之小版本，驗收後升版技術上可行。條件：例外正式決議編號仍 `[待確認]`，須由 GM 於 UAT 前補登，期限限於驗收（UAT 簽核 2027-01-15）；升版須獨立 PR＋全量 `verify`／E2E 回歸，不得混入 UAT 修補。4.1.x 之 OSS 支援終止日本次未查證，列 T-07。→ 條件 C-05。 |
+| A-05 | CI 綁 `main` 與 XK-DOC-0046 V9 衝突之處置時機（UAT 前／後） | 發布風險 | **事實更新後：UAT 前不需另修，但須利用現有 release 路徑取得 CI 證據**。`dev` 上之 workflow 已是 `release-ci.yml`（僅 PR→`release/*` 觸發；含 Frontend、Backend verify、Dependency／secret、Compose＋Playwright smoke、Release gate；需 repo 變數 `INFRA002_RELEASE_CI_READY=true`，本次未查證）；`main` 仍是舊 `ci.yml`（綁 `main`）。故「CI 仍綁 main」僅對 `main` 成立，待 `dev`→`main` 或 PR #37 處理。另 `sit`／`uat`／`release/*` 目前皆停在 `8815751`（= `main`），尚未晉升 `dev` 之 30 個提交；PR→`dev`／`sit`／`uat` 無自動檢核。→ 條件 C-03。 |
+| A-06 | S-IN-09 後續工作包（拖板、推薦、例外、照片、釋放、結案）拆卡順序與 LG-Q 依賴 | 政策未核准 | **PASS（建議順序，不代拆卡）**。DB 與引擎骨架已在（`V11` evidence、`V12` exceptions、`V13` completion、`V14` closure、`V15` approval engine）；`DispatchEligibilityPolicy`、`UnavailableDriverPhotoStorage` 均 fail-closed，符合「未核准維持關閉」。建議依賴順序：LG-POL-001～003（拖板占用→規則推薦→主管例外）→ LG-POL-004（照片，依賴 A-07 儲存定案）→ LG-POL-005～007（異常補件→ADMIN 確認釋放→結案）；每項須以 LG-Q 書面核准為開工閘門，由 DEVELOPER_AGENT 依 Stage 3 規格書拆卡。 |
+| A-07 | 照片儲存 Provider 與三年保存之容量評估（LG-PRD-003B 情境值） | 非實測 | **待 Stage 3 定案（不阻斷 12/28）**。目前無任何儲存 Provider（`UnavailableDriverPhotoStorage`）。容器本機檔案不得視為持久儲存；須選私有物件儲存（私有 bucket、傳輸與靜態加密、短效簽名連結、保存／刪除政策）並以實測容量／成本校正情境值後才可開放 LG-POL-004。→ T-03。 |
+| A-08 | STG／PRD 主機選型前置（NAS 換密完成前不得列候選） | 資安檢核表 §2.3 | **同意前置條件；本次不列任何 STG／PRD 候選**。依 `app-deployment-standard`，STG 須為符合商業用途條款之平台或獨立容器、PRD 為 VPS Docker／受管 DB；選型須同時以 DB TLS 基準（`verify-full`＋`channelBinding=require`＋RSA／ECDSA 憑證）為篩選條件。→ T-03。 |
+| A-09 | 官網線基礎方案維持純前端靜態匯出之可行性；舊預設網址清理 | 低風險 | **PASS**。`xk-lp-longtong-logistics`（private，預設分支 `main`）為 Next.js ^16.4.6／React ^19.3.1／Tailwind ^4.3.5，`next.config.ts` 於 `pagesExport` 時 `output: "export"`，`backend/` 僅 `.gitkeep`、無後端，與基礎方案範圍一致；符合 XK-DOC-0045 官網選型（Next.js 靜態匯出）。`LP` 類型依 XK-DOC-0048 §2.1 不適用目錄可於 README 標 N/A。舊預設網址清理與 `dev` 補建屬 DEVELOPER 開工前事項（本次未獨立核對分支列表）。 |
+| A-10 | 4.3 欄位規格與 `first-slice-fields.csv`／OpenAPI 一致性 | — | **部分核對，餘列追蹤**。4.3 之合成值（`UAT-SYN-CUST`、`UAT-SYN-D1`、`UAT-SYN-001`、`UAT-SYN-HAUL`、`UAT_SYN_TRUCK`、國內運輸草稿）與 `docs/07_ui-ux/longtong-uat-guide.md`、`MvpUatFlowIT` 及 `UatIsolatedSyntheticGate` 常數一致；`first-slice-fields.csv` 為訂單欄位定義表，本次**未逐欄**比對 OpenAPI，列 T-05。 |
+
+**四項審查重點結論**：①最小路徑**可行（附條件）**；②技術棧／DB TLS：SB 4.1.3 例外可接受，但 **Railway 候選連線為 `sslmode=require`、無 `channelBinding`**，與審查基準不符（C-01）；③512 MiB：**高風險，須預演**（C-02）；④雙軌與規範合規：見 5.4，**PR #73 三份文件合規**。
 
 ### 5.2 簽核欄位
 
 | 簽核項目 | 角色 | 結果 | 日期 | 備註 |
 | :-- | :-- | :-- | :-- | :-- |
-| 技術可行性確認 | `ARCHITECT_AGENT` | ☐ `PASS`　☐ `PASS（附條件）`　☐ `待補充` | ＿＿＿＿ | ＿＿＿＿ |
-| 資安與方案 B 檢核 | `SECURITY_AGENT`／`QA_AGENT` | ☐ `PASS`　☐ `待補充` | ＿＿＿＿ | ＿＿＿＿ |
+| 技術可行性確認 | `ARCHITECT_AGENT` | ☐ `PASS`　☒ `PASS（附條件）`　☐ `待補充` | 2026-12-12 | 條件見 5.3：**C-01～C-04 為部署／開跑 UAT 之硬性前置**；C-05、C-06 須 GM／董事長裁示；T-01～T-08 於 Stage 3 追蹤。ARCHITECT 非本 PRD 作者，無自審。 |
+| 資安與方案 B 檢核 | `SECURITY_AGENT`／`QA_AGENT` | ☐ `PASS`　☐ `待補充` | ＿＿＿＿ | ＿＿＿＿（建議納入 5.4 第 4 點） |
 | GM 規格凍結確認 | XK SYSTEM 總經理（`GM`） | ☐ 已確認凍結（後續新增需求須走 CR）　☐ 退回 | ＿＿＿＿ | GM 不得自審 |
 | 董事長核准 | 董事長陳祿元 | ☐ 核准　☐ 退回 | ＿＿＿＿ | 【待董事長核准後執行】 |
+
+### 5.3 條件與追蹤事項
+
+**UAT 部署／開跑前條件（未滿足不得部署、不得於 12/28 開跑；部署本身仍須董事長另准）**
+
+| 編號 | 條件 | 依據與說明 |
+| :-: | :-- | :-- |
+| C-01 | **DB TLS 對齊**：Railway 路徑須達 `sslmode=verify-full`＋`channelBinding=require`、憑證 RSA／ECDSA（禁 Ed25519）、PostgreSQL 17.x | `railway-uat.md`／`railway/environment.example` 範例為 `sslmode=require`（不驗證伺服器憑證）且無 `channelBinding`；`infrastructure/cloud`（Neon）路徑雖鎖 `verify-full`（`verify-environment.sh`）亦無 `channelBinding`。Railway 受管 Postgres 之版本、憑證 CA 與金鑰型別於 repo 無記載。部署前須取得資料庫 CA 並完成 `verify-full` 連線、實測 `channelBinding=require`（SCRAM）、確認憑證金鑰型別與 PG 版本；任一不可達，須書面例外呈董事長或改用可達之平台。 |
+| C-02 | **512 MiB 容量預演**：以 512 MiB 限制之容器跑最小路徑＋重啟，記錄穩態 RSS 與峰值，據以調整 JVM 參數 | 見 A-02；調整 `-Xmx` 須有新的容量決策紀錄（`start.sh` 註解已要求）。 |
+| C-03 | **L3 前置證據**：①候選版經 `release/*` PR 觸發 `release-ci` 並取得 CI 結果（先確認 `INFRA002_RELEASE_CI_READY`）；②補最小路徑 UI 驗證（至少 DRIVER 375 px 實機或等效瀏覽器 E2E 紀錄）；③獨立覆核（非作者）；④備份／還原與回滾為 UAT 前或明確書面延後 | A-01、A-05；目前僅 `PASS_LOCAL`。 |
+| C-04 | **ADMIN 初始化 runbook**：`start.sh` 拒收任何參數，而 `init` 需互動式 console；須事先決定並演練安全做法（不得在已佔用約 300 MiB 堆的 512 MiB 容器內再起第二個 JVM；臨時密碼不入 Git、不入日誌） | `OfflineAccounts`、`start.sh`、`railway-uat.md`「第一次帳號」。 |
+| C-05 | **例外登錄（GM）**：補登 Spring Boot 4.1.3 例外正式決議編號與期限（至驗收止） | A-04；立項評估檔仍標 `[待確認]`。 |
+| C-06 | **平台合規裁示（董事長）**：Railway 免費方案作為「客戶 UAT 入口」與公司 STG 標準（須符合商業用途條款）之相容性，以及額度與可用性（單 instance、重啟登出）可否接受 | `app-deployment-standard` 已將 Railway 移出 DEMO 預設；2026-12-09 決議僅為本案隔離 UAT 例外；Railway 條款與額度本次**未查證**。 |
+
+**Stage 3 追蹤（《系統架構與資料庫設計規格書》須納入）**
+
+| 編號 | 事項 |
+| :-: | :-- |
+| T-01 | 套用 `11_templates/stage3-architect-mandatory-architecture-template.md`，載明專案類型 `APP`（`xk-app-logistics`：XK-DOC-0048 八項首層目錄經核對皆已具備）與 `LP`（`xk-lp-longtong-logistics`：不適用項標 N/A），含三張 Mermaid 藍圖、API 契約、DB Schema（V1～V18）；技術規格依 R2 落專案倉 `docs/`，不含報價／毛利／合約。 |
+| T-02 | **認證模型偏差登錄**：現為同源 Session＋CSRF（M2 決議 Q02 已採用），非公司預設之 JWT；API 前綴為 `/api/v1`、`/api/v2`，無 `/api/public/**`／`/api/admin/**` 分隔；僅登入有限流（`LoginThrottle`，單 instance 記憶體）。Stage 3 須明文登錄為既核決策與適用邊界（單 instance、無公開 API），多 instance 或正式上線前須改分散式 Session／限流並補全域 Rate Limiting；敏感欄位加密本次未審。 |
+| T-03 | 照片私有儲存 Provider、保存／刪除政策與容量實測（A-07）；STG／PRD 主機選型（A-08），NAS 換密完成前不列候選。 |
+| T-04 | 合成派工閘門於正式版之排除與測試斷言（A-03）。 |
+| T-05 | `first-slice-fields.csv`／OpenAPI 與 4.3 欄位逐欄一致性核對（A-10）。 |
+| T-06 | `dev`→`sit`→`uat`→`release/*` 晉升與 `main` 之 `ci.yml` 對齊（PR #37）；兩倉時程基線統一。 |
+| T-07 | Spring Boot 4.1.x OSS 支援期查證與升 4.2.x 之回歸計畫（A-04）。 |
+| T-08 | 備份還原與 RPO／RTO（LG-Q10）、容量與成本、監控與告警之架構設計。 |
+
+### 5.4 雙軌分流與規範合規檢核（架構部視角）
+
+1. **雙軌分流**：系統線單倉 `xk-app-logistics`、官網線 `xk-lp-longtong-logistics`，兩倉無程式依賴；LP 無後端、無資料庫，與系統線無 API／帳號串接，與第二節聲明一致。
+2. **XK-DOC-0046**：`xk-app-logistics` 為 private，`allow_merge_commit=true`、`allow_squash_merge=false`、`allow_rebase_merge=false`、`delete_branch_on_merge=false`（R7 已讀回）；`main`／`dev`／`sit`／`uat`／`release/uat` 皆存在，惟後三者尚未晉升 `dev`（見 A-05）。PR #73 單一工作分支提交，無 Squash／Rebase。
+3. **XK-DOC-0048**：`APP` 八項首層目錄（`README.md`、`AGENTS.md`、`.github/workflows/`、`docs/`、`frontend/`、`backend/`、`infrastructure/`、`tests/e2e/`）於 `xk-app-logistics`、`xk-lp-longtong-logistics` 皆具備；LP 之空目錄為 `.gitkeep`。
+4. **XK-DOC-0023 方案 B**：PR #73 三份檔案經自動掃描，未見電話、Email（僅 `demo@example.com` 合成值）、地址、統編、身分證、帳密／憑證／Token、報價或合約金額；「華威／遠雄」僅出現在紅線聲明。**範圍外發現（請 GM／SECURITY 裁示，本節不重列內容）**：`20_memory/02_TASKS/active/XKS-2026-0006.yaml`（已在 `main`）含公司統編與報價區間，其檔頭自述與 `SECURITY_AND_PRIVACY.md`「統編嚴禁入 Git」不一致；另 `xk-lp-longtong-logistics` 之既有個資／他案資料風險已列於 S1-2 §6（R-01、R-02）。
+5. **禁用 Codex、不對外寄送**：本次審查未使用 Codex，未對外聯繫。
 
 ---
 
