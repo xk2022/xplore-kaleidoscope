@@ -2,7 +2,7 @@
 title: 新案件立項評估檔 — 扶青管理與活動系統（Rotaract Management Platform, RMP）
 project: XKS-2026-0008-rotaract-rmp (XKS-2026-0008)
 status: draft
-version: v0.1
+version: v0.2
 created_at: 2026-12-13
 work_order: XKS-2026-0008 Stage 0／1（總經理 2026-12-13 交辦 SALES_AGENT 代擬）
 location: xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/
@@ -21,6 +21,7 @@ visibility: internal
 - **專案編號（`project_id`）**：`N/A`（依同批 `XKS-2026-0006／0007` 慣例，以 `XKS-2026-0008-rotaract-rmp` 作為資料夾與專案識別，不另配 `PROJ-` 編號）
 - **進件來源**：`direct`（董事長裁示；經 XK SYSTEM 總經理轉達）
 - **評估日期**：2026-12-13（Asia/Taipei）｜**評估人**：XK SYSTEM 總經理（本檔由 SALES_AGENT 依派工代擬，供總經理覆核）
+- **來源盤點**：本次追加唯讀盤點三個舊倉（`xk-app-rotaract／codex-xk-rotaract／xkRotaract`）與雙 Google Drive，去識別化摘要見同資料夾 `stage1-source-audit-summary.md`（v0.2 新增）。
 - **6+3 表單來源**：同資料夾 `stage1-intake-6plus3-form.md`（v1.0 定稿；依 ChatGPT 討論分享頁整理之草稿＋董事長核定 5 項補充定案）
 - **專案放置路徑說明**：依倉庫現況，`08_projects/` 為官網／作品集／展示專案之公開索引（見其 `README.md`），**新立案之個案資料夾放於 `20_memory/03_PROJECTS/`**（與 `XKS-2026-0006`、`XKS-2026-0007` 同；`11_templates/new-client-intake-template.md` 亦指示填寫後存放於 `20_memory/03_PROJECTS/` 個案資料夾）。
 
@@ -29,7 +30,8 @@ visibility: internal
 - **代表人／窗口**：董事長陳祿元（產品負責人兼聯絡人）；電話、Email、地址等個資嚴禁入 Git
 - **首個驗證試點場域**：國際扶輪 3502 地區扶青（免費試點；試點組織之個資告知與書面同意於 Stage 3 前另行處理，真實資料不入 Git）
 - **既有資產／關聯**：
-  - 舊倉 `xk-app-rotaract`：**保留當歷史參考、不硬改、本次 Stage 1 亦不掃描**。
+  - 三個舊倉（均**保留當歷史參考、不硬改、不遷移程式與資料**；本次僅唯讀盤點）：`xk-app-rotaract`（2026 新版，Private；MVP 含活動發布及報名；商家／地圖／廣告列 V2.x 延後）、`codex-xk-rotaract`（2026，**Public**；「扶青工作流程」需求基準 B01～B13 與「扶青地圖」規格 `06-business-map.md` 之主要來源；前端假資料 UI）、`xkRotaract`（pre 2024，Private；BizMap／Kalendar／Admin BETA 原型）。
+  - 雲端硬碟（雙 Drive）：查無名為「扶青地圖」「扶青工作流程」之專檔；相關為《Rotaract Kaleido 扶青萬花筒》簡報、簡報流程說明與地區年度文件交接／群組定義等作業文件（僅列檔名與功能摘要，見盤點摘要第二節）。
   - 同庫既有規劃文件 `doc/05_projects/cm-002-rotaract-pilot.md`（2026-11-30，試營運規劃，僅作歷史參考；其候選環境與預算口徑**不沿用**，以本案董事長定案為準）。
   - XK 共用模組（`BASE／UPMS／ADM`）：按需引入；現況與相容性證據見 `06_engineering/shared-module-inventory.md`，由架構部於 PRD 第五節評估。
   - 無參考官網；新倉從零對齊公司最新標準。
@@ -40,7 +42,7 @@ visibility: internal
 | :--- | :--- | :--- | :--- |
 | **必備 6 項** | 1. 客戶基本資料 | RMP 為 XK SYSTEM 內部自研多地區 SaaS 產品；首個免費驗證試點為國際扶輪 3502 地區扶青；聯絡人為董事長 | 已齊 |
 | | 2. 專案類型與痛點 | `APP`；組織與社友資料分散、年度交接斷層、地區與各社缺統一管理、活動報名與行政重複耗工 | 已齊 |
-| | 3. 核心功能與不做項 | Phase 1 MVP 十大模組 RMP-01～RMP-10；Phase 2 進階功能明確排除（線上金流、財務、QR 簽到、LINE、BI 等） | 已齊 |
+| | 3. 核心功能與不做項 | Phase 1 MVP 十大模組 RMP-01～RMP-10＋扶青工作流程 Phase 1 必做項（WF-01～03、05～09、12）；**扶青地圖歸 Phase 2（Phase 1 僅預留）**；Phase 2 另含線上金流、財務、QR 簽到、LINE、BI、三段式轉社等 | 已齊 |
 | | 4. 預算區間 | 內部自研，預算待我方內部評估（本檔不寫任何金額） | 已齊（內部評估） |
 | | 5. 預期時程 | 無硬性截止日，持續推進；完成即提供 3502 地區試用 | 已齊 |
 | | 6. 現況與參考連結 | 全新單倉；舊 `xk-app-rotaract` 保留歷史參考；無參考官網 | 已齊 |
@@ -54,7 +56,8 @@ visibility: internal
   2. 身分認證與 RBAC＋Scope Isolation＋稽核；組織、扶輪年度、社友會籍、職務任派與 7/1 年度交接。
   3. 活動管理、報名（社友與外部訪客）、人工付款確認、簽到與結案；公開入口與個人中心（手機 RWD）。
   4. 國際化（i18n）與 GDPR 個資匯出／刪除介面之架構預留。
-- **初判 `Out-of-Scope`（Phase 2 起）**：SaaS 訂閱計費與自助開通、自訂網域與主題編輯器、線上金流與自動對帳／退款、電子發票、財務會計、QR Code 簽到與電子票券、LINE／推播／通知中心、公文與會議紀錄、委員會專案管理、BI、國際扶輪外部系統串接、第三方登入／SSO／MFA、原生 App。
+  5. **扶青工作流程 Phase 1 必做項**（見 PRD §3.7）：自助註冊→入社審核、入社日期與期間規則、退社／OB、年度確認（7 月寬限、8/1 待確認）、年度交接生效、歷史經歷預設隱藏、站內待辦最小版、活動生命週期、組織停用。
+- **初判 `Out-of-Scope`（Phase 2 起）**：**扶青地圖（BizMap）全部功能**（商家地圖與列表、商家資料、曝光資格、付費廣告與人工對帳、地圖供應商、優惠兌換；Phase 1 僅做架構預留，見 PRD §3.8）、三段式轉社、年度交接總覽儀表、歷史公開之管理者請求彈窗、SaaS 訂閱計費與自助開通、自訂網域與主題編輯器、線上金流與自動對帳／退款、電子發票、財務會計、QR Code 簽到與電子票券、LINE／推播／通知中心、公文與會議紀錄、委員會專案管理、BI、國際扶輪外部系統串接、第三方登入／SSO／MFA、原生 App。
 - **專案類型判定**：`APP`（Web 應用系統；產品形態為多租戶 SaaS，`SAAS` 與 `APP` 於 `XK-DOC-0046` §1.4 之預設分支規則相同，依董事長指示歸 `APP`）。
 - **技術基準（董事長定案）**：Java 21 + Spring Boot 4.2.x + PostgreSQL 17.x + Flyway + DB TLS（`sslmode=verify-full` ＆ `channelBinding=require`）＋ React／Vite／TypeScript RWD；全新單倉從零對齊公司最新標準（見 `XK-DOC-0045`、`XK-DEC-0011`）。
 
@@ -90,7 +93,7 @@ visibility: internal
 - **工單檔**：`20_memory/02_TASKS/active/XKS-2026-0008.yaml` 依本次派工範圍**未於本 PR 建立**，建議由總經理於本 PR 合併後另行補建。
 
 ## 7. 資安與治理紅線
-- [x] **零機敏資料（`XK-DOC-0023` 方案 B）**：無帳密、無 Token、無客戶個資入 Git、無華威／遠雄資料；範例僅用合成資料。
+- [x] **零機敏資料（`XK-DOC-0023` 方案 B）**：無帳密、無 Token、無客戶個資入 Git、無華威／遠雄資料；範例僅用合成資料；舊倉與雲端盤點僅列去識別化功能摘要，未轉錄任何真實姓名、聯絡方式、帳密或金額。
 - [x] **Git 規範（`XK-DOC-0046`／`XK-DEC-0009`）**：僅標準兩親 `--merge`，禁 Squash／Rebase；本 PR 不自行合併 `main`。
 - [x] **授權紅線**：未經董事長核准，嚴禁對外聯繫、報價、簽約、採購或部署；本檔未產生任何費用。
 
@@ -98,4 +101,5 @@ visibility: internal
 1. **是否核准立項並啟動 Stage 1？**——**已核准 A**（董事長，2026-12-13 經總經理轉達）；本檔據此建檔。
 2. **其他待確認項**：
    - **第二輪業務決策 Q6–Q10**（多租戶資料隔離策略、會籍規則、候任幹部權限、跨地區共同主辦、付費活動名額規則）已納入 Stage 1 規格收斂，選項、推薦與 ER 影響見 `stage1-audit-and-prd-draft.md` 第六節，**待架構部評估後由董事長拍板**。
+   - **盤點新增待拍板項 N-1～N-6**（PRD §6.1）：N-1 扶青地圖定位（建議 Phase 2）、N-2 三段式轉社（建議 Phase 2）、N-3 註冊門檻（建議維持自助註冊＋審核）、N-4 年度確認與日期規則（建議 Phase 1 納入）、N-5 舊系統與雲端資產治理處置（codex-xk-rotaract 為 Public；舊倉已提交各環境設定檔；舊部署封裝檔；Drive 簡述文件含示範帳密——請董事長親辦或指派資安確認）、N-6 商業化範圍（僅記錄類別）。
    - 工單檔 `XKS-2026-0008.yaml` 補建與 `02_TASKS/README.md` 索引更新（建議總經理於合併後統一辦理，避免與並行 PR 撞行）。
