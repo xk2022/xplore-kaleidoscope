@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 16:26 (Asia/Taipei)｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
+- **最後更新**：2026-12-12 16:48 (Asia/Taipei)｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -13,7 +13,7 @@
 | **PR #1** | Repo 骨架（XK-DOC-0048 八項，CI 選配） | `feat/XKS-2026-0002-pr1-repo-skeleton` | [PR #4](https://github.com/xk2022/xk-app-littleme/pull/4) | `bfe7c0c` ➔ merge `2214a36` | PASS（`docs/evidence/pr1-gate1.md`） | QA+SEC 雙 PASS（核准：`2026-12-12T10:27:50+08:00`） | `MERGED` |
 | **PR #2** | 基礎資料模型與 Flyway V1–V3（21 表） | `feat/XKS-2026-0002-pr2-db-schema-flyway` | [PR #16](https://github.com/xk2022/xk-app-littleme/pull/16) | `1049b9b` ➔ merge `7c954ee` | PASS（`docs/evidence/pr2-gate1.md`；48 測試 0 失敗） | QA+SEC 雙 PASS（含 ARCH v0.2 新增表 SECURITY 補審） | `MERGED` |
 | **PR #3** | 認證與權限骨架（upms-min 單租戶＋member；Flyway V4 7 表＋S-02 外鍵） | `feat/XKS-2026-0002-pr3-auth-upms-member` | [PR #18](https://github.com/xk2022/xk-app-littleme/pull/18) | `58e6dbd` ➔ merge `4a28a96` | PASS（`docs/evidence/pr3-gate1.md`；97 測試 0 失敗，含 PR #2 48 項零回歸） | QA PASS；SECURITY 原 FAIL（JDBC SCA 例外）→ 董事長 t504s2036 核准方案 A、`docs/security/sca-exceptions.md` 入庫後改判 PASS | `MERGED` |
-| **PR #4** | 核心領域 API | 待切 | — | — | — | — | `QUEUED` |
+| **PR #4**（4a） | 核心領域 API：商品／規格／尺寸表／試穿紀錄／預購批號／庫存異動／Lookbook（公開＋後台；Flyway V5） | `feat/XKS-2026-0002-pr4a-catalog-inventory-lookbook-api` | [PR #20](https://github.com/xk2022/xk-app-littleme/pull/20) | `006cae0` ➔ merge `cc1242f` | PASS（`docs/evidence/pr4a-gate1.md`；114 測試 0 失敗，含 PR #2＋#3 97 項零回歸） | QA PASS；SECURITY PASS（R3 首行、獨立乾淨 clone） | `MERGED`（4b／4c、4a-2 待續） |
 | **PR #5** | 前端基礎框架與設計系統（Figma token＋ui 元件庫＋Storefront／Admin Shell＋API client） | `feat/XKS-2026-0002-pr5-frontend-design-system` | [PR #17](https://github.com/xk2022/xk-app-littleme/pull/17) | `e25d6c9` ➔ merge `3fa7592` | PASS（`docs/evidence/pr5-gate1.md`；46 測試 0 失敗） | QA+SEC 雙 PASS | `MERGED` |
 | **PR #6** | 核心使用者流程前台（首頁、商品列表分頁、商品詳情規格／試穿／尺寸表、Lookbook 僅供搭配、手機 Drawer、storefront adapter） | `feat/XKS-2026-0002-pr6-storefront-pages` | [PR #19](https://github.com/xk2022/xk-app-littleme/pull/19) | `46a917c` ➔ merge `4792c5b` | PASS（`docs/evidence/pr6-gate1.md`；62 測試 0 失敗，含既有 46 項） | QA+SEC 雙 PASS（獨立 clone；後端實接待 PR #4a–#4c） | `MERGED` |
 | **PR #7** | 管理後台與設定 | 待切 | — | — | — | — | `QUEUED` |
@@ -109,7 +109,17 @@
 - **下一步**：前端線 F → 九卡 PR #6（核心使用者流程前台，Mock 依 PR #4 契約）。
 | #19 | **九卡 PR #6 前台商城頁面與購物互動**（QA＋SECURITY GATE 2 雙 PASS；依 [t500u]／[t503u] Stage 4 授權由 GM 主動 `--merge`，`GM-AUTHORIZED-MERGE 46a917c`） | `46a917c` | `4792c5b` | 16:16 |
 | #18 | **九卡 PR #3 認證與權限骨架**（董事長 t504s2036 核准 pgJDBC 42.7.15 風險接受單；QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 58e6dbd`） | `58e6dbd` | `4a28a96` | 16:26 |
+| #20 | **九卡 PR #4a 商品、規格、尺寸表、試穿紀錄、預購批號、庫存與 Lookbook 核心 API**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 006cae0`） | `006cae0` | `cc1242f` | 16:46 |
 
 ## SCA 例外追蹤
 
 - **SCA-EX-001**（`docs/security/sca-exceptions.md`）：pgJDBC 42.7.15 內嵌 SCRAM 3.2 → GHSA-p9jg-fcr6-3mhf／CVE-2026-53712 HIGH；董事長 2026-12-12 卡片 t504s2036 核准。補償：正式環境 `sslmode=verify-full`＋`channelBinding=require`、DB 憑證限 RSA／ECDSA、私有網段、驅動迴歸測試；**pgJDBC 42.7.16（或內嵌 SCRAM ≥ 3.2.1／3.3）釋出後 14 天內升版**並重跑 SCA 閘門；第二套掃描器與 SBOM 待 PR #8。
+
+## 九卡 PR #4a 商品／庫存／Lookbook 核心 API（2026-12-12 16:46 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme #20](https://github.com/xk2022/xk-app-littleme/pull/20)｜Head `006cae0`｜Merge `cc1242f`（parents＝`4a28a96`、`006cae0`，雙親 `--merge`，保留遠端分支）
+- **端點**：公開 `GET /api/v1/public/products`（分類／現貨／預購／關鍵字／顏色／尺寸／價格篩選、排序、分頁標頭）、`/products/{slug}`（R3 匿名 preorderPurchasable=false）、`/lookbooks`、`/lookbooks/{slug}`（可售 vs 僅供搭配）；後台商品／圖片／規格／預購設定／試穿紀錄／尺寸表／預購批號／Lookbook CRUD（軟刪除）＋ `POST/GET /api/v1/admin/inventory/movements`（原子條件式更新防負庫存與超賣、只增不改異動帳＋稽核）
+- **Flyway V5**：products.category 可空分類代碼（Q-A1 未凍結不建表）＋ p_manage_catalog／p_manage_inventory 授 OWNER／STAFF
+- **驗證**：獨立乾淨 clone `mvn -B verify` 114／0／0／0（新增 17，含 12 執行緒併發扣減）；gitleaks no leaks；pom 未變更
+- **既有修正**：ProductVariant @SQLDelete 補版本條件（PR #2 潛在缺陷，規格軟刪除首次使用時發現）
+- **後續**：子卡 4a-2（盤點差異／缺貨 CSV、圖片上傳）、4b（建單）、4c（會員訂單／預購到貨）；公開端點限流列 PR #8

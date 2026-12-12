@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-12T16:26:00+08:00"
+updated_at: "2026-12-12T16:48:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -108,7 +108,7 @@ stage3a:
     - { card: "PR #1", scope: "Repo 骨架（CI 選配）", window: "2027-01-18 – 01-22", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #4，Merge 2214a36）；持續推進裁示
     - { card: "PR #2", scope: "基礎資料模型與 DB Migration", window: "2027-01-25 – 01-29", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #16，Merge 7c954ee）；持續推進裁示
     - { card: "PR #3", scope: "認證與權限骨架", window: "2027-02-01 – 02-05", status: "MERGED" } # 2026-12-12 合入 dev（repo PR #18，Merge 4a28a96）；董事長 t504s2036 核准 JDBC SCA 風險接受單
-    - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "PLANNED" } # 前置 PR #3 已合入，續推
+    - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "IN_PROGRESS" } # 2026-12-12 4a 已合入 dev（repo PR #20，Merge cc1242f）；4a-2／4b／4c 待續
     - { card: "PR #5", scope: "前端基礎框架與設計系統", window: "2027-02-01 – 02-05", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #17，Merge 3fa7592）；持續推進裁示
     - { card: "PR #6", scope: "核心使用者流程前台（Mock API）", window: "2027-02-08 – 02-19", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #19，Merge 4792c5b）；持續推進裁示；後端實接待 PR #4a–#4c
     - { card: "PR #7", scope: "管理後台與設定", window: "2027-02-22 – 03-05", status: "PLANNED" }
@@ -161,7 +161,7 @@ working_memory_summary:
     - "方案 B 最高定價 NT$303,000、2027-01-11 開工、13 週時程（2026-12-11 董事長定案）"
     - "開發載體與 DEVELOPER 編制方向：2026-12-28 前依實測決定（2026-12-11 董事長裁示）"
     - "多 PR 階段性開發拆卡原則入庫為全公司標準 SOP（DEC-2026-1211-05），本案 Stage 3+ 適用"
-  next_step: "（2026-12-12 16:26 更新）九卡 PR #3（repo PR #18，Merge 4a28a96）已合入 dev；九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 下一步：九卡 PR #4 核心領域 API（後端線 B；前置 PR #2、#3 已合入）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
+  next_step: "（2026-12-12 16:48 更新）九卡 PR #4a 商品／庫存／Lookbook 核心 API（repo PR #20，Merge cc1242f）已合入 dev，下一步 4b 建單／4a-2 CSV 與圖片上傳；九卡 PR #3（repo PR #18，Merge 4a28a96）已合入 dev；九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 下一步：九卡 PR #4 核心領域 API（後端線 B；前置 PR #2、#3 已合入）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
@@ -224,7 +224,26 @@ stage4_multi_pr_tracking:
       scope_note: "僅 backend/、docs/evidence/pr3-gate1.md 與 docs/security/sca-exceptions.md；frontend/ 0 檔；與 dev（含 PR #6）無衝突；無部署、零費用"
     - card: "PR #4"
       title: "核心領域 API"
-      status: "QUEUED"
+      status: "IN_PROGRESS"
+      subcards:
+        - sub: "4a"
+          title: "商品、規格、尺寸表、試穿紀錄、預購批號、庫存與 Lookbook 核心 API"
+          branch: "feat/XKS-2026-0002-pr4a-catalog-inventory-lookbook-api"
+          status: "MERGED"
+          pr_url: "https://github.com/xk2022/xk-app-littleme/pull/20"
+          head_sha: "006cae016fc240fbb9426a9d15eb31c90eeaed81"
+          merge_sha: "cc1242f61db72ff8644c927261170aa56f25a18f"
+          merged_at: "2026-12-12T16:46:29+08:00"
+          merge_parents: ["4a28a96", "006cae0"]
+          branch_retained: true
+          gate1_evidence: "docs/evidence/pr4a-gate1.md（mvn -B verify 114／0／0／0；新增 17＋PR #2＋#3 97 項零回歸；gitleaks no leaks）"
+          gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；獨立乾淨 clone 重跑；零敏資）"
+          merge_authority: "董事長 [t500u]／[t503u] Stage 4 主動合併 dev 授權＋t504s2036 續推 PR #4（GM-AUTHORIZED-MERGE 006cae0）"
+          scope_note: "僅 backend/ 與 docs/evidence/pr4a-gate1.md；frontend/ 0 檔；pom 未變更；無部署、零費用"
+          deliverables: ["Flyway V5：products.category 可空分類代碼（Q-A1 未凍結不建表）＋p_manage_catalog／p_manage_inventory 授 OWNER/STAFF", "公開 GET /api/v1/public/products（篩選／排序／分頁標頭）、/products/{slug}（規格可售量、預購批號、尺寸表、試穿紀錄；R3）、/lookbooks、/lookbooks/{slug}（可售 vs isReferenceOnly）", "後台商品／圖片／規格／預購設定／試穿紀錄／尺寸表／預購批號狀態機／Lookbook 發布 CRUD（軟刪除）", "POST/GET /api/v1/admin/inventory/movements：條件式原子更新防負庫存與併發超賣、樂觀鎖、只增不改異動帳＋audit_logs", "修正 ProductVariant @SQLDelete 版本條件"]
+          followups: "4a-2：盤點差異／缺貨 CSV、圖片上傳；4b：建單；4c：會員訂單與預購到貨轉庫存；公開端點限流列 PR #8；前台 PR #6b 對接 modelHeightNote"
+        - { sub: "4b", title: "建單（現貨訪客／會員預購混單）", status: "QUEUED" }
+        - { sub: "4c", title: "會員訂單、預購到貨與出貨", status: "QUEUED" }
     - card: "PR #5"
       title: "前端基礎框架與設計系統"
       branch: "feat/XKS-2026-0002-pr5-frontend-design-system"
@@ -271,7 +290,7 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
-  updated_at: "2026-12-12T16:26:00+08:00"
+  updated_at: "2026-12-12T16:48:00+08:00"
   continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
   c_rulings_2026_12_12:
     C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
@@ -295,6 +314,7 @@ stage4_multi_pr_tracking:
     - { repo_pr: 17, scope: "九卡 PR #5 前端基礎框架與設計系統；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "e25d6c9", merge_sha: "3fa7592" }
     - { repo_pr: 19, scope: "九卡 PR #6 前台商城頁面與購物互動；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "46a917c", merge_sha: "4792c5b" }
     - { repo_pr: 18, scope: "九卡 PR #3 認證與權限骨架；董事長 t504s2036 核准 pgJDBC 風險接受單後 QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "58e6dbd", merge_sha: "4a28a96" }
+    - { repo_pr: 20, scope: "九卡 PR #4a 商品／規格／尺寸表／試穿紀錄／預購批號／庫存／Lookbook 核心 API；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "006cae0", merge_sha: "cc1242f" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
