@@ -38,14 +38,14 @@ governing_docs:
 | **GM（下指令、核對與驗收）** | 下達 Stage 5 第一步指令；核對門禁、晉升 PR、Head SHA 與證據檔清單；驗收本步驟產出；不符即退回或升級董事長 |
 | **DEVELOPER（凍結 dev、開晉升 PR、備齊 L3 證據）** | 核對 Stage 4 九卡與五點連動；凍結 `dev`；依專案類型開晉升 PR；備齊 L3 建置／測試／去展示化／零敏感掃描證據 |
 | **OPS（備妥 UAT 環境與規格紀錄）** | 備妥 UAT 環境並記錄環境規格；確認測試資料隔離、不觸碰正式環境、零額外費用；填寫連線核對紀錄（3.2）、受控 Drive 存取連結核對（3.3）與部署註冊表（3.4），全程零帳密、零憑證本體 |
-| **董事長（最終核准）** | 核准本模板轉正式；Stage 5 正式發布、正式環境部署、費用與 `main` 合併皆須董事長核准，並於 PR 留 `CHAIRMAN-APPROVED <SHA>` |
+| **董事長（最終核准）** | 核准本模板轉正式；Stage 5 正式發布（標準兩親 `--merge` 入 `release/prod`）、正式環境部署、費用與純文件發布索引之 `doc/*` PR 合併 `main` 皆須董事長核准，並於 PR 留 `CHAIRMAN-APPROVED <SHA>` |
 
 ---
 
 ## 紅線禁令
 
 1. **合併方式**：全倉全分支（含 `doc/*`）**禁止 Squash Merge／Rebase**，僅限標準雙親 `--merge`，並保留原分支（`delete_branch_on_merge=false`）。
-2. **部署與費用**：本步驟**嚴禁擅自部署正式環境**、**嚴禁擅自產生任何雲端或第三方費用**；正式環境部署、`main` 合併與費用支出一律標示【待董事長核准後執行】。
+2. **部署與費用**：本步驟**嚴禁擅自部署正式環境**、**嚴禁擅自產生任何雲端或第三方費用**；正式環境部署、正式發布（標準兩親 `--merge` 入 `release/prod`）、純文件發布索引之 `doc/*` PR 合併 `main` 與費用支出一律標示【待董事長核准後執行】。
 3. **敏感資料禁令（`XK-DOC-0023` Plan B）**：
    - 零帳號密碼；
    - 零正式憑證／API Key／Token／Private Key；
@@ -54,6 +54,7 @@ governing_docs:
    - 零華威／遠雄資料。
    - 環境紀錄僅可列鍵名與受控測試入口，嚴禁填入任何實值。
 4. **狀態誠實**：未執行之檢查不得填 `PASS`；`L3_PASS` 不等於已部署或客戶驗收完成。
+5. **正式發布分支（`XK-DOC-0046` §2）**：UAT 環境部署由 `release/uat` 觸發；正式環境（PROD）發布執行標準兩親 `--merge` 入 `release/prod`（須董事長當次人工核准）；PROD 成功後再以 `doc/*` PR 更新 `main` 發布索引。**嚴禁將程式分支（`dev`／`sit`／`uat`／`release/*`）直接 Merge 到 `main`**；精簡版 `LP`／`CORP`／`BRAND` 若需 CI/CD 發布，須另經管理授權補建對應 `release` 分支。本庫（純文件總部庫）之 `doc/*` PR 合併 `main` 規則不受本項影響。
 
 ---
 
@@ -108,8 +109,8 @@ governing_docs:
 
 | 專案類型 | 分支集 | 本步驟晉升路徑 | 說明 |
 | :--- | :--- | :--- | :--- |
-| `APP` / `SHOP` / `SAAS` | 完整八分支 | `dev ➔ uat` | 開晉升 PR 至 `uat`，供 UAT 環境與客戶驗收 |
-| `CORP` / `LP` / `BRAND` | 精簡分支集（`main` + `dev` + `feat/*`） | `dev ➔ main` 前預檢 | 無 `uat` 分支，本步驟僅完成晉升 `main` 前之預檢與證據備妥；實際合併 `main` 須待董事長核准 |
+| `APP` / `SHOP` / `SAAS` | 完整八分支 | `dev ➔ release/dev ➔ sit ➔ release/sit ➔ uat ➔ release/uat` | 依 `XK-DOC-0046` §2 正常路徑逐段開晉升 PR（每次晉升須對應環境管理授權）；UAT 環境部署由 `release/uat` 觸發，供 UAT 環境與客戶驗收；正式環境（PROD）發布於後續節點標準兩親 `--merge` 入 `release/prod`（須董事長當次人工核准） |
+| `CORP` / `LP` / `BRAND` | 精簡分支集（`main` + `dev` + `feat/*`） | `dev` 凍結基準預檢（不進 `main`） | 無預設 `uat`／`release` 分支，本步驟僅完成 `dev` 凍結基準之發布前預檢與證據備妥；若需 CI/CD 發布，須另經管理授權補建對應 `release` 分支，正式發布入該 `release` 分支（PROD 為 `release/prod`）須待董事長當次人工核准；**嚴禁將程式分支 Merge 到 `main`** |
 
 ### 2.2 凍結與晉升 PR 紀錄表
 
@@ -121,7 +122,8 @@ governing_docs:
 | 凍結基準 `dev` SHA | `[SHA]` |
 | 晉升 PR 連結 | `[PR 連結]` |
 | Source Branch | `[dev]` |
-| Target Branch | `[uat / main（CORP/LP/BRAND 僅預檢）]` |
+| Target Branch | `[下一段晉升目標分支，如 sit／uat（依 XK-DOC-0046 §2 正常路徑）；CORP/LP/BRAND 僅 dev 凍結基準預檢，不進 main]` |
+| 正式發布目標分支（後續節點） | `release/prod`（標準兩親 `--merge`，須董事長當次人工核准；PROD 成功後以 `doc/*` PR 更新 `main` 發布索引） |
 | `Base SHA` | `[SHA]` |
 | `Head SHA` | `[SHA]` |
 | 合併策略確認 | [ ] 僅標準兩親 `--merge`　[ ] 已確認禁用 Squash／Rebase　[ ] 保留原分支 |
@@ -187,8 +189,8 @@ governing_docs:
 
 | 編號 | 元件 | UAT 伺服器／託管平台（位置識別） | 部署環境名稱 | 對應分支 | 建置識別（Build ID／Image Tag／SHA） | 環境註冊資訊（網址或環境識別，不含帳密） | 登記時間（`Asia/Taipei` ISO 8601） |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| D1 | 前端 | `[平台名稱／區域]` | `[例：<project>-uat-web]` | `[uat / dev]` | `[ ]` | `[受控測試網址]` | `YYYY-MM-DDTHH:MM:SS+08:00` |
-| D2 | 後端 | `[平台名稱／區域]` | `[例：<project>-uat-api]` | `[uat / dev]` | `[ ]` | `[受控測試端點]` | `YYYY-MM-DDTHH:MM:SS+08:00` |
+| D1 | 前端 | `[平台名稱／區域]` | `[例：<project>-uat-web]` | `[release/uat（UAT 環境部署觸發分支）]` | `[ ]` | `[受控測試網址]` | `YYYY-MM-DDTHH:MM:SS+08:00` |
+| D2 | 後端 | `[平台名稱／區域]` | `[例：<project>-uat-api]` | `[release/uat（UAT 環境部署觸發分支）]` | `[ ]` | `[受控測試端點]` | `YYYY-MM-DDTHH:MM:SS+08:00` |
 | D3 | 資料庫 | `[平台名稱／區域]` | `[例：<project>-uat-db]` | `[不適用]` | `[Schema 版本／Migration 版本]` | `[環境識別；不記連線字串]` | `YYYY-MM-DDTHH:MM:SS+08:00` |
 | D4 | 其他（儲存／第三方，若有） | `[平台名稱]` | `[ ]` | `[ ]` | `[ ]` | `[環境識別]` | `YYYY-MM-DDTHH:MM:SS+08:00` |
 
