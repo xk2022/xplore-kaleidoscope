@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 18:45 (Asia/Taipei)｜契約補丁 PR #4e 後台契約缺口 G1–G4 補齊並接通後台合入 dev（repo PR #26，Merge `3d73e1a`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 18:28｜九卡 PR #7 管理後台 UI 合入 dev（repo PR #25，Merge `868adf3`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`；後端契約缺口 G1–G4 呈報）｜2026-12-12 18:06｜契約補丁 PR #4d 公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts` 合入 dev（repo PR #24，Merge `3069157`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:58｜九卡 PR #6b 前台購物車／R1–R5 混單結帳／查單／匯款回報 UI 合入 dev（repo PR #23，Merge `796749e`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:38｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
+- **最後更新**：2026-12-12 19:12 (Asia/Taipei)｜九卡 PR #8 E2E 全鏈路整合、安全稽核補強、SBOM 與 OpenAPI 契約合入 dev（repo PR #27，Merge `87f8357`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 18:45｜契約補丁 PR #4e 後台契約缺口 G1–G4 補齊並接通後台合入 dev（repo PR #26，Merge `3d73e1a`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 18:28｜九卡 PR #7 管理後台 UI 合入 dev（repo PR #25，Merge `868adf3`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`；後端契約缺口 G1–G4 呈報）｜2026-12-12 18:06｜契約補丁 PR #4d 公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts` 合入 dev（repo PR #24，Merge `3069157`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:58｜九卡 PR #6b 前台購物車／R1–R5 混單結帳／查單／匯款回報 UI 合入 dev（repo PR #23，Merge `796749e`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:38｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -22,7 +22,7 @@
 | **PR #4d** | 契約補丁：公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts` | `feat/XKS-2026-0002-pr4d-public-variant-id-contract` | [PR #24](https://github.com/xk2022/xk-app-littleme/pull/24) | `013a3a8` ➔ merge `3069157` | PASS（`docs/evidence/pr4d-gate1.md`；後端 172、前台 94 測試 0 失敗） | QA+SEC 雙 PASS（獨立 clone） | `MERGED` |
 | **PR #7** | 管理後台 UI（`frontend/admin`：認證、總覽、商品、庫存、Lookbook、訂單作業、IG 手動單、設定） | `feat/XKS-2026-0002-pr7-admin-ui` | [PR #25](https://github.com/xk2022/xk-app-littleme/pull/25) | `37d6547` ➔ merge `868adf3` | PASS（`docs/evidence/pr7-gate1.md`；admin 141 測試 0 失敗） | QA+SEC 雙 PASS（獨立 clone） | `MERGED` |
 | **PR #4e** | 契約補丁：後台契約缺口 G1–G4（`orderItemId`、訂單 `keyword`／`source`／`inventoryConfirmed`、總覽摘要、全規格庫存）後端端點補齊並接通 `frontend/admin` | `feat/XKS-2026-0002-pr4e-admin-contract-gaps` | [PR #26](https://github.com/xk2022/xk-app-littleme/pull/26) | `19ec938` ➔ merge `3d73e1a` | PASS（`docs/evidence/pr4e-gate1.md`；後端 185、後台 152 測試 0 失敗） | QA+SEC 雙 PASS（獨立 clone） | `MERGED` |
-| **PR #8** | 整合／E2E 測試與安全稽核 | 待切 | — | — | — | — | `QUEUED` |
+| **PR #8** | E2E 全鏈路整合測試、安全稽核補強、SBOM 與 OpenAPI 契約 | `feat/XKS-2026-0002-pr8-e2e-security-audit-sbom` | [PR #27](https://github.com/xk2022/xk-app-littleme/pull/27) | `af6fc92` ➔ merge `87f8357` | PASS（`docs/evidence/pr8-gate1.md`；backend 195、E2E 14 步驟） | QA+SEC 雙 PASS（獨立 clone） | `MERGED` |
 | **PR #9** | 部署與驗收文件（僅文件，不自動部署） | 待切 | — | — | — | — | `QUEUED` |
 
 ## `20_memory` 五點連動初始化狀態
@@ -121,6 +121,7 @@
 | #24 | **契約補丁 PR #4d 公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts`**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 013a3a8`） | `013a3a8` | `3069157` | 18:02 |
 | #25 | **九卡 PR #7 管理後台 UI（`frontend/admin`）**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 37d6547`） | `37d6547` | `868adf3` | 18:25 |
 | #26 | **契約補丁 PR #4e 後台契約缺口 G1–G4 後端端點／欄位補齊並接通 `frontend/admin`**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 19ec938`） | `19ec938` | `3d73e1a` | 18:41 |
+| #27 | **九卡 PR #8 E2E 全鏈路整合、安全稽核補強、SBOM 與 OpenAPI 契約**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE af6fc92`） | `af6fc92` | `87f8357` | 19:09 |
 
 ## SCA 例外追蹤
 
@@ -178,3 +179,10 @@
 - **內容**：G1 後台訂單明細 `orderItemId`（僅後台回應，前台／會員／訪客不含）→ 後台分批出貨與逐品項退款回補；G2／G4 訂單列表 `keyword`（訂單編號；Email／手機僅盲索引精準比對）與 `source` 篩選、詳情 `inventoryConfirmed`；G3 `GET /admin/dashboard/summary` 與 `GET /admin/inventory/variants`（分頁＋低庫存／關鍵字／預購批號），總覽與庫存改直呼、移除前 100 款降級
 - **驗證**：獨立乾淨 clone `mvn -B verify` 185／185（既有 172 零回歸＋新增 13）；admin lint／typecheck／build OK、Vitest 152／152（基準 141：移除 1 個被取代之測試、其餘改寫／新增）；gitleaks（git＋dir）no leaks；npm audit 0；storefront、Flyway V1–V7、pom／package 檔 0 變更
 - **後續**：PR #8 整合／E2E 與安全稽核（含手機／Email 精準搜尋稽核與限流評估、G6 Refresh Token HttpOnly Cookie、商品照片／尺寸表／試穿紀錄管理畫面、Figma 視覺回歸）
+
+## 九卡 PR #8 E2E 全鏈路整合、安全稽核補強、SBOM 與 OpenAPI 契約（2026-12-12 19:09 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme PR #27](https://github.com/xk2022/xk-app-littleme/pull/27)，Head `af6fc92`，Merge `87f8357`（parents `3d73e1a`＋`af6fc92`，來源分支保留）
+- **內容**：`tests/e2e` 黑箱全鏈路 14 步驟（variantId → R1–R5 試算 → 訪客／會員下單 → 查單防列舉＋末五碼 → 後台 RBAC → 總覽／全規格庫存 → 核帳 → 逐品項分批出貨 → 退款逐品項回補（超退擋下）→ IG 手動單扣庫 → 設定更新）＋後端 `FullChainE2ETest`；安全標頭與日誌遮罩測試；後台 keyword 搜尋稽核＋限流；`docs/security/pr8-security-audit.md`（G6、OWASP Top 10 2021、SCA-EX-001）；CycloneDX SBOM `docs/security/sbom/`；`docs/api/openapi.yaml`（66 路徑／84 操作）＋契約測試
+- **驗證**：獨立乾淨 clone backend 195／195（既有 185＋新增 10）、storefront 94／94、admin 152／152、E2E SUITE PASS；gitleaks no leaks；npm audit 0；OSV 未核准 HIGH／CRITICAL 0（僅 SCA-EX-001；pgJDBC 上游仍 42.7.15）；Flyway、pom／package、SecurityConfig、frontend 0 變更
+- **後續**：PR #9 部署與驗收文件（含 Dependency-Check、共享限流）；Stage 5 G6 HttpOnly Cookie／CSP／HSTS 待核准；商品照片／尺寸表／試穿紀錄畫面、Figma 視覺回歸延續
