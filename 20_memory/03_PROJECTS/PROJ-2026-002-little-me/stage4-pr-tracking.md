@@ -9,7 +9,7 @@
 
 | 卡號 | 任務範圍 | 工作分支 | PR 連結 | Head SHA | GATE 1 自測 | GATE 2 審查 | 狀態 |
 | :--: | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **PR #1** | Repo 骨架（XK-DOC-0048 八項，CI 選配） | `feat/XKS-2026-0002-pr1-repo-skeleton` | 待開立 | 待回填 | 進行中 | 待審 | `IN_PROGRESS` |
+| **PR #1** | Repo 骨架（XK-DOC-0048 八項，CI 選配） | `feat/XKS-2026-0002-pr1-repo-skeleton` | [PR #4](https://github.com/xk2022/xk-app-littleme/pull/4) | `bfe7c0c` ➔ merge `2214a36` | PASS（`docs/evidence/pr1-gate1.md`） | QA+SEC 雙 PASS（核准：`2026-12-12T10:27:50+08:00`） | `MERGED` |
 | **PR #2** | 基礎資料模型與 DB Migration | 待切 | — | — | — | — | `QUEUED` |
 | **PR #3** | 認證與權限骨架（前置：`SEC-F01` JDBC SCA） | 待切 | — | — | — | — | `QUEUED` |
 | **PR #4** | 核心領域 API | 待切 | — | — | — | — | `QUEUED` |
