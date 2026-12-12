@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 18:06 (Asia/Taipei)｜契約補丁 PR #4d 公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts` 合入 dev（repo PR #24，Merge `3069157`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:58｜九卡 PR #6b 前台購物車／R1–R5 混單結帳／查單／匯款回報 UI 合入 dev（repo PR #23，Merge `796749e`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:38｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
+- **最後更新**：2026-12-12 18:28 (Asia/Taipei)｜九卡 PR #7 管理後台 UI 合入 dev（repo PR #25，Merge `868adf3`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`；後端契約缺口 G1–G4 呈報）｜2026-12-12 18:06｜契約補丁 PR #4d 公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts` 合入 dev（repo PR #24，Merge `3069157`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:58｜九卡 PR #6b 前台購物車／R1–R5 混單結帳／查單／匯款回報 UI 合入 dev（repo PR #23，Merge `796749e`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:38｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -20,7 +20,7 @@
 | **PR #6** | 核心使用者流程前台（首頁、商品列表分頁、商品詳情規格／試穿／尺寸表、Lookbook 僅供搭配、手機 Drawer、storefront adapter） | `feat/XKS-2026-0002-pr6-storefront-pages` | [PR #19](https://github.com/xk2022/xk-app-littleme/pull/19) | `46a917c` ➔ merge `4792c5b` | PASS（`docs/evidence/pr6-gate1.md`；62 測試 0 失敗，含既有 46 項） | QA+SEC 雙 PASS（獨立 clone；後端實接待 PR #4a–#4c） | `MERGED` |
 | **PR #6b** | 前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI（串接 PR #3／#4b／#4c 共 13 支端點） | `feat/XKS-2026-0002-pr6b-storefront-cart-checkout-orders` | [PR #23](https://github.com/xk2022/xk-app-littleme/pull/23) | `1f8e3c1` ➔ merge `796749e` | PASS（`docs/evidence/pr6b-gate1.md`；92 測試 0 失敗，含既有 62 項） | QA+SEC 雙 PASS（獨立 clone；真實端到端待後端補 `variantId`） | `MERGED` |
 | **PR #4d** | 契約補丁：公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts` | `feat/XKS-2026-0002-pr4d-public-variant-id-contract` | [PR #24](https://github.com/xk2022/xk-app-littleme/pull/24) | `013a3a8` ➔ merge `3069157` | PASS（`docs/evidence/pr4d-gate1.md`；後端 172、前台 94 測試 0 失敗） | QA+SEC 雙 PASS（獨立 clone） | `MERGED` |
-| **PR #7** | 管理後台與設定 | 待切 | — | — | — | — | `QUEUED` |
+| **PR #7** | 管理後台 UI（`frontend/admin`：認證、總覽、商品、庫存、Lookbook、訂單作業、IG 手動單、設定） | `feat/XKS-2026-0002-pr7-admin-ui` | [PR #25](https://github.com/xk2022/xk-app-littleme/pull/25) | `37d6547` ➔ merge `868adf3` | PASS（`docs/evidence/pr7-gate1.md`；admin 141 測試 0 失敗） | QA+SEC 雙 PASS（獨立 clone） | `MERGED` |
 | **PR #8** | 整合／E2E 測試與安全稽核 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #9** | 部署與驗收文件（僅文件，不自動部署） | 待切 | — | — | — | — | `QUEUED` |
 
@@ -118,6 +118,7 @@
 | #22 | **九卡 PR #4c 出貨、取消／逾期釋放、退款、IG 手動單、預購到貨入庫與商店設定 API**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 184af7b`） | `184af7b` | `6f9b404` | 17:37 |
 | #23 | **九卡 PR #6b 前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 1f8e3c1`） | `1f8e3c1` | `796749e` | 17:54 |
 | #24 | **契約補丁 PR #4d 公開商品 API 補齊數值 `variantId` 並接通前台 `storefront.ts`**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 013a3a8`） | `013a3a8` | `3069157` | 18:02 |
+| #25 | **九卡 PR #7 管理後台 UI（`frontend/admin`）**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 37d6547`） | `37d6547` | `868adf3` | 18:25 |
 
 ## SCA 例外追蹤
 
@@ -161,3 +162,10 @@
 - **PR**：[xk-app-littleme PR #24](https://github.com/xk2022/xk-app-littleme/pull/24)，Head `013a3a8`，Merge `3069157`（parents `796749e`＋`013a3a8`，來源分支保留）
 - **內容**：公開商品詳情 `variants[].variantId`（Long＝`product_variants.id`），既有 `sku` 與欄位保留；前台 `storefront.ts` api 模式映射至 `ProductVariant.variantId`，缺失或非法值安全忽略為 undefined
 - **驗證**：獨立乾淨 clone `mvn -B verify` 172／172（新增 2：以公開詳情 variantId 試算 200、訪客建單 201）；storefront lint／typecheck／build OK、test 94／94（新增 2）；gitleaks no leaks；npm audit 0；pom／package 檔／Flyway 未變更
+
+## 九卡 PR #7 管理後台 UI（2026-12-12 18:25 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme PR #25](https://github.com/xk2022/xk-app-littleme/pull/25)，Head `37d6547`，Merge `868adf3`（parents `3069157`＋`37d6547`，來源分支保留）
+- **內容**：React 19＋Vite 7 後台 9 條路由（`/login`、`/`、`/products`、`/inventory`、`/lookbook`、`/orders`、`/orders/:id`、`/ig-orders`、`/settings`）；38 支 `/api/v1/admin/**` 端點型別逐欄對齊 DTO；Token 僅分頁 sessionStorage、自動換發、登出完整清除；側欄依 `p_*` 權限
+- **驗證**：獨立乾淨 clone admin lint／typecheck／build OK、Vitest 141／141；storefront build OK、94／94；gitleaks no leaks；npm audit 0；backend、storefront 0 檔
+- **後端契約缺口（呈報）**：G1 `OrderLineView` 缺 `orderItemId`；G2 訂單列表無 `keyword`；G3 無全規格庫存／總覽端點；G4 無 IG 單篩選與 `inventoryConfirmed` → 建議後端小卡 PR #4e
