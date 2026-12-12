@@ -80,6 +80,6 @@
 ## Stage 3 規格補齊（XS-104 查核 → XS-106，2026-12-12；待董事長核准）
 
 - **查核（XS-104）**：Stage 3 主幹流程已對齊，但查出 4 項缺口：架構／DB 規格過時、缺現行 UI/UX 規格、審查／交底未留痕、狀態未同步。
-- **補齊 PR**：[xk-app-littleme PR #14](https://github.com/xk2022/xk-app-littleme/pull/14)（分支 `doc/XS-106-stage3-specs-and-status-sync` → `dev`，Head `e313442`，**未合併，待 GATE 2 與董事長核准**；合併須標準雙親 `--merge`）。
+- **補齊 PR**：[xk-app-littleme PR #14](https://github.com/xk2022/xk-app-littleme/pull/14)（分支 `doc/XS-106-stage3-specs-and-status-sync` → `dev`，Head `70ca40e`，**未合併，待 GATE 2 與董事長核准**；合併須標準雙親 `--merge`）。
 - **內容**：`architecture-and-db-spec.md` v0.2（C1＝A 預購與 R1–R5、表名對齊 PRD §七、四共通欄位、PR #2 欄位）、新增 `ui-ux-figma-spec.md`（現行有效；舊 `ui-ux-design-spec.md` 標廢止）、新增 `stage3-gm-prd-review.md`（GM 審查，有條件通過）與 `developer-handoff-checklist.md`、`AGENTS.md` §二改為 Stage 4 進行中、基準檔 v0.6 與 `docs/stage1-2/` 同步 C1–C5 已拍板。
 - **下一步**：PR #14 核准合併 → 補 repo PR #10／#13 GATE 2 留痕 → DEVELOPER 交底檢核 → 啟動九卡 PR #2（基礎資料模型與 Flyway migration）。

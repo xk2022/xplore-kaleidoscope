@@ -239,7 +239,7 @@ stage4_multi_pr_tracking:
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
-    head_sha: "e3134420d6dad1779cbf1ba9d0b7d29783aaf5e6"
+    head_sha: "70ca40e82125177d747d2324f67a7d194f98155d"
     status: "OPEN_PENDING_GATE2_AND_CHAIRMAN_APPROVAL"
     scope: "architecture-and-db-spec v0.2、ui-ux-figma-spec（新）、stage3-gm-prd-review（新）、developer-handoff-checklist（新）、AGENTS.md §二與基準檔／stage1-2／索引同步"
     gm_review: "有條件通過（F-04：repo PR #10／#13 缺 GATE 2 獨立審查留痕；F-01～F-03、F-05、F-06 追蹤）"
