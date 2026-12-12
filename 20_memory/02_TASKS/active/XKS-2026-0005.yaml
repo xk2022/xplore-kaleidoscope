@@ -1,0 +1,85 @@
+# XKSYSTEM 任務工單 — XKS-2026-0005（太陽國際物流 新客戶立案）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0005.yaml
+# 資安（XK-DOC-0023 方案 B）：本工單僅含公司名稱與統編（公開商工登記識別碼）；無聯絡人姓名、電話、Email、地址、帳密、憑證、Token、銀行帳號、報價底價或華威／遠雄資料。
+# 編號：XKS-2026-0004 由並行作業 XS-70 青雲商店佔用；本案使用 XKS-2026-0005。
+
+task_id: "XKS-2026-0005"
+project_id: "PROJ-2026-005-taiyang-logistics"
+created_at: "2026-12-12T14:15:00+08:00"
+updated_at: "2026-12-12T14:15:00+08:00"
+synthetic_test_case: false
+
+source:
+  channel: "direct" # 董事長於總經理對話直接裁示；前置為首席私人管家轉發「新客戶啟動規劃 2/4」
+  requester: "chairman"
+  inbox_ref: ""
+  work_order: "XS-71"
+  intake_note: "董事長 2026-12-12 正式裁示：太陽國際物流採方案 B（現在正式立案並擬基礎方案（未稅 15k-30k）報價草稿）；依 XK-DEC-0010 成立專案資料夾並建立立項評估檔"
+
+client:
+  company: "太陽國際物流有限公司"
+  tax_id: "53484784" # 公開商工登記識別碼
+  industry: "物流業（北部港區進出口貨櫃陸運；臺北港、基隆港、桃園櫃場）"
+  contact_name: "[待核實]" # 正式窗口待核實；須與隆通窗口分開
+  existing_showcase_repo: "xk2022/xk-lp-taiyang-logistics"
+  existing_showcase_url: "https://showcase.xplorekaleidoscope.com/taiyang-logistics/"
+
+task:
+  title: "太陽國際物流 一頁式形象頁＋詢價整理（W01）— XK-DEC-0010 立案（專案資料夾＋立項評估檔）＋基礎方案報價草稿"
+  objective: "依 XK-DEC-0010 完成新專案資料夾與《新案件立項評估檔》，並擬基礎方案（W01，未稅 NT$15,000–30,000）報價草稿，呈董事長審閱；未對外聯繫、未報價、未部署。"
+  level: "T2" # Stage 2 正式報價為 T4（對外承諾，需董事長簽核）
+  service_codes: ["R01"]
+  package_code: "W01"
+  priority: "low"
+
+assignment:
+  owner_role: "GM"
+  reviewer_role: "ARCHITECT_AGENT"
+  loaded_skills:
+    - "sales_marketing/discovery_and_prd.md"
+    - "sales_marketing/website_audit.md"
+
+budget_and_cost:
+  token_budget_usd: 1.00
+  actual_cost_usd: 0.00 # 未精確計量，待月結回填
+  rework_count: 0
+
+quote_draft: # 【待董事長核准後執行】——草稿未核定，不可對外報價
+  plan: "基礎方案（方案 A）"
+  ex_tax_twd_range: [15000, 30000]
+  inc_tax_twd_range: [15750, 31500]
+  tax_note: "比照 Little Me／御品園未稅另加 5%；本案稅別待董事長確認"
+  payment_milestones: "50/40/10"
+  warranty: "上線後 3 個月免費 Bug 保固"
+  validity_days: 14
+  status: "DRAFT_PENDING_CHAIRMAN_APPROVAL"
+
+governance:
+  approval_required: true
+  status: "INITIATION_DOCS_PREPARED_PENDING_CHAIRMAN_REVIEW" # 立案文件已備，PR 待董事長核准；未對外聯繫、未報價、未部署
+  chairman_decision: "2026-12-12 太陽國際物流採方案 B：現在正式立案並擬基礎方案（未稅 15k-30k）報價草稿"
+  schedule_note: "建議 2027/02/20 後開工，避開 2027/02/16 負載控管期與 2027/02/01–02/19 零決策窗"
+  open_items:
+    - "正式窗口待核實（須與隆通窗口分開）"
+    - "展示倉 xk-lp-taiyang-logistics 待補 R7 鎖倉"
+    - "Showcase 太陽頁待設 noindex"
+    - "缺授權實照"
+  acceptance_criteria:
+    - "20_memory/03_PROJECTS/PROJ-2026-005-taiyang-logistics/ 專案資料夾成立"
+    - "project-initiation-assessment.md 依 11_templates/project-initiation-assessment.md 完整填寫"
+    - "quote-draft-plan-a.md 頁首標示【待董事長核准後執行】——草稿未核定，不可對外報價"
+    - "經 B 級 doc/XS-71-taiyang-initiation PR 入庫，僅標準兩親 --merge，保留分支"
+    - "全程零對外聯繫、零底價、零明文憑證、零客戶個資、零華威／遠雄資料"
+  sub_manual_gaps: "子手冊缺漏，待董事長確認：/ops-dept/pricing-and-legal.md、/marketing-dept/proposal-template.md、/sales-dept/lead-gen-sop.md"
+  hard_evidence:
+    build_log_hash: ""
+    test_report_path: ""
+    screenshot_paths: []
+
+working_memory_summary:
+  current_state_desc: "董事長 2026-12-12 裁示太陽國際物流採方案 B；已建立專案資料夾、立項評估檔、基礎方案報價草稿並登錄本工單，經 doc/XS-71-taiyang-initiation PR 待董事長核准合併；未對外聯繫、未報價、未部署。"
+  next_step: "董事長審閱 PR → 核准後以標準 --merge 合入 main（保留分支）→ 2027/01/31 前僅內部備料 → 2027/02/20 後正式訪談與開工【待董事長核准後執行】"
+  related_files:
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-005-taiyang-logistics/project-initiation-assessment.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-005-taiyang-logistics/quote-draft-plan-a.md"
+    - "xplore-kaleidoscope/10_decisions/XK-DEC-0010-gm-intake-mandatory-sop.md"
