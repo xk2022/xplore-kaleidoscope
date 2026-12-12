@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 16:10 (Asia/Taipei)｜九卡 PR #3 開立 repo PR #18（GATE 2：QA PASS／SECURITY FAIL＝僅 JDBC SCA 例外待董事長核准，未合併）
+- **最後更新**：2026-12-12 16:20 (Asia/Taipei)｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -15,7 +15,7 @@
 | **PR #3** | 認證與權限骨架（upms-min 單租戶＋member；Flyway V4 7 表＋S-02 外鍵） | `feat/XKS-2026-0002-pr3-auth-upms-member` | [PR #18](https://github.com/xk2022/xk-app-littleme/pull/18) | `dd8cc87` | PASS（`docs/evidence/pr3-gate1.md`；97 測試 0 失敗，含 PR #2 48 項零回歸） | QA PASS／SECURITY **FAIL**（唯一阻擋：pgJDBC 42.7.15 內嵌 SCRAM 3.2 → GHSA-p9jg-fcr6-3mhf HIGH，無乾淨新版；風險接受單【待董事長核准後執行】） | `BLOCKED_PENDING_CHAIRMAN` |
 | **PR #4** | 核心領域 API | 待切 | — | — | — | — | `QUEUED` |
 | **PR #5** | 前端基礎框架與設計系統（Figma token＋ui 元件庫＋Storefront／Admin Shell＋API client） | `feat/XKS-2026-0002-pr5-frontend-design-system` | [PR #17](https://github.com/xk2022/xk-app-littleme/pull/17) | `e25d6c9` ➔ merge `3fa7592` | PASS（`docs/evidence/pr5-gate1.md`；46 測試 0 失敗） | QA+SEC 雙 PASS | `MERGED` |
-| **PR #6** | 核心使用者流程前台 | 待切 | — | — | — | — | `QUEUED` |
+| **PR #6** | 核心使用者流程前台（首頁、商品列表分頁、商品詳情規格／試穿／尺寸表、Lookbook 僅供搭配、手機 Drawer、storefront adapter） | `feat/XKS-2026-0002-pr6-storefront-pages` | [PR #19](https://github.com/xk2022/xk-app-littleme/pull/19) | `46a917c` ➔ merge `4792c5b` | PASS（`docs/evidence/pr6-gate1.md`；62 測試 0 失敗，含既有 46 項） | QA+SEC 雙 PASS（獨立 clone；後端實接待 PR #4a–#4c） | `MERGED` |
 | **PR #7** | 管理後台與設定 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #8** | 整合／E2E 測試與安全稽核 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #9** | 部署與驗收文件（僅文件，不自動部署） | 待切 | — | — | — | — | `QUEUED` |
@@ -107,3 +107,4 @@
 - **規格偏離**：派工單色票（#FAF8F5／霧玫瑰焦糖、圓角、陰影）屬已廢止 `ui-ux-design-spec.md`，依現行 `ui-ux-figma-spec.md`＋Figma 實作；Mobile Bottom Nav Figma 未繪製，不自創。
 - **邊界**：僅 `frontend/` 與 `docs/evidence/pr5-gate1.md`；未動 `backend/`（與 PR #3 零衝突）；無新套件、未部署、零費用、零敏資。
 - **下一步**：前端線 F → 九卡 PR #6（核心使用者流程前台，Mock 依 PR #4 契約）。
+| #19 | **九卡 PR #6 前台商城頁面與購物互動**（QA＋SECURITY GATE 2 雙 PASS；依 [t500u]／[t503u] Stage 4 授權由 GM 主動 `--merge`，`GM-AUTHORIZED-MERGE 46a917c`） | `46a917c` | `4792c5b` | 16:16 |

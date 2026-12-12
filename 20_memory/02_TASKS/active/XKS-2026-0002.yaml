@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-12T16:10:00+08:00"
+updated_at: "2026-12-12T16:20:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -110,7 +110,7 @@ stage3a:
     - { card: "PR #3", scope: "認證與權限骨架", window: "2027-02-01 – 02-05", status: "IN_REVIEW" } # 2026-12-12 repo PR #18 已開立；SECURITY GATE 2 待 JDBC SCA 風險接受單董事長核准
     - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "PLANNED" }
     - { card: "PR #5", scope: "前端基礎框架與設計系統", window: "2027-02-01 – 02-05", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #17，Merge 3fa7592）；持續推進裁示
-    - { card: "PR #6", scope: "核心使用者流程前台（Mock API）", window: "2027-02-08 – 02-19", status: "PLANNED" }
+    - { card: "PR #6", scope: "核心使用者流程前台（Mock API）", window: "2027-02-08 – 02-19", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #19，Merge 4792c5b）；持續推進裁示；後端實接待 PR #4a–#4c
     - { card: "PR #7", scope: "管理後台與設定", window: "2027-02-22 – 03-05", status: "PLANNED" }
     - { card: "PR #8", scope: "整合／E2E 測試與安全稽核", window: "2027-03-11 – 03-16", status: "PLANNED" }
     - { card: "PR #9", scope: "部署與驗收文件", window: "2027-03-22 – 04-06", status: "PLANNED" }
@@ -161,7 +161,7 @@ working_memory_summary:
     - "方案 B 最高定價 NT$303,000、2027-01-11 開工、13 週時程（2026-12-11 董事長定案）"
     - "開發載體與 DEVELOPER 編制方向：2026-12-28 前依實測決定（2026-12-11 董事長裁示）"
     - "多 PR 階段性開發拆卡原則入庫為全公司標準 SOP（DEC-2026-1211-05），本案 Stage 3+ 適用"
-  next_step: "（2026-12-12 16:06 更新）九卡 PR #2（repo PR #16）、PR #5（repo PR #17）已合入 dev → 在途：九卡 PR #3 認證與權限骨架（後端線 B）；前端線 F 下一張 PR #6 核心使用者流程前台（依 [t500u] Stage 4 授權，GATE 2 雙 PASS 後 GM 主動 --merge 入 dev 並逐卡彙報）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
+  next_step: "（2026-12-12 16:20 更新）九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 在途：九卡 PR #3 認證與權限骨架（repo PR #18，SECURITY 待 JDBC SCA 風險接受單董事長核准）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
@@ -237,8 +237,22 @@ stage4_multi_pr_tracking:
       deliverables: ["Figma 15 色＋占位色 token、字級、0px 商城圓角／後台 5·8·11px、4:5", "ui 元件 Button／Badge／Card／TextField／SelectField／CheckboxField／Modal／Drawer／Toast／Skeleton／Pagination／PriceTag／SizeChartTable／EmptyState", "StorefrontShell（DemoModeBar S-09＋SiteHeader／SiteFooter S-07）、AdminShell 242px", "lib/api 統一 fetch client（ApiResponse<T> 四欄位、ApiError、timeout、Auth 注入點、NEXT_PUBLIC_API_BASE_URL）"]
       spec_deviation_note: "派工單所列 #FAF8F5／#2C2A29／霧玫瑰焦糖、圓角、陰影屬已廢止 ui-ux-design-spec.md，依現行 ui-ux-figma-spec.md＋Figma 實作；Figma 未繪製 Mobile Bottom Nav，不自創"
     - card: "PR #6"
-      title: "核心使用者流程前台"
-      status: "QUEUED"
+      title: "核心使用者流程前台（前台商城頁面與購物互動）"
+      branch: "feat/XKS-2026-0002-pr6-storefront-pages"
+      status: "MERGED"
+      pr_url: "https://github.com/xk2022/xk-app-littleme/pull/19"
+      head_sha: "46a917cd9273c5734669f09efa6d02c1e842246c"
+      merge_sha: "4792c5b36d4bb26c6e776673dadd55b6cfc0601e"
+      merged_at: "2026-12-12T16:16:39+08:00"
+      merge_parents: ["3fa7592", "46a917c"]
+      branch_retained: true
+      gate1_evidence: "docs/evidence/pr6-gate1.md（storefront lint 0／typecheck 0／test 62 pass（既有 46＋新增 16）／build OK 27 頁；admin lint 0／build OK）"
+      gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；獨立乾淨 clone 重跑；零敏資）"
+      merge_authority: "董事長 [t500u]／[t503u] Stage 4 主動合併 dev 授權（GM-AUTHORIZED-MERGE 46a917c）"
+      scope_note: "僅 frontend/storefront/ 與 docs/evidence/pr6-gate1.md；未動 backend/（與 PR #3 零衝突）、未動 admin；無新套件、無部署、零費用"
+      deliverables: ["S-01 首頁（本期新品／新品準備中／載入失敗提示／Lookbook 精選）", "/products 分類·現貨／預購篩選＋排序＋分頁", "S-02 /products/[slug] 多色×尺寸規格（售完停用）、現貨件數／預購批號、試穿紀錄、SizeChartTable、JSON-LD／OG", "R1–R3：預購未登入不顯示預購按鈕→/account?next= 登入後返回", "S-06 /lookbook、/lookbook/[slug] 逐件 Shop the Look；is_reference_only 不可加購", "手機導覽 Drawer", "lib/api/storefront.ts adapter（synthetic 預設，api 模式回落）"]
+      pending_backend: "PR #4a 商品／穿搭公開端點、PR #4b 建單、PR #3→#4c 會員登入與訂單（清單見 pr6-gate1.md §五）"
+      dod_followups: "Figma Page 2 截圖逐張對照併 PR #8 視覺回歸；/about、/faq 待 DESIGN 補圖＋核准；sitemap 待正式網域"
     - card: "PR #7"
       title: "管理後台與設定"
       status: "QUEUED"
@@ -252,7 +266,7 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
-  updated_at: "2026-12-12T16:10:00+08:00"
+  updated_at: "2026-12-12T16:20:00+08:00"
   continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
   c_rulings_2026_12_12:
     C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
@@ -274,6 +288,7 @@ stage4_multi_pr_tracking:
     - { repo_pr: 15, scope: "九卡明細優化 v0.8（XS-107）；CHAIRMAN-APPROVED 0af6978", head_sha: "0af6978", merge_sha: "0c42326" }
     - { repo_pr: 16, scope: "九卡 PR #2 基礎資料模型與 Flyway V1–V3；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "1049b9b", merge_sha: "7c954ee" }
     - { repo_pr: 17, scope: "九卡 PR #5 前端基礎框架與設計系統；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "e25d6c9", merge_sha: "3fa7592" }
+    - { repo_pr: 19, scope: "九卡 PR #6 前台商城頁面與購物互動；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "46a917c", merge_sha: "4792c5b" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
