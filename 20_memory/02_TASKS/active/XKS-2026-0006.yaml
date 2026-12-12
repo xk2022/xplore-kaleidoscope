@@ -1,0 +1,85 @@
+# XKSYSTEM 任務工單 — XKS-2026-0006（隆通 官網線＋貨運系統線 正式立案）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0006.yaml
+# 資安（XK-DOC-0023 方案 B）：本工單僅含商號名稱與統編（公開商工登記識別碼）；無帳密、憑證、Token、銀行帳號、身分證號、電話、Email、地址或華威／遠雄資料。
+# 索引說明：為避免與並行任務 XS-70（XKS-2026-0004）／XS-71（XKS-2026-0005）修改同一共用索引檔 20_memory/02_TASKS/README.md 造成衝突，本 PR 不修改該索引；合併時由總經理統一補列 0004–0006。
+
+task_id: "XKS-2026-0006"
+project_id: "XKS-2026-0006-longtong" # 依 XS-72 作業指示之資料夾命名；是否另配 PROJ- 編號待確認
+created_at: "2026-12-12T14:30:00+08:00"
+updated_at: "2026-12-12T14:30:00+08:00"
+synthetic_test_case: false
+
+source:
+  channel: "direct"
+  requester: "chairman"
+  inbox_ref: ""
+  intake_note: "董事長 2026-12-12 正式裁示：隆通採方案 A——正式立案（xk-app-logistics 單倉交付、官網線另立報價草稿），立即將 xk-app-logistics 轉私有倉並補套 R7 鎖倉，雲端憑證清單交由董事長親辦；依 XK-DEC-0010 辦理"
+
+client:
+  website_line:
+    brand: "隆通物流實業社"
+    tax_id: "20427881"
+  system_line:
+    names_in_documents: ["隆通國際物流有限公司", "隆通貨運"]
+    contracting_entity: "[待官方登記查核]"
+  contact_name: "[待董事長確認]"
+
+task:
+  title: "隆通 官網線＋貨運系統線 — XK-DEC-0010 立案＋官網線基礎方案報價草稿＋對帳與資安檢核表"
+  objective: "依 XK-DEC-0010 完成新專案資料夾與《新案件立項評估檔》；官網線另立基礎方案報價草稿；彙整對帳待核實口徑與董事長親辦雲端清理檢核表。不對外聯繫、不報價、不部署。"
+  level: "T3"
+  priority: "high"
+  tracks:
+    system_line:
+      delivery_repo: "xk2022/xk-app-logistics"
+      spring_boot: "保留 4.1.3 至驗收（例外），維運期升 4.2.x"
+      legacy_reference_repo: "xk2022/xk-truck-platform"
+      schedule_baseline:
+        synthetic_uat_start: "2026-12-28"
+        uat_signoff: "2027-01-15"
+        target_go_live: "2027-01-22"
+        hard_limit: "2027-01-29"
+      zero_decision_window: ["2027-02-01", "2027-02-19"]
+    website_line:
+      repo: "xk2022/xk-lp-longtong-logistics"
+      quote_draft: "未稅 NT$15,000–30,000，推薦 NT$25,000；不與系統款抵充【待董事長核准後執行】"
+
+assignment:
+  owner_role: "GM"
+  reviewer_role: "ARCHITECT_AGENT"
+  loaded_skills:
+    - "operations/project_and_handover.md"
+    - "sales_marketing/discovery_and_prd.md"
+
+security_actions_done:
+  - repo: "xk2022/xk-app-logistics"
+    action: "轉私有"
+    verified: "private: true"
+  - repo: "xk2022/xk-app-logistics"
+    action: "R7"
+    verified: { allow_merge_commit: true, allow_squash_merge: false, allow_rebase_merge: false, delete_branch_on_merge: false }
+  - repo: "xk2022/xk-lp-longtong-logistics"
+    action: "R7"
+    verified: { allow_merge_commit: true, allow_squash_merge: false, allow_rebase_merge: false, delete_branch_on_merge: false }
+
+governance:
+  approval_required: true
+  status: "INITIATED_ASSESSMENT_AND_DRAFTS_PR_OPEN"
+  acceptance_criteria:
+    - "XK-DEC-0010 步驟一：建立 20_memory/03_PROJECTS/XKS-2026-0006-longtong/"
+    - "XK-DEC-0010 步驟二：project-initiation-assessment.md 依已核准模板填寫"
+    - "quote-draft-website-plan-a.md 頁首標示【待董事長核准後執行】——草稿未核定，不可對外報價"
+    - "reconciliation-and-security-checklist.md 零憑證、零銀行帳號、零身分證號"
+  sub_manual_gaps: "子手冊缺漏，待董事長確認：/ops-dept/pricing-and-legal.md、/marketing-dept/proposal-template.md、/sales-dept/lead-gen-sop.md"
+
+working_memory_summary:
+  current_state_desc: "董事長 2026-12-12 裁示隆通正式立案；資安處置已完成；立案文件以 doc/XS-72-longtong-initiation PR 送審（未合併）。"
+  pending_items:
+    - "董事長核准本 PR 以標準 --merge 合併 main"
+    - "簽約主體、舊約處置、已收款口徑核實"
+    - "雲端憑證／含個資合約由董事長親辦清理"
+  next_step: "董事長審閱 PR → 核准後以標準 --merge 合併（保留分支）→ 合併時統一補索引 → DEVELOPER_AGENT 拆卡備料"
+  related_files:
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0006-longtong/project-initiation-assessment.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0006-longtong/quote-draft-website-plan-a.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0006-longtong/reconciliation-and-security-checklist.md"
