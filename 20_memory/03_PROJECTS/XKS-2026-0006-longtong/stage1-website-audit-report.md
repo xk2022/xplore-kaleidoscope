@@ -3,7 +3,7 @@ title: 官網與現行系統介面健檢診斷報告 — 隆通（官網線＋�
 project: XKS-2026-0006-longtong (XKS-2026-0006)
 doc_id: S1-2
 status: draft
-version: v0.1
+version: v0.1.1
 created_at: 2026-12-12
 work_order: XKS-2026-0006 Stage 1（總經理 2026-12-12 交辦 SALES_AGENT）
 location: xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0006-longtong/
@@ -14,6 +14,7 @@ visibility: internal
 
 > 狀態：**草稿（DRAFT）｜內部文件｜【待董事長核准後對外提供】**｜依 `company-brain-docs/03_SKILLS/sales_marketing/website_audit.md` 五大維度（總分 100）與 `11_templates/website-audit-report-template.md` 結構產出。
 > 合規：僅記錄公開網址與公開商號／公司名稱；**無**自然人姓名、電話、Email、地址、統編、憑證、報價或華威／遠雄資料。盤點時發現之既有敏感資料**一律去識別化描述，未收錄原文**（見 §6）。
+> 版本對齊（v0.1.1，2026-12-12）：同批 S1-1（6+3 表單）與 S1-3（PRD 初稿）已升版 **v2.0 全配三期 DRAFT**。本報告之健檢結論不變；§4、§5 系統線現況健檢對應 v2.0 **Phase 1**，Phase 2／3 範圍見 S1-3 §3.0～§3.1；官網線維持**雙軌獨立**（分開簽約、驗收、收款），不納入系統線分期。
 > 誠實聲明：
 > 1. 官網線受檢標的 `xk-lp-longtong-logistics` 是 **XK SYSTEM 自主規劃之提案展示頁**，非客戶委託、非客戶正式營運官網。客戶自有官網 `[待客戶提供]`（倉庫內查無紀錄）。
 > 2. 評分依據為 2026-12-12（Asia/Taipei）**原始碼與文件閱讀**＋**公開頁 HTML 唯讀抓取**；**未執行 Lighthouse、未做實機手機測試**，故 §2 分數為「SALES 初評參考分」，待 DESIGN／QA 實測校正。
