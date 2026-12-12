@@ -242,7 +242,22 @@ stage4_multi_pr_tracking:
           scope_note: "僅 backend/ 與 docs/evidence/pr4a-gate1.md；frontend/ 0 檔；pom 未變更；無部署、零費用"
           deliverables: ["Flyway V5：products.category 可空分類代碼（Q-A1 未凍結不建表）＋p_manage_catalog／p_manage_inventory 授 OWNER/STAFF", "公開 GET /api/v1/public/products（篩選／排序／分頁標頭）、/products/{slug}（規格可售量、預購批號、尺寸表、試穿紀錄；R3）、/lookbooks、/lookbooks/{slug}（可售 vs isReferenceOnly）", "後台商品／圖片／規格／預購設定／試穿紀錄／尺寸表／預購批號狀態機／Lookbook 發布 CRUD（軟刪除）", "POST/GET /api/v1/admin/inventory/movements：條件式原子更新防負庫存與併發超賣、樂觀鎖、只增不改異動帳＋audit_logs", "修正 ProductVariant @SQLDelete 版本條件"]
           followups: "4a-2：盤點差異／缺貨 CSV、圖片上傳；4b：建單；4c：會員訂單與預購到貨轉庫存；公開端點限流列 PR #8；前台 PR #6b 對接 modelHeightNote"
-        - { sub: "4b", title: "建單（現貨訪客／會員預購混單）", status: "QUEUED" }
+        - sub: "4b"
+          title: "購物車檢核、結帳建單（R1–R5 混單雙運費）、匯款回報與 S-01 欄位加密"
+          branch: "feat/XKS-2026-0002-pr4b-checkout-orders-payment-s01"
+          status: "MERGED"
+          pr_url: "https://github.com/xk2022/xk-app-littleme/pull/21"
+          head_sha: "6d0cd3d4565916ab9e798b5ee531fd10b2b37d6a"
+          merge_sha: "6282c9fec62bb1cce8ff334135db7c0a157c823a"
+          merged_at: "2026-12-12T17:15:21+08:00"
+          merge_parents: ["cc1242f", "6d0cd3d"]
+          branch_retained: true
+          gate1_evidence: "docs/evidence/pr4b-gate1.md（mvn -B verify 149／0／0／0；新增 35＋既有 114 零回歸；gitleaks no leaks）"
+          gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；獨立乾淨 clone 重跑 149／0；零敏資）"
+          merge_authority: "董事長 [t500u]／[t503u] Stage 4 主動合併 dev 授權＋t504s2036 續推 PR #4（GM-AUTHORIZED-MERGE 6d0cd3d）"
+          scope_note: "僅 backend/ 與 docs/evidence/pr4b-gate1.md；frontend/ 0 檔；pom 未變更、零新增相依；無部署、零費用"
+          deliverables: ["Flyway V6：orders.buyer_name_enc／buyer_phone_bidx／buyer_email_bidx／lookup_key_hash、payment_reports.remit_time／reported_by／reject_reason＋有效回報部分唯一索引、p_manage_orders 授 OWNER/STAFF", "S-01（SEC-03）：JDK javax.crypto AES-256-GCM＋HMAC-SHA256 盲索引，金鑰僅環境變數、缺漏 fail fast", "POST /api/v1/public/cart/quote、/public/orders（R1）、/member/checkouts（R2／R4／R5 雙運費）、/public/orders/lookup（C3）、/member/orders[/{orderNo}]", "匯款回報 public／member 端點（末五碼）＋後台 /admin/orders、/admin/payment-reports、confirm-payment／reject-payment", "運費與付款期限讀店主 system_params（shipping_rules／payment_terms），未設定 503"]
+          followups: "4c：IG 手動訂單、取消／逾期釋放、出貨、退款、公開／後台設定 API；PR #8：共用限流、XFF、日誌 PII 遮罩、金鑰輪替、OpenAPI；PR #6b 前台 adapter 對接；店主待定 shipping_rules／payment_terms 金額"
         - { sub: "4c", title: "會員訂單、預購到貨與出貨", status: "QUEUED" }
     - card: "PR #5"
       title: "前端基礎框架與設計系統"
@@ -315,6 +330,7 @@ stage4_multi_pr_tracking:
     - { repo_pr: 19, scope: "九卡 PR #6 前台商城頁面與購物互動；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "46a917c", merge_sha: "4792c5b" }
     - { repo_pr: 18, scope: "九卡 PR #3 認證與權限骨架；董事長 t504s2036 核准 pgJDBC 風險接受單後 QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "58e6dbd", merge_sha: "4a28a96" }
     - { repo_pr: 20, scope: "九卡 PR #4a 商品／規格／尺寸表／試穿紀錄／預購批號／庫存／Lookbook 核心 API；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "006cae0", merge_sha: "cc1242f" }
+    - { repo_pr: 21, scope: "九卡 PR #4b 購物車檢核／結帳建單 R1–R5／訂單查詢／匯款回報／S-01 欄位加密；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "6d0cd3d", merge_sha: "6282c9f" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
