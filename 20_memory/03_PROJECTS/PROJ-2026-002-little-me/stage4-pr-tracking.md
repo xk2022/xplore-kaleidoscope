@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 16:06 (Asia/Taipei)｜九卡 PR #5 合入 dev（repo PR #17）
+- **最後更新**：2026-12-12 16:10 (Asia/Taipei)｜九卡 PR #3 開立 repo PR #18（GATE 2：QA PASS／SECURITY FAIL＝僅 JDBC SCA 例外待董事長核准，未合併）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -12,7 +12,7 @@
 | :--: | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **PR #1** | Repo 骨架（XK-DOC-0048 八項，CI 選配） | `feat/XKS-2026-0002-pr1-repo-skeleton` | [PR #4](https://github.com/xk2022/xk-app-littleme/pull/4) | `bfe7c0c` ➔ merge `2214a36` | PASS（`docs/evidence/pr1-gate1.md`） | QA+SEC 雙 PASS（核准：`2026-12-12T10:27:50+08:00`） | `MERGED` |
 | **PR #2** | 基礎資料模型與 Flyway V1–V3（21 表） | `feat/XKS-2026-0002-pr2-db-schema-flyway` | [PR #16](https://github.com/xk2022/xk-app-littleme/pull/16) | `1049b9b` ➔ merge `7c954ee` | PASS（`docs/evidence/pr2-gate1.md`；48 測試 0 失敗） | QA+SEC 雙 PASS（含 ARCH v0.2 新增表 SECURITY 補審） | `MERGED` |
-| **PR #3** | 認證與權限骨架（前置：`SEC-F01` JDBC SCA） | 待切 | — | — | — | — | `QUEUED` |
+| **PR #3** | 認證與權限骨架（upms-min 單租戶＋member；Flyway V4 7 表＋S-02 外鍵） | `feat/XKS-2026-0002-pr3-auth-upms-member` | [PR #18](https://github.com/xk2022/xk-app-littleme/pull/18) | `dd8cc87` | PASS（`docs/evidence/pr3-gate1.md`；97 測試 0 失敗，含 PR #2 48 項零回歸） | QA PASS／SECURITY **FAIL**（唯一阻擋：pgJDBC 42.7.15 內嵌 SCRAM 3.2 → GHSA-p9jg-fcr6-3mhf HIGH，無乾淨新版；風險接受單【待董事長核准後執行】） | `BLOCKED_PENDING_CHAIRMAN` |
 | **PR #4** | 核心領域 API | 待切 | — | — | — | — | `QUEUED` |
 | **PR #5** | 前端基礎框架與設計系統（Figma token＋ui 元件庫＋Storefront／Admin Shell＋API client） | `feat/XKS-2026-0002-pr5-frontend-design-system` | [PR #17](https://github.com/xk2022/xk-app-littleme/pull/17) | `e25d6c9` ➔ merge `3fa7592` | PASS（`docs/evidence/pr5-gate1.md`；46 測試 0 失敗） | QA+SEC 雙 PASS | `MERGED` |
 | **PR #6** | 核心使用者流程前台 | 待切 | — | — | — | — | `QUEUED` |

@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-12T16:06:00+08:00"
+updated_at: "2026-12-12T16:10:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -107,7 +107,7 @@ stage3a:
   pr_cards: # 計畫排程（W1 = 2027-01-11）；全部 PLANNED，尚未建倉／派工；開發中逐卡回填 PR 連結、SHA、QA 判定、合併狀態（五點連動節點 1）
     - { card: "PR #1", scope: "Repo 骨架（CI 選配）", window: "2027-01-18 – 01-22", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #4，Merge 2214a36）；持續推進裁示
     - { card: "PR #2", scope: "基礎資料模型與 DB Migration", window: "2027-01-25 – 01-29", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #16，Merge 7c954ee）；持續推進裁示
-    - { card: "PR #3", scope: "認證與權限骨架", window: "2027-02-01 – 02-05", status: "PLANNED" }
+    - { card: "PR #3", scope: "認證與權限骨架", window: "2027-02-01 – 02-05", status: "IN_REVIEW" } # 2026-12-12 repo PR #18 已開立；SECURITY GATE 2 待 JDBC SCA 風險接受單董事長核准
     - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "PLANNED" }
     - { card: "PR #5", scope: "前端基礎框架與設計系統", window: "2027-02-01 – 02-05", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #17，Merge 3fa7592）；持續推進裁示
     - { card: "PR #6", scope: "核心使用者流程前台（Mock API）", window: "2027-02-08 – 02-19", status: "PLANNED" }
@@ -207,7 +207,16 @@ stage4_multi_pr_tracking:
       security_followups: ["S-01 PR #4b：*_enc AES-GCM＋HMAC 雜湊", "S-02 PR #3：密碼雜湊演算法與後台帳號 FK", "S-03 PR #9：DB 帳號非 owner、audit_logs.ip 保存期限"]
     - card: "PR #3"
       title: "認證與權限骨架（含 PostgreSQL JDBC SCA 升級前置）"
-      status: "QUEUED"
+      branch: "feat/XKS-2026-0002-pr3-auth-upms-member"
+      status: "BLOCKED_PENDING_CHAIRMAN"
+      pr_url: "https://github.com/xk2022/xk-app-littleme/pull/18"
+      head_sha: "dd8cc87d5039bf1470cf4a48901e2e8f4558b00d"
+      gate1_evidence: "docs/evidence/pr3-gate1.md（mvn -B verify exit 0；97 測試 0 失敗＝新增 49＋PR #2 既有 48 零回歸；Flyway V1→V4 空庫成功；獨立 clone 與 dev 3fa7592 合併預演皆 97/0）"
+      gate2_qa_security: "QA PASS；SECURITY FAIL（程式面零發現；唯一阻擋＝JDBC SCA 規範例外未核准）"
+      sca_recheck: "2026-12-12：Maven Central 最新仍 42.7.15（無 42.7.16）；OSV 133 組件唯一命中＝驅動內嵌 scram-client/common 3.2 → GHSA-p9jg-fcr6-3mhf／CVE-2026-53712 HIGH；新增 spring-security 7.2.0、nimbus-jose-jwt 10.9.1、bcprov 1.87 皆 0"
+      pending_chairman: "【待董事長核准後執行】upms-pruning-and-sca-spec §1.4 風險接受單（證據檔 §5.1；補償控制 verify-full＋channelBinding=require、DB 憑證 RSA/ECDSA、私網、42.7.16 發行後 14 天內升版）→ 核准留 CHAIRMAN-APPROVED dd8cc87 → SECURITY 重審 PASS → GM 標準 --merge 入 dev"
+      deliverables: ["Flyway V4：admin_users／roles／permissions／user_roles／role_permissions／sessions／refresh_tokens；僅播種 OWNER/STAFF 與 2 權限，零帳密；角色保護觸發器", "S-02：payment_reports.verified_by／shipments.created_by／system_params.updated_by → admin_users FK；密碼雜湊定案 Argon2id", "RS256 JWT（PEM 路徑走環境變數、fail-closed）、admin/member 雙 audience 隔離、session＋authorization_version 即時驗證、Refresh 輪替＋重放撤銷、@PreAuthorize RBAC、帳號/IP 雙維度限流", "端點依 ARCH v0.2 §4：/api/v1/admin/auth/{login,refresh,logout,me}、/api/v1/admin/{users,roles}、/api/v1/member/auth/{register,login}、/api/v1/member/me"]
+      scope_note: "僅 backend/ 與 docs/evidence/pr3-gate1.md；frontend/ 0 檔；與 dev（含 PR #5）無衝突；無部署、零費用"
     - card: "PR #4"
       title: "核心領域 API"
       status: "QUEUED"
@@ -243,7 +252,7 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
-  updated_at: "2026-12-12T16:06:00+08:00"
+  updated_at: "2026-12-12T16:10:00+08:00"
   continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
   c_rulings_2026_12_12:
     C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
