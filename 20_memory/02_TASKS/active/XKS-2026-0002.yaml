@@ -213,3 +213,7 @@ stage4_multi_pr_tracking:
     - card: "PR #9"
       title: "部署與驗收文件（僅文件，不自動部署）"
       status: "QUEUED"
+  pr1_github_pr: https://github.com/xk2022/xk-app-littleme/pull/4
+  pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
+  pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
+  pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
