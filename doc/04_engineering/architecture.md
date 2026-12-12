@@ -24,7 +24,9 @@ CORP 依[命名規範](website-repository-naming.md)代表企業形象官網。�
 | 決策狀態 | 工程基準 |
 | --- | --- |
 | Confirmed | 產品先採單應用、單租戶；採用 Maven、Flyway、pgvector 及 GitHub Actions。Node.js 24.x 已在官網採用。 |
-| TODO Pending | Java 21、Spring Boot 3.5.14、Spring AI 1.1.7、PostgreSQL 17、pgvector 0.8.5 為產品文件基準，須在實作庫驗證依賴與整合。認證方案與實際託管驗證仍待確認。APP 部署方向依 2026-11-25 決議採用。 |
+| Confirmed | **PostgreSQL 17.x** 正式鎖定為標準資料庫版本（2026-12-12 董事長核准 [t508u]，[XK-DEC-0011](../../10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md)）：最新小版 `17.12`，官方支援至 2029/11/08，小版本隨官方安全修補滾動更新；18.x（支援至 2030/11/14）列為 2027 下半年新案評估選項，19.0 不採用。已於 Little Me 與御品園以 PostgreSQL 17.12 實作驗證。 |
+| Confirmed | **Spring Boot 4.2.x（Java 21）** 為公司固定後端標準（2026-12-11 董事長裁示，取代舊 `Spring Boot 3.5.14`）。資料庫連線安全（生產與測試託管資料庫強制）：TLS `sslmode=verify-full`＋`channelBinding=require`；DB 伺服器 TLS 憑證限 **RSA／ECDSA**（禁用 Ed25519，防範 `CVE-2026-53712`／SCRAM-SHA-256-PLUS 降級）；pgJDBC 維持最新修補版並定期 OSV 掃描（[XK-DEC-0011](../../10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md)）。 |
+| TODO Pending | Spring AI 1.1.7、pgvector 0.8.5 為產品文件基準，須在實作庫驗證依賴與整合。認證方案與實際託管驗證仍待確認。APP 部署方向依 2026-11-25 決議採用。 |
 
 當多家客戶共用部署、合約要求資料隔離，或需要企業成員、角色與訂閱時，記錄對資料模型、權限與遷移的影響，交由負責人決定是否引入多租戶。[技術決議](../98_decisions/2026-11-20.md)
 
