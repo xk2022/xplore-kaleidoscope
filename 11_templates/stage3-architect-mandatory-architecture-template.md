@@ -159,6 +159,32 @@ sequenceDiagram
 
 ---
 
+## 逐案勾選啟用分支確認表（依 `XK-DOC-0046` §1.4 專案類型對照表）
+
+- **本案專案類型**：`APP`／`SHOP`／`SAAS`／`LP`／`CORP`／`BRAND`／`Showcase`／`BASE`／`ENGINE`／`共用庫`／`純文件庫` ＝ `[填入]`
+- **勾選規則**：逐案依下表「預設啟用規則」將「啟用勾選」欄的 `☐` 改為 `☑` 表示本案啟用該分支，維持 `☐` 表示本案不啟用；偏離預設值者須於「備註」欄記錄管理授權來源（PR／決議編號）。勾選本表不構成 CI/CD 或發布授權。
+
+| 啟用勾選 | 分支名稱 | 職責與 CI/CD 權限（`XK-DOC-0046` §1） | 預設啟用規則（依專案類型） |
+| :---: | :--- | :--- | :--- |
+| ☐ | `main` | 純文件管理、版本索引；遠端 CI 禁止、CD 禁止 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☑；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減；`純文件庫`：預設 ☑ |
+| ☐ | `dev` | Development 功能與修復；遠端 CI 禁止、CD 禁止 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☑；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減；`純文件庫`：預設 ☐ |
+| ☐ | `sit` | System Integration Testing 異動；遠端 CI 禁止、CD 禁止 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☐（無預設）；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減；`純文件庫`：預設 ☐ |
+| ☐ | `uat` | User Acceptance Testing 異動；遠端 CI 禁止、CD 禁止 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☐（無預設）；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減；`純文件庫`：預設 ☐ |
+| ☐ | `release/dev` | DEV 發布；唯一 CI/CD 入口之一，對應 DEV 環境管理授權後才可執行遠端 CI，CD 須管理核准、環境啟用且品質通過 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☐，若需 CI/CD 發布須另經管理授權補建並於本表補勾；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減（套件發布須指定 release 分支與核准）；`純文件庫`：預設 ☐（無 CI/CD） |
+| ☐ | `release/sit` | SIT 發布；唯一 CI/CD 入口之一，對應 SIT 環境管理授權後才可執行遠端 CI，CD 須管理核准、環境啟用且品質通過 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☐，若需 CI/CD 發布須另經管理授權補建並於本表補勾；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減（套件發布須指定 release 分支與核准）；`純文件庫`：預設 ☐（無 CI/CD） |
+| ☐ | `release/uat` | UAT 發布；唯一 CI/CD 入口之一，對應 UAT 環境管理授權後才可執行遠端 CI，CD 須 UAT 當次人工發布核准及品質通過 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☐，若需 CI/CD 發布須另經管理授權補建並於本表補勾；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減（套件發布須指定 release 分支與核准）；`純文件庫`：預設 ☐（無 CI/CD） |
+| ☐ | `release/prod` | Production 發布；唯一 CI/CD 入口之一，對應 PROD 環境管理授權後才可執行遠端 CI，CD 須 PROD 當次人工發布核准及品質通過 | `APP`／`SHOP`／`SAAS`：預設 ☑；`LP`／`CORP`／`BRAND`：預設 ☐，若需 CI/CD 發布須另經管理授權補建並於本表補勾；`Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減（套件發布須指定 release 分支與核准）；`純文件庫`：預設 ☐（無 CI/CD） |
+
+- **預設值彙總（`XK-DOC-0046` §1.4）**：
+  - `APP`／`SHOP`／`SAAS`：預設勾選完整八分支（另含工作分支 `<type>/<XS或XKS編號>-<slug>`）。
+  - `LP`／`CORP`／`BRAND`：預設僅勾選精簡版 `main`、`dev`（另含 `feat/*` 工作分支）；若需 CI/CD 發布，須另經管理授權補建對應 `release` 分支並於本表補勾，不得由精簡版推定發布授權。
+  - `Showcase`／`BASE`／`ENGINE`／`共用庫`：依核准需求裁減勾選。
+  - `純文件庫`：僅勾選 `main`（另含 `doc/*` 文件分支）。
+- **備註**：`[偏離預設之說明與授權來源，無則填「無」]`
+- **紅線**：全公司所有分支（含 `doc/*`）一律採用標準雙親 `--merge`（禁用 Squash Merge 與 Rebase）；嚴禁將程式分支直接 Merge 到 `main`（PROD 成功後以 `doc/*` PR 更新 `main` 發布索引）。
+
+---
+
 ## 四、 資安內建與 Stage 3 交接檢核（交 `SECURITY` 與 `GM` 簽核）
 
 - [ ] 前端自動選型與後端 `Java 21 + Spring Boot 4.2.x + PostgreSQL` 已定案。
