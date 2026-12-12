@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-12T14:50:00+08:00"
+updated_at: "2026-12-12T15:50:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -94,7 +94,7 @@ approvals:
 
 stage3a:
   work_order: "XS-61"
-  status: "STAGE3_DOCS_COMPLETE_STAGE4_IN_PROGRESS" # Stage 3A 純文件備料已完成並進入 Stage 4（九卡 PR #1、疊加 5 頁、C3 路由＋R1–R5 已合入專案倉 dev）；Stage 3 規格補齊 repo PR #14（XS-106）待 GATE 2 與董事長核准；未部署、未對外寄送、零費用
+  status: "STAGE3_DOCS_COMPLETE_STAGE4_IN_PROGRESS" # Stage 3 規格補齊（repo PR #14）與九卡明細 v0.8（PR #15）已合入 dev；九卡 PR #1、#2（repo PR #4、#16）已合入 dev；未部署、未對外寄送、零費用
   completed_at: "2026-12-11T19:57:00+08:00"
   scope_note: "Stage 3A 純文件備料（董事長 2026-12-11 核准）；ARCHITECT＋DEVELOPER 產出架構與 PR 拆卡計畫，OPS＋SALES 產出報價單與合約草稿"
   outputs:
@@ -106,7 +106,7 @@ stage3a:
       summary: "方案 B NT$303,000 正式報價單草稿、委託開發合約草稿、董事長簽核前 5 項確認清單（全文待董事長核准後執行）"
   pr_cards: # 計畫排程（W1 = 2027-01-11）；全部 PLANNED，尚未建倉／派工；開發中逐卡回填 PR 連結、SHA、QA 判定、合併狀態（五點連動節點 1）
     - { card: "PR #1", scope: "Repo 骨架（CI 選配）", window: "2027-01-18 – 01-22", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #4，Merge 2214a36）；持續推進裁示
-    - { card: "PR #2", scope: "基礎資料模型與 DB Migration", window: "2027-01-25 – 01-29", status: "PLANNED" }
+    - { card: "PR #2", scope: "基礎資料模型與 DB Migration", window: "2027-01-25 – 01-29", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #16，Merge 7c954ee）；持續推進裁示
     - { card: "PR #3", scope: "認證與權限骨架", window: "2027-02-01 – 02-05", status: "PLANNED" }
     - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "PLANNED" }
     - { card: "PR #5", scope: "前端基礎框架與設計系統", window: "2027-02-01 – 02-05", status: "PLANNED" }
@@ -161,7 +161,7 @@ working_memory_summary:
     - "方案 B 最高定價 NT$303,000、2027-01-11 開工、13 週時程（2026-12-11 董事長定案）"
     - "開發載體與 DEVELOPER 編制方向：2026-12-28 前依實測決定（2026-12-11 董事長裁示）"
     - "多 PR 階段性開發拆卡原則入庫為全公司標準 SOP（DEC-2026-1211-05），本案 Stage 3+ 適用"
-  next_step: "（2026-12-12 14:50 更新）repo PR #14 核准合併 → 補 repo PR #10／#13 GATE 2 留痕 → DEVELOPER 交底檢核 → 啟動九卡 PR #2；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；開發載體待 2026-12-28 評估；寄送、建倉、派工仍須董事長核准"
+  next_step: "（2026-12-12 15:50 更新）九卡 PR #2 已合入 dev（repo PR #16）→ 下一張：九卡 PR #3 認證與權限骨架（依 [t500u] Stage 4 授權，GATE 2 雙 PASS 後 GM 主動 --merge 入 dev 並逐卡彙報）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
@@ -192,7 +192,19 @@ stage4_multi_pr_tracking:
       gate2_qa_security: "PASS（QA＋SECURITY；董事長核准 2026-12-12T10:27:50+08:00）"
     - card: "PR #2"
       title: "基礎資料模型與 DB Migration"
-      status: "QUEUED"
+      branch: "feat/XKS-2026-0002-pr2-db-schema-flyway"
+      status: "MERGED"
+      pr_url: "https://github.com/xk2022/xk-app-littleme/pull/16"
+      head_sha: "1049b9bf56a334836ddf7f318b05b4c4b4e28de2"
+      merge_sha: "7c954ee43f24a982d0a733a8d97da0db5fc83a1b"
+      merged_at: "2026-12-12T15:47:00+08:00"
+      merge_parents: ["0c42326", "1049b9b"]
+      branch_retained: true
+      gate1_evidence: "docs/evidence/pr2-gate1.md（mvn -B verify exit 0；48 測試 0 失敗；Flyway V1→V3 空庫成功）"
+      gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；SECURITY 含 ARCH v0.2 新增表補審）"
+      merge_authority: "董事長 [t500u]／[t503u] Stage 4 主動合併 dev 授權（GM-AUTHORIZED-MERGE 1049b9b）"
+      qa4_resolution: "舊 ig_order DRAFT／CONFIRMED → PENDING_PAYMENT（inventory_confirmed_at 區分未／已確認扣庫）；CANCELLED → CANCELLED；payment_status NULL → payment_state NULL；UNPAID／PAID 同名；TEST_ONLY 僅 DEMO；揀貨欄位延至 PR #4c"
+      security_followups: ["S-01 PR #4b：*_enc AES-GCM＋HMAC 雜湊", "S-02 PR #3：密碼雜湊演算法與後台帳號 FK", "S-03 PR #9：DB 帳號非 owner、audit_logs.ip 保存期限"]
     - card: "PR #3"
       title: "認證與權限骨架（含 PostgreSQL JDBC SCA 升級前置）"
       status: "QUEUED"
@@ -218,7 +230,7 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
-  updated_at: "2026-12-12T14:50:00+08:00"
+  updated_at: "2026-12-12T15:50:00+08:00"
   continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
   c_rulings_2026_12_12:
     C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
@@ -236,10 +248,13 @@ stage4_multi_pr_tracking:
     - { repo_pr: 11, scope: "C3 裁示（XS-98）", head_sha: "b9164da", merge_sha: "d81f166" }
     - { repo_pr: 12, scope: "C4／C5 裁示與店主確認清單（XS-99）", head_sha: "5821e5f", merge_sha: "e02cf95" }
     - { repo_pr: 13, scope: "C3 路由＋R1–R5 購物規則實作（XS-101）；CHAIRMAN-APPROVED 7481a7e", head_sha: "7481a7e", merge_sha: "f5677a6" }
+    - { repo_pr: 14, scope: "Stage 3 規格補齊（XS-106）", head_sha: "70ca40e", merge_sha: "b79866c" }
+    - { repo_pr: 15, scope: "九卡明細優化 v0.8（XS-107）；CHAIRMAN-APPROVED 0af6978", head_sha: "0af6978", merge_sha: "0c42326" }
+    - { repo_pr: 16, scope: "九卡 PR #2 基礎資料模型與 Flyway V1–V3；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權主動 --merge", head_sha: "1049b9b", merge_sha: "7c954ee" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"
     head_sha: "70ca40e82125177d747d2324f67a7d194f98155d"
-    status: "OPEN_PENDING_GATE2_AND_CHAIRMAN_APPROVAL"
+    status: "MERGED" # 2026-12-12 15:08 合入 dev（Merge b79866c）
     scope: "architecture-and-db-spec v0.2、ui-ux-figma-spec（新）、stage3-gm-prd-review（新）、developer-handoff-checklist（新）、AGENTS.md §二與基準檔／stage1-2／索引同步"
-    gm_review: "有條件通過（F-04：repo PR #10／#13 缺 GATE 2 獨立審查留痕；F-01～F-03、F-05、F-06 追蹤）"
+    gm_review: "有條件通過；F-04 已結案（repo PR #10／#13／#14 GATE 2 回溯留痕已補）；F-01～F-03、F-05、F-06 追蹤"

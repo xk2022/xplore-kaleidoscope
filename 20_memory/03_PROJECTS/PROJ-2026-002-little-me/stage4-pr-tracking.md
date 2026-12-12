@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 14:50 (Asia/Taipei)｜XS-106
+- **最後更新**：2026-12-12 15:50 (Asia/Taipei)｜九卡 PR #2 合入 dev（repo PR #16）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -11,7 +11,7 @@
 | 卡號 | 任務範圍 | 工作分支 | PR 連結 | Head SHA | GATE 1 自測 | GATE 2 審查 | 狀態 |
 | :--: | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **PR #1** | Repo 骨架（XK-DOC-0048 八項，CI 選配） | `feat/XKS-2026-0002-pr1-repo-skeleton` | [PR #4](https://github.com/xk2022/xk-app-littleme/pull/4) | `bfe7c0c` ➔ merge `2214a36` | PASS（`docs/evidence/pr1-gate1.md`） | QA+SEC 雙 PASS（核准：`2026-12-12T10:27:50+08:00`） | `MERGED` |
-| **PR #2** | 基礎資料模型與 DB Migration | 待切 | — | — | — | — | `QUEUED` |
+| **PR #2** | 基礎資料模型與 Flyway V1–V3（21 表） | `feat/XKS-2026-0002-pr2-db-schema-flyway` | [PR #16](https://github.com/xk2022/xk-app-littleme/pull/16) | `1049b9b` ➔ merge `7c954ee` | PASS（`docs/evidence/pr2-gate1.md`；48 測試 0 失敗） | QA+SEC 雙 PASS（含 ARCH v0.2 新增表 SECURITY 補審） | `MERGED` |
 | **PR #3** | 認證與權限骨架（前置：`SEC-F01` JDBC SCA） | 待切 | — | — | — | — | `QUEUED` |
 | **PR #4** | 核心領域 API | 待切 | — | — | — | — | `QUEUED` |
 | **PR #5** | 前端基礎框架與設計系統 | 待切 | — | — | — | — | `QUEUED` |
@@ -74,12 +74,25 @@
 | #11 | C3 裁示方案 C（PRD 路由）XS-98 | `b9164da` | `d81f166` | 14:02 |
 | #12 | C4／C5 裁示與店主確認清單 XS-99 | `5821e5f` | `e02cf95` | 14:02 |
 | #13 | **C3 路由＋R1–R5 現貨／預購購物規則實作** XS-101（`CHAIRMAN-APPROVED 7481a7e`；lint／tsc／build／7 項單元測試通過，桌機 1440／手機 390 互動驗證見 `docs/evidence/xs101-frontend-verification.md`） | `7481a7e` | `f5677a6` | 14:28 |
+| #14 | Stage 3 規格補齊 XS-106（ARCH v0.2、Figma UI/UX 規格、GM 審查、交底檢核表；`CHAIRMAN-APPROVED`） | `70ca40e` | `b79866c` | 15:08 |
+| #15 | 九卡明細優化 v0.8 XS-107（`CHAIRMAN-APPROVED 0af6978`） | `0af6978` | `0c42326` | 15:23 |
+| #16 | **九卡 PR #2 基礎資料模型與 Flyway V1–V3**（QA＋SECURITY GATE 2 雙 PASS；依 [t500u]／[t503u] Stage 4 授權由 GM 主動 `--merge`，`GM-AUTHORIZED-MERGE 1049b9b`） | `1049b9b` | `7c954ee` | 15:47 |
 
-> 注意（GM 審查 F-04）：repo PR #10、#13 之 PR 留言僅見董事長核准，**未見 R3 首行格式之 QA／SECURITY GATE 2 獨立審查留痕**；九卡 PR #2 啟動前須補。
+> GM 審查 F-04 **已結案**：repo PR #10（`fd78faf`）、#13（`7481a7e`）、#14（`70ca40e`）均已補留 R3 首行格式 `Reviewer: QA+SECURITY｜<SHA>｜PASS｜GATE2 隔離` 回溯審查留言。
 
 ## Stage 3 規格補齊（XS-104 查核 → XS-106，2026-12-12；待董事長核准）
 
 - **查核（XS-104）**：Stage 3 主幹流程已對齊，但查出 4 項缺口：架構／DB 規格過時、缺現行 UI/UX 規格、審查／交底未留痕、狀態未同步。
-- **補齊 PR**：[xk-app-littleme PR #14](https://github.com/xk2022/xk-app-littleme/pull/14)（分支 `doc/XS-106-stage3-specs-and-status-sync` → `dev`，Head `70ca40e`，**未合併，待 GATE 2 與董事長核准**；合併須標準雙親 `--merge`）。
+- **補齊 PR**：[xk-app-littleme PR #14](https://github.com/xk2022/xk-app-littleme/pull/14)（分支 `doc/XS-106-stage3-specs-and-status-sync` → `dev`，Head `70ca40e`，**已於 15:08 標準雙親 `--merge` 合入 `dev`，Merge `b79866c`**）。
 - **內容**：`architecture-and-db-spec.md` v0.2（C1＝A 預購與 R1–R5、表名對齊 PRD §七、四共通欄位、PR #2 欄位）、新增 `ui-ux-figma-spec.md`（現行有效；舊 `ui-ux-design-spec.md` 標廢止）、新增 `stage3-gm-prd-review.md`（GM 審查，有條件通過）與 `developer-handoff-checklist.md`、`AGENTS.md` §二改為 Stage 4 進行中、基準檔 v0.6 與 `docs/stage1-2/` 同步 C1–C5 已拍板。
-- **下一步**：PR #14 核准合併 → 補 repo PR #10／#13 GATE 2 留痕 → DEVELOPER 交底檢核 → 啟動九卡 PR #2（基礎資料模型與 Flyway migration）。
+- **進度**：PR #14 已合併 → PR #10／#13／#14 GATE 2 留痕已補 → DEVELOPER 交底檢核已完成（見 repo PR #16 描述）→ 九卡 PR #2 已合入 `dev`（見下節）。
+
+## 九卡 PR #2 基礎資料模型與 Flyway migration（2026-12-12 15:47 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme PR #16](https://github.com/xk2022/xk-app-littleme/pull/16)（`feat/XKS-2026-0002-pr2-db-schema-flyway` → `dev`；Head `1049b9b`；Merge `7c954ee`，parents＝`0c42326`＋`1049b9b`；來源分支保留；Merge tree＝Head tree）。
+- **授權**：董事長 [t500u]／[t503u] Stage 4 主動合併 `dev` 授權；QA、SECURITY 以 R3 首行格式各留 GATE 2 PASS，GM 留 `GM-AUTHORIZED-MERGE 1049b9b` 後以 `gh pr merge --merge --match-head-commit` 合併（未用 Squash／Rebase／刪分支）。
+- **內容**：Flyway `V1__catalog_and_inventory`（10 表）、`V2__orders_payment_fulfillment`（8 表）、`V3__members_system_audit`（3 表＋會員 FK）；`BaseEntity`（新倉 PR #2 範圍）＋21 Entity／21 Repository；R1／R2 CHECK、R4／R5 觸發器、只增不改觸發器、分批出貨上限觸發器；`ddl-auto: validate`、`clean-disabled`。
+- **GATE 1**：`mvn -B verify` exit 0，48 測試 0 失敗（Flyway 5、約束／觸發器 34、Repository 8、Health 1）；OpenJDK 21.0.13.1、Spring Boot 4.2.0、Flyway 12.11.0、內嵌 PostgreSQL 17.12。測試抓到並修正 R4 觸發器 NULL 比較缺陷。
+- **Q-A4 定案**：舊 `ig_order` DRAFT／CONFIRMED → `PENDING_PAYMENT`（以 `inventory_confirmed_at` 區分未／已確認扣庫）、CANCELLED → `CANCELLED`；`payment_status` NULL → `payment_state` NULL（付款狀態空白）、UNPAID／PAID 同名、TEST_ONLY 僅 DEMO；揀貨欄位延至 PR #4c 增量 migration。
+- **SECURITY 補審（ARCH v0.2 新增表）**：`checkout_groups`／`shipment_items`／`preorder_batches`／`product_fit_records` 皆無個資、PASS；後續追蹤 S-01（PR #4b：`*_enc` AES-GCM＋HMAC 雜湊）、S-02（PR #3：密碼雜湊演算法與後台帳號 FK）、S-03（PR #9：DB 帳號非 owner、`audit_logs.ip` 保存期限）。
+- **下一張卡**：九卡 PR #3（認證與權限骨架；前置 `SEC-F01` JDBC SCA 已維持 `42.7.15`）。
