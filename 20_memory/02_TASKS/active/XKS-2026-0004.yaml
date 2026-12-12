@@ -1,0 +1,87 @@
+# XKSYSTEM 任務工單 — XKS-2026-0004（青雲商店 統編 98143185 正式立案）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0004.yaml
+# 資安（XK-DOC-0023 方案 B）：本工單僅含商號名稱、統編（公開商工登記識別碼，用於區隔楊梅區同名商號）與公開區域；無帳密、憑證、Token、電話、Email、地址、銀行帳號、成本底價或華威／遠雄資料。
+
+task_id: "XKS-2026-0004"
+project_id: "PROJ-2026-004-qingyun-packaging"
+created_at: "2026-12-12T14:20:00+08:00"
+updated_at: "2026-12-12T14:20:00+08:00"
+synthetic_test_case: false
+
+source:
+  channel: "direct" # 董事長於總經理對話直接裁示；前置為首席私人管家轉發「新客戶啟動規劃 1/4」
+  requester: "chairman"
+  inbox_ref: ""
+  intake_note: "董事長 2026-12-12 正式裁示：青雲商店採方案 B——現在正式立案並擬基礎方案（未稅 15k-30k）報價草稿；依 XK-DEC-0010 GM 接案強制 SOP 辦理"
+
+client:
+  brand: "青雲商店" # 楊梅區另有同名商號，一律以統編 98143185 辨識
+  tax_id: "98143185" # 公開商工登記識別碼；尚未另行調閱官方登記查核
+  industry: "捆包／包材相關（主營項目待確認）"
+  contact_name: "[待董事長確認]" # 歷史記載待確認；電話／Email／地址存受控 Drive
+  location: "桃園市桃園區"
+  public_channel: "[待客戶提供]"
+
+task:
+  title: "青雲商店 一頁式形象頁＋詢價整理 — XK-DEC-0010 立案（專案資料夾＋立項評估檔）＋基礎方案報價草稿"
+  objective: "依 XK-DEC-0010 完成新專案資料夾與《新案件立項評估檔》，並產出基礎方案（未稅 NT$15,000–30,000）報價草稿，呈董事長審閱；不對外聯繫、不報價、不部署。"
+  level: "T2"
+  service_codes: ["R01"]
+  priority: "low"
+
+assignment:
+  owner_role: "GM"
+  reviewer_role: "ARCHITECT_AGENT"
+  loaded_skills:
+    - "sales_marketing/discovery_and_prd.md"
+    - "sales_marketing/website_audit.md"
+
+budget_and_cost:
+  token_budget_usd: 1.00
+  actual_cost_usd: 0.00 # 未精確計量，待月結回填
+  rework_count: 0
+  observation_notes:
+    - "財務正式基準：XK-DOC-0031（有效時薪；請款 50/40/10）"
+    - "基礎方案毛利尚未試算，正式報價前建議 OPS 補算有效時薪"
+
+governance:
+  approval_required: true
+  status: "INITIATED_ASSESSMENT_AND_QUOTE_DRAFT_PR_OPEN" # 已立案並開 B 級 doc/* PR；PR 待董事長核准合併；報價草稿未核定
+  acceptance_criteria:
+    - "XK-DEC-0010 步驟一：建立 20_memory/03_PROJECTS/PROJ-2026-004-qingyun-packaging/"
+    - "XK-DEC-0010 步驟二：project-initiation-assessment.md 依已核准模板完整填寫（含統編區隔、展示倉現況、2027/02/20 後開工建議、待確認清單）"
+    - "quote-draft-plan-a.md：頁首標示【待董事長核准後執行】——草稿未核定，不可對外報價"
+    - "全程零對外聯繫、零成本底價、零明文憑證、零華威／遠雄資料；不修改展示倉"
+  sub_manual_gaps: "子手冊缺漏，待董事長確認：/ops-dept/pricing-and-legal.md、/marketing-dept/proposal-template.md、/sales-dept/lead-gen-sop.md"
+  hard_evidence:
+    build_log_hash: ""
+    test_report_path: ""
+    screenshot_paths: []
+
+existing_showcase_repo:
+  repo: "xk2022/xk-lp-qingyun-packaging"
+  main_head: "75648cd"
+  latest_ci: "failure (GitHub Pages run 47551086839, 2026-12-06 02:00 Asia/Taipei)"
+  legacy_cname: "public/CNAME 仍保留 qingyun.xplorekaleidoscope.com"
+  r7_lock: "未套用（allow_squash_merge=true, allow_rebase_merge=true）"
+  modified_by_this_task: false
+
+schedule:
+  load_control_until: "2027-02-16"
+  zero_decision_window: ["2027-02-01", "2027-02-19"]
+  recommended_kickoff: "2027-02-20 之後（委託成立後；不承諾交期）"
+
+working_memory_summary:
+  current_state_desc: "董事長 2026-12-12 裁示青雲商店正式立案；已建立專案資料夾、立項評估檔、基礎方案報價草稿並登錄索引，以 doc/XS-70-qingyun-initiation PR 送審（未合併）。"
+  completed_items:
+    - "配號 XKS-2026-0004 / PROJ-2026-004-qingyun-packaging（核對全遠端分支無重複）"
+    - "專案資料夾、立項評估檔、基礎方案報價草稿、工單與索引"
+  pending_items:
+    - "董事長核准本 PR 以標準 --merge 合併 main"
+    - "立項評估檔 §8 待確認項：接觸窗口、代表人、報價核定、R7 鎖倉、展示倉技術待辦"
+  next_step: "董事長審閱 PR → 核准後以標準 --merge 合併（保留分支）→ 2027/01/31 前內部備料 → 2027/02/20 後正式訪談與開工"
+  related_files:
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-004-qingyun-packaging/project-initiation-assessment.md"
+    - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-004-qingyun-packaging/quote-draft-plan-a.md"
+    - "xplore-kaleidoscope/10_decisions/XK-DEC-0010-gm-intake-mandatory-sop.md"
+    - "xplore-kaleidoscope/11_templates/project-initiation-assessment.md"
