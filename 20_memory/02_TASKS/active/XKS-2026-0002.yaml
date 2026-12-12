@@ -5,7 +5,7 @@
 task_id: "XKS-2026-0002"
 project_id: "PROJ-2026-002-little-me"
 created_at: "2026-12-11T18:20:00+08:00"
-updated_at: "2026-12-12T16:48:00+08:00"
+updated_at: "2026-12-12T17:58:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -111,6 +111,7 @@ stage3a:
     - { card: "PR #4", scope: "核心領域 API（4a／4b／4c）", window: "2027-02-08 – 03-05", status: "IN_PROGRESS" } # 2026-12-12 4a 已合入 dev（repo PR #20，Merge cc1242f）；4a-2／4b／4c 待續
     - { card: "PR #5", scope: "前端基礎框架與設計系統", window: "2027-02-01 – 02-05", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #17，Merge 3fa7592）；持續推進裁示
     - { card: "PR #6", scope: "核心使用者流程前台（Mock API）", window: "2027-02-08 – 02-19", status: "MERGED" } # 2026-12-12 提前完成並合入 dev（repo PR #19，Merge 4792c5b）；持續推進裁示；後端實接待 PR #4a–#4c
+    - { card: "PR #6b", scope: "前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI（串接 PR #3／#4b／#4c）", window: "提前", status: "MERGED" } # 2026-12-12 合入 dev（repo PR #23，Merge 796749e）；真實端到端待後端補 VariantView.variantId
     - { card: "PR #7", scope: "管理後台與設定", window: "2027-02-22 – 03-05", status: "PLANNED" }
     - { card: "PR #8", scope: "整合／E2E 測試與安全稽核", window: "2027-03-11 – 03-16", status: "PLANNED" }
     - { card: "PR #9", scope: "部署與驗收文件", window: "2027-03-22 – 04-06", status: "PLANNED" }
@@ -161,7 +162,7 @@ working_memory_summary:
     - "方案 B 最高定價 NT$303,000、2027-01-11 開工、13 週時程（2026-12-11 董事長定案）"
     - "開發載體與 DEVELOPER 編制方向：2026-12-28 前依實測決定（2026-12-11 董事長裁示）"
     - "多 PR 階段性開發拆卡原則入庫為全公司標準 SOP（DEC-2026-1211-05），本案 Stage 3+ 適用"
-  next_step: "（2026-12-12 16:48 更新）九卡 PR #4a 商品／庫存／Lookbook 核心 API（repo PR #20，Merge cc1242f）已合入 dev，下一步 4b 建單／4a-2 CSV 與圖片上傳；九卡 PR #3（repo PR #18，Merge 4a28a96）已合入 dev；九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 下一步：九卡 PR #4 核心領域 API（後端線 B；前置 PR #2、#3 已合入）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
+  next_step: "（2026-12-12 17:58 更新）九卡 PR #4b（repo PR #21）、PR #4c（repo PR #22）、PR #6b 前台交易流程（repo PR #23，Merge 796749e）已合入 dev → 下一步：後端小卡補公開 VariantView.variantId（解鎖真實端到端結帳）、九卡 PR #7 管理後台與設定；以下為 16:48 紀錄：九卡 PR #4a 商品／庫存／Lookbook 核心 API（repo PR #20，Merge cc1242f）已合入 dev，下一步 4b 建單／4a-2 CSV 與圖片上傳；九卡 PR #3（repo PR #18，Merge 4a28a96）已合入 dev；九卡 PR #2（repo PR #16）、PR #5（repo PR #17）、PR #6（repo PR #19）已合入 dev → 下一步：九卡 PR #4 核心領域 API（後端線 B；前置 PR #2、#3 已合入）；前端線 F 下一張 PR #7 管理後台與設定（前置 PR #3）；其餘沿用：2026-12-28 載體與 DEVELOPER 編制評估 → 董事長核准報價／合約（含 5 項簽核前確認）→ GM 依定案 NT$303,000 起草客戶版提案（不寄出）→ 董事長核准寄送 → 客戶答覆 16 項待確認 → PRD 凍結；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須董事長逐次核准"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-002-little-me/stage2-pricing-and-schedule.md"
@@ -307,6 +308,23 @@ stage4_multi_pr_tracking:
       deliverables: ["S-01 首頁（本期新品／新品準備中／載入失敗提示／Lookbook 精選）", "/products 分類·現貨／預購篩選＋排序＋分頁", "S-02 /products/[slug] 多色×尺寸規格（售完停用）、現貨件數／預購批號、試穿紀錄、SizeChartTable、JSON-LD／OG", "R1–R3：預購未登入不顯示預購按鈕→/account?next= 登入後返回", "S-06 /lookbook、/lookbook/[slug] 逐件 Shop the Look；is_reference_only 不可加購", "手機導覽 Drawer", "lib/api/storefront.ts adapter（synthetic 預設，api 模式回落）"]
       pending_backend: "PR #4a 商品／穿搭公開端點、PR #4b 建單、PR #3→#4c 會員登入與訂單（清單見 pr6-gate1.md §五）"
       dod_followups: "Figma Page 2 截圖逐張對照併 PR #8 視覺回歸；/about、/faq 待 DESIGN 補圖＋核准；sitemap 待正式網域"
+    - card: "PR #6b"
+      title: "前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI"
+      branch: "feat/XKS-2026-0002-pr6b-storefront-cart-checkout-orders"
+      status: "MERGED"
+      pr_url: "https://github.com/xk2022/xk-app-littleme/pull/23"
+      head_sha: "1f8e3c1c6203e532e52f620c67a7e72882812872"
+      merge_sha: "796749e244eae5bcf238190ab5f82ca6312da384"
+      merged_at: "2026-12-12T17:54:58+08:00"
+      merge_parents: ["6f9b404", "1f8e3c1"]
+      branch_retained: true
+      gate1_evidence: "docs/evidence/pr6b-gate1.md（storefront lint 0／typecheck 0／test 92 pass（既有 62＋新增 30）／build OK 28 頁＋2 動態路由；admin lint／build OK）"
+      gate2_qa_security: "PASS（QA＋SECURITY 各自 R3 首行留言；獨立乾淨 clone 重跑；gitleaks no leaks；npm audit 0；零敏資）"
+      merge_authority: "董事長 [t500u]／[t503u] Stage 4 主動合併 dev 授權（GM-AUTHORIZED-MERGE 1f8e3c1）"
+      scope_note: "僅 frontend/storefront/ 與 docs/evidence/pr6b-gate1.md；backend/ 0 檔、admin 0 檔；package.json／lock 未變更（零新套件）；無部署、零費用"
+      deliverables: ["lib/api/commerce.ts 13 支端點（會員認證、試算、訪客建單、會員結帳、查單、訪客／會員匯款回報、會員訂單、取消、商店設定）", "/cart 後端試算兩批運費＋免運進度＋R3 登入返回＋R4／R5", "/checkout 4 欄表單＋條款＋拆單確認＋冪等鍵＋一次性查詢碼", "/orders/lookup 兩種查單＋404 防列舉＋429 限流＋匯款末五碼回報", "/account 登入註冊登出＋/account/orders 列表＋/account/orders/[orderNo] 明細／回報／取消"]
+      contract_gap: "公開 VariantView 未回數值 variantId（CartItemRequest 必填）→ 需後端小卡補欄位才能真實端到端結帳；前端已預留通道，缺 ID 時提示且不送單"
+      dod_followups: "C4 取貨方式代碼（暫 CVS_PICKUP）；條款／個資告知正式文字（consentVersion v1）待法務；真實後端端到端＋Figma 截圖對照併 PR #8"
     - card: "PR #7"
       title: "管理後台與設定"
       status: "QUEUED"
@@ -320,7 +338,7 @@ stage4_multi_pr_tracking:
   pr1_head_sha: bfe7c0cee3832905a8b5c3f9b4233657b8e89449
   pr1_merge_sha: 2214a36904b1fc6a5889bfadbd19bd3c96eb8d77
   pr1_chairman_approved_at: "2026-12-12T10:27:50+08:00"
-  updated_at: "2026-12-12T16:48:00+08:00"
+  updated_at: "2026-12-12T17:58:00+08:00"
   continuous_advance_ruling: "2026-12-12 董事長裁示持續推進：前置條件具備即往前做，不因 12/28、1/22 等原定里程碑而擱置；部署、對外寄送、合併 main／sit／uat／release/*、費用仍須逐次核准"
   c_rulings_2026_12_12:
     C1: "方案 A：首期納入預購（併 Change Request 由 OPS 重估，不自行調價）；R1–R5 為最終規則（現貨免登入、預購強制登入、登入後才顯示預購按鈕、混單雙運費勾選、去結帳兩筆運費詢問；無發票拆分）"
@@ -347,6 +365,7 @@ stage4_multi_pr_tracking:
     - { repo_pr: 20, scope: "九卡 PR #4a 商品／規格／尺寸表／試穿紀錄／預購批號／庫存／Lookbook 核心 API；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "006cae0", merge_sha: "cc1242f" }
     - { repo_pr: 21, scope: "九卡 PR #4b 購物車檢核／結帳建單 R1–R5／訂單查詢／匯款回報／S-01 欄位加密；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "6d0cd3d", merge_sha: "6282c9f" }
     - { repo_pr: 22, scope: "九卡 PR #4c 出貨／取消與逾期釋放／退款／IG 手動單／預購到貨入庫／商店設定 API；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "184af7b", merge_sha: "6f9b404" }
+    - { repo_pr: 23, scope: "九卡 PR #6b 前台購物車／R1–R5 混單結帳／訪客與會員查單／匯款回報 UI；QA＋SECURITY GATE 2 雙 PASS；GM 依 [t500u] 授權標準 --merge", head_sha: "1f8e3c1", merge_sha: "796749e" }
   stage3_spec_completion:
     work_order: "XS-106"
     repo_pr: "https://github.com/xk2022/xk-app-littleme/pull/14"

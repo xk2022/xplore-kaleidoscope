@@ -1,7 +1,7 @@
 # Little Me（XKS-2026-0002）Stage 4 九卡拆卡進度與五點連動追蹤表
 
 - **初始化時間**：2026-12-12 10:12 (Asia/Taipei)
-- **最後更新**：2026-12-12 17:38 (Asia/Taipei)｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
+- **最後更新**：2026-12-12 17:58 (Asia/Taipei)｜九卡 PR #6b 前台購物車／R1–R5 混單結帳／查單／匯款回報 UI 合入 dev（repo PR #23，Merge `796749e`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜2026-12-12 17:38｜九卡 PR #4c 出貨／取消／退款／IG 手動單／預購到貨／商店設定合入 dev（repo PR #22，Merge `6f9b404`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4b 結帳建單／匯款回報／S-01 加密合入 dev（repo PR #21，Merge `6282c9f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #4a 商品／庫存／Lookbook 核心 API 合入 dev（repo PR #20，Merge `cc1242f`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）｜九卡 PR #3 認證與權限骨架合入 dev（repo PR #18，Merge `4a28a96`，董事長 t504s2036 核准 JDBC SCA 風險接受單後 GATE 2 雙 PASS）｜九卡 PR #6 前台商城頁面與購物互動合入 dev（repo PR #19，Merge `4792c5b`，GATE 2 雙 PASS，GM 依 [t500u] 授權 `--merge`）
 - **專案倉**：`https://github.com/xk2022/xk-app-littleme`（基準分支：`dev`；標準雙親 `--merge`，禁 Squash/Rebase）
 - **開發主責**：`DEVELOPER_AGENT`（Codex Cloud `Default environment` via `gpt-relay`）
 - **審查角色**：`QA_AGENT` ＋ `SECURITY_AGENT`（GATE 2 獨立雙審）➔ 董事長 `CHAIRMAN-APPROVED <SHA>`
@@ -18,6 +18,7 @@
 | **PR #4**（4c） | 出貨、取消／逾期釋放、退款、IG 手動單、預購到貨入庫、公開／後台商店設定（Flyway V7） | `feat/XKS-2026-0002-pr4c-fulfillment-refunds-ig-settings` | [PR #22](https://github.com/xk2022/xk-app-littleme/pull/22) | `184af7b` ➔ merge `6f9b404` | PASS（`docs/evidence/pr4c-gate1.md`；170 測試 0 失敗，含既有 149 項零回歸） | QA PASS；SECURITY PASS（R3 首行、獨立乾淨 clone） | `MERGED` |
 | **PR #5** | 前端基礎框架與設計系統（Figma token＋ui 元件庫＋Storefront／Admin Shell＋API client） | `feat/XKS-2026-0002-pr5-frontend-design-system` | [PR #17](https://github.com/xk2022/xk-app-littleme/pull/17) | `e25d6c9` ➔ merge `3fa7592` | PASS（`docs/evidence/pr5-gate1.md`；46 測試 0 失敗） | QA+SEC 雙 PASS | `MERGED` |
 | **PR #6** | 核心使用者流程前台（首頁、商品列表分頁、商品詳情規格／試穿／尺寸表、Lookbook 僅供搭配、手機 Drawer、storefront adapter） | `feat/XKS-2026-0002-pr6-storefront-pages` | [PR #19](https://github.com/xk2022/xk-app-littleme/pull/19) | `46a917c` ➔ merge `4792c5b` | PASS（`docs/evidence/pr6-gate1.md`；62 測試 0 失敗，含既有 46 項） | QA+SEC 雙 PASS（獨立 clone；後端實接待 PR #4a–#4c） | `MERGED` |
+| **PR #6b** | 前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI（串接 PR #3／#4b／#4c 共 13 支端點） | `feat/XKS-2026-0002-pr6b-storefront-cart-checkout-orders` | [PR #23](https://github.com/xk2022/xk-app-littleme/pull/23) | `1f8e3c1` ➔ merge `796749e` | PASS（`docs/evidence/pr6b-gate1.md`；92 測試 0 失敗，含既有 62 項） | QA+SEC 雙 PASS（獨立 clone；真實端到端待後端補 `variantId`） | `MERGED` |
 | **PR #7** | 管理後台與設定 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #8** | 整合／E2E 測試與安全稽核 | 待切 | — | — | — | — | `QUEUED` |
 | **PR #9** | 部署與驗收文件（僅文件，不自動部署） | 待切 | — | — | — | — | `QUEUED` |
@@ -114,6 +115,7 @@
 | #20 | **九卡 PR #4a 商品、規格、尺寸表、試穿紀錄、預購批號、庫存與 Lookbook 核心 API**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 006cae0`） | `006cae0` | `cc1242f` | 16:46 |
 | #21 | **九卡 PR #4b 購物車檢核、結帳建單 R1–R5、訂單查詢、匯款回報與 S-01 欄位加密**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 6d0cd3d`） | `6d0cd3d` | `6282c9f` | 17:15 |
 | #22 | **九卡 PR #4c 出貨、取消／逾期釋放、退款、IG 手動單、預購到貨入庫與商店設定 API**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 184af7b`） | `184af7b` | `6f9b404` | 17:37 |
+| #23 | **九卡 PR #6b 前台購物車、R1–R5 混單結帳、訪客／會員查單與匯款回報 UI**（QA＋SECURITY GATE 2 雙 PASS；`GM-AUTHORIZED-MERGE 1f8e3c1`） | `1f8e3c1` | `796749e` | 17:54 |
 
 ## SCA 例外追蹤
 
@@ -145,3 +147,9 @@
 - **驗證**：獨立乾淨 clone `mvn -B verify` 170／0／0／0（新增 21，含 8 執行緒併發取消、6 執行緒併發退款、DB 無明文 PII）；gitleaks no leaks；pom 未變更
 - **後續**：PR #7（IG 收款與出貨、多批號預購配貨、後台頁面）、PR #8（匯款帳號設定、逾期排程啟用、限流／日誌遮罩、OpenAPI）、4a-2
 
+## 九卡 PR #6b 前台購物車／R1–R5 混單結帳／查單／匯款回報 UI（2026-12-12 17:54 UTC+8 合入 dev）
+
+- **PR**：[xk-app-littleme PR #23](https://github.com/xk2022/xk-app-littleme/pull/23)，Head `1f8e3c1`，Merge `796749e`（parents `6f9b404`＋`1f8e3c1`，來源分支保留）
+- **內容**：`lib/api/commerce.ts` 13 支端點對齊 PR #3／#4b／#4c；`/cart` 後端試算兩批運費、免運進度、R3 登入返回、R4／R5；`/checkout` 4 欄＋條款＋拆單確認＋冪等鍵＋一次性查詢碼；`/orders/lookup` 兩種查單＋404 防列舉＋429；`/account/orders` 列表／明細／匯款回報／取消
+- **驗證**：獨立乾淨 clone storefront lint／typecheck／build OK、test 92／92（新增 30）；admin lint／build OK；gitleaks no leaks；npm audit 0；package.json 未變更
+- **契約缺口**：公開 `VariantView` 未回數值 `variantId` → 需後端小卡補欄位才能真實端到端結帳（前端已預留通道）
