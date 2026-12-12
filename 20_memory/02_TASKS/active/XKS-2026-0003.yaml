@@ -6,7 +6,7 @@
 task_id: "XKS-2026-0003"
 project_id: "PROJ-2026-003-yupinyuan-bento"
 created_at: "2026-12-11T20:25:00+08:00"
-updated_at: "2026-12-12T16:30:00+08:00"
+updated_at: "2026-12-12T16:50:00+08:00"
 synthetic_test_case: false
 
 source:
@@ -142,8 +142,9 @@ governance_applied:
   - "負載管控期至 2027-02-16；零決策窗口 2027-02-01 – 02-19"
 
 working_memory_summary:
-  current_state_desc: "2026-12-12 16:30 更新：董事長卡片 t504s2020 核准方案 A，專案倉 AGENTS.md §二 已修訂為 Stage 4 已開放（PR #5，Merge d1df7ea）；九卡 PR #1 Repo 骨架已合入 dev（PR #6，Merge 923b77d）；尚未簽約、尚未收款、未部署，客戶待確認項旗標留位。先前：董事長 21:56 確認已自行寄出客戶訪談／範圍確認，22:05 核定 Stage 3A 三項細節（UAT 發布核准維持 2027-03-09、分項 B 30 萬／C 二期 9.8 萬照草稿、預設倉內自建最小骨架）；等待客戶答覆。先前：董事長 20:55 已拍板 9 項；21:46 核准依新 R2 建倉並啟動 Stage 3A：私有專案倉 xk-app-yupinyuan-ordering 已建立（R7 免費鎖已套用；main／dev 純文件初始化），技術規格（PRD 與架構／九卡拆卡基準）已移入專案倉 docs/，商務報價與合約草稿（stage3a-quote-and-contract-draft.md）留總部庫。客戶訪談由董事長本人於 21:56 寄出，XK 系統未代寄；未派工開發、未寫碼、未部署。"
+  current_state_desc: "2026-12-12 16:50 更新：九卡 PR #2（資料模型＋Flyway V1–V3＋JPA）已開立專案倉 PR #7（Head 2e67ddc，OPEN），QA GATE 2 PASS（61 測試全過、16 表），SECURITY 因 pgJDBC 42.7.15 內嵌 scram 3.2 CVE-2026-53712（HIGH）暫緩合併，待董事長核准本案風險接受單（Little Me SCA-EX-001 核准不延伸本倉）。先前 16:30：董事長卡片 t504s2020 核准方案 A，專案倉 AGENTS.md §二 已修訂為 Stage 4 已開放（PR #5，Merge d1df7ea）；九卡 PR #1 Repo 骨架已合入 dev（PR #6，Merge 923b77d）；尚未簽約、尚未收款、未部署，客戶待確認項旗標留位。先前：董事長 21:56 確認已自行寄出客戶訪談／範圍確認，22:05 核定 Stage 3A 三項細節（UAT 發布核准維持 2027-03-09、分項 B 30 萬／C 二期 9.8 萬照草稿、預設倉內自建最小骨架）；等待客戶答覆。先前：董事長 20:55 已拍板 9 項；21:46 核准依新 R2 建倉並啟動 Stage 3A：私有專案倉 xk-app-yupinyuan-ordering 已建立（R7 免費鎖已套用；main／dev 純文件初始化），技術規格（PRD 與架構／九卡拆卡基準）已移入專案倉 docs/，商務報價與合約草稿（stage3a-quote-and-contract-draft.md）留總部庫。客戶訪談由董事長本人於 21:56 寄出，XK 系統未代寄；未派工開發、未寫碼、未部署。"
   completed_items:
+    - "2026-12-12 九卡 PR #2 開立：專案倉 PR #7（feat/XKS-2026-0003-pr2-db-schema-flyway → dev，Head 2e67ddc，OPEN 未合併）；Flyway V1__menu_and_quota／V2__orders_and_group_orders／V3__settings_notify_audit 共 16 表（四共通欄位、IDENTITY ALWAYS、7 組部分唯一索引、零種子、ddl-auto validate）；防超賣 CHECK＋樂觀鎖＋條件式預留＋daily_quota_movements 異動帳；append-only trigger 三表（異動帳／狀態歷程／稽核）；16 Entity＋16 Repository；Q-ARCH-2/3/6/7/9 可空／字典留位；獨立 clone mvn -B verify 61 測試 0 失敗（PR #1 6 項零回歸）；gitleaks 0；OSV 116 組件唯一命中 pgJDBC 內嵌 scram 3.2（CVE-2026-53712 HIGH）；QA R3 PASS、SECURITY R3 FAIL（暫緩，待董事長風險接受）"
     - "2026-12-12 董事長卡片 t504s2020 核准方案 A：專案倉 PR #5（doc/XKS-2026-0003-agents-stage4-open → dev，Head 3ed7a3a，Merge d1df7ea，parents=37ba396+3ed7a3a，分支保留）修訂 AGENTS.md §二（Stage 4 已開放、持續推進、Q-ARCH／Q-API 旗標留位、部署／外寄／費用／合併 main 系仍須核准）、README 狀態 development、交底檢核表 v0.2 生效；QA／SECURITY R3 GATE 2 PASS＋GM-AUTHORIZED-MERGE"
     - "2026-12-12 九卡 PR #1 Repo 骨架：專案倉 PR #6（feat/XKS-2026-0003-pr1-repo-skeleton → dev，Head 082c090，Merge 923b77d，parents=d1df7ea+082c090，分支保留）；XK-DOC-0048 八項首層目錄（.github/workflows/ 依 R4／R6 選配未建）；backend Spring Boot 4.2.0 多模組 base-min／upms-min／app＋/api/v1/public/health，mvn -B verify 6 測試全過；storefront（Next.js 16.5.1）與 admin（React＋Vite 7）lint／typecheck／build 全過；npm audit 0、OSV 0、gitleaks 0；PostgreSQL JDBC 鎖 42.7.15 未引入；獨立 clone 重跑 QA／SECURITY R3 GATE 2 PASS＋GM-AUTHORIZED-MERGE"
     - "TASK_INTAKE_GATE 去重仲裁並立案 XKS-2026-0003 / PROJ-2026-003-yupinyuan-bento（legacy 不動不引用）"
@@ -155,7 +156,8 @@ working_memory_summary:
     - "2026-12-12 Stage 3 規格補齊（純文件）：專案倉 PR #4（doc/XKS-2026-0003-stage3-spec-alignment → dev，Head 1f48f46，Merge 37ba396，parents=2，分支保留）新增架構／DB、UI/UX、資安架構審查、GM PRD 審查、DEVELOPER 交底檢核、API 契約草稿、資料字典草稿 7 份，更新 README 與計畫書 §2.4（xk-base@dev 為 Spring Boot 4.2.0 候選、xk-upms@dev 無程式碼）；未動 AGENTS.md §二；依 [t500u] 於 QA／SECURITY GATE 2 PASS 且零敏資後合入 dev"
     - "Stage 3A（R2 步驟 1–2，2026-12-11 晚間）：建立私有倉 xk-app-yupinyuan-ordering、R7 免費鎖、main／dev 純文件初始化；技術規格移入專案倉 docs/；總部庫新增 stage3a-quote-and-contract-draft.md 並於 stage1 檔頭加 R2 分流索引"
   pending_items:
-    - "九卡 PR #2（資料模型與 Flyway）：不依賴客戶答覆之表結構先行，客戶待確認欄位以旗標／設定留位；引入 PostgreSQL JDBC 42.7.15 前比照 Little Me SCA-EX-001 風險接受結果辦理；Q-ARCH-1 Package 根（PR #1 暫定 com.xk.base／com.xk.upms／com.xk.yupinyuan）由 ARCHITECT 於 PR #2 前確認"
+    - "【待董事長核准後執行】九卡 PR #2（專案倉 PR #7）pgJDBC 42.7.15 風險接受單（草稿見專案倉 docs/evidence/pr2-gate1.md §5.2，比照 Little Me SCA-EX-001 補償控制與 42.7.16 釋出後 14 天升版）；核准後補建 docs/security/sca-exceptions.md、SECURITY 重審並標準 --merge 入 dev"
+    - "ARCHITECT 回填架構規格 v0.2：主鍵 GENERATED ALWAYS、append-only 表保留 is_deleted（CHECK=FALSE）、新增 daily_quota_movements／dict_items；staff_users 外鍵延至 PR #3（Q-ARCH-4）；Q-ARCH-1 Package 根維持 com.xk.yupinyuan 暫定"
     - "【待董事長裁示】SEC-F01：公開營業門市地址能否入私有庫（本工單與 stage1-2 同名檔、專案倉 Git 歷史仍含；專案倉現行樹已去識別，不改寫歷史）"
     - "Stage 3 待客戶確認：Q-ARCH-1～9、Q-API-1～3（以旗標留位，PRD 凍結前確認；未代客戶裁決）；品牌素材與網域待客戶（UI/UX 色票為候選 token）"
     - "等待客戶答覆訪談問題與範圍確認（董事長 21:56 已寄出）"
@@ -164,7 +166,7 @@ working_memory_summary:
     - "stage3a 其餘合約法務細節（發票開立主體與方式、保密年限、簽署方式等）待正式簽約／客戶答覆；PR #8 整合測試緩衝在維持 03-09 前提下由 DEVELOPER_AGENT 於 Stage 3B 拆卡校準"
     - "簽約與第一期款到位後，DEVELOPER_AGENT 對真實 repo 校準拆卡並交底（R2 步驟 3）【待董事長核准後執行】"
     - "ARCHITECT_AGENT 獨立覆核狀態機與資料表"
-  next_step: "2026-12-12 16:30 更新：§二 已開放、九卡 PR #1 已合入 dev → 推進九卡 PR #2（資料模型與 Flyway，待確認項旗標留位）→ 前後端線依計畫書並行（同時在途 PR ≤ 2）；簽約／收款、部署、外寄、合併 main 系仍待董事長逐次核准。先前：2026-12-12 更新：Stage 3 規格已補齊並合入專案倉 dev（PR #4）→ 待董事長裁示 AGENTS.md §二（A／B／C）與 SEC-F01 口徑 → 裁示後 DEVELOPER_AGENT 校準交底並啟動九卡 PR #1。原路徑：客戶訪談已由董事長寄出（21:56）→ 等待客戶答覆 → 12-28 載體評估與報價單核准 → 01-08 簽約與第一期款 → DEVELOPER_AGENT 校準拆卡交底 → 01-11 W1 開工（Stage 3B）"
+  next_step: "2026-12-12 16:50 更新：九卡 PR #2（PR #7）待董事長核准 pgJDBC 風險接受單後合入 dev → 接續九卡 PR #3 認證與權限骨架（V4__upms_min）。先前 16:30：§二 已開放、九卡 PR #1 已合入 dev → 推進九卡 PR #2（資料模型與 Flyway，待確認項旗標留位）→ 前後端線依計畫書並行（同時在途 PR ≤ 2）；簽約／收款、部署、外寄、合併 main 系仍待董事長逐次核准。先前：2026-12-12 更新：Stage 3 規格已補齊並合入專案倉 dev（PR #4）→ 待董事長裁示 AGENTS.md §二（A／B／C）與 SEC-F01 口徑 → 裁示後 DEVELOPER_AGENT 校準交底並啟動九卡 PR #1。原路徑：客戶訪談已由董事長寄出（21:56）→ 等待客戶答覆 → 12-28 載體評估與報價單核准 → 01-08 簽約與第一期款 → DEVELOPER_AGENT 校準拆卡交底 → 01-11 W1 開工（Stage 3B）"
   related_files:
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage1-audit-and-prd-draft.md"
     - "xplore-kaleidoscope/20_memory/03_PROJECTS/PROJ-2026-003-yupinyuan-bento/stage2-pricing-and-schedule.md"
