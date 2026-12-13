@@ -605,8 +605,8 @@
 | 核准 | **CHAIRMAN-APPROVED**（2026-12-13，卡片 `t652s2751` 方案 A）：核准 `SEC-EX-LM-UAT-001` 綁定 Head 由 `aa7f8bf` 更新至 **`c46a6cd`** |
 | 新綁定 Head | `c46a6cda1024bf18fe7e5dde634aa279a2177ca9`（`release/dev`；PR #31 `infrastructure/Dockerfile.render`） |
 | GATE 2 | PR #31：**PASS**，0 BLOCKER／0 HIGH／0 MEDIUM（依董事長核准與總經理派工轉達） |
-| 新 UAT 基線 | `release/uat`7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（tree `4c18304182782710af360292997775d342dfe404`，與 `c46a6cd` 完全相同，`git` 唯讀核對；遠端 `origin/release/uat` 亦為 `7df1f3a`） |
-| 晉升鏈 | `sit`a3bb4b555bd0e1b8a0609dbc3cb388e82147b546` ➔ `release/sit`8d29950fa5acc43a2c07ce1d393fce3bae24756d` ➔ `uat`d1d0d4c0b5963e61da07b56d6037994ab22d62fb` ➔ `release/uat`7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（標準雙父 `--merge`） |
+| 新 UAT 基線 | `release/uat@7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（tree `4c18304182782710af360292997775d342dfe404`，與 `c46a6cd` 完全相同，`git` 唯讀核對；遠端 `origin/release/uat` 亦為 `7df1f3a`） |
+| 晉升鏈 | `sit@a3bb4b555bd0e1b8a0609dbc3cb388e82147b546` ➔ `release/sit@8d29950fa5acc43a2c07ce1d393fce3bae24756d` ➔ `uat@d1d0d4c0b5963e61da07b56d6037994ab22d62fb` ➔ `release/uat@7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（標準雙父 `--merge`） |
 | Dockerfile 路徑 | `infrastructure/Dockerfile.render`（另有根目錄 `.dockerignore`） |
 | `b2564cd` ➔ `7df1f3a` 差異 | 4 檔：新增 `infrastructure/Dockerfile.render`、`.dockerignore`、`docs/evidence/pr-render-dockerfile-gate1.md`；修改 `docs/deployment/runbook.md`。後端程式、Flyway、`infrastructure/deployment/preflight.sh` 未變動 |
 | 關閉項目 | **OPEN-1**（缺 Dockerfile）已關閉，§六 OPEN 項目 **0**；**D-09** 已關閉（B10 同步關閉） |
