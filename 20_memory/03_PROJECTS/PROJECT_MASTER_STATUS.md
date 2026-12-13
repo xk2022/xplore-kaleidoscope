@@ -1,0 +1,70 @@
+---
+id: XK-DOC-BOARD-001
+kind: document
+title: XK SYSTEM 專案主狀態表
+status: draft
+version: "1.0"
+source: "XK SYSTEM 總經理派工（董事長透過 Grok Bot 交辦之專案管理優化第 1 項）；XK 維運商務部（OPS_AGENT）2026-12-13 彙整"
+related:
+  - XK-DOC-0017
+  - XK-DOC-0019
+  - XK-DOC-0023
+---
+
+# XK SYSTEM 專案主狀態表（PROJECT_MASTER_STATUS）
+
+> **狀態**：草稿，【待董事長核准後執行】——本檔隨 `doc/project-master-status-board` PR 送審，經總經理覆核、董事長核准並以標準 `--merge` 合併 `main` 後生效。
+> **維護單位**：XK SYSTEM 總經理統籌；各主責部門於任務結案、PR 送審或階段交付前同步更新。
+> **資料基準**：總部庫 `main@8659e4c` 與各專案倉遠端分支（2026-12-13 21:35 UTC+8 唯讀查核）；派工單所載狀態。
+> **資安紅線（`XK-DOC-0023` 方案 B）**：本表零憑證、零金鑰、零連線字串、零報價底價、零姓名以外個資、零華威／遠雄資料。
+
+## 一、進行中專案
+
+| 專案代號與名稱 | 目前階段 | 主責部門／助理 | 現行分支／版本 | 下一步 | 是否待董事長拍板／核准 | 最後更新時間（UTC+8） |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Little Me（`XKS-2026-0002`）／[#95](https://github.com/xk2022/xplore-kaleidoscope/issues/95) | 免費雲 UAT 建置中 | XK 工程部（DEVELOPER_AGENT）建置；XK 維運商務部（OPS_AGENT）UAT 整備；總經理統籌 | `xk-app-littleme` `release/uat@7178d52` | Neon `pg_stat_ssl` 放行修補 PR（工程部開發中）→ UAT Preflight 與實機連通驗證 | 是：實際 UAT 部署【待董事長核准後執行】 | 2026-12-13 21:35 |
+| 御品園便當（`XKS-2026-0003`）／[#96](https://github.com/xk2022/xplore-kaleidoscope/issues/96) | 免費雲 UAT 部署準備（UAT 變更單 v3.1 已歸檔，總部庫 PR #93） | XK 工程部（DEVELOPER_AGENT）；XK 維運商務部（OPS_AGENT）UAT 整備；總經理統籌 | `xk-app-yupinyuan-ordering` `release/uat@b3083c8` | `D-03`（Neon UAT TLS 白名單＋`pg_stat_ssl`）工程部排程中 → UAT 內部驗收與實機補測 | 是：實際 UAT 部署【待董事長核准後執行】；團訂規則（Q-ARCH-3）、付款方式（Q-ARCH-6）與真實菜單素材待董事長向客戶確認 | 2026-12-13 21:35 |
+| 隆通貨運（`XKS-2026-0006`）／[#97](https://github.com/xk2022/xplore-kaleidoscope/issues/97) | Stage 4 Phase 2 開發中 | XK 工程部（DEVELOPER_AGENT）；總經理統籌 | `xk-app-logistics` `release/dev@fd5f563` | `S4P2-02` `SEC-MED-1`（預設 rate limit 回調 1,200 req/min）修補 PR（工程部開發中） | 是：修補 PR 合併與後續階段推進須董事長核准 | 2026-12-13 21:35 |
+| 扶青 RMP（`XKS-2026-0008`）／[#98](https://github.com/xk2022/xplore-kaleidoscope/issues/98) | Stage 4 開發中；`S4-03` 已進 `release/sit` | XK 工程部（DEVELOPER_AGENT）；XK 設計部（Figma）；總經理統籌 | `xk-app-rmp` `release/sit@2b80eb1` | `S4-04` 工程部排程中；Figma 進度 80%，待配額重置後續作 | 否：目前無待拍板項（後續階段推進仍依董事長核准） | 2026-12-13 21:35 |
+| L1 公司共用底座（`XK-DOC-0075`）／[#99](https://github.com/xk2022/xplore-kaleidoscope/issues/99) | 藍圖已定案入庫（總部庫 PR #94 合併）；首批四倉開倉前置規格包送品保資安部獨立覆核中 | XK 系統架構部（ARCHITECT_AGENT）；XK 品保資安部（QA_AGENT／SECURITY_AGENT）獨立覆核；總經理統籌 | 總部庫 `main@8659e4c`（[`06_engineering/xk-l1-foundation-module-blueprint.md`](../../06_engineering/xk-l1-foundation-module-blueprint.md)） | 品保資安部完成獨立覆核 → 呈董事長核准開倉 | 是：首批四倉開倉【待董事長核准後執行】 | 2026-12-13 21:35 |
+
+## 二、規劃中／暫停中專案與自有資產（依總部庫 `main@8659e4c` 實存紀錄）
+
+| 專案代號與名稱 | 目前階段 | 主責部門／助理 | 現行分支／版本 | 下一步 | 是否待董事長拍板／核准 | 最後更新時間（UTC+8） |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| FoodFlow（舊線工單 `XS-9`，御品園便當／FoodFlow） | 歷史舊工單歸檔，`FOR_REVIEW`（`APPROVAL_PENDING`）；董事長 2026-12-11 裁示「先不動作」。現行御品園便當 `XKS-2026-0003` 定為獨立客製案，不掛 FoodFlow 產品線 | 總經理（GM）／營運與專案管理部歸檔 | `xk-app-foodflow`（預設 `main`，2026-12-09 後未更新）；紀錄見 [`legacy/foodflow/XS-9`](../02_TASKS/legacy/foodflow/XS-9-foodflow-mvp-uat.md) | 待董事長確認最新進度，以及是否結案或重開 | 是：待董事長確認結案或重開 | 2026-12-13 21:35 |
+| LandFlow（`CM-009`，規則驅動 AI 網站引擎） | 自主產品、development；內部合成 PoC，無正式網址。`CM-009A` 初步盤點完成；`CM-009B`／`009C`／`009D` 狀態 pending；市場訪談 0／3 | 未於總部庫明載單一主責部門（文件為產品規劃紀錄） | `xk-landflow` `main@4cd3ff8`；LDF-001 已合併（PR #1），LDF-002/003 為 Draft PR #2 | 完成 `CM-009B` 市場驗證、`CM-009C` 成本模型與 `CM-009D` MVP 核准；內部 PoC 開工須公司 PR 合併及負責人明確確認 | 是：`CM-009D` MVP 與內部 PoC 先行須負責人核准 | 2026-12-13 21:35 |
+| Showcase 作品展示（`XK-DOC-0051`／`XK-DOC-0052`） | 中央平台 `xk-website-showcase` 已發布 23 件展示作品（12 LP、4 BRAND、1 CORP、1 SHOP、5 APP）；AI 智慧應用區 0 件，顯示「展示案例籌備中」 | 未於總部庫明載單一主責部門 | `xk-website-showcase`（SHA-256 靜態快照發布）；索引見 [`08_projects/case-studies/landing-pages.md`](../../08_projects/case-studies/landing-pages.md) | 持續對照每項展示功能與實作版本，補齊 AI 智慧應用展示案例 | 否：總部庫未記載待拍板項 | 2026-12-13 21:35 |
+| XK 公司官網（`XK-PRJ-0001`） | `xk-website` 已部署 `www.xplorekaleidoscope.com`（55 公開 URL）；目前維持 `noindex`，尚有 DC-007／R01 效能與讀屏缺口 | 未於總部庫明載單一主責部門 | `xk-website`（預設 `main`）；見 [`08_projects/official-website/overview.md`](../../08_projects/official-website/overview.md) | 關閉 Quotation TBT 效能缺口、補齊真人讀屏紀錄，完成公開索引與法律條款核准 | 是：公開索引與法律條款須核准 | 2026-12-13 21:35 |
+| 青雲商店（`XKS-2026-0004`） | 已立案，立項評估檔與基礎方案報價草稿已備；報價草稿未核定 | 總經理（GM） | 總部庫 [`PROJ-2026-004-qingyun-packaging`](./PROJ-2026-004-qingyun-packaging/)；工單紀錄之立案 PR 狀態為送審中 | 2027/01/31 前內部備料 → 2027/02/20 後正式訪談與開工 | 是：立案 PR 與報價草稿待董事長核准 | 2026-12-13 21:35 |
+| 太陽國際物流（`XKS-2026-0005`） | 立案文件已備，待董事長審閱；未對外聯繫、未報價、未部署 | 總經理（GM） | 總部庫 [`PROJ-2026-005-taiyang-logistics`](./PROJ-2026-005-taiyang-logistics/) | 2027/01/31 前僅內部備料 → 2027/02/20 後正式訪談與開工【待董事長核准後執行】 | 是：立案 PR 待董事長核准合併 | 2026-12-13 21:35 |
+| 廣海軟體（`XKS-2026-0007`） | 官網委製線正式立案；立項評估檔與報價草稿已備；策略軌延後 | 總經理（GM） | 總部庫 [`XKS-2026-0007-guanghai-software`](./XKS-2026-0007-guanghai-software/) | 2027/01/31 前內部備料 → 2027/02/20 後官網正式訪談與策略軌洽談 | 是：立案 PR 與報價草稿待董事長核准 | 2026-12-13 21:35 |
+
+> 已封存：永盛精密（`XKS-2026-0001`，合成測試案）——2026-12-12 董事長裁示封存，以後不再更新，不列入上表。
+> 青雲、太陽、廣海三案之工單 YAML 最後更新為 2026-12-12，立案 PR 現行合併狀態未於本次逐一重查，以上僅轉載工單與專案資料夾之紀錄。
+
+## 三、GitHub Issues 統一狀態標籤
+
+| 標籤 | 顏色 | 用途 |
+| :--- | :--- | :--- |
+| `進行中` | `#1D76DB` | 專案或任務目前進行中 |
+| `待董事長拍板` | `#FBCA04` | 需董事長核准、簽核或裁決 |
+| `卡關` | `#D93F0B` | 遇到阻塞或待外部排除 |
+| `已完成` | `#0E8A16` | 專案或階段已結案完成 |
+| `專案主追蹤` | `#5319E7` | 專案主追蹤 Issue，對應本表 |
+
+各活躍專案之主追蹤 Issue：Little Me [#95](https://github.com/xk2022/xplore-kaleidoscope/issues/95)、御品園便當 [#96](https://github.com/xk2022/xplore-kaleidoscope/issues/96)、隆通貨運 [#97](https://github.com/xk2022/xplore-kaleidoscope/issues/97)、扶青 RMP [#98](https://github.com/xk2022/xplore-kaleidoscope/issues/98)、L1 公司共用底座 [#99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)。
+
+## 四、強制更新規範
+
+> **各部門於任務結案、PR 送審或階段交付前，須同步更新專案主狀態表與對應 GitHub Issue 狀態標籤，禁止僅留散落日誌。**
+
+1. 更新本表時，須同步更新該列「最後更新時間（UTC+8）」與對應主追蹤 Issue 之狀態標籤（四選一為主狀態，可並存 `待董事長拍板`／`卡關`）。
+2. 每日日誌（`20_memory/04_DAILY_LOG/`）僅作補充紀錄，不得取代本表與 Issue 狀態。
+3. 本規範同步載於 [AGENTS.md](../../AGENTS.md) §2 與 [每日日誌撰寫原則](../04_DAILY_LOG/README.md)。
+
+## 五、修訂紀錄
+
+| 版本 | 時間（UTC+8） | 撰寫 | 內容 |
+| :--- | :--- | :--- | :--- |
+| v1.0 草稿 | 2026-12-13 21:35 | XK 維運商務部（OPS_AGENT） | 初版建立：進行中 5 案、規劃中／暫停 7 項、統一狀態標籤與強制更新規範 |
