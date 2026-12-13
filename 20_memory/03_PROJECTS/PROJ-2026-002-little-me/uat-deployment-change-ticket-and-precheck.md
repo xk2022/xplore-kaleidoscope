@@ -1,4 +1,4 @@
-# Little Me（XKS-2026-0002）UAT 部署變更單草稿與 DNS／TLS／環境變數執行前檢核表（v3）
+# Little Me（XKS-2026-0002）UAT 部署變更單草稿與 DNS／TLS／環境變數執行前檢核表（v3.1）
 
 > **【草稿待董事長核准後執行】｜【嚴禁對外寄送】**
 > 本檔為內部受控草稿，僅供董事長審閱；所有實際部署、DNS／憑證設定、帳號建立、演練、平台資源建立及對外（店主）交付步驟，一律 **【待董事長核准後執行】**。
@@ -13,13 +13,14 @@
 | **UAT 基線 SHA（v3 新）** | **`b2564cd73e78e8ac5462c3d1686139b684c02e74`**（tree `67583105ab26ef634ae4b32b0eb0de22a92e83f4`，與已複驗之 `release/dev@aa7f8bf3d1b2b04086bfc4b570457b80ed12c0e9` 完全相同，已以 `git` 核對） |
 | 前基線（已被取代） | `de55f529ff0e0ffec8a1ed82c7f178691b7b2d6b`（v1／v2 所用；董事長定案 3 原核准對象） |
 | 晉升鏈（標準雙父 `--merge`，由總經理推進） | `sit@f044775c54f11d7dcc19110117bc7bcc9e0fd70f` ➔ `release/sit@6658399f8c090af78c3bd957571d3f8ff9f8158b` ➔ `uat@3dc137a1e9dd4a212bc5a2b5c0ea6db3eb7b72d1` ➔ `release/uat@b2564cd73e78e8ac5462c3d1686139b684c02e74` |
+| 董事長後續裁決（2026-12-13） | `t649s2729` 方案 C：Cloudflare 命名與舊資源處置（關閉 D-07／D-12）；`t649s2733` 方案 A：UAT 存取限制採免費版 Cloudflare Zero Trust Access＋`noindex`（關閉 D-05／E4）。詳見 §十二 |
 | 資安例外 | `SEC-EX-LM-UAT-001`：**CHAIRMAN-APPROVED**（2026-12-13，卡片 `t636s2672` 方案 A；對應 `aa7f8bf`，含重新風險接受 `SCA-EX-001` 控制 3）。存檔：同資料夾 `SEC-EX-LM-UAT-001.md` |
 | 變更類型 | UAT 首次部署（隔離環境、僅合成資料、零真實交易） |
 | 起草角色 | XK 維運商務部（OPS_AGENT） |
-| 起草時間 | v1 2026-12-13 上午；v2 同日；**v3 2026-12-13 午後（Asia/Taipei）** |
+| 起草時間 | v1 2026-12-13 上午；v2 同日；**v3 2026-12-13 午後；v3.1 2026-12-13 下午（Asia/Taipei）補入兩項董事長裁決** |
 | 資安聲明 | XK-DOC-0023 方案 B：零憑證、零個資、零真實密鑰／金鑰／IP／帳密／連線字串；本檔僅列環境變數名稱、格式與規則、非機密資源名稱 |
 | 執行結果 | NOT RUN |
-| 版本 | **v3**：基線由 `de55f52` 更新為 `release/uat@b2564cd`；納入已核准之 `SEC-EX-LM-UAT-001`；§六重判 v2 之 8 項 BLOCKER；新增 §八免費雲端實機連通與 Preflight 整備盤點、§九實機驗證執行計畫（M-01／M-03／`preflight.sh`）、§十董事長登入／輸入／裁決清單 |
+| 版本 | **v3.1**：補入 `t649s2729` 方案 C 與 `t649s2733` 方案 A 裁決，更新相關列、阻塞項、相容性判定與裁決清單（新增 §十二）。**v3**：基線由 `de55f52` 更新為 `release/uat@b2564cd`；納入已核准之 `SEC-EX-LM-UAT-001`；§六重判 v2 之 8 項 BLOCKER；新增 §八免費雲端實機連通與 Preflight 整備盤點、§九實機驗證執行計畫（M-01／M-03／`preflight.sh`）、§十董事長登入／輸入／裁決清單 |
 
 ### 董事長簽核欄（空白待填；v3 新增 `b2564cd` 基線欄位）
 
@@ -53,6 +54,8 @@
 | 7 | 店主確認順序 | UAT 先用示意預設值驗收；環境就緒後由董事長親自轉交測試連結與 26 項確認清單給店主 | §2.7 |
 | 補 1 | 託管方式（2026-12-13「依照原方式部署 littleme」） | 前台商城 Cloudflare Workers、後台 Cloudflare Pages、後端 Render Free、資料庫 Neon Free | §2.2、§六、§八 |
 | 補 2 | 資安例外（2026-12-13 `t636s2672` 方案 A） | 核准簽署 `SEC-EX-LM-UAT-001`（含 `SCA-EX-001` 控制 3 重新風險接受），並由總經理晉升 `release/uat@b2564cd` | §七、`SEC-EX-LM-UAT-001.md` |
+| 補 3 | Cloudflare 命名與舊資源處置（2026-12-13 `t649s2729` 方案 C） | 採用免費 `*.workers.dev`／`*.pages.dev` 新名稱（`littleme-storefront-uat`、`littleme-admin-uat`）並行部署比對；12/10 舊資源（`xk-little-me-uat-shop`、`xk-little-me-uat-admin`）**暫時保留不刪**。關閉 D-07／D-12 | §十二、§3.2、§六 N-01 |
+| 補 4 | UAT 存取限制（2026-12-13 `t649s2733` 方案 A） | 採用免費版 **Cloudflare Zero Trust Access**（限董事長與指定客戶 Email OTP 登入）＋禁止搜尋引擎收錄（`noindex`）。關閉 D-05／E4 | §十二、§六 C-24 |
 
 ---
 
@@ -175,8 +178,8 @@
 
 | # | 檢核項 | 要求 | 狀態 |
 |:-:|---|---|:-:|
-| 1 | 商城 UAT 網址 | 定案 2 為專屬 UAT 子網域；12/13 指示沿用原免費平台網址。Cloudflare 帳號**無任何 Zone（無自訂網域）**，專屬子網域須先有受管網域（需另購或另有 DNS 權限）。零費用路徑＝`workers.dev` | ☐ §十 D-07 |
-| 2 | 後台 UAT 網址 | 同上；`xk-little-me-uat-admin.pages.dev` 專案已存在 | ☐ §十 D-07 |
+| 1 | 商城 UAT 網址 | 定案 2 為專屬 UAT 子網域；12/13 指示沿用原免費平台網址。Cloudflare 帳號**無任何 Zone（無自訂網域）**，專屬子網域須先有受管網域（需另購或另有 DNS 權限）。零費用路徑＝`workers.dev` | ☑ 已裁決（`t649s2729` 方案 C）：採新名稱 `littleme-storefront-uat.system-xk2022.workers.dev`；尚未建立 |
+| 2 | 後台 UAT 網址 | 同上；`xk-little-me-uat-admin.pages.dev` 專案已存在 | ☑ 已裁決（`t649s2729` 方案 C）：採新名稱 `littleme-admin-uat.pages.dev`；尚未建立 |
 | 3 | DNS 設定權限 | 沿用 `workers.dev`／`pages.dev` 無需自設 DNS；改掛專屬子網域須確認 DNS 權限歸屬 | ☐ |
 | 4 | 對外 TLS 憑證 | `workers.dev`／`pages.dev`／`onrender.com` 平台管理式 TLS；部署後核對期限、鏈與 SAN | ☐ |
 | 5 | DB 主機 | Neon 直連 DNS 主機名稱（非 IP 字面值；`DatabaseTls` 拒 IP）；記錄於控制環境，不入 Git | ☐ M-01 |
@@ -247,12 +250,12 @@
 
 ### 3.6 須董事長提供之網域與主機資訊（v3）
 
-1. Cloudflare 帳號（已可由連線讀取）內 Worker 與 Pages 之採用名稱：沿用舊名（需工程改 `wrangler.jsonc` 名稱與自我綁定）或採新倉名 `littleme-storefront-uat`（§六 N-01）。
-2. 商城與後台最終 UAT 網址：沿用 `workers.dev／pages.dev` 平台網址，或另掛專屬子網域（目前帳號無 Zone；須另有網域與 DNS 權限）。
+1. ~~Cloudflare Worker 與 Pages 之採用名稱~~：已裁決（`t649s2729` 方案 C）採新名稱 `littleme-storefront-uat`／`littleme-admin-uat`；舊資源暫時保留不刪。
+2. ~~商城與後台最終 UAT 網址形式~~：已裁決採免費 `*.workers.dev`／`*.pages.dev` 新名稱並行部署比對（專屬子網域暫不採用）。
 3. Neon：登入後確認 Free 專案（PG 17.x 明選）、region、直連與 pooler 主機名稱（僅主機名稱，不含帳密）。
 4. Render：登入後確認 workspace 為 Free、無付款方式觸發、服務名稱／region；Secret Files 掛載路徑。
 5. DNS 管理權限歸屬與操作人（若改掛專屬子網域）。
-6. UAT 部署時間窗與可開放驗收之來源範圍（Cloudflare Access 或其他限制，E4）。
+6. UAT 部署時間窗；存取限制已裁決採 Cloudflare Zero Trust Access（`t649s2733` 方案 A），尚須提供允許登入之 Email 清單（經受控管道，不入本檔）。
 7. 受控 Google Drive 存放 UAT 帳密與金鑰之資料夾與權限範圍（僅索引）。
 
 ---
@@ -285,7 +288,7 @@
 | # | 阻塞項 | 現況（2026-12-13） | 解除條件 |
 |:-:|---|---|---|
 | B1 | 託管資源就緒（Neon／Render） | Cloudflare 帳號可讀（見 §八）；Neon、Render 無任何可用連線或憑證，需董事長登入 | 董事長依 §十 清單登入／建立（零費用）並提供非機密資源名稱 |
-| B2 | UAT 網址形式 | 沿用 `workers.dev／pages.dev` 與定案 2「專屬子網域」並存；帳號無 Zone | §十 D-07 |
+| B2 | UAT 網址形式 | **已裁決**（`t649s2729` 方案 C）：免費新名稱 `littleme-storefront-uat`／`littleme-admin-uat` 並行部署比對 | 執行時建立新資源並完成比對（【待董事長核准後執行】） |
 | B3 | 獨立 GATE 2 | `aa7f8bf`：QA／SECURITY **CONDITIONAL PASS**；`b2564cd` tree 相同。條件＝M-01、M-03 實測 | 完成 §九 實測並由 SECURITY 於部署後複核；部署前對 `b2564cd` 留痕 |
 | B4 | `UAT-13` 阻擋 | BLOCKED：政策與揭露未核定 | 取得核定政策文件並消除 `/policy` 佔位 |
 | B5 | `UAT-15` 阻擋 | BLOCKED：未核准部署及演練 | 本變更單核准、完成部署，並完成告警、DB／圖片還原與回滾演練 |
@@ -294,7 +297,7 @@
 | B8 | **M-01** Neon 實連 | 未驗證（無 Neon 資源）；SAN 為精確／萬用未知 | §九.1 |
 | B9 | **M-03** 代理網段 | 未驗證（無 Render 服務） | §九.2 或董事長書面接受共桶（E6） |
 | B10 | **OPEN-1** 無 Dockerfile／映像 | 倉內無；Render Free 以 Docker 部署 | 工程部補 Dockerfile PR（§四 #6）；或董事長另指定映像來源 |
-| B11 | **E4** UAT 存取限制 | 未裁決；Render Free 後端公網無限制 | §十 D-05 |
+| B11 | **E4** UAT 存取限制 | **已裁決**（`t649s2733` 方案 A）：免費版 Cloudflare Zero Trust Access（Email OTP）＋`noindex`；設定尚未建立，後端 API 直連路徑之涵蓋方式待確認（§十二.3） | 建立 Access 應用與政策、設定 `noindex` 並驗證未登入被拒（【待董事長核准後執行】） |
 | B12 | 變更單新基線核准 | 簽核欄 `CHAIRMAN-APPROVED b2564cd` 空白 | 董事長簽核 |
 
 ---
@@ -338,8 +341,8 @@
 | C-16 | 回滾 | CONDITIONAL | runbook 方案 B 第 7 點（L54）：停流、移除旗標／CORS／代理清單、恢復私網、重建前端、重跑預檢；Render Free 僅可回最近兩次部署且不回復 DB |
 | C-21 | 後台 Vite SPA 託管於 Pages | PASS | `frontend/admin` Vite 7 SPA；須設 SPA fallback 與 API 分流（runbook L26）；`dist` 靜態 |
 | C-23 | 跨域與 Cookie | PASS（程式） | 後端無狀態 Bearer、不用 Cookie（`SecurityConfig.java` L80 STATELESS）；`allowCredentials=false`（L56） |
-| C-24 | 後台限制來源／存取限制 | **OPEN（E4）** | runbook L8 要求後台限制來源；新倉無參與者閘道；Pages 預設公開。建議 Cloudflare Access／來源限制（SEC-EX E4），待董事長裁決 |
-| N-01 | Worker／Pages 名稱與 URL | **OPEN** | `wrangler.jsonc` `name`＝`littleme-storefront-uat`，帳號內舊 Worker＝`xk-little-me-uat-shop`。直接部署新倉將產生**新** `workers.dev` 網址（`littleme-storefront-uat.system-xk2022.workers.dev`），與「原網址」不同；沿用舊名須工程 PR 改名與自我綁定。Pages 專案 `xk-little-me-uat-admin` 既存，部署新後台會覆蓋 12/10 舊 UAT 內容（含舊閘道 Worker／secrets，須另案清理） |
+| C-24 | 後台限制來源／存取限制 | **已裁決（E4，`t649s2733` 方案 A）／待設定** | runbook L8 要求後台限制來源；新倉無參與者閘道；Pages 預設公開。建議 Cloudflare Access／來源限制（SEC-EX E4），待董事長裁決 |
+| N-01 | Worker／Pages 名稱與 URL | **已裁決（`t649s2729` 方案 C）** | `wrangler.jsonc` `name`＝`littleme-storefront-uat`，帳號內舊 Worker＝`xk-little-me-uat-shop`。直接部署新倉將產生**新** `workers.dev` 網址（`littleme-storefront-uat.system-xk2022.workers.dev`），與「原網址」不同；沿用舊名須工程 PR 改名與自我綁定。Pages 專案 `xk-little-me-uat-admin` 既存，部署新後台會覆蓋 12/10 舊 UAT 內容（含舊閘道 Worker／secrets，須另案清理） |
 | N-02 | L-01 例外無自動到期 | CONDITIONAL | 旗標無內建到期機制；30 日有效期以行事曆＋雙人覆核回收（`SEC-EX` §1） |
 | N-03 | L-03 入口安全標頭 | CONDITIONAL | Cloudflare 入口補 HSTS（≥1 年）、CSP、`X-Content-Type-Options`、Referrer-Policy，移除 `X-Powered-By`；本次未實測回應標頭 |
 | N-04 | Cloudflare 預覽網域 | PASS（設計） | CORS 為精確字串比對，Pages 預覽部署之雜湊子網域不會被允許；僅 production 網域可呼叫 API |
@@ -350,7 +353,7 @@
 | 判定 | 數量 | 項目 |
 |---|:-:|---|
 | BLOCKER（程式面） | **0** | v2 之 8 項已全數降級 |
-| OPEN | 3 | C-11／OPEN-1 無 Dockerfile；C-24 存取限制（E4）；N-01 Worker 名稱／網址差異 |
+| OPEN | 1 | C-11／OPEN-1 無 Dockerfile（C-24、N-01 已由董事長裁決，待執行設定） |
 | CONDITIONAL | 19 | C-01、C-03、C-04、C-05、C-06、C-07、C-08、C-09、C-12、C-13、C-14、C-15（M-03）、C-16、C-17、C-19、C-22、N-02、N-03、N-05 |
 | PASS／PASS（程式） | 7 | C-02、C-10、C-18、C-20、C-21、C-23、N-04（C-15 程式面亦通過） |
 
@@ -412,7 +415,7 @@
 | Worker `xk-little-me-uat-shop` | EXISTS（舊） | 最後修改 2026-12-11 09:07（Asia/Taipei）；網址探測 HTTP 401（舊 Basic 閘道）；與新倉 `wrangler.jsonc` 名稱 `littleme-storefront-uat` 不同（N-01） |
 | Pages 專案 `xk-little-me-uat-admin` | EXISTS（舊） | production 分支 `main`，最近部署 2026-12-11 09:30（Asia/Taipei）成功；僅 `xk-little-me-uat-admin.pages.dev`，無自訂網域；網址探測 HTTP 401 |
 | Zone／自訂網域 | **MISSING** | 帳號下無任何 Zone；專屬 UAT 子網域目前不可行 |
-| Zero Trust／Access（E4） | 未查 | 本次未讀取訂閱／方案；是否可用免費 Access 待董事長確認 |
+| Zero Trust／Access（E4） | 未查（已裁決採用，待設定） | 本次未讀取訂閱／方案；是否可用免費 Access 待董事長確認 |
 | 本次寫入／發布 | NONE | 僅 GET；未建立／修改任何資源 |
 
 ### 8.3 Render Free
@@ -497,7 +500,7 @@
 |:-:|---|---|---|
 | L-1 | Neon（免費） | 確認 Free 方案、無付款方式；建立 PG 17 專案與受限應用角色／資料庫 | 專案名稱、region、直連主機名稱、pooler 主機名稱 |
 | L-2 | Render（免費） | 確認 workspace 為 Free、無付款方式；確認無舊服務殘留或指示處置舊 `littleme-api-uat`；建立 Web Service（Docker）草案但**不啟動公網流量** | 服務名稱、region、Secret Files 掛載路徑 |
-| L-3 | Cloudflare | 確認 Workers／Pages 皆為 Free、無付費附加；確認 Access（免費）是否可用於 E4；舊 Worker／Pages 與舊閘道機密清理授權 | Worker／Pages 採用名稱、是否沿用舊名 |
+| L-3 | Cloudflare | 確認 Workers／Pages 皆為 Free、無付費附加；啟用免費版 Zero Trust（不可升級付費方案）；建立新名稱 `littleme-storefront-uat`／`littleme-admin-uat`（【待董事長核准後執行】）。命名與舊資源處置已裁決，舊資源保留不刪 | 免費版 Zero Trust 是否可用之確認、Access 團隊網域名稱（非機密） |
 | L-4 | 受控 Drive | 指定存放 UAT 帳密與金鑰之資料夾（僅索引） | 資料夾名稱與權限範圍 |
 
 ### 10.2 須提供之參數（缺少即阻塞）
@@ -508,11 +511,12 @@
 | P-2 | `LITTLEME_DB_USER`／`LITTLEME_DB_PASSWORD` | 於受控環境直接輸入，**不經對話** |
 | P-3 | JWT 金鑰對（RSA≥2048，PKCS#8／SPKI PEM） | 受控環境產生，Render Secret Files 掛載，路徑變數再指向 |
 | P-4 | PII 兩把金鑰、其他必填變數 | 見 §3.3 共 19 項；值皆於受控環境產生 |
-| P-5 | `CORS_ALLOWED_ORIGINS` | 精確 HTTPS origin（商城、後台之 production 網址） |
+| P-5 | `CORS_ALLOWED_ORIGINS` | 精確 HTTPS origin（商城、後台之 production 網址；名稱已定為 `littleme-storefront-uat`／`littleme-admin-uat`，仍待實際網址確認） |
 | P-6 | `NEXT_PUBLIC_API_BASE_URL`（含 `/api`）、`NEXT_PUBLIC_ADMIN_API_BASE`（不含 `/api`） | 建置期變數；須在 Render 主機名稱確定後設定 |
 | P-7 | `TRUSTED_PROXY_CIDRS` | 依 §九.2；範圍不明則留空並書面接受共桶 |
 | P-8 | UAT 合成種子資料 | 規格與匯入方式 |
-| P-9 | 自訂網域（若要專屬子網域） | 帳號目前無 Zone |
+| P-9 | ~~自訂網域（若要專屬子網域）~~ | 已裁決採免費 `*.workers.dev`／`*.pages.dev`，暫不需要 |
+| P-10 | Access 允許登入之 Email 清單（董事長＋指定客戶） | 經受控管道提供，**不寫入本檔、Git、PR**；並指定 Access 工作階段有效期 |
 
 ### 10.3 須董事長裁決（延續 v2 D-01～D-08，v3 更新）
 
@@ -524,14 +528,56 @@
 | D-02 | Render Free 公網暴露與監聽 | **已接受殘餘風險（E3）** | 確認 E3 逐項（SEC-EX §8 E3–E7 待確認） | ＿＿ |
 | D-03 | Next.js SSR 部署於 Workers | 程式面完成 | 授權於部署前實測 Workers Free 額度（CPU 時間／大小）；不足時之備案 | ＿＿ |
 | D-04 | 跨域 CORS 取代同源代理 | 程式面完成 | 確認採跨域設計（與 runbook L27 偏離）之接受 | ＿＿ |
-| D-05（E4） | UAT 存取限制 | **未裁決** | Cloudflare Access（免費）、來源限制，或僅憑 Bearer＋CORS | ＿＿ |
+| D-05（E4） | UAT 存取限制 | **已關閉** | 免費版 Cloudflare Zero Trust Access（限董事長與指定客戶 Email OTP 登入）＋`noindex` | **`t649s2733` 方案 A（2026-12-13）** |
 | D-06 | 實測責任 | 已定義 | 指派 DEVELOPER／DBA 執行 §九並回填 | ＿＿ |
-| D-07 | UAT 網址形式 | **未裁決** | 沿用 `workers.dev／pages.dev`，或另購網域掛專屬子網域；以及 Worker 沿用舊名／採新名 | ＿＿ |
+| D-07 | UAT 網址形式 | **已關閉** | 採免費 `*.workers.dev`／`*.pages.dev` 新名稱 `littleme-storefront-uat`、`littleme-admin-uat` 並行部署比對 | **`t649s2729` 方案 C（2026-12-13）** |
 | D-08 | 替代路徑 | 降級為備案 | 若 M-01 因 SAN 失敗，是否改採自管 PG 17（私網）之備案 | ＿＿ |
 | D-09 | Dockerfile／映像 | **新增（OPEN-1）** | 授權工程部補 Dockerfile PR 並走 GATE 2 | ＿＿ |
 | D-10 | SEC-EX E3–E7 逐項確認 | **新增** | 確認 E3–E7、有效期起算日 | ＿＿ |
 | D-11 | 變更單新基線核准 | **新增** | 於簽核欄簽 `CHAIRMAN-APPROVED b2564cd` | ＿＿ |
-| D-12 | 舊 12/10 UAT 資源處置 | **新增** | 舊 Worker／Pages 與其閘道機密之清理／覆蓋授權 | ＿＿ |
+| D-12 | 舊 12/10 UAT 資源處置 | **已關閉** | 舊資源（`xk-little-me-uat-shop`、`xk-little-me-uat-admin`）暫時保留不刪 | **`t649s2729` 方案 C（2026-12-13）** |
+
+---
+
+## 十二、董事長後續裁決補記（2026-12-13，v3.1）
+
+> 本節僅記錄董事長裁決與待辦；所有建立資源、Access 設定、部署步驟仍 **【待董事長核准後執行】**。本檔不記錄任何 Email 位址或個資。
+
+### 12.1 `t649s2729` 方案 C：Cloudflare 命名與舊資源處置（關閉 D-07／D-12）
+
+| 項目 | 裁決內容 |
+|---|---|
+| 商城 | 採用免費 `*.workers.dev` 新名稱 `littleme-storefront-uat`（與新倉 `wrangler.jsonc` 之 `name` 一致，無需改名） |
+| 後台 | 採用免費 `*.pages.dev` 新名稱 `littleme-admin-uat`（新建 Pages 專案；不再覆蓋 12/10 舊後台） |
+| 部署方式 | 新舊資源**並行部署比對**；比對方式、通過標準與責任人待排定 |
+| 舊資源 | 12/10 舊 `xk-little-me-uat-shop`、`xk-little-me-uat-admin` **暫時保留不刪** |
+| 後續影響 | `CORS_ALLOWED_ORIGINS` 僅列新商城與新後台之精確 origin；舊網址不得加入白名單。舊閘道機密之最終處置待另案（本次未授權刪除） |
+
+### 12.2 `t649s2733` 方案 A：UAT 存取限制（關閉 D-05／E4）
+
+| 項目 | 裁決內容 |
+|---|---|
+| 方式 | 免費版 **Cloudflare Zero Trust Access**，限董事長與指定客戶以 **Email OTP** 登入 |
+| 收錄 | 禁止搜尋引擎收錄（`noindex`，建議以回應標頭 `X-Robots-Tag: noindex` 與 `robots.txt` 併行） |
+| 狀態 | 裁決已記錄；尚未建立任何 Access 應用、政策或標頭設定；免費版 Zero Trust 是否可用本次未查核 |
+| 待提供 | 允許登入之 Email 清單（經受控管道，不入庫）；Access 工作階段有效期 |
+
+### 12.3 待確認事項（由上述裁決衍生，非重新開啟裁決）
+
+1. **後端 API 直連路徑**：方案 B 下瀏覽器跨域直連 Render（`onrender.com`），該路徑不經 Cloudflare，Access 無法直接保護；後端 API 由 Bearer 授權、CORS 與限流保護。須由 SECURITY 確認此涵蓋範圍是否符合 E4 裁決意圖。
+2. **Pages 預覽部署網址**：Access 政策須涵蓋 `*.pages.dev` 預覽子網域，避免預覽網址繞過登入。
+3. **Access 與 CORS／跨域呼叫**：前端經 Access 後，瀏覽器對 API 之跨域請求不受 Access 影響；商城 SSR 於 Worker 內呼叫 API 亦不經使用者登入，須確認 SSR 取得資料之路徑不被 Access 擋下或洩漏。
+4. **Access 免費額度與使用者數**：以 Cloudflare 官方當日文件為準，本次未查核；任何付費需求即停。
+
+### 12.4 更新後仍待董事長處理之事項
+
+| 類別 | 項目 |
+|---|---|
+| 待裁決 | D-02（E3 殘餘風險逐項確認）、D-03（Workers Free 額度實測授權）、D-04（跨域 CORS 設計接受）、D-06（實測責任指派）、D-08（M-01 失敗時之備案，僅在觸發時）、D-09（授權工程部補 Dockerfile PR）、D-10（SEC-EX E3–E7 逐項確認與有效期起算）、D-11（變更單新基線 `CHAIRMAN-APPROVED b2564cd` 簽核） |
+| 已關閉 | D-01（SEC-EX 已核准）、D-05（`t649s2733` 方案 A）、D-07 與 D-12（`t649s2729` 方案 C） |
+| 待登入 | Neon、Render、Cloudflare（含啟用免費版 Zero Trust） |
+| 待提供 | §10.2 P-1～P-8、P-10（Access 允許清單與有效期） |
+| 待實測 | M-01、M-03、`preflight.sh`（§九） |
 
 ---
 
