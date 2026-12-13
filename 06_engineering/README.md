@@ -80,6 +80,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 - [SM 任務卡](shared-module-roadmap.md)（`XK-DOC-0069`，SM-001～012 進度）
 - [共用模組開發規範 v1.1](shared-module-development-standard.md)（`XK-DOC-0071`，SM-001）
 - [共用模組 Repository 盤點 v1.1](shared-module-inventory.md)（`XK-DOC-0072`，SM-002）
+- [L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖](xk-l1-foundation-module-blueprint.md)（`XK-DOC-0075`，草稿候選，對齊 XK-DOC-0074／XK-DEC-0012）
 
 ## 關聯決議與歷史依據
 
