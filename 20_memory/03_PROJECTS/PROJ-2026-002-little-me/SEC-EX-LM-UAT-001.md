@@ -7,6 +7,8 @@
 > 名詞釐清：卡片「方案 A」為董事長核准選項；草稿所稱「方案 B」為專案倉 runbook 之免費雲端部署方案（Cloudflare Workers／Pages＋Render Free＋Neon Free），兩者不同。
 > 零憑證、零個資、零真實連線字串（XK-DOC-0023 方案 B）。
 
+> **綁定 Head 更新：CHAIRMAN-APPROVED**（董事長 2026-12-13，卡片 `t652s2751` **方案 A**）：核准 `SEC-EX-LM-UAT-001` 綁定 Head 由 `aa7f8bf` 更新至 **`c46a6cd`**（PR #31 `infrastructure/Dockerfile.render` 已過 GATE 2：0 BLOCKER／0 HIGH／0 MEDIUM）；總經理已完成標準雙父 `--merge` 推進至 **`release/uat@7df1f3a`**。詳見 §9。
+
 | 欄位 | 內容 |
 |---|---|
 | 例外編號 | `SEC-EX-LM-UAT-001`（前版 `UAT-EX-002` 已併入） |
@@ -130,3 +132,17 @@
 | XK SYSTEM 總經理（呈報、晉升 `release/uat@b2564cd`） | 已呈報並完成標準雙父 `--merge` 晉升 | 2026-12-13 |
 | 品保與資安部（起草，未批准） | 草稿 Head `aa7f8bf` | 2026-12-13 |
 | XK 維運商務部（總部庫存檔） | 存檔，未改動核准內容 | 2026-12-13 |
+
+## 9. 綁定 Head 更新紀錄（董事長 2026-12-13 `t652s2751` 方案 A）
+
+| 項目 | 內容 |
+|---|---|
+| 核准 | **CHAIRMAN-APPROVED**（2026-12-13，卡片 `t652s2751` 方案 A）：核准本例外綁定 Head 由 `aa7f8bf` 更新至 `c46a6cd` |
+| 原綁定 Head | `aa7f8bf3d1b2b04086bfc4b570457b80ed12c0e9`（tree `67583105ab26ef634ae4b32b0eb0de22a92e83f4`） |
+| 新綁定 Head | `c46a6cda1024bf18fe7e5dde634aa279a2177ca9`（`release/dev`，PR #31 `Dockerfile.render`；tree `4c18304182782710af360292997775d342dfe404`） |
+| GATE 2 | PR #31 `infrastructure/Dockerfile.render`：**PASS**，0 BLOCKER／0 HIGH／0 MEDIUM（依董事長核准與總經理派工轉達；OPS 未另行複審） |
+| 已晉升之 UAT 基線 | `release/uat@7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（tree `4c18304182782710af360292997775d342dfe404`，與 `c46a6cd` **完全相同**，已以 `git` 唯讀核對） |
+| 晉升鏈（標準雙父 `--merge`，由總經理推進） | `sit@a3bb4b555bd0e1b8a0609dbc3cb388e82147b546` ➔ `release/sit@8d29950fa5acc43a2c07ce1d393fce3bae24756d` ➔ `uat@d1d0d4c0b5963e61da07b56d6037994ab22d62fb` ➔ `release/uat@7df1f3ae37d49ce4a597785253dd7fcab7165d8e` |
+| 變更內容（`b2564cd` ➔ `7df1f3a`） | 僅 4 檔：新增 `infrastructure/Dockerfile.render`、新增 `.dockerignore`、新增 `docs/evidence/pr-render-dockerfile-gate1.md`、修改 `docs/deployment/runbook.md`；**後端程式、Flyway、`infrastructure/deployment/preflight.sh` 未變動** |
+| 不變事項 | 本例外之範圍、有效期、TLS 紅線、§5 部署前實證（M-01、M-03、CORS、標頭）與正式站零降級條款**均不變**；實際部署仍須董事長逐次核准：【待董事長核准後執行】 |
+| 備註 | 容器入口改由 `infrastructure/Dockerfile.render` 之 `ENTRYPOINT` 執行啟動前檢查（含 `DeploymentCheck`），映像內不含 `preflight.sh` 與 `.env.example`；OPS 僅作文件核對，未建置映像、未部署 |

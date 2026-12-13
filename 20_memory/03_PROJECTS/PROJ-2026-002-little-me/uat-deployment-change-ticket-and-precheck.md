@@ -1,4 +1,4 @@
-# Little Me（XKS-2026-0002）UAT 部署變更單草稿與 DNS／TLS／環境變數執行前檢核表（v3.1）
+# Little Me（XKS-2026-0002）UAT 部署變更單草稿與 DNS／TLS／環境變數執行前檢核表（v3.2）
 
 > **【草稿待董事長核准後執行】｜【嚴禁對外寄送】**
 > 本檔為內部受控草稿，僅供董事長審閱；所有實際部署、DNS／憑證設定、帳號建立、演練、平台資源建立及對外（店主）交付步驟，一律 **【待董事長核准後執行】**。
@@ -9,26 +9,29 @@
 | 專案編號 | `XKS-2026-0002`（Little Me 品牌官網＋B2C 購物商城＋營運後台） |
 | 總部庫專案資料夾 | `20_memory/03_PROJECTS/PROJ-2026-002-little-me/`（三倉分流：變更單／審批單／例外簽核僅留總部庫，嚴禁寫入專案倉 `xk2022/xk-app-littleme`） |
 | 專案倉 | `https://github.com/xk2022/xk-app-littleme` |
-| 目標分支 | `release/uat`（2026-12-13 唯讀核對：Head 為 `b2564cd73e78e8ac5462c3d1686139b684c02e74`） |
-| **UAT 基線 SHA（v3 新）** | **`b2564cd73e78e8ac5462c3d1686139b684c02e74`**（tree `67583105ab26ef634ae4b32b0eb0de22a92e83f4`，與已複驗之 `release/dev@aa7f8bf3d1b2b04086bfc4b570457b80ed12c0e9` 完全相同，已以 `git` 核對） |
+| 目標分支 | `release/uat`（2026-12-13 唯讀核對：Head 為 `7df1f3ae37d49ce4a597785253dd7fcab7165d8e`） |
+| **UAT 基線 SHA（v3.2 新）** | **`7df1f3ae37d49ce4a597785253dd7fcab7165d8e`**（tree `4c18304182782710af360292997775d342dfe404`，與 `release/dev@c46a6cda1024bf18fe7e5dde634aa279a2177ca9` 完全相同，已以 `git` 唯讀核對） |
+| 前一基線（v3／v3.1） | `b2564cd73e78e8ac5462c3d1686139b684c02e74`（tree `67583105ab26ef634ae4b32b0eb0de22a92e83f4`，等同 `aa7f8bf`） |
+| `SEC-EX` 綁定 Head（v3.2） | `c46a6cda1024bf18fe7e5dde634aa279a2177ca9`（PR #31 `infrastructure/Dockerfile.render`，GATE 2 PASS：0 BLOCKER／0 HIGH／0 MEDIUM） |
 | 前基線（已被取代） | `de55f529ff0e0ffec8a1ed82c7f178691b7b2d6b`（v1／v2 所用；董事長定案 3 原核准對象） |
-| 晉升鏈（標準雙父 `--merge`，由總經理推進） | `sit@f044775c54f11d7dcc19110117bc7bcc9e0fd70f` ➔ `release/sit@6658399f8c090af78c3bd957571d3f8ff9f8158b` ➔ `uat@3dc137a1e9dd4a212bc5a2b5c0ea6db3eb7b72d1` ➔ `release/uat@b2564cd73e78e8ac5462c3d1686139b684c02e74` |
+| 晉升鏈（標準雙父 `--merge`，由總經理推進） | 本次：`sit@a3bb4b555bd0e1b8a0609dbc3cb388e82147b546` ➔ `release/sit@8d29950fa5acc43a2c07ce1d393fce3bae24756d` ➔ `uat@d1d0d4c0b5963e61da07b56d6037994ab22d62fb` ➔ `release/uat@7df1f3ae37d49ce4a597785253dd7fcab7165d8e` |
+| 前次晉升鏈 | `sit@f044775c54f11d7dcc19110117bc7bcc9e0fd70f` ➔ `release/sit@6658399f8c090af78c3bd957571d3f8ff9f8158b` ➔ `uat@3dc137a1e9dd4a212bc5a2b5c0ea6db3eb7b72d1` ➔ `release/uat@b2564cd73e78e8ac5462c3d1686139b684c02e74` |
 | 董事長後續裁決（2026-12-13） | `t649s2729` 方案 C：Cloudflare 命名與舊資源處置（關閉 D-07／D-12）；`t649s2733` 方案 A：UAT 存取限制採免費版 Cloudflare Zero Trust Access＋`noindex`（關閉 D-05／E4）。詳見 §十二 |
-| 資安例外 | `SEC-EX-LM-UAT-001`：**CHAIRMAN-APPROVED**（2026-12-13，卡片 `t636s2672` 方案 A；對應 `aa7f8bf`，含重新風險接受 `SCA-EX-001` 控制 3）。存檔：同資料夾 `SEC-EX-LM-UAT-001.md` |
+| 資安例外 | `SEC-EX-LM-UAT-001`：**CHAIRMAN-APPROVED**（2026-12-13，卡片 `t636s2672` 方案 A；原對應 `aa7f8bf`，含重新風險接受 `SCA-EX-001` 控制 3）；**綁定 Head 更新至 `c46a6cd`：CHAIRMAN-APPROVED**（2026-12-13，卡片 `t652s2751` 方案 A）。存檔：同資料夾 `SEC-EX-LM-UAT-001.md` |
 | 變更類型 | UAT 首次部署（隔離環境、僅合成資料、零真實交易） |
 | 起草角色 | XK 維運商務部（OPS_AGENT） |
-| 起草時間 | v1 2026-12-13 上午；v2 同日；**v3 2026-12-13 午後；v3.1 2026-12-13 下午（Asia/Taipei）補入兩項董事長裁決** |
+| 起草時間 | v1 2026-12-13 上午；v2 同日；**v3 2026-12-13 午後；v3.1 2026-12-13 下午（Asia/Taipei）補入兩項董事長裁決；v3.2 2026-12-13 下午補入 `t652s2751` 方案 A 並對齊 `7df1f3a`** |
 | 資安聲明 | XK-DOC-0023 方案 B：零憑證、零個資、零真實密鑰／金鑰／IP／帳密／連線字串；本檔僅列環境變數名稱、格式與規則、非機密資源名稱 |
 | 執行結果 | NOT RUN |
-| 版本 | **v3.1**：補入 `t649s2729` 方案 C 與 `t649s2733` 方案 A 裁決，更新相關列、阻塞項、相容性判定與裁決清單（新增 §十二）。**v3**：基線由 `de55f52` 更新為 `release/uat@b2564cd`；納入已核准之 `SEC-EX-LM-UAT-001`；§六重判 v2 之 8 項 BLOCKER；新增 §八免費雲端實機連通與 Preflight 整備盤點、§九實機驗證執行計畫（M-01／M-03／`preflight.sh`）、§十董事長登入／輸入／裁決清單 |
+| 版本 | **v3.2**：基線更新為 `release/uat@7df1f3a`；`SEC-EX` 綁定 Head 更新為 `c46a6cd`；關閉 OPEN-1 與 D-09（OPEN 項目 0）。**v3.1**：補入 `t649s2729` 方案 C 與 `t649s2733` 方案 A 裁決，更新相關列、阻塞項、相容性判定與裁決清單（新增 §十二）。**v3**：基線由 `de55f52` 更新為 `release/uat@b2564cd`；納入已核准之 `SEC-EX-LM-UAT-001`；§六重判 v2 之 8 項 BLOCKER；新增 §八免費雲端實機連通與 Preflight 整備盤點、§九實機驗證執行計畫（M-01／M-03／`preflight.sh`）、§十董事長登入／輸入／裁決清單 |
 
-### 董事長簽核欄（空白待填；v3 新增 `b2564cd` 基線欄位）
+### 董事長簽核欄（空白待填；v3.2 改以 `7df1f3a` 為簽核對象）
 
-> 注意：原 `CHAIRMAN-APPROVED de55f52`（定案 3）之對象為 `de55f52`。基線已晉升至 `b2564cd`（含 PR #30、`aa7f8bf`），**變更單須以新基線重新取得核准紀錄**。
+> 注意：原 `CHAIRMAN-APPROVED de55f52`（定案 3）之對象為 `de55f52`。基線已再晉升至 `7df1f3a`（含 PR #31 `Dockerfile.render`、`c46a6cd`；前一基線 `b2564cd`），**變更單須以新基線 `7df1f3a` 取得實際部署之核准紀錄**。
 
 | 簽核項目 | 填寫 |
 |---|---|
-| 核准紀錄 | `CHAIRMAN-APPROVED b2564cd`：＿＿＿＿＿＿＿＿ |
+| 核准紀錄 | `CHAIRMAN-APPROVED 7df1f3a`：＿＿＿＿＿＿＿＿ |
 | 核准時間（Asia/Taipei） | ＿＿＿＿＿＿＿＿ |
 | 核准部署範圍（環境／模式／時間窗） | ＿＿＿＿＿＿＿＿ |
 | `SEC-EX-LM-UAT-001` 生效日／到期日（草稿建議 30 日或驗收結案日，先到者） | ＿＿＿＿＿＿＿＿ |
@@ -47,7 +50,7 @@
 |:-:|---|---|---|
 | 1 | 託管位置 | 現有零額外費用雲端方案或自管測試機（零費用驗證為主） | §2.2、§3.1、§五 |
 | 2 | 網址與 TLS | 掛專屬 UAT 子網域並設 DNS 與 TLS 憑證 | §3.2、§十 D-07（後由 `t649s2729` 方案 C 改採免費平台新名稱，見 §十二） |
-| 3 | 變更單基準 | 原核准以 `de55f52` 建立 UAT 部署變更單；**預檢通過並再確認後才部署**。v3 基線已晉升至 `b2564cd`，須重新核准 | §2.1、§2.6、簽核欄 |
+| 3 | 變更單基準 | 原核准以 `de55f52` 建立 UAT 部署變更單；**預檢通過並再確認後才部署**。v3.2 基線已晉升至 `7df1f3a`，須重新核准 | §2.1、§2.6、簽核欄 |
 | 4 | 結帳模式 | UAT 先跑 `DEMO`；核款流程（`UAT-09`）另開隔離 `PILOT` 演練一次 | §2.3 |
 | 5 | 逾期自動釋放排程 | UAT 維持關閉（`false`）；測逾期情境時再單獨演練 | §2.4 |
 | 6 | 測試帳號 | 首次離線初始化建獨立 UAT OWNER 後即關閉開關，再由後台建 UAT STAFF（帳密存受控 Drive，不入 Git） | §2.5 |
@@ -56,6 +59,7 @@
 | 補 2 | 資安例外（2026-12-13 `t636s2672` 方案 A） | 核准簽署 `SEC-EX-LM-UAT-001`（含 `SCA-EX-001` 控制 3 重新風險接受），並由總經理晉升 `release/uat@b2564cd` | §七、`SEC-EX-LM-UAT-001.md` |
 | 補 3 | Cloudflare 命名與舊資源處置（2026-12-13 `t649s2729` 方案 C） | 採用免費 `*.workers.dev`／`*.pages.dev` 新名稱（`littleme-storefront-uat`、`littleme-admin-uat`）並行部署比對；12/10 舊資源（`xk-little-me-uat-shop`、`xk-little-me-uat-admin`）**暫時保留不刪**。關閉 D-07／D-12 | §十二、§3.2、§六 N-01 |
 | 補 4 | UAT 存取限制（2026-12-13 `t649s2733` 方案 A） | 採用免費版 **Cloudflare Zero Trust Access**（限董事長與指定客戶 Email OTP 登入）＋禁止搜尋引擎收錄（`noindex`）。關閉 D-05／E4 | §十二、§六 C-24 |
+| 補 5 | `SEC-EX` 綁定 Head 更新（2026-12-13 `t652s2751` 方案 A） | 核准 `SEC-EX-LM-UAT-001` 綁定 Head 由 `aa7f8bf` 更新至 **`c46a6cd`**（PR #31 `infrastructure/Dockerfile.render` 已過 GATE 2：0 BLOCKER／0 HIGH／0 MEDIUM），並由總經理晉升 `release/uat@7df1f3a` | §十三、`SEC-EX-LM-UAT-001.md` §9 |
 
 ---
 
@@ -66,24 +70,24 @@
 | 項目 | 內容 |
 |---|---|
 | 變更單／環境／時間窗 | UAT 首次部署（免費雲端方案 B）／隔離 UAT 環境／時間窗：＿＿＿＿（待董事長核定） |
-| 候選 Head | `release/uat` @ `b2564cd73e78e8ac5462c3d1686139b684c02e74`（內容樹等同 `aa7f8bf3d1b2b04086bfc4b570457b80ed12c0e9`） |
+| 候選 Head | `release/uat` @ `7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（內容樹等同 `c46a6cda1024bf18fe7e5dde634aa279a2177ca9`；前一候選 `b2564cd`） |
 | 產物摘要（後端 jar／商城 `.open-next` Worker 產物／後台 `dist` 三件套 SHA-256） | 待 DEVELOPER 自同一乾淨提交建置後填入：＿＿／＿＿／＿＿ |
 | 模式／排程 | `DEMO`（`LITTLEME_CHECKOUT_MODE=DEMO`、`NEXT_PUBLIC_SHOP_MODE=DEMO`）；逾期釋放排程 `false`；`LITTLEME_UAT_FREE_CLOUD=true`（僅 DEMO／PILOT，FORMAL 即拒啟動） |
 | 備份點／回退版／停止條件 | 首次部署：部署前建立空庫基線快照；無合格舊版時以維護頁與凍結寫入為退路（見 §2.8）；方案 B 回退見 runbook `L54` |
 | 執行與覆核角色 | 執行：OPS／DEVELOPER／DBA（待指派）；覆核：獨立 QA／SECURITY |
-| 獨立 GATE 2 狀態 | `aa7f8bf` 已有 QA **CONDITIONAL PASS**／SECURITY **CONDITIONAL PASS**（品保複驗報告 2026-12-13；條件＝M-01、M-03 實測與 `SEC-EX` 簽署）。`b2564cd` 為純 merge、tree 相同；**部署前仍須對 `b2564cd` 之 Head／tree 一致性留痕** |
-| 董事長核准紀錄及時間 | 受控單記 `CHAIRMAN-APPROVED b2564cd` 與本次部署範圍（見簽核欄） |
+| 獨立 GATE 2 狀態 | `aa7f8bf` 已有 QA **CONDITIONAL PASS**／SECURITY **CONDITIONAL PASS**（品保複驗報告 2026-12-13；條件＝M-01、M-03 實測與 `SEC-EX` 簽署）。`b2564cd` 為純 merge、tree 相同；PR #31（`c46a6cd`）：GATE 2 **PASS**（0 BLOCKER／0 HIGH／0 MEDIUM）；`7df1f3a` 為純 merge、tree 與 `c46a6cd` 相同；**部署前仍須對 `7df1f3a` 之 Head／tree 一致性留痕** |
+| 董事長核准紀錄及時間 | 受控單記 `CHAIRMAN-APPROVED 7df1f3a` 與本次部署範圍（見簽核欄） |
 | 結果 | NOT RUN |
 
 範圍：於隔離 UAT 環境部署後端（Render Free）、商城（Cloudflare Workers）、後台（Cloudflare Pages）三件套，套用 Flyway V1–V7 至 Neon Free 專屬 UAT 庫，匯入 UAT 合成種子資料，完成存活／就緒檢查與 UAT 驗收準備。**不含**正式環境、真實交易、真實金流、對外寄送或任何產生費用之動作。
 
 ### 2.2 託管位置（定案 1 ＋「依照原方式部署 littleme」＋ `SEC-EX-LM-UAT-001`）
 
-| 元件 | 12/10 原免費託管方式 | 雲端現況（2026-12-13 唯讀盤點） | 新基線 `b2564cd` 對應產物 |
+| 元件 | 12/10 原免費託管方式 | 雲端現況（2026-12-13 唯讀盤點） | 基線 `7df1f3a` 對應產物 |
 |---|---|---|---|
 | 前台商城 | Cloudflare Workers | 帳號已有舊 Worker `xk-little-me-uat-shop`（最後修改 2026-12-11 09:07 Asia/Taipei），原網址 `https://xk-little-me-uat-shop.system-xk2022.workers.dev`（探測回 401，為舊閘道）。**新倉 `wrangler.jsonc` 名稱為 `littleme-storefront-uat`，與舊名不同**（見 §六 N-01） | Next.js 16.5.1＋OpenNext Cloudflare 1.21.0＋Wrangler 4.173.1（`frontend/storefront`） |
 | 後台 | Cloudflare Pages | 帳號已有 Pages 專案 `xk-little-me-uat-admin`（production 分支 `main`，最近部署 2026-12-11 09:30 Asia/Taipei、成功；無自訂網域），網址 `https://xk-little-me-uat-admin.pages.dev`（探測回 401，為舊閘道） | Vite 7 SPA 靜態檔 `frontend/admin/dist/` |
-| 後端 API | Render Free（0.1 CPU／512 MB） | 無 Render 帳號／服務清單可讀（無 CLI／token／connector）；舊 API 位址 `littleme-api-uat.onrender.com` 探測 20 秒無回應（無法分辨冷啟動或已不存在） | Spring Boot 4.2.0 可執行 jar（JDK 21）；**新倉無 Dockerfile**（§六 OPEN-1） |
+| 後端 API | Render Free（0.1 CPU／512 MB） | 無 Render 帳號／服務清單可讀（無 CLI／token／connector）；舊 API 位址 `littleme-api-uat.onrender.com` 探測 20 秒無回應（無法分辨冷啟動或已不存在） | Spring Boot 4.2.0 可執行 jar（JDK 21）；**新倉已有 `infrastructure/Dockerfile.render`**（PR #31，GATE 2 PASS；§六 C-11 已關閉） |
 | 資料庫 | Neon Free（外部獨立 PostgreSQL 17.x） | 無 Neon 帳號／專案清單可讀（無 CLI／token／connector） | 單一 JDBC URL 同時供 Flyway／JPA／預檢（`DatabaseTls.java`） |
 
 - 延續定案 1「零費用驗證為主」：不得新增付費資源、不得升級付費方案、不得產生費用；任何付費需求即停（`SEC-EX` 提前失效條件 ⑦）。各平台免費額度與剩餘時數本次**未查核**。
@@ -122,9 +126,9 @@
 
 | 閘門 | 步驟 | 通過條件 | 狀態 |
 |:-:|---|---|:-:|
-| G0 | 董事長核准本變更單，記 `CHAIRMAN-APPROVED b2564cd`，並填 `SEC-EX` 生效／到期日 | 簽核欄完成 | 待辦 |
-| G1 | 獨立 QA／SECURITY 對 `b2564cd` 留痕（Head 與 `aa7f8bf` tree 一致、條件項追蹤） | QA、SECURITY 各自留痕（與部署核准分開） | 待辦 |
-| G2 | DEVELOPER 自 `b2564cd` 乾淨提交建置三件套：後端 `mvn clean verify`、商城 `npm ci && npm run build:worker && npm run check:worker`（dry-run）、後台 `npm ci && npm run build`；記錄產物雜湊 | 建置全綠、雜湊留存 | 【待董事長核准後執行】 |
+| G0 | 董事長核准本變更單，記 `CHAIRMAN-APPROVED 7df1f3a`，並填 `SEC-EX` 生效／到期日 | 簽核欄完成 | 待辦 |
+| G1 | 獨立 QA／SECURITY 對 `7df1f3a` 留痕（Head 與 `c46a6cd` tree 一致、條件項追蹤） | QA、SECURITY 各自留痕（與部署核准分開） | 待辦 |
+| G2 | DEVELOPER 自 `7df1f3a` 乾淨提交建置三件套：後端 `mvn clean verify`、商城 `npm ci && npm run build:worker && npm run check:worker`（dry-run）、後台 `npm ci && npm run build`；記錄產物雜湊 | 建置全綠、雜湊留存 | 【待董事長核准後執行】 |
 | G3 | **M-01** Neon 實連驗證（§九.1）：PG 17.x、直連端點、憑證鏈／SAN／通道綁定、非 TLS 被拒、最小權限角色 | §九.1 全部通過；任一失敗即停止，不放寬 | 【待董事長核准後執行】 |
 | G4 | 注入環境變數（§3.3：19 必填＋3 選填，`LITTLEME_UAT_FREE_CLOUD=true`、`SERVER_ADDRESS=0.0.0.0`、`SERVER_PORT=$PORT`），於後端映像內執行 `bash infrastructure/deployment/preflight.sh <jar>`（runbook 方案 B 第 4 點） | 退出碼 0 且輸出 `Preflight OK` | 【待董事長核准後執行】 |
 | G5 | **預檢通過後回報董事長，取得「再確認」後才進入部署**（定案 3） | 簽核欄「再確認部署」完成 | 待辦 |
@@ -265,18 +269,18 @@
 
 ## 四、`xk-app-littleme` `docs/deployment/runbook.md` 基線與文件更新建議（v3）
 
-> 僅為建議，**本次不改動專案倉**；交由工程開發部（DEVELOPER_AGENT）於下次文件 PR 修正，並經獨立 QA／SECURITY 覆核。`b2564cd` 與 `aa7f8bf` 之 tree 完全相同（純 merge），故 `b2564cd` 之 runbook 與 `aa7f8bf` 相同。
+> 僅為建議，**本次不改動專案倉**；交由工程開發部（DEVELOPER_AGENT）於下次文件 PR 修正，並經獨立 QA／SECURITY 覆核。`7df1f3a` 與 `c46a6cd` 之 tree 完全相同（純 merge）；PR #31 已修改 runbook（4 檔之一）。以下「現況」欄除另註外為 v3 對 `b2564cd` 之紀錄，v3.2 註記見各列。
 
-| # | 位置（`b2564cd`） | 現況 | 建議 |
+| # | 位置 | 現況 | 建議 |
 |:-:|---|---|---|
-| 1 | `docs/deployment/runbook.md` L3 | 仍記載「基線 `dev` Head `0d3768279d3bb954d1222d932d4320bf94736b89`（#28，卡 #8b）。本卡未部署。」（`de55f52`、PR #30 變更均未更新此行） | 更新為 UAT 候選基線 `release/uat@b2564cd73e78e8ac5462c3d1686139b684c02e74`（tree `67583105…`）並註明晉升鏈；「本卡未部署」改為反映現況；保留「每次以 `git rev-parse HEAD` 核對獲准候選 SHA、樹與三份產物雜湊」 |
+| 1 | `docs/deployment/runbook.md` L3 | v3.2 現況（`7df1f3a`）：已改為「基線 `dev@b6f414ee34725a257ad529609ccd53edfd6f8432`（PR #30，免費雲端方案 B 與 HIGH-01 `ClientIpResolver`）。本卡未部署。」，已非 `0d37682`，但仍非 UAT 候選基線 | 建議改註 UAT 候選基線 `release/uat@7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（tree `4c183041…`）並註明晉升鏈；保留「每次以 `git rev-parse HEAD` 核對獲准候選 SHA、樹與三份產物雜湊」 |
 | 2 | 同檔 L13 變更單表格 | 「待填／未核准」 | 引用總部庫變更單路徑，核准紀錄不寫入專案倉（三倉分流） |
 | 3 | 同檔 L44–46（方案 B 前言） | 「**未取得涵蓋公網 DB 的另案風險核准前，禁止實際啟用公網 UAT**」 | `SEC-EX-LM-UAT-001` 已核准，建議改為引用該例外編號與其啟用條件（§五部署前實證、M-01／M-03），仍保留「僅 UAT、正式站不適用」；不得貼入簽核內文 |
 | 4 | 同檔 L8、L32 | 私網／僅 TLS 代理對外之要求仍為正式站標準 | 於方案 B 段明示：該兩點於 UAT 由 `SEC-EX` 例外取代，正式站維持原文 |
 | 5 | 同檔 L28 | 「UAT 預設 DEMO…另核准隔離 PILOT…啟用逾期釋放另核准」 | 補註董事長定案：UAT 先 DEMO，`UAT-09` 另開隔離 PILOT 演練一次；逾期釋放 UAT 維持 `false` |
-| 6 | 同檔 L49（方案 B 第 2 點）「已核准的 Java 21 執行映像」 | 倉內**無 Dockerfile／映像定義**，亦無「已核准映像」出處 | 補 Render 用 Dockerfile（非 root、僅含 jar＋`preflight.sh＋.env.example` 同置、啟動命令先 `export SERVER_PORT` 再預檢再 `exec java -jar`）；經 GATE 2 |
+| 6 | 同檔方案 B「Render Free Web Service 建置」段 | **v3.2 已解決**：PR #31 新增 `infrastructure/Dockerfile.render`，runbook 已載明 Dockerfile Path `./infrastructure/Dockerfile.render`、Context `.`、非 root `10001:10001` | 無需再補件（GATE 2 PASS） |
 | 7 | `docs/security/sca-exceptions.md` L22（控制 3） | 原文未變：「資料庫僅在私有網段或同機連線，不暴露公網」 | 加註「UAT 公網路徑另見 `SEC-EX-LM-UAT-001`（董事長 2026-12-13 核准，僅 UAT）」，正式站條文不變 |
-| 8 | `frontend/storefront/wrangler.jsonc` | `name`／`services` 為 `littleme-storefront-uat`，與帳號內舊 Worker `xk-little-me-uat-shop` 不同 | 董事長決定沿用舊名或採新名後，由工程於 PR 對齊（名稱與自我綁定須相同，runbook L52） |
+| 8 | `frontend/storefront/wrangler.jsonc` | `name`／`services` 為 `littleme-storefront-uat` | **v3.1 已裁決**（`t649s2729` 方案 C）採新名稱，與倉內設定一致，無需改名 |
 | 9 | `docs/evidence/pr9-gate1.md` L3 | 歷史證據記載 `0d37682…` | 保留原文、加註 UAT 候選基線已更新，不覆寫歷史 |
 | 10 | `ClientIpResolver.java` L55–60（CIDR 解析） | 僅拒 `/0`，`/1` 等過寬前綴被接受（品保 L-02） | 後續卡設最小前綴（IPv4≥/8、IPv6≥/32）並於 runbook 明列；OPS 在此之前僅填專用窄網段 |
 | 11 | `next.config.ts`（僅 `redirects`） | 無 CSP／HSTS／Referrer-Policy／`poweredByHeader:false`（品保 L-03） | UAT 由 Cloudflare 入口補標頭；FORMAL 前納入程式 |
@@ -289,16 +293,16 @@
 |:-:|---|---|---|
 | B1 | 託管資源就緒（Neon／Render） | Cloudflare 帳號可讀（見 §八）；Neon、Render 無任何可用連線或憑證，需董事長登入 | 董事長依 §十 清單登入／建立（零費用）並提供非機密資源名稱 |
 | B2 | UAT 網址形式 | **已裁決**（`t649s2729` 方案 C）：免費新名稱 `littleme-storefront-uat`／`littleme-admin-uat` 並行部署比對 | 執行時建立新資源並完成比對（【待董事長核准後執行】） |
-| B3 | 獨立 GATE 2 | `aa7f8bf`：QA／SECURITY **CONDITIONAL PASS**；`b2564cd` tree 相同。條件＝M-01、M-03 實測 | 完成 §九 實測並由 SECURITY 於部署後複核；部署前對 `b2564cd` 留痕 |
+| B3 | 獨立 GATE 2 | `aa7f8bf`：QA／SECURITY **CONDITIONAL PASS**；PR #31 `c46a6cd`：GATE 2 PASS；`7df1f3a` tree 與 `c46a6cd` 相同。條件＝M-01、M-03 實測 | 完成 §九 實測並由 SECURITY 於部署後複核；部署前對 `7df1f3a` 留痕 |
 | B4 | `UAT-13` 阻擋 | BLOCKED：政策與揭露未核定 | 取得核定政策文件並消除 `/policy` 佔位 |
 | B5 | `UAT-15` 阻擋 | BLOCKED：未核准部署及演練 | 本變更單核准、完成部署，並完成告警、DB／圖片還原與回滾演練 |
 | B6 | UAT 合成種子資料 | 待備妥；匯入方式待 DEVELOPER 確認 | 備妥合成資料（`SEC-EX` D-2 規格）並確認匯入方式 |
 | B7 | 預檢與再確認 | 未執行 | `Preflight OK` 後由董事長再確認 |
 | B8 | **M-01** Neon 實連 | 未驗證（無 Neon 資源）；SAN 為精確／萬用未知 | §九.1 |
 | B9 | **M-03** 代理網段 | 未驗證（無 Render 服務） | §九.2 或董事長書面接受共桶（E6） |
-| B10 | **OPEN-1** 無 Dockerfile／映像 | 倉內無；Render Free 以 Docker 部署 | 工程部補 Dockerfile PR（§四 #6）；或董事長另指定映像來源 |
+| B10 | **OPEN-1** 無 Dockerfile／映像 | **已關閉**：`infrastructure/Dockerfile.render` 已隨 PR #31 進入 `7df1f3a`（GATE 2 PASS：0 BLOCKER／0 HIGH／0 MEDIUM）；映像尚未實際建置 | 無（映像建置與 Render 服務設定屬部署前作業，【待董事長核准後執行】） |
 | B11 | **E4** UAT 存取限制 | **已裁決**（`t649s2733` 方案 A）：免費版 Cloudflare Zero Trust Access（Email OTP）＋`noindex`；設定尚未建立，後端 API 直連路徑之涵蓋方式待確認（§十二.3） | 建立 Access 應用與政策、設定 `noindex` 並驗證未登入被拒（【待董事長核准後執行】） |
-| B12 | 變更單新基線核准 | 簽核欄 `CHAIRMAN-APPROVED b2564cd` 空白 | 董事長簽核 |
+| B12 | 變更單新基線核准 | 簽核欄 `CHAIRMAN-APPROVED 7df1f3a` 空白 | 董事長簽核 |
 
 ---
 
@@ -320,7 +324,7 @@
 | C-20 | 商城跨域與 CORS | BLOCKER | **PASS（程式）** | `SecurityConfig.java` L46–62：僅 `/api/v1/**`，精確 HTTPS origin、`allowCredentials=false`（L56）、方法 GET／POST／PUT／DELETE、標頭 Authorization／Content-Type／Accept；FORMAL 誤填拒絕；`CloudIngressTest` 3/3。實機 OPTIONS 待 G7 |
 | C-22 | 後台同源代理 | BLOCKER | **CONDITIONAL（同 C-19）** | 後台 `NEXT_PUBLIC_ADMIN_API_BASE=https://<render-host>`（不加 `/api`，runbook 方案 B 第 6 點），跨域 Bearer、`credentials:"omit"`（`admin/src/lib/api/client.ts` L195） |
 
-**結論：v2 之 8 項 BLOCKER 於 `b2564cd` 全數降級（0 項程式面 BLOCKER）；其中 C-02／C-09 轉為治理已接受＋須實測，C-10／C-18／C-20 程式面已解，C-17／C-19／C-22 為 CONDITIONAL。剩餘風險集中於 M-01、M-03、Render 無 Dockerfile（OPEN-1）、UAT 存取限制（E4）與 Workers Free 額度實測。**
+**結論：v2 之 8 項 BLOCKER 於 `b2564cd` 全數降級（0 項程式面 BLOCKER）；其中 C-02／C-09 轉為治理已接受＋須實測，C-10／C-18／C-20 程式面已解，C-17／C-19／C-22 為 CONDITIONAL。剩餘風險集中於 M-01、M-03 與 Workers Free 額度實測。**
 
 ### 6.2 其餘項目（v2 CONDITIONAL／PASS 之延續與新增）
 
@@ -333,7 +337,7 @@
 | C-06 | 非 superuser 角色 | CONDITIONAL | `configuration-reference.md`：勿授 superuser；Neon 預設 owner 角色權限較高，須另建受限應用角色（Flyway 仍需自有 schema DDL 權限）。待 Neon 登入後確認 |
 | C-07 | Flyway 與端點 | CONDITIONAL | 單一 `LITTLEME_DB_URL` 供 Flyway／JPA／預檢共用（`DatabaseTls.dataSource` L53–68）。Neon 官方：需單一連續工作階段之作業（如遷移）宜用 direct；故 UAT 預設 **direct** 端點，pooler 僅作 M-01 附加驗證 |
 | C-08 | Neon 暫停與備份 | CONDITIONAL | Neon Free 閒置約 5 分鐘暫停、喚醒延遲（舊倉查核）；回溯窗口有限、無排程備份，與 `backup-and-restore.md` L3 要求有落差，須 DBA 另定演練；喚醒延遲可能造成預檢逾時 |
-| C-11 / OPEN-1 | 建置與映像 | **OPEN** | 倉內無 Dockerfile（`git ls-files` 無命中）；runbook 方案 B 第 2 點稱「已核准的 Java 21 執行映像」但無出處。須工程補件（§四 #6） |
+| C-11 / OPEN-1 | 建置與映像 | **已關閉（v3.2）** | `7df1f3a` 已含 `infrastructure/Dockerfile.render`（多階段：Maven 3.9.11／Temurin 21 建置 → Temurin 21 JRE；非 root `10001:10001`；jar 0444）與根目錄 `.dockerignore`；PR #31 GATE 2 PASS。映像尚未實際建置，Render 線上建置未驗 |
 | C-12 | 512 MB 記憶體 | CONDITIONAL | Render Free 0.1 CPU／512 MB；Spring Boot 4.2＋Flyway＋Hikari 之啟動與負載須實測（`SEC-EX` 未涵蓋）；Hikari 池大小預設值對 Neon Free 連線上限之影響併測 |
 | C-13 | JWT PEM 唯讀掛載 | CONDITIONAL | `JwtKeyConfig.java` L30–31、L45：路徑讀取、PKCS#8／SPKI、≥2048 bits 且成對，否則啟動失敗；以 Render Secret Files 掛載 |
 | C-14 | Render 15 分鐘休眠冷啟動 | CONDITIONAL | 喚醒約 1–3 分鐘；不得以 keepalive 規避（舊倉查核）；影響驗收體驗非資安 |
@@ -353,9 +357,9 @@
 | 判定 | 數量 | 項目 |
 |---|:-:|---|
 | BLOCKER（程式面） | **0** | v2 之 8 項已全數降級 |
-| OPEN | 1 | C-11／OPEN-1 無 Dockerfile（C-24、N-01 已由董事長裁決，待執行設定） |
+| OPEN | **0** | 無（C-11／OPEN-1 已由 PR #31 補齊；C-24、N-01 已由董事長裁決，待執行設定） |
 | CONDITIONAL | 19 | C-01、C-03、C-04、C-05、C-06、C-07、C-08、C-09、C-12、C-13、C-14、C-15（M-03）、C-16、C-17、C-19、C-22、N-02、N-03、N-05 |
-| PASS／PASS（程式） | 7 | C-02、C-10、C-18、C-20、C-21、C-23、N-04（C-15 程式面亦通過） |
+| PASS／PASS（程式） | 8 | C-02、C-10、C-11、C-18、C-20、C-21、C-23、N-04（C-15 程式面亦通過） |
 
 ---
 
@@ -424,7 +428,7 @@
 |---|:-:|---|
 | 帳號／workspace／服務清單 | **MISSING**（無法讀取） | 無 CLI／token／connector；需董事長登入 |
 | 舊 API `littleme-api-uat.onrender.com` | 無回應 | 探測 20 秒 HTTP 000，無法區分冷啟動、已刪除或封鎖 |
-| 新服務所需 Dockerfile／映像 | **MISSING**（OPEN-1） | `b2564cd` 無 Dockerfile |
+| 新服務所需 Dockerfile／映像 | READY（倉內定義） | `7df1f3a` 含 `infrastructure/Dockerfile.render`（PR #31，GATE 2 PASS）；映像尚未建置，box 無 `docker` |
 | Secret Files（CA、JWT 金鑰對） | NOT CREATED | 金鑰尚未產生 |
 | 免費額度（750 小時／月、5 GB 出站）剩餘 | 未查 | 舊倉查核為 12/05 資料，不可沿用 |
 
@@ -443,8 +447,8 @@
 | 項目 | 狀態 |
 |---|:-:|
 | `SEC-EX-LM-UAT-001` 簽核 | READY（已核准） |
-| `release/uat@b2564cd` 晉升 | READY（已推送遠端，OPS 唯讀核對 `git ls-remote`） |
-| 變更單新基線核准（`CHAIRMAN-APPROVED b2564cd`） | MISSING |
+| `release/uat@7df1f3a` 晉升 | READY（已推送遠端，OPS 唯讀核對 `git ls-remote`） |
+| 變更單新基線核准（`CHAIRMAN-APPROVED 7df1f3a`） | MISSING |
 | UAT 合成種子資料與匯入方式 | MISSING |
 | JWT 金鑰對、PII 兩把金鑰、DB 密碼（UAT 專用） | NOT GENERATED（須於受控環境產生，只存 Render Secret 與受控 Drive） |
 | 實機驗證用 jar（`mvn clean package` 自 `b2564cd`） | NOT BUILT（可於 box 建置；非部署） |
@@ -532,9 +536,9 @@
 | D-06 | 實測責任 | 已定義 | 指派 DEVELOPER／DBA 執行 §九並回填 | ＿＿ |
 | D-07 | UAT 網址形式 | **已關閉** | 採免費 `*.workers.dev`／`*.pages.dev` 新名稱 `littleme-storefront-uat`、`littleme-admin-uat` 並行部署比對 | **`t649s2729` 方案 C（2026-12-13）** |
 | D-08 | 替代路徑 | 降級為備案 | 若 M-01 因 SAN 失敗，是否改採自管 PG 17（私網）之備案 | ＿＿ |
-| D-09 | Dockerfile／映像 | **新增（OPEN-1）** | 授權工程部補 Dockerfile PR 並走 GATE 2 | ＿＿ |
+| D-09 | Dockerfile／映像 | **已關閉** | 工程部已補 `infrastructure/Dockerfile.render`（PR #31），GATE 2 PASS | **PR #31 已完成並經 `t652s2751` 方案 A 核准推進** |
 | D-10 | SEC-EX E3–E7 逐項確認 | **新增** | 確認 E3–E7、有效期起算日 | ＿＿ |
-| D-11 | 變更單新基線核准 | **新增** | 於簽核欄簽 `CHAIRMAN-APPROVED b2564cd` | ＿＿ |
+| D-11 | 變更單新基線核准 | **新增** | 於簽核欄簽 `CHAIRMAN-APPROVED 7df1f3a` | ＿＿ |
 | D-12 | 舊 12/10 UAT 資源處置 | **已關閉** | 舊資源（`xk-little-me-uat-shop`、`xk-little-me-uat-admin`）暫時保留不刪 | **`t649s2729` 方案 C（2026-12-13）** |
 
 ---
@@ -584,10 +588,27 @@
 
 | 類別 | 項目 |
 |---|---|
-| 待裁決 | D-02（E3 殘餘風險逐項確認）、D-03（Workers Free 額度實測授權）、D-04（跨域 CORS 設計接受）、D-06（實測責任指派）、D-08（M-01 失敗時之備案，僅在觸發時）、D-09（授權工程部補 Dockerfile PR）、D-10（SEC-EX E3–E7 逐項確認與有效期起算）、D-11（變更單新基線 `CHAIRMAN-APPROVED b2564cd` 簽核） |
-| 已關閉 | D-01（SEC-EX 已核准）、D-05（`t649s2733` 方案 A）、D-07 與 D-12（`t649s2729` 方案 C） |
+| 待裁決 | D-02（E3 殘餘風險逐項確認）、D-03（Workers Free 額度實測授權）、D-04（跨域 CORS 設計接受）、D-06（實測責任指派）、D-08（M-01 失敗時之備案，僅在觸發時）、D-10（SEC-EX E3–E7 逐項確認與有效期起算）、D-11（變更單新基線 `CHAIRMAN-APPROVED 7df1f3a` 簽核） |
+| 已關閉 | D-01（SEC-EX 已核准）、D-09（PR #31 `Dockerfile.render`，`t652s2751` 方案 A）、D-05（`t649s2733` 方案 A）、D-07 與 D-12（`t649s2729` 方案 C） |
 | 待登入 | Neon、Render、Cloudflare（含啟用免費版 Zero Trust） |
 | 待提供 | §10.2 P-1～P-8、P-10（Access 允許清單與有效期） |
 | 待實測 | M-01、M-03、`preflight.sh`（§九） |
 
 ---
+
+---
+
+## 十三、董事長核准補記（2026-12-13 `t652s2751` 方案 A，v3.2）
+
+| 項目 | 內容 |
+|---|---|
+| 核准 | **CHAIRMAN-APPROVED**（2026-12-13，卡片 `t652s2751` 方案 A）：核准 `SEC-EX-LM-UAT-001` 綁定 Head 由 `aa7f8bf` 更新至 **`c46a6cd`** |
+| 新綁定 Head | `c46a6cda1024bf18fe7e5dde634aa279a2177ca9`（`release/dev`；PR #31 `infrastructure/Dockerfile.render`） |
+| GATE 2 | PR #31：**PASS**，0 BLOCKER／0 HIGH／0 MEDIUM（依董事長核准與總經理派工轉達） |
+| 新 UAT 基線 | `release/uat`7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（tree `4c18304182782710af360292997775d342dfe404`，與 `c46a6cd` 完全相同，`git` 唯讀核對；遠端 `origin/release/uat` 亦為 `7df1f3a`） |
+| 晉升鏈 | `sit`a3bb4b555bd0e1b8a0609dbc3cb388e82147b546` ➔ `release/sit`8d29950fa5acc43a2c07ce1d393fce3bae24756d` ➔ `uat`d1d0d4c0b5963e61da07b56d6037994ab22d62fb` ➔ `release/uat`7df1f3ae37d49ce4a597785253dd7fcab7165d8e`（標準雙父 `--merge`） |
+| Dockerfile 路徑 | `infrastructure/Dockerfile.render`（另有根目錄 `.dockerignore`） |
+| `b2564cd` ➔ `7df1f3a` 差異 | 4 檔：新增 `infrastructure/Dockerfile.render`、`.dockerignore`、`docs/evidence/pr-render-dockerfile-gate1.md`；修改 `docs/deployment/runbook.md`。後端程式、Flyway、`infrastructure/deployment/preflight.sh` 未變動 |
+| 關閉項目 | **OPEN-1**（缺 Dockerfile）已關閉，§六 OPEN 項目 **0**；**D-09** 已關閉（B10 同步關閉） |
+| 文件層觀察（非阻斷） | ① 容器 `ENTRYPOINT` 於啟動時自行執行啟動前檢查並呼叫 `DeploymentCheck`，映像內不含 `preflight.sh` 與 `.env.example`（`.dockerignore` 排除）；§九.3 P1 所述「容器啟動命令內執行 `preflight.sh`」須與 runbook 方案 B 第 4 點（容器每次啟動先檢查必要值並呼叫同一個 `DeploymentCheck`）對齊，由 DEVELOPER／QA 確認兩者檢查範圍一致。② runbook 方案 B 第 1 點新增「（或另核准的 Supabase）」字樣；本單與 `SEC-EX` 之資料庫範圍仍為 Neon Free，若擬改用 Supabase 須另案核准。③ `docs/evidence/pr-render-dockerfile-gate1.md` 為開發者 GATE 1 自驗紀錄，記載「待 QA／SECURITY 獨立 GATE 2 審查」；GATE 2 結果以董事長核准所載為準 |
+| 不變事項 | `SEC-EX` 範圍、有效期、TLS 紅線與 §5 部署前實證（M-01、M-03、CORS、標頭）不變；**實際部署之 `CHAIRMAN-APPROVED 7df1f3a` 簽核仍空白待填**；所有部署步驟【待董事長核准後執行】 |
