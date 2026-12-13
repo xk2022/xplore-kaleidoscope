@@ -20,6 +20,7 @@ source: "XK-DEC-0005"
 | [文件欄位](metadata-schema.md)      | 定義 YAML Frontmatter 的必填與選填欄位格式（`id`、`kind`、`title`、`status` 等）。                                |
 | [AI 使用](ai-usage-policy.md)       | 規範 AI（如 Codex）的讀取權限、事實查核紅線、跨庫（如 `xk-website`）同步與人工升級條件。                          |
 | [資料保護](security-policy.md)      | 規範機密資訊過濾、客戶資料隔離（嚴禁混入個案庫資料）與對外公開邊界。                                              |
+| [專案歷程記錄規範（方案 A）](project-lifecycle-record-standard.md) | `XK-DOC-0077`（草稿【待董事長核准後執行】）：董事長 2026-12-13 核定；規範 Stage 1–2 暫放總部庫、Stage 3 開倉搬移至專案 repo、總部庫薄指標 SSOT、商務與工程分界、總部庫 4 里程碑原則與過渡原則。 |
 | [公司文件存放分工](repository-authority-split.md) | `XK-DOC-0070`：AI 部門團隊派工與日常文件以 `xk2022/company-brain-docs` 為準；開發準則與公司規範以本庫為準（董事長陳祿元 2026-12-11 核准，同日生效）。兩庫衝突時以本庫 `confirmed` 文件為準。 |
 
 ## 導覽與遷移對照
