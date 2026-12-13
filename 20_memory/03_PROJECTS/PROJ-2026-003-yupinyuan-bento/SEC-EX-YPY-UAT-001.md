@@ -1,7 +1,7 @@
 # SEC-EX-YPY-UAT-001｜御品園便當 UAT 免費雲端公網資安例外與補償控制書（【董事長已核准簽署｜待首次部署核准後生效】）
 
 > **【草稿待董事長核准後執行】｜【嚴禁對外寄送】**（部署與對外動作仍須另行核准；本檔僅存總部庫，嚴禁寫入專案倉）
-> 狀態：**CHAIRMAN-APPROVED**（董事長 2026-12-13 於卡片 `t647s2718` 選擇方案 A 簽署）。本檔＝QA／SECURITY 草稿全文（逐字、未刪改，見下方「QA 草稿原文」）＋董事長簽核紀錄＋OPS 生效後作業限制。
+> 狀態：**CHAIRMAN-APPROVED**（董事長 2026-12-13 於卡片 `t647s2718` 選擇方案 A 簽署；並於 `t663s2792` 方案 A 核准將綁定 Head 由 `357e018` 更新至 `c240f9e`，對應 `release/uat@b3083c8`）。本檔＝QA／SECURITY 草稿全文（逐字、未刪改，見下方「QA 草稿原文」）＋董事長簽核紀錄＋OPS 生效後作業限制。
 > 起草者（原文）：XK 品保與資安部｜OPS 彙整：XK 維運商務部（OPS_AGENT）｜彙整日期：2026-12-13（Asia/Taipei，UTC+8）
 
 ## 0. 董事長簽核紀錄（CHAIRMAN-APPROVED）
@@ -14,9 +14,38 @@
 | 資料限制 | **僅合成資料**（QA 原文 §5 D-1～D-5）；零真實個資、零客戶資料、零華威／遠雄資料 |
 | 正式站 | **零降級**：正式站不適用本例外；正式上線前全面撤銷本例外並留證（QA 原文 §8-4） |
 | M-02 書面接受 | **董事長書面接受 M-02**：Render／Cloudflare 最後一跳 CIDR 無法證實時，UAT 採**共桶限流**（稽核 IP 失真、`TRUSTED_GATEWAY_CIDRS=""` 不信任任何代理） |
-| 程式基線 | `xk2022/xk-app-yupinyuan-ordering` `release/uat` **`fd4d9f72caf673735b568a18e924636bdcbe3fd8`** |
+| 程式基線 | `xk2022/xk-app-yupinyuan-ordering` `release/uat` **`b3083c8c072c08d6c361ff86a5e61804ff1a173a`**（現行；前一基線 `fd4d9f72caf673735b568a18e924636bdcbe3fd8`，見 §0.0.1） |
 | 晉升鏈（全 SHA） | `aa0703a28d82647066bce4c9fce95b9443fbaf12`（release/dev 併入 `357e018`）➔ `release/sit@122f2c8f56b5a0e78fe80d387921294a687babe9` ➔ `uat@eb713fdc7f8a9915b52fe6fee328c56c5ba2c0a9` ➔ `release/uat@fd4d9f72caf673735b568a18e924636bdcbe3fd8`（標準雙父 merge，提交說明含 `CHAIRMAN-APPROVED t647s2718; SEC-EX-YPY-UAT-001 signed`） |
 | 與 QA 複驗 Head 關係 | QA GATE 2 複驗對象 `357e0188739f026074096f42e803a274bf0203af`（PR #20 `84d795478b53e3487db51b5f2a8fe550060fce58`）；OPS 唯讀核對：**`fd4d9f7` 與 `357e018`／`aa0703a`／`122f2c8`／`eb713fd` 的 git tree 皆為 `07f69d06bb4ba122f2b6a950d0bbffef254cc52b`**（內容位元組級相同；僅 merge 拓撲不同）。QA 原文 §8-3 要求「Head 變動須重新複驗」——建議 SECURITY 對 `fd4d9f7` 出具一行確認（tree 同一性），由總經理轉呈 |
+
+### 0.0.1 綁定 Head 更新紀錄（CHAIRMAN-APPROVED `t663s2792` 方案 A，2026-12-13）
+
+| 欄位 | 內容 |
+|---|---|
+| 簽核紀錄 | **CHAIRMAN-APPROVED `t663s2792`**（2026-12-13，Asia/Taipei；方案 A）：核准本例外綁定 Head 由 `357e018` 更新至 **`c240f9e`**，並同步更新 D-2 合成資料筆數說明 |
+| 新綁定 Head | `xk2022/xk-app-yupinyuan-ordering` `release/dev` **`c240f9e68f26477ec7d68afa6e7b364d964f28c6`**（PR #21 `D-08`：UAT 合成資料擴充） |
+| 對應部署基線 | `release/uat` **`b3083c8c072c08d6c361ff86a5e61804ff1a173a`** |
+| 晉升鏈（全 SHA，標準雙父 merge） | `sit@4e6cc541dbb483393c88d7dd4173f239f06c4334` ➔ `release/sit@8a0e76ef9bd5ea0ffe5c1146f54775f9ee43c836` ➔ `uat@9207f7b7456616742e14a9963deef0b877f09c9b` ➔ `release/uat@b3083c8c072c08d6c361ff86a5e61804ff1a173a` |
+| 內容同一性 | OPS 唯讀核對：`c240f9e／4e6cc54／8a0e76e／9207f7b／b3083c8` 之 git tree 皆為 `0b3281a735bf92efc26e07186f8dd7081d262397`（內容相同，僅 merge 拓撲不同） |
+| GATE 2 | QA／SECURITY 增量 GATE 2（`c240f9e`，對照 `357e018`）：**QA PASS；SECURITY CONDITIONAL PASS；BLOCKER 0／HIGH 0／MEDIUM 0**，LOW 3（註記／文件，不阻擋）。SECURITY 條件＝本例外綁定 Head 須更新，已由本紀錄完成 |
+| 前次綁定 | `357e0188739f026074096f42e803a274bf0203af`（`release/uat@fd4d9f7`，tree `07f69d06…`）→ 由本紀錄取代 |
+| `fd4d9f7..b3083c8` 差異 | 8 檔、+401／−16：`UatCatalogRunner`、新增 `UatOrders／UatGroupOrders／security/UatSeed`、測試 2 檔、Runbook 方案 A 步驟 5、`docs/evidence/pr-d08-uat-seed-gate1.md`；前端、Flyway V1–V6、`application.yml`、`check-release.py`、`ReleaseGuard` 本體、`sca-exceptions.md` 未變動 |
+| 不變條件 | 30 日有效期（自首次部署核准日起算）、僅合成資料、正式站零降級、M-02 書面接受、TLS 紅線，均不變；**實際部署仍須另有 `CHAIRMAN-APPROVED b3083c8`（變更單簽核欄 H）** |
+
+#### 0.0.2 D-2 合成資料筆數說明（更新後現行版本）
+
+QA 原文 §5 D-2（下方逐字稿）所述「UAT 種子僅 `UatCatalogRunner` 之 1 分類＋1 餐點」為 `357e018` 當時狀態，**自本紀錄起以下列現行說明為準**（仍為純合成、僅 UAT、限全新隔離庫）：
+
+| 項 | 現行說明（`c240f9e／b3083c8` 程式碼唯讀核對） |
+|---|---|
+| 目錄 | **3 分類**（合成燒臘／海味／蔬食）、**12 品項**（名稱皆以「合成」開頭；其中 1 項售完、1 項下架） |
+| 供應量 | 每品項 **14 天**合成供應量（上架品項 50；售完／下架為 0） |
+| 一般訂單 | **200 筆**，輪替涵蓋 `OrderStatus` 各狀態；合成顧客名「合成顧客N」、虛構測試手機序列 `09000000xx` |
+| 團訂 | **20 筆**，輪替涵蓋 `GroupOrderStatus` 各狀態 |
+| 啟用條件 | `@UatSeed`：`@Profile("uat")`＋`UAT_PAAS_ENABLED` 與 `UAT_SEED_ENABLED` 皆為 `true`＋`ReleaseGuard.isUat`；須有啟用中 OWNER |
+| 冪等 | 已有分類、品項、一般訂單或團訂即**整批跳過**（含舊版單品目錄，不補灌、不清庫；QA LOW-01） |
+| 限制 | 不開店、不啟用付款、不發通知；價格、付款代碼與時段皆為測試占位；**嚴禁真實資料與正式備份匯入** |
+| 證據 | `docs/evidence/pr-d08-uat-seed-gate1.md`：分類／品項 3／12、一般訂單 200（8 種狀態）、團訂 20（9 種狀態）、通知 0；重啟兩次摘要一致 |
 
 ### 0.1 QA 原文 §7 拍板項（E1～E7）紀錄
 
@@ -25,7 +54,7 @@ OPS 僅依總經理轉述之董事長簽核內容記錄；**未逐項明示者�
 | 項 | 內容（摘要） | 簽核狀態（2026-12-13） | 備註 |
 |---|---|---|---|
 | E1 | 核准本例外、30 日、金鑰輪替 7 日及 UAT 結束時 | **已核准**（`t647s2718` 方案 A） | 30 日自首次部署核准日起算；輪替週期 7 日建議是否採用待確認 |
-| E2 | `SCA-EX-001` 控制 #4 於 UAT 公網 Neon 之重新風險接受 | **已核准**（隨本例外；僅 UAT、僅合成資料、正式站不適用） | `docs/security/sca-exceptions.md` 於 fd4d9f7 未更新，建議另提文件 PR（見變更單 §7.2 N-05） |
+| E2 | `SCA-EX-001` 控制 #4 於 UAT 公網 Neon 之重新風險接受 | **已核准**（隨本例外；僅 UAT、僅合成資料、正式站不適用） | `docs/security/sca-exceptions.md` 於 b3083c8 仍未更新，建議另提文件 PR（見變更單 §7.2 N-05） |
 | E3 | Neon Free 無 pg_hba 檢視／可能無 IP 允許清單、Render Free 無固定出口 IP 之殘餘風險 | 待確認（未逐項轉述） | 列變更單 §10.3 D-01 |
 | E4 | UAT 存取限制（Cloudflare Access／來源限制／受邀測試者）與安全標頭責任 | **已拍板**（董事長 2026-12-13 卡片 `t649s2733` 方案 A）：採免費 **Cloudflare Zero Trust Access**，僅限董事長與指定客戶之 Email OTP 登入，並阻擋搜尋引擎索引（`noindex`）；**實際設定仍【待董事長核准後執行】**，名單 Email 不入檔（僅留 Drive／保管庫索引） | 範圍限前台 Workers／後台 Pages；Render API 為 Bearer＋CORS 白名單，不在 Access 範圍（殘餘風險併 E3）；細節見變更單 §10.3 D-02 |
 | E5 | **M-02 共桶限流書面接受** | **已核准（書面接受）** | QA 報告以「草稿 E6」稱之，與原文 §7 編號 E5 不一致；以原文 §7 為準 |
@@ -36,7 +65,7 @@ OPS 僅依總經理轉述之董事長簽核內容記錄；**未逐項明示者�
 
 | 欄位 | 內容 |
 |---|---|
-| 生效條件 | ① 首次部署另有董事長核准（`CHAIRMAN-APPROVED fd4d9f7` 部署核准，變更單 §1.1-H）；② QA 原文 §6 部署前實證全部完成並由 SECURITY 複核；任一未成立，**不得開公網入口** |
+| 生效條件 | ① 首次部署另有董事長核准（`CHAIRMAN-APPROVED b3083c8` 部署核准，變更單 §1.1-H）；② QA 原文 §6 部署前實證全部完成並由 SECURITY 複核；任一未成立，**不得開公網入口** |
 | 生效日（Asia/Taipei） | **（待首次部署核准日填入）** |
 | 到期日（生效日＋30 日） | **（待填）**——到期即自動視為失效；延長須重新簽核（QA 報告 L-04：程式無自動到期檢查，須由 OPS 於行事曆設置到期與 T-7 日提醒，並由董事長核准後方可延長） |
 | 提前失效條件 | 發現真實資料、Head／旗標邏輯變動、`SCA-EX-001` 觸發升版、任一 TLS 紅線無法達成（QA 原文 §5 D-5 及 §8） |
@@ -55,8 +84,8 @@ OPS 僅依總經理轉述之董事長簽核內容記錄；**未逐項明示者�
 
 | 角色 | 簽核 | 日期 |
 |---|---|---|
-| 董事長（陳祿元） | ☑ 核准（`t647s2718` 方案 A；30 日、僅合成資料、正式站零降級、書面接受 M-02） | 2026-12-13 |
-| XK SYSTEM 總經理（呈報） | 已晉升基線至 `release/uat@fd4d9f7` | 2026-12-13 |
+| 董事長（陳祿元） | ☑ 核准（`t647s2718` 方案 A；30 日、僅合成資料、正式站零降級、書面接受 M-02）<br>☑ 核准綁定 Head 更新至 `c240f9e`（`t663s2792` 方案 A） | 2026-12-13 |
+| XK SYSTEM 總經理（呈報） | 已晉升基線至 `release/uat@fd4d9f7`，其後至 `release/uat@b3083c8` | 2026-12-13 |
 | 品保與資安部（起草，未批准） | 原文 Head `357e018`；建議補 `fd4d9f7` tree 同一性確認 | 2026-12-13 |
 | 維運商務部（彙整） | 彙整紀錄，未代為簽核 | 2026-12-13 |
 
