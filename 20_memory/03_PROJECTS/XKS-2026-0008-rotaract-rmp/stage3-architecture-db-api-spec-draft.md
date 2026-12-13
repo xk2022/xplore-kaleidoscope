@@ -3,19 +3,32 @@ title: Stage 3 系統架構／DB／API 設計規格書草稿 — 扶青管理與
 project: XKS-2026-0008-rotaract-rmp (XKS-2026-0008)
 doc_id: S3-ARCH-1
 template: 11_templates/stage3-architect-mandatory-architecture-template.md（XK-TPL-ARCH-STAGE3-SPEC）
-status: draft
-version: v0.1
+status: draft（v1.1 修訂版，待 QA／SECURITY 複驗）
+version: v1.1
 created_at: 2026-12-13
+revised_at: 2026-12-13
 author: ARCHITECT_AGENT（XK 系統架構部）
-base_commit: xplore-kaleidoscope main@3597276（含 PR #85、#86）
-location: xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/（新專案倉開立後移入新倉 docs/，總部庫僅留索引）
+base_commit: xplore-kaleidoscope main@e0f2961（含 PR #85、#86、#88、#89）；v0.1 基準為 main@3597276
+revision_scope: 2026-12-13 董事長定案（關閉 QA/SECURITY MEDIUM-01～05）；D-01～D-28 定案；銜接 L1 公司底座
+location: xplore-kaleidoscope/20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/（新專案倉 https://github.com/xk2022/xk-app-rmp〔Private〕已建立；本檔經 QA／SECURITY 複驗後移入新倉 docs/architecture/，總部庫僅留索引）
 visibility: internal
 ---
 
 # 系統架構與資料庫設計規格書（Stage 3 草稿）— 扶青管理與活動系統（RMP）
 
+## 版本修訂摘要（v1.1｜2026-12-13 董事長定案：關閉 QA/SECURITY MEDIUM-01～05）
+
+| 編號 | 議題 | v1.1 修訂落點 | 狀態 |
+| :-: | :--- | :--- | :--- |
+| MEDIUM-01 | 分區／扶青社組織層隔離 | §4.6 組織層 `actorScope` 查詢強制規則與跨社讀寫隔離矩陣；§4.7 同租戶跨社 IDOR 負向測試矩陣（CI 必過） | 設計已補，待 QA／SECURITY 複驗 |
+| MEDIUM-02 | 訪客報名（採方案 B：Phase 1 保留免登入） | §3.7 訪客驗證（Email OTP＋一次性動作令牌）、取消、匯款回報、GDPR 驗證匯出／刪除之完整契約；§3.2／§3.3 新增資料表；§7.5 限流 | 設計已補，待 QA／SECURITY 複驗 |
+| MEDIUM-03 | 反向代理真實 IP | §7.6 `ClientIpResolver` 與受信代理清單規則、XFF 防偽造、整合測試驗收案例 | 設計已補，待 QA／SECURITY 複驗 |
+| MEDIUM-04／05 | GDPR（採方案 A，與設計部 PR #88 一致） | §5.2／§5.3 刪除申請撤回端點與 `WITHDRAWN` 狀態（DB `CHECK`、§2.4 狀態圖）、本人自助申請與 15 分鐘一次性下載令牌 | 設計已補，待 QA／SECURITY 複驗 |
+| D-01～D-28 | 一次拍板清單 | §十一 全數更新為「2026-12-13 董事長核定定案」；新倉 `xk2022/xk-app-rmp`（Private）已建立 | 已定案 |
+| L1 底座 | 以扶青 RMP 為第 3 案同步抽出 L1 公司底座 | §1.6 `xk-base`／`xk-upms`（含選配 `xk-upms-tenant`）／`xk-adm`／`xk-ops-template` 對位、快照鎖 SHA 引用策略與開倉落地順序；§3.5 錯誤碼改採語意字串碼 | 已定案（對位差異列 ADR 待決） |
+
 > **狀態：草稿（DRAFT）｜ARCHITECT 不自審、不自留 PASS**｜待 `SECURITY_AGENT`／`QA_AGENT` 獨立架構安檢、GM 對齊凍結版 PRD 審查，以及董事長就 §十一「一次拍板清單」裁示後，始得升版凍結並交付 `DEVELOPER_AGENT` 拆卡。
-> **R2 落點說明**：依公版與 `XK-DEC-0009` R2，本規格書最終應置於專案獨立程式倉 `docs/`；因新專案倉尚未開立（倉名待拍板，見 D-12），本草稿暫存總部庫個案資料夾，新倉開立後一次移入新倉 `docs/architecture/`，總部庫改留索引，不雙頭維護。
+> **R2 落點說明**：依公版與 `XK-DEC-0009` R2，本規格書最終應置於專案獨立程式倉 `docs/`；新專案倉 `xk2022/xk-app-rmp`（Private）已於 2026-12-13 建立（D-12 定案），本檔仍暫存總部庫個案資料夾，待 QA／SECURITY 複驗後一次移入新倉 `docs/architecture/`，總部庫改留索引，不雙頭維護（移入屬管理授權動作，見 §十二 B-07）。
 > **依據**：同資料夾 `stage1-audit-and-prd-draft.md`（PRD v0.2，含第五節 ARCHITECT `PASS（附條件）`）、`stage1-intake-6plus3-form.md`（v1.1）、`project-initiation-assessment.md`（v0.2）、`stage1-source-audit-summary.md`（v0.2）；公版 `11_templates/stage3-architect-mandatory-architecture-template.md`；`XK-DOC-0048` §2.1 專案類型目錄適用表。
 > **資安聲明（`XK-DOC-0023` 方案 B）**：本檔零憑證、零帳密、零 Token、零真實個資、零報價／毛利／合約金額、零特定雇主或客戶資料；範例皆為合成資料（合成地區甲／乙、合成社友 A001）；主機、網段與金鑰一律以 `<佔位符>` 表示。
 > **範圍界線**：本檔為架構與契約設計，不含業務程式全碼、不含開發卡拆分；SQL 片段僅為資料庫政策範本，供 Stage 4 依 Flyway 規範落地。
@@ -26,7 +39,8 @@ visibility: internal
 
 - **專案名稱**：扶青管理與活動系統（Rotaract Management Platform, RMP）
 - **專案任務編號**：`XKS-2026-0008`
-- **目標專案 Repo**：待董事長確認（ARCHITECT 建議 `xk2022/xk-app-rmp`；不可沿用任何舊倉名稱與內容，見 §八與 D-12）
+- **目標專案 Repo**：`xk2022/xk-app-rmp`（Private；2026-12-13 董事長定案並已建立；從零建倉，不可沿用任何舊倉名稱與內容，見 §八與 D-12）
+- **文件版本**：v1.1（2026-12-13，關閉 MEDIUM-01～05、D-01～D-28 定案、銜接 L1 底座）
 - **對應 PRD 路徑**：`20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/stage1-audit-and-prd-draft.md`（v0.2，**尚未凍結**；凍結後於新倉 `docs/prd.md` 留鏡像）
 - **主責架構師**：`ARCHITECT_AGENT`｜**更新日期**：2026-12-13
 
@@ -90,7 +104,7 @@ visibility: internal
 | **後端語言與框架** | **Java 21 + Spring Boot 4.2.x**（OSS 支援至 2027/12/31） | `Controller -> Service -> Repository` 分層；Spring Data JPA 為主，報表以 JDBC 唯讀查詢；版本由 Spring Boot BOM 管理 |
 | **主力資料庫** | **PostgreSQL 17.x**（Flyway Schema 版控，§1.5） | 強制 DB TLS（§1.4）；嚴禁程式內明文硬編碼帳密；擴充 `btree_gist`（期間排除約束） |
 | **快取／輔助元件** | Phase 1：**無 Redis**（單實例；Caffeine 本機快取＋Bucket4j 本機限流）；多實例時升級 Redis（D-26） | 工作階段撤銷於單實例同步驅逐快取；多實例時以 PostgreSQL `LISTEN/NOTIFY` 或 Redis Pub/Sub 廣播 |
-| **共用骨架匯入** | **預設不直接匯入舊版共用模組 JAR**；依 `06_engineering/shared-module-inventory.md` 評估後於 D-11 定案（引入／抽離／自建） | 若引入須記錄來源倉、分支與 SHA，且僅限對齊 Spring Boot 4.2.x 之版本；**不得引入任何 RMP 舊倉程式** |
+| **共用骨架匯入** | **2026-12-13 定案（D-11）：以 RMP 為第 3 案同步抽出 L1 公司底座**（`xk-base`／`xk-upms`＋選配 `xk-upms-tenant`／`xk-adm`＋`xk-ops-template`），初期以**原始碼快照鎖定 Commit SHA** 引用，跑穩後升 GitHub Packages＋Maven BOM／npm；細節見 §1.6 | 引用須記錄來源倉、SHA 與模組版本；禁止浮動分支引用；**不得引入任何 RMP 舊倉程式**（N-5） |
 | **API 文件** | springdoc-openapi（OpenAPI 3.1），UAT／PROD 關閉 Swagger UI 公開存取 | 契約變更依 `XK-DOC-0040` |
 | **測試** | JUnit 5、Testcontainers（PostgreSQL 17）、ArchUnit、Spring Security Test、Playwright | §4.5 RLS 驗證矩陣為 Stage 4 必測 |
 
@@ -107,8 +121,9 @@ visibility: internal
 | `appointment` | 職務、任派、候任、交接、歷屆服務紀錄 | `positions`、`appointments` |
 | `event` | 活動生命週期、可見性、名額 | `events`、`event_translations` |
 | `registration` | 報名、候補、人工付款確認、簽到 | `registrations`、`payments`、`payment_events`、`attendances` |
+| `guest` | 訪客（免登入）Email 驗證、一次性動作令牌、訪客取消／匯款回報／GDPR 請求（§3.7） | `guest_verification_challenges`、`guest_action_tokens`、`guest_privacy_requests` |
 | `todo` | 站內待辦最小版（WF-08） | `todo_items` |
-| `privacy` | 同意紀錄、匯出、刪除／去識別化 | `privacy_consent_records`、`privacy_export_jobs`、`privacy_erasure_requests`、`privacy_erasure_tenant_reviews` |
+| `privacy` | 同意紀錄、匯出、刪除／去識別化 | `privacy_consent_records`、`privacy_export_jobs`、`privacy_export_download_tickets`、`privacy_erasure_requests`、`privacy_erasure_tenant_reviews` |
 | `audit` | 租戶稽核與平台稽核（append-only） | `audit_logs`、`platform_audit_logs` |
 | `shared` | 租戶上下文、加密、錯誤碼、冪等鍵、限流 | `idempotency_keys` |
 | `bizmap`／`transfer`（Phase 2 預留） | 扶青地圖、三段式轉社 | §九（Phase 1 不建表） |
@@ -125,12 +140,14 @@ visibility: internal
 | **帳號停用立即撤銷** | JWT 內含 `sid`（工作階段 ID）與 `sv`（帳號 `security_version`）；每次請求驗證 `sid` 有效且 `sv` 一致（Caffeine 快取，停用／改密碼／登出時同步驅逐）；停用帳號 → `security_version + 1`＋全部 `auth_sessions` 標記 `REVOKED` → 下一個請求即 401，不等 JWT 到期 |
 | 密碼 | Argon2id（參數依 OWASP 建議並以基準測試定案）；最小長度 12、阻擋常見弱密碼清單 |
 | 登入保護 | 帳號＋來源 IP 雙維度失敗計數，漸進延遲與暫時鎖定；錯誤訊息不揭露帳號是否存在 |
-| Rate Limiting | Bucket4j；預設值見 §7.5，最終值 D-21 |
+| Rate Limiting | Bucket4j；預設值見 §7.5，最終值 D-21；限流鍵一律取自 `ClientIpResolver`（§7.6），禁止直接讀取 `getRemoteAddr()` 或 `X-Forwarded-For` |
+| **組織層授權（MEDIUM-01）** | 租戶 RLS 之上再加一層「分區／社」`actorScope` 強制規則（§4.6）；同租戶跨社 IDOR 負向測試矩陣（§4.7）為 CI 必過門檻 |
+| **訪客免登入操作（MEDIUM-02）** | 訪客取消、匯款回報、GDPR 匯出／刪除一律須 Email OTP 驗證＋一次性動作令牌（§3.7），嚴禁僅憑報名編號或手機號操作 |
 | 防機器人 | 註冊、訪客報名、密碼重設請求強制驗證碼（供應商 D-22，金鑰佔位） |
 | CSRF | API 採 Bearer Access Token；Refresh Cookie 端點加 `SameSite=Strict`＋Origin 檢查＋雙重提交 CSRF Token |
 | **敏感欄位應用層加密** | **AES-256-GCM**（每筆隨機 96-bit IV、AAD 綁定 `tenant_id`＋資料表＋欄位＋列 ID）；信封加密：資料金鑰（DEK）以 KMS 主金鑰（佔位 `kms://rmp/<env>/pii-kek`）包裹；欄位存 `key_version` 支援輪替；需查詢之欄位（Email）另存 **HMAC-SHA256 盲索引**（獨立金鑰） |
 | 加密範圍 | 帳號 Email、姓名、電話、生日、訪客聯絡資料、匯款回報末五碼、匯出檔；稽核日誌僅存化名識別碼 |
-| 日誌 | 結構化 JSON 日誌；個資欄位遮罩器；禁止記錄 Token、Cookie、Authorization 標頭 |
+| 日誌 | 結構化 JSON 日誌；個資欄位遮罩器；禁止記錄 Token、Cookie、Authorization 標頭，亦不得記錄 `X-Guest-Action-Token`、`X-Export-Ticket`、OTP 與原始 IP（僅存 HMAC 化名） |
 | 標頭與傳輸 | 全站 HTTPS（TLS 1.2+，建議 1.3）、HSTS、CORS 僅允許同源前端網域 |
 
 ### 1.4 PostgreSQL 17.x DB TLS 強制組態（禁止回退明文）
@@ -154,6 +171,63 @@ visibility: internal
 5. **資料遷移**：租戶資料回填以逐租戶交易、設定租戶上下文後執行；禁止以 superuser 或 `BYPASSRLS` 繞過。
 6. **種子資料**：遷移僅含權限目錄與系統字典；合成測試資料只存在於測試資源與 UAT 專用種子。
 7. **向後相容**：破壞性變更採「擴充 → 雙寫／回填 → 收斂」三步，對應 `XK-DOC-0040`。
+
+### 1.6 L1 公司底座銜接（2026-12-13 董事長定案：以扶青 RMP 為第 3 案實戰驗證，同步抽出 L1）
+
+**1.6.1 董事長定案摘要（本案適用）**
+
+| 議題 | 定案 | 對本規格之影響 |
+| :--- | :--- | :--- |
+| L1／L2 抽離時機（方案 B） | 以扶青 RMP 當第 3 案，同步抽出 L1 公司底座；L2 行業模板待同業第 3 案再抽 | RMP 不再「預設自建」共用底座，改為 L1 首位消費者與驗證者（D-11） |
+| 套件發佈（方案 C） | 初期快照鎖定 Commit SHA；跑穩後升 GitHub Packages＋Maven BOM／npm | §1.6.3 引用策略 |
+| 統一錯誤碼（方案 B） | 全公司採語意字串碼（如 `AUTH_TOKEN_EXPIRED`） | §3.5 錯誤碼表由 `RMP-<領域>-<HTTP>-<原因>` 改為語意字串碼 |
+| 舊案回填（方案 B） | Little Me、御品園不刻意大改，遇變更再漸進替換 | 不影響本案；本案不得反向修改兩案程式 |
+| 多租戶預設（方案 A） | `xk-upms` 預設單租戶；SaaS 專案掛選配 `xk-upms-tenant` 啟用 PostgreSQL `FORCE ROW LEVEL SECURITY` | §四 之 RLS 範本與 §4.5 洩漏測試為 `xk-upms-tenant` 設計輸入；RMP 為首用 |
+
+**1.6.2 RMP 能力 ↔ L1 模組對位**
+
+| RMP 規格落點 | L1 對位模組 | 差異與處置 |
+| :--- | :--- | :--- |
+| 統一回傳信封、語意字串錯誤碼、全域例外（§3.5） | `xk-base-contract`、`xk-base-web`（隸屬 `xk-base`；`xk-bom` 管理版本） | RMP 保留 RFC 9457 擴充欄位（`traceId`、`errors[]`）以選配 ProblemDetail 轉接實作 |
+| 必備欄位、Flyway 命名、append-only 觸發函式（§3.1、§1.5） | `xk-base-persistence` | **AD-1**：L1 現行 `BaseEntity` 為資料庫自增主鍵；RMP 規定 UUIDv7 → 須支援可插拔 ID 策略 |
+| DB TLS fail-closed（§1.4） | `xk-base-datasource-tls` | 一致；RMP 之 `channelBinding=require` 與 Ed25519 禁用測試（T-TLS-01／02）回饋 L1 |
+| `ClientIpResolver`、限流介面、安全標頭、三條 `SecurityFilterChain`（§1.3、§7.6） | `xk-base-security` | MEDIUM-03 規則（§7.6）為 L1 版規格：受信代理預設空、右向左剝離 |
+| 欄位加密、盲索引、日誌遮罩（§1.3） | `xk-base-pii` | RMP 之 AAD 綁定 `tenant_id`＋表＋欄＋列 ID；L1 須允許呼叫端提供 AAD 內容 |
+| 稽核（`audit_logs`，§3.3） | `xk-base-audit` | L1 提供 append-only 範本；`tenant_id`、化名欄位與 RLS 政策由 RMP 遷移擴充（**AD-4**） |
+| 帳號、Session、JWT、Refresh 輪替、`sid／sv` 即時撤銷（§1.3） | `xk-upms-core`、`xk-upms-starter` | **AD-2**：L1 規劃為 RS256；RMP 定案 ES256 → 簽章演算法須可配置（RS256／ES256） |
+| 租戶上下文、RLS 政策範本、跨租戶洩漏測試套件（§四） | `xk-upms-tenant`（選配，RMP 首用） | §4.3～§4.5 為設計輸入；組織層 `actorScope`（§4.6）屬 RMP 領域層，不納入 L1（待第二個多租戶案再評估） |
+| 系統參數／字典 | `xk-adm-backend`（Phase 1 後段） | RMP 以 `tenant_settings` 自建，不阻擋；日後再對位 |
+| 前端：tsconfig／eslint、design-tokens、api-client、auth-session、rbac、ui、admin-shell、i18n（§1.1） | `@xk-system/*`（F0–F7；F8 storefront-kit 屬 L2 候選，RMP 不引用），落於 `xk-adm` | Access Token 僅存記憶體（auth-session 採 memory 策略）；`react-i18next` 由 i18n 套件封裝；UI 基礎對齊設計部 D-04 |
+| 部署 preflight／runbook、Dockerfile、Compose、SBOM／OSV、gitleaks 設定 | `xk-ops-template`（非 JAR 範本） | RMP `infrastructure/` 以範本起盤，僅佔位、零實值 |
+
+**1.6.3 引用策略（初期：原始碼快照鎖定 Commit SHA）**
+
+1. RMP 倉以 `backend/l1-lock.yaml`（前端以 lockfile）記錄 L1 來源倉、模組、**Commit SHA** 與校驗值；禁止引用 `dev`／`main`／`SNAPSHOT` 等浮動版本。
+2. 預設作法：CI 於鎖定 SHA 檢出 L1 倉並建置至專案私有套件目錄；**不將 L1 原始碼複製進 RMP 倉**（避免雙頭維護與 N-5 殘留判定混淆）。環境不允許時改為 vendoring，須以 ADR 記錄並標註 SHA。
+3. 升版以 PR 更新 SHA，並須重跑 §4.5 RLS 矩陣、§4.7 IDOR 矩陣與 ArchUnit；缺陷於 L1 倉修正後更新 SHA，**RMP 倉不得私改 L1 副本**。
+4. 升為 GitHub Packages＋Maven BOM／npm 的條件：RMP 通過 QA／SECURITY 驗收、L1 模組契約測試穩定、BOM 發佈流程經品保與資安部覆核；由 ADR 定案。
+5. N-5 相容：L1 僅限公司共用資產（`xk-base`、`xk-upms`、`xk-adm`、`xk-ops-template`），不含任何 RMP 舊倉內容；引入前由 `SECURITY_AGENT` 對各鎖定 SHA 做秘密掃描與相似度檢查，記錄來源倉與 SHA。
+
+**1.6.4 對位差異待決（ADR 追蹤；不阻擋本規格，阻擋 Stage 4 開工）**
+
+| 編號 | 差異 | 建議 | 負責 |
+| :-: | :--- | :--- | :--- |
+| AD-1 | `BaseEntity` 主鍵策略（自增 vs UUIDv7） | L1 提供可插拔 ID 生成策略；RMP 用 UUIDv7 | ARCHITECT（ADR）、品保與資安部覆核 |
+| AD-2 | JWT 簽章演算法（RS256 vs ES256） | `xk-upms-core` 支援兩者可配置；RMP 用 ES256 | 同上 |
+| AD-3 | API 路徑分區（L1 草案 `/api/v1/{public｜member｜admin}/**` vs 本案 `/api/public/v1`、`/api/v1`、`/api/admin/v1`） | 本案路徑符合公司 `public`／`admin` 兩區隔離硬規；建議 L1 ADR 對齊本案 | 同上 |
+| AD-4 | 稽核表結構（L1 before／after vs RMP 化名＋禁個資 `detail`） | L1 範本不含個資欄位；RMP 以擴充遷移補租戶欄位 | 同上 |
+
+**1.6.5 扶青 RMP 導入 L1 底座之開倉／落地順序（建議；開發卡由 GM／DEVELOPER 依此拆分，ARCHITECT 不代拆卡）**
+
+| 順序 | 事項 | 負責（建議） | 前置／出口條件 |
+| :-: | :--- | :--- | :--- |
+| 0 | 契約凍結：L1 ADR（回應與錯誤碼、路徑分區、認證模型、AD-1～AD-4）定稿並經品保與資安部覆核 | ARCHITECT／QA／SECURITY | ADR 合入 `main` |
+| 1 | 本規格 v1.1 經 QA／SECURITY 複驗；GM 完成 PRD 凍結 | QA／SECURITY／GM | 複驗通過、PRD 凍結 |
+| 2 | `xk-app-rmp` 以空白初始化八目錄骨架（`XK-DOC-0048`），本檔移入 `docs/architecture/`；§8.2 零殘留檢核逐項勾核 | GM／SECURITY | 管理授權；檢核清單全綠 |
+| 3 | L1 最小集先行（於各 L1 倉開發）：`xk-bom`、`xk-base-contract／web／persistence／datasource-tls／security／pii／audit`、`xk-upms-core／starter`、`xk-upms-tenant`（RLS 範本＋洩漏測試套件）、`@xk-system/*` F0–F7 最小集；`xk-ops-template` 起盤 | DEVELOPER／維運商務部 | 產出鎖定 SHA；各模組單元與契約測試通過 |
+| 4 | RMP 以鎖定 SHA 起垂直切片 1：認證＋租戶上下文＋RLS 矩陣（§4.5）＋IDOR 矩陣（§4.7）＋DB TLS 自檢＋`ClientIpResolver` 驗收（§7.6） | DEVELOPER | QA／SECURITY 閘門 1 通過 |
+| 5 | 後續業務切片：組織→會籍→活動→報名→付款→訪客（§3.7）→隱私（§5.3）→i18n | DEVELOPER | 各切片閘門 |
+| 6 | 驗收後回饋 L1：升 1.0、發佈 GitHub Packages＋Maven BOM／npm；RMP 改為版本引用；Little Me／御品園維持「遇變更再漸進替換」 | ARCHITECT／GM | ADR 定案 |
 
 ---
 
@@ -253,6 +327,12 @@ erDiagram
     REGISTRATIONS ||--o| ATTENDANCES : attends
     PAYMENTS ||--o{ PAYMENT_EVENTS : logs
     PRIVACY_ERASURE_REQUESTS ||--o{ PRIVACY_ERASURE_TENANT_REVIEWS : reviewed_in
+    ACCOUNTS ||--o{ PRIVACY_EXPORT_JOBS : exports
+    PRIVACY_EXPORT_JOBS ||--o{ PRIVACY_EXPORT_DOWNLOAD_TICKETS : issues
+    TENANTS ||--o{ GUEST_VERIFICATION_CHALLENGES : verifies
+    GUEST_VERIFICATION_CHALLENGES ||--o{ GUEST_ACTION_TOKENS : issues
+    REGISTRATIONS ||--o{ GUEST_ACTION_TOKENS : authorizes
+    TENANTS ||--o{ GUEST_PRIVACY_REQUESTS : receives
 
     TENANTS {
         uuid id PK
@@ -285,6 +365,7 @@ erDiagram
         uuid tenant_id FK "RLS"
         uuid parent_id FK
         varchar org_type "DISTRICT ZONE CLUB COMMITTEE"
+        text org_path "物化路徑 供 actorScope 子樹比對"
         varchar status "ACTIVE DISABLED"
         boolean is_deleted
     }
@@ -384,6 +465,8 @@ erDiagram
         uuid event_id FK
         uuid registrant_account_id FK "訪客為 null"
         bytea guest_contact_ciphertext
+        varchar registration_ref UK "訪客公開編號 高熵不可列舉"
+        varchar source "MEMBER GUEST"
         varchar status "PENDING WAITLISTED CONFIRMED CANCELLED"
         timestamptz hold_expires_at
         uuid idempotency_key
@@ -393,6 +476,7 @@ erDiagram
         uuid tenant_id FK "RLS"
         uuid registration_id FK
         varchar status "NOT_REQUIRED PENDING REPORTED PAID REFUND_PENDING REFUNDED"
+        smallint report_count "訪客／本人回報上限 3"
         bigint amount_due_minor
     }
     PAYMENT_EVENTS {
@@ -419,8 +503,51 @@ erDiagram
     PRIVACY_ERASURE_REQUESTS {
         uuid id PK
         uuid account_id FK "RLS 本人"
-        varchar status
+        varchar status "SUBMITTED VERIFYING UNDER_REVIEW PROCESSING COMPLETED REJECTED WITHDRAWN"
         timestamptz requested_at
+        timestamptz withdrawn_at
+    }
+    PRIVACY_EXPORT_JOBS {
+        uuid id PK
+        uuid account_id FK "RLS 本人"
+        varchar status "QUEUED RUNNING READY EXPIRED FAILED"
+        bytea package_sha256
+        timestamptz file_expires_at "就緒後 72 小時"
+        smallint issued_count "上限 3"
+    }
+    PRIVACY_EXPORT_DOWNLOAD_TICKETS {
+        uuid id PK
+        uuid export_job_id FK
+        uuid account_id FK "RLS 本人"
+        bytea ticket_hash UK "SHA-256"
+        timestamptz expires_at "簽發後 15 分鐘"
+        timestamptz consumed_at "下載即失效"
+    }
+    GUEST_VERIFICATION_CHALLENGES {
+        uuid id PK
+        uuid tenant_id FK "RLS"
+        varchar purpose "REGISTER CANCEL PAYMENT_REPORT GDPR_EXPORT GDPR_EXPORT_DOWNLOAD GDPR_ERASURE"
+        bytea email_blind_index
+        bytea otp_hmac
+        smallint attempts
+        timestamptz expires_at
+    }
+    GUEST_ACTION_TOKENS {
+        uuid id PK
+        uuid tenant_id FK "RLS"
+        uuid challenge_id FK
+        uuid registration_id FK "可為 null"
+        varchar purpose
+        bytea token_hash UK "SHA-256"
+        timestamptz expires_at "15 分鐘"
+        timestamptz consumed_at "單次使用"
+    }
+    GUEST_PRIVACY_REQUESTS {
+        uuid id PK
+        uuid tenant_id FK "RLS"
+        varchar request_type "EXPORT ERASURE"
+        bytea email_blind_index
+        varchar status "SUBMITTED UNDER_REVIEW PROCESSING READY COMPLETED REJECTED WITHDRAWN EXPIRED"
     }
     PRIVACY_ERASURE_TENANT_REVIEWS {
         uuid id PK
@@ -491,7 +618,7 @@ sequenceDiagram
     SVC->>DB: SELECT … FROM events WHERE id = :eventId FOR UPDATE
     alt 活動屬其他租戶（RLS 過濾為 0 筆）
         DB-->>SVC: 0 筆
-        SVC-->>FE: 404 ProblemDetail RMP-RES-404（不揭露存在與否）
+        SVC-->>FE: 404 ProblemDetail NOT_FOUND（不揭露存在與否）
     else 同租戶且已發布
         DB-->>SVC: 活動列（鎖定）
         SVC->>SVC: 資格、重複報名、名額判斷
@@ -501,6 +628,58 @@ sequenceDiagram
         SVC-->>FE: 201 { code, message, data, timestamp }
     end
     FE-->>User: 顯示「已保留名額，請於期限內完成匯款回報」
+```
+
+### 2.4 GDPR 刪除申請狀態圖（`stateDiagram-v2`）— 含撤回（`WITHDRAWN`；MEDIUM-04）
+
+> 與設計部 PR #88（S-15）一致：送出後「驗證中／審查中」可撤回，進入「處理中」後不可撤回（設計部 D-12＝A：轉處理中前可隨時撤回，無額外冷靜期；DA 審查視窗即為冷靜期）。
+
+```mermaid
+stateDiagram-v2
+    [*] --> SUBMITTED : POST erasure-requests（重新驗證＋冪等鍵）
+    SUBMITTED --> VERIFYING : 身分與衝突檢查（進行中報名、任職提示）
+    VERIFYING --> UNDER_REVIEW : 建立各租戶審查單（privacy_erasure_tenant_reviews）
+    UNDER_REVIEW --> PROCESSING : 各租戶審查皆完成且至少一方核准（條件式更新，不可撤回）
+    UNDER_REVIEW --> REJECTED : 全部租戶駁回（附法定保留事由）
+    SUBMITTED --> WITHDRAWN : POST …/withdraw
+    VERIFYING --> WITHDRAWN : POST …/withdraw
+    UNDER_REVIEW --> WITHDRAWN : POST …/withdraw（審查單標記 VOID）
+    PROCESSING --> COMPLETED : 去識別化與加密撤銷完成、寄送完成通知
+    WITHDRAWN --> [*]
+    REJECTED --> [*]
+    COMPLETED --> [*]
+    note right of PROCESSING
+      撤回與轉處理中皆以
+      WHERE status IN (...) 條件式更新
+      同一時刻僅一方成功
+    end note
+```
+
+### 2.5 訪客驗證與動作令牌時序圖（`sequenceDiagram`）— 取消／匯款回報／GDPR（MEDIUM-02）
+
+```mermaid
+sequenceDiagram
+    actor G as 外部訪客（合成）
+    participant FE as React SPA（公開入口）
+    participant SEC as 公開 SecurityFilterChain（ClientIpResolver＋限流＋驗證碼）
+    participant SVC as GuestService
+    participant DB as PostgreSQL 17.x（FORCE RLS）
+    participant MAIL as 交易信服務
+
+    G->>FE: 要取消報名（輸入 Email＋報名編號）
+    FE->>SEC: POST /api/public/v1/tenants/{tenantCode}/guest-verifications（purpose=CANCEL＋驗證碼）
+    SEC->>SVC: 通過限流（IP／Email 盲索引／報名編號三維度）
+    SVC->>DB: 比對 registration_ref 與 guest_email_blind_index；寫入 challenge（OTP 僅存 HMAC）
+    SVC-->>MAIL: 僅在比對相符時非同步寄送 OTP（不相符不寄）
+    SVC-->>FE: 一律 202 同一回應本文（防列舉）
+    G->>FE: 輸入 6 位數 OTP
+    FE->>SEC: POST …/guest-verifications/{challengeId}/verify
+    SVC->>DB: 條件式驗證（未過期、嘗試 ≤ 5、常數時間比對）
+    SVC->>DB: 建立 guest_action_tokens（僅存 SHA-256；15 分鐘；綁定 purpose＋registration）
+    SVC-->>FE: 200 { actionToken }（僅回應本文一次）
+    FE->>SEC: POST …/guest-registrations/{registrationRef}/cancel（X-Guest-Action-Token＋Idempotency-Key）
+    SVC->>DB: 同交易：令牌條件式消耗（consumed_at IS NULL）＋狀態轉移＋稽核
+    SVC-->>FE: 200（令牌失效；重放回 401 GUEST_ACTION_TOKEN_INVALID）
 ```
 
 ---
@@ -535,7 +714,8 @@ sequenceDiagram
 | 租戶 | `events`、`event_translations` | 是 | 活動與多語內容 |
 | 租戶 | `registrations`、`payments`、`payment_events`、`attendances` | 是 | 報名、人工付款、簽到 |
 | 租戶 | `todo_items`、`audit_logs`、`idempotency_keys` | 是 | 待辦、稽核、冪等鍵 |
-| 隱私 | `privacy_consent_records`、`privacy_export_jobs`、`privacy_erasure_requests` | 是（本人政策） | 帳號層隱私紀錄（§5.2） |
+| 隱私 | `privacy_consent_records`、`privacy_export_jobs`、`privacy_export_download_tickets`、`privacy_erasure_requests` | 是（本人政策） | 帳號層隱私紀錄（§5.2、§5.3） |
+| 訪客 | `guest_verification_challenges`、`guest_action_tokens`、`guest_privacy_requests` | 是（租戶政策；公開端點以路徑租戶設定上下文） | 訪客 Email OTP、一次性動作令牌、訪客 GDPR 請求（§3.7） |
 | 隱私 | `privacy_erasure_tenant_reviews` | 是（租戶政策） | 各租戶 DA 審查刪除請求 |
 
 ### 3.3 關鍵欄位／型別／主外鍵（核心表）
@@ -545,18 +725,24 @@ sequenceDiagram
 | `tenants` | `code VARCHAR(32)`、`display_name VARCHAR(120)`、`status VARCHAR(16)`、`default_locale VARCHAR(10) DEFAULT 'zh-TW'`、`available_locales TEXT[]`、`time_zone VARCHAR(40) DEFAULT 'Asia/Taipei'`、`archived_at TIMESTAMPTZ` | PK `id`；UK `code` |
 | `accounts` | `email_ciphertext BYTEA`、`email_blind_index BYTEA`、`display_name_ciphertext BYTEA`、`password_hash VARCHAR(200)`、`status VARCHAR(24)`、`security_version INT NOT NULL DEFAULT 0`、`locale VARCHAR(10)`、`email_verified_at`、`disabled_at`、`erased_at`、`key_version SMALLINT` | PK；部分唯一 `email_blind_index WHERE status <> 'ERASED'` |
 | `auth_sessions` | `account_id UUID`、`refresh_token_hash BYTEA`、`family_id UUID`（重放偵測）、`status`、`expires_at`、`revoked_at`、`revoke_reason VARCHAR(32)` | PK；UK `refresh_token_hash`；FK `account_id` |
-| `organizations` | `parent_id UUID`、`org_type VARCHAR(16)`、`code VARCHAR(32)`、`name VARCHAR(120)`（預設語系）、`status`、`disabled_at`、`version BIGINT` | UK `(tenant_id, id)`、`(tenant_id, code)`；FK `(tenant_id, parent_id)` |
+| `organizations` | `parent_id UUID`、`org_type VARCHAR(16)`、`org_path TEXT`（物化路徑，如 `/<district>/<zone>/<club>`，供 `actorScope` 子樹比對，§4.6）、`code VARCHAR(32)`、`name VARCHAR(120)`（預設語系）、`status`、`disabled_at`、`version BIGINT` | UK `(tenant_id, id)`、`(tenant_id, code)`；FK `(tenant_id, parent_id)`；索引 `(tenant_id, org_path text_pattern_ops)` |
 | `rotary_years` | `year_code VARCHAR(9)`、`starts_on DATE`、`ends_on DATE`（不含）、`status` | UK `(tenant_id, year_code)`；部分唯一 `(tenant_id) WHERE status='CURRENT'` |
 | `membership_applications` | `account_id`、`club_org_id`、`application_type VARCHAR(16)`（JOIN／CLAIM）、`status`、`expires_at`、`decided_by`、`decision_reason VARCHAR(500)`、`proposed_start_on DATE` | 部分唯一 `(tenant_id, account_id, application_type) WHERE status='PENDING'`；FK `(tenant_id, club_org_id)` |
 | `memberships` | `account_id`、`club_org_id`、`membership_type VARCHAR(16) DEFAULT 'ROTARACT'`、`valid_period DATERANGE`、`status`、`end_reason`、`source_application_id` | 排除約束 `EXCLUDE USING gist (account_id WITH =, membership_type WITH =, valid_period WITH &&)`；Q7＝A 時另建跨租戶部分唯一 `(account_id, membership_type) WHERE status='ACTIVE'`（違反時對外回通用 409，不揭露他租戶細節） |
 | `appointments` | `account_id`、`organization_id`、`position_id`、`rotary_year_id`、`status`、`effective_from`、`effective_to`、`is_public BOOLEAN DEFAULT FALSE`、`visibility_changed_at` | FK `(tenant_id, organization_id)`、`(tenant_id, position_id)`、`(tenant_id, rotary_year_id)` |
 | `role_assignments` | `account_id`、`role_template_id`、`scope_org_id`、`source VARCHAR(16)`（APPOINTMENT／DIRECT）、`source_appointment_id`、`rotary_year_id`、`valid_from`、`valid_to`、`revoked_at` | 權限即時計算：`valid_from <= now() < valid_to AND revoked_at IS NULL`（候任者 `valid_from` 為 7/1 租戶時區零時；Q8＝B 僅授予下一年度草稿範圍權限） |
 | `events` | `host_org_id`、`rotary_year_id`、`title VARCHAR(200)`、`visibility`、`status`、`starts_at`、`ends_at`、`time_zone`、`reg_opens_at`、`reg_closes_at`、`capacity INT`、`confirmed_count INT`、`held_count INT`、`waitlist_enabled`、`fee_required`、`amount_minor BIGINT`、`currency CHAR(3)`、`payment_hold_hours INT`、`cancel_reason`、`version BIGINT` | CHECK `confirmed_count + held_count <= capacity`；FK `(tenant_id, host_org_id)` |
-| `registrations` | `event_id`、`registrant_account_id`（訪客 null）、`guest_contact_ciphertext BYTEA`、`guest_email_blind_index BYTEA`、`status`、`hold_expires_at`、`waitlist_seq INT`、`idempotency_key UUID`、`cancel_reason` | 部分唯一 `(tenant_id, event_id, registrant_account_id) WHERE status IN ('PENDING','WAITLISTED','CONFIRMED')`；訪客同理以盲索引；FK `(tenant_id, event_id)` |
-| `payments` | `registration_id`、`status`、`amount_due_minor`、`currency`、`reported_at`、`transfer_ref_ciphertext BYTEA`、`confirmed_by`、`confirmed_at` | UK `(tenant_id, registration_id)`；狀態變更必寫 `payment_events` |
+| `registrations` | `event_id`、`registrant_account_id`（訪客 null）、`registration_ref VARCHAR(16)`（高熵公開編號：CSPRNG 80-bit、Crockford Base32，不可由序號推得）、`source VARCHAR(8)`（MEMBER／GUEST）、`guest_contact_ciphertext BYTEA`、`guest_email_blind_index BYTEA`、`guest_verified_at TIMESTAMPTZ`、`status`、`hold_expires_at`、`waitlist_seq INT`、`idempotency_key UUID`、`cancel_reason` | 部分唯一 `(tenant_id, event_id, registrant_account_id) WHERE status IN ('PENDING','WAITLISTED','CONFIRMED')`；訪客同理以盲索引；UK `(tenant_id, registration_ref)`；FK `(tenant_id, event_id)` |
+| `payments` | `registration_id`、`status`、`amount_due_minor`、`currency`、`report_count SMALLINT NOT NULL DEFAULT 0 CHECK (report_count <= 3)`、`reported_at`、`transfer_ref_ciphertext BYTEA`、`confirmed_by`、`confirmed_at` | UK `(tenant_id, registration_id)`；狀態變更必寫 `payment_events` |
 | `attendances` | `registration_id`、`status`、`checked_in_at`、`corrected_by`、`correction_reason` | UK `(tenant_id, registration_id)` |
 | `todo_items` | `assignee_account_id`、`assignee_scope_org_id`、`todo_type`、`resource_type`、`resource_id`、`status`、`due_at` | 索引見 §3.4 |
 | `audit_logs` | `actor_pseudonym VARCHAR(64)`（HMAC 化名）、`action`、`resource_type`、`resource_id`、`result`、`trace_id`、`detail JSONB`（禁個資）、`occurred_at` | `rmp_app` 僅 `INSERT`／`SELECT` |
+| `guest_verification_challenges` | `purpose VARCHAR(24)`（REGISTER／CANCEL／PAYMENT_REPORT／GDPR_EXPORT／GDPR_EXPORT_DOWNLOAD／GDPR_ERASURE）、`email_blind_index BYTEA`、`event_id UUID`（REGISTER 用，可為 null）、`registration_id UUID`（可為 null）、`guest_privacy_request_id UUID`（可為 null）、`otp_hmac BYTEA`（HMAC-SHA256；金鑰佔位 `kms://rmp/<env>/guest-otp-pepper`，禁存明文 OTP）、`attempts SMALLINT`、`max_attempts SMALLINT DEFAULT 5`、`send_count SMALLINT`、`status`（PENDING／VERIFIED／LOCKED／EXPIRED）、`ip_pseudonym VARCHAR(64)`、`expires_at`（建立後 10 分鐘）、`verified_at` | PK；FK `(tenant_id, registration_id)`；索引 `(tenant_id, email_blind_index, created_at DESC)` |
+| `guest_action_tokens` | `challenge_id`、`purpose`、`event_id`（可為 null）、`registration_id`（可為 null）、`guest_privacy_request_id`（可為 null）、`email_blind_index BYTEA`、`token_hash BYTEA`（SHA-256；令牌 256-bit 高熵，僅回應本文出現一次）、`expires_at`（簽發後 15 分鐘）、`consumed_at`（單次使用） | PK；UK `token_hash`；FK `(tenant_id, challenge_id)` |
+| `guest_privacy_requests` | `request_type`（EXPORT／ERASURE）、`email_blind_index`、`status`（SUBMITTED／UNDER_REVIEW／PROCESSING／READY／COMPLETED／REJECTED／WITHDRAWN／EXPIRED）、`due_at`、`retention_basis`、`decided_by`、`withdrawn_at`、`package_sha256 BYTEA`、`object_key_ciphertext BYTEA`、`file_expires_at`、`issued_count SMALLINT` | PK；部分唯一 `(tenant_id, email_blind_index, request_type) WHERE status IN ('SUBMITTED','UNDER_REVIEW','PROCESSING','READY')`（同類型進行中僅一筆） |
+| `privacy_export_jobs` | `account_id`、`status`、`object_key_ciphertext BYTEA`、`package_sha256 BYTEA`、`package_size_bytes BIGINT`、`ready_at`、`file_expires_at`（`ready_at`＋72 小時）、`issued_count SMALLINT NOT NULL DEFAULT 0`、`max_issuances SMALLINT NOT NULL DEFAULT 3`、`CHECK (issued_count <= max_issuances)` | PK；索引 `(account_id, created_at DESC)`；部分唯一 `(account_id) WHERE status IN ('QUEUED','RUNNING')` |
+| `privacy_export_download_tickets` | `export_job_id`、`account_id`、`ticket_hash BYTEA`（SHA-256；令牌 256-bit 高熵）、`expires_at`（簽發後 15 分鐘）、`consumed_at`（下載即失效）、`ip_pseudonym` | PK；UK `ticket_hash`；FK `export_job_id` |
+| `privacy_erasure_requests` | `account_id`、`status VARCHAR(16)`、`requested_at`、`verified_at`、`withdrawn_at`、`withdraw_reason VARCHAR(200)`、`completed_at`、`rejection_reason`、`due_at`；`CHECK (status IN ('SUBMITTED','VERIFYING','UNDER_REVIEW','PROCESSING','COMPLETED','REJECTED','WITHDRAWN'))`；`CHECK ((status = 'WITHDRAWN') = (withdrawn_at IS NOT NULL))` | PK；部分唯一 `(account_id) WHERE status IN ('SUBMITTED','VERIFYING','UNDER_REVIEW','PROCESSING')`（進行中僅一筆；撤回後可重新申請） |
 | `idempotency_keys` | `idem_key UUID`、`principal_ref VARCHAR(64)`、`request_hash BYTEA`、`response_status INT`、`response_body JSONB`、`expires_at` | UK `(tenant_id, principal_ref, idem_key)` |
 
 ### 3.4 高頻查詢複合索引清單
@@ -576,6 +762,12 @@ sequenceDiagram
 | `todo_items` | `idx_todo_assignee_open` | `(tenant_id, assignee_account_id, status, due_at)` | 站內待辦 |
 | `audit_logs` | `idx_audit_tenant_time` | `(tenant_id, occurred_at DESC, id)` | 稽核查詢（游標分頁） |
 | `auth_sessions` | `idx_sess_account_active` | `(account_id) WHERE status='ACTIVE'` | 停用帳號時一次撤銷 |
+| `organizations` | `idx_org_tenant_path` | `(tenant_id, org_path text_pattern_ops)` | `actorScope` 子樹比對（§4.6） |
+| `registrations` | `idx_reg_tenant_ref` | `UNIQUE (tenant_id, registration_ref)` | 訪客以報名編號查詢（§3.7） |
+| `guest_verification_challenges` | `idx_gvc_tenant_email_time` | `(tenant_id, email_blind_index, created_at DESC)` | 訪客 OTP 發送頻率與鎖定判斷 |
+| `guest_action_tokens` | `idx_gat_token_hash` | `UNIQUE (token_hash)` | 令牌條件式消耗 |
+| `privacy_export_download_tickets` | `idx_pedt_ticket_hash` | `UNIQUE (ticket_hash)` | 下載令牌條件式消耗 |
+| `privacy_erasure_requests` | `idx_per_account_active` | `(account_id) WHERE status IN ('SUBMITTED','VERIFYING','UNDER_REVIEW','PROCESSING')` | 撤回與進行中檢查 |
 
 ### 3.5 RESTful API 統一回傳格式
 
@@ -601,7 +793,7 @@ sequenceDiagram
   "status": 409,
   "detail": "活動名額已滿，可加入候補。",
   "instance": "/api/v1/tenants/district-b/events/<eventId>/registrations",
-  "code": "RMP-EVT-409-CAPACITY",
+  "code": "EVENT_CAPACITY_FULL",
   "message": "活動名額已滿，可加入候補。",
   "timestamp": "2026-12-13T00:00:00+08:00",
   "traceId": "<trace-id>",
@@ -611,26 +803,39 @@ sequenceDiagram
 
 - `detail`／`message` 依 `Accept-Language` 在地化；錯誤內容不得含個資、SQL、堆疊或他租戶資訊。
 
-**錯誤碼表（命名 `RMP-<領域>-<HTTP>-<原因>`）**
+**錯誤碼表（2026-12-13 董事長定案：全公司統一採語意字串碼，不再採 `RMP-<領域>-<HTTP>-<原因>` 編碼；對位 `xk-base-contract` `ErrorCode`，§1.6）**
 
-| 錯誤碼 | HTTP | 說明 |
+| 錯誤碼（`code`） | HTTP | 說明 |
 | :--- | :---: | :--- |
-| `RMP-VAL-400-INVALID` | 400 | 欄位驗證失敗（`errors[]` 列欄位） |
-| `RMP-AUTH-401-UNAUTHENTICATED` | 401 | 未登入、JWT 無效、工作階段已撤銷或帳號停用 |
-| `RMP-AUTH-401-STEP_UP` | 401 | 需重新驗證（個資匯出／刪除） |
-| `RMP-AUTH-403-FORBIDDEN` | 403 | 已登入但權限或 Scope 不足 |
-| `RMP-RES-404` | 404 | 資源不存在**或屬其他租戶**（統一回 404 防列舉） |
-| `RMP-TENANT-404-INACTIVE` | 404 | 租戶不存在、暫停或封存 |
-| `RMP-CONC-409-VERSION` | 409 | 樂觀鎖版本衝突 |
-| `RMP-EVT-409-CAPACITY` | 409 | 名額已滿 |
-| `RMP-REG-409-DUPLICATE` | 409 | 重複報名 |
-| `RMP-MBR-409-CONFLICT` | 409 | 會籍或申請衝突（已有有效會籍／待審申請／冷卻中） |
-| `RMP-IDEM-409-IN_PROGRESS` | 409 | 相同冪等鍵處理中 |
-| `RMP-IDEM-422-MISMATCH` | 422 | 相同冪等鍵但請求內容不同 |
-| `RMP-STATE-422-TRANSITION` | 422 | 非法狀態轉移（例：已取消活動不可復活） |
-| `RMP-RATE-429` | 429 | 觸發限流（附 `Retry-After`） |
-| `RMP-TENANT-500-CONTEXT` | 500 | 租戶上下文缺失（fail-closed；屬程式缺陷，告警） |
-| `RMP-SYS-500` | 500 | 未預期錯誤（僅回 `traceId`） |
+| `VALIDATION_FAILED` | 400 | 欄位驗證失敗（`errors[]` 列欄位） |
+| `MALFORMED_REQUEST` | 400 | 請求本文無法解析或標頭格式不合 |
+| `UNAUTHORIZED` | 401 | 未登入、JWT 無效、工作階段已撤銷或帳號停用 |
+| `AUTH_STEP_UP_REQUIRED` | 401 | 需重新驗證（個資匯出／刪除、下載令牌簽發） |
+| `GUEST_VERIFICATION_FAILED` | 401 | 訪客 Email OTP 驗證失敗、過期或已鎖定（不區分原因，防列舉） |
+| `GUEST_ACTION_TOKEN_INVALID` | 401 | 訪客動作令牌缺漏、過期、已使用或用途／對象不符 |
+| `FORBIDDEN` | 403 | 已登入但權限不足 |
+| `AUTH_SCOPE_FORBIDDEN` | 403 | 組織層 Scope 不足（分區／社範圍外之集合查詢或操作，§4.6） |
+| `NOT_FOUND` | 404 | 資源不存在**、屬其他租戶或屬 Scope 外**（統一回 404 防列舉） |
+| `TENANT_INACTIVE` | 404 | 租戶不存在、暫停或封存 |
+| `METHOD_NOT_ALLOWED` | 405 | 方法不被允許（不洩漏資源存在性） |
+| `CONCURRENT_MODIFICATION` | 409 | 樂觀鎖版本衝突 |
+| `EVENT_CAPACITY_FULL` | 409 | 名額已滿 |
+| `REGISTRATION_DUPLICATE` | 409 | 重複報名 |
+| `MEMBERSHIP_CONFLICT` | 409 | 會籍或申請衝突（已有有效會籍／待審申請／冷卻中） |
+| `IDEMPOTENCY_IN_PROGRESS` | 409 | 相同冪等鍵處理中 |
+| `PRIVACY_ERASURE_NOT_WITHDRAWABLE` | 409 | 刪除申請已進入處理中（`PROCESSING`）或已終結，無法撤回 |
+| `PRIVACY_REQUEST_IN_PROGRESS` | 409 | 已有同類型進行中之匯出／刪除請求 |
+| `PRIVACY_EXPORT_NOT_READY` | 409 | 匯出尚未就緒（`QUEUED`／`RUNNING`） |
+| `PRIVACY_EXPORT_LINK_EXHAUSTED` | 409 | 下載令牌簽發次數已達上限（3 次） |
+| `PRIVACY_EXPORT_EXPIRED` | 410 | 匯出檔已逾 72 小時保存期或下載令牌已過期／已使用 |
+| `IDEMPOTENCY_KEY_MISMATCH` | 422 | 相同冪等鍵但請求內容不同 |
+| `INVALID_STATE_TRANSITION` | 422 | 非法狀態轉移（例：已取消活動不可復活） |
+| `PAYMENT_REPORT_NOT_ALLOWED` | 422 | 付款或報名狀態不允許匯款回報（非待付款／待核帳、保留期限已過、回報次數已達上限） |
+| `RATE_LIMITED` | 429 | 觸發限流（附 `Retry-After`） |
+| `TENANT_CONTEXT_MISSING` | 500 | 租戶上下文缺失（fail-closed；屬程式缺陷，告警） |
+| `INTERNAL_ERROR` | 500 | 未預期錯誤（僅回 `traceId`） |
+
+- **命名規則**：基礎碼沿用 L1 契約（`VALIDATION_FAILED`、`UNAUTHORIZED`、`FORBIDDEN`、`NOT_FOUND`、`INTERNAL_ERROR` 等）；領域碼採 `<DOMAIN>_<REASON>` 大寫底線語意字串；碼值一經發布不得改義，新增須經契約變更（`XK-DOC-0040`）；HTTP 狀態碼與語意字串碼分離，前端僅依 `code` 分支。
 
 **分頁規範**：`page`（0 起）、`size`（預設 20、上限 100）、`sort=field,asc|desc`（僅白名單欄位）；稽核日誌與大型清單改用游標分頁（`cursor`＋`limit`，回 `nextCursor`）。
 
@@ -642,7 +847,7 @@ sequenceDiagram
 
 - **公開 API（無須登入）**：`/api/public/v1/**`——註冊、報名、密碼重設等表單強制 **Rate Limiting＋驗證碼／防機器人**；僅輸出公開投影白名單欄位。
 - **本人 API（須登入）**：`/api/v1/**`——**Spring Security＋JWT**；`/api/v1/me/**` 走本人 RLS 政策；跨租戶報名以路徑租戶設定上下文。
-- **管理後台 API（強制驗證）**：`/api/admin/v1/**`——**Spring Security＋JWT＋RBAC＋租戶／組織 Scope**；路徑 `{tenantCode}` 須與主體授權範圍相符；`/api/admin/v1/platform/**` 僅 PA，且**無租戶個資讀取權**。
+- **管理後台 API（強制驗證）**：`/api/admin/v1/**`——**Spring Security＋JWT＋RBAC＋租戶／組織 Scope**；路徑 `{tenantCode}` 須與主體授權範圍相符，且資源 ID 與篩選條件另受 §4.6 組織層 `actorScope` 強制規則約束（分區／社範圍外一律 403 或 404）；`/api/admin/v1/platform/**` 僅 PA，且**無租戶個資讀取權**。
 
 **A. 公開端點（`/api/public/v1`）**
 
@@ -652,7 +857,15 @@ sequenceDiagram
 | `/tenants/{tenantCode}/organizations` | GET | 公開快取、分頁 | 扶青社公開清單 |
 | `/tenants/{tenantCode}/events` | GET | 公開快取、分頁、防列舉 | 公開行事曆（`from`／`to` 篩選） |
 | `/tenants/{tenantCode}/events/{eventId}` | GET | 公開快取 | 公開活動詳情 |
-| `/tenants/{tenantCode}/events/{eventId}/guest-registrations` | POST | **限流＋驗證碼＋冪等鍵** | 外部訪客報名 |
+| `/tenants/{tenantCode}/guest-verifications` | POST | **限流（IP／Email 盲索引／報名編號）＋驗證碼**；一律回 202 | 訪客 Email OTP 驗證請求（§3.7.2） |
+| `/tenants/{tenantCode}/guest-verifications/{challengeId}/verify` | POST | 限流＋嘗試上限 5 次 | 驗證 OTP，換發一次性動作令牌（§3.7.2） |
+| `/tenants/{tenantCode}/events/{eventId}/guest-registrations` | POST | **動作令牌（REGISTER）＋冪等鍵＋限流** | 外部訪客報名（§3.7.3；Phase 1 免登入，方案 B） |
+| `/tenants/{tenantCode}/guest-registrations/{registrationRef}/cancel` | POST | **動作令牌（CANCEL）＋冪等鍵＋限流** | 訪客取消報名（§3.7.4） |
+| `/tenants/{tenantCode}/guest-registrations/{registrationRef}/payment-reports` | POST | **動作令牌（PAYMENT_REPORT）＋冪等鍵＋限流** | 訪客匯款回報（§3.7.5） |
+| `/tenants/{tenantCode}/guest-privacy/export-requests` | POST | 動作令牌（GDPR_EXPORT）＋冪等鍵 | 訪客申請個資匯出（§3.7.6） |
+| `/tenants/{tenantCode}/guest-privacy/exports/{requestId}/download` | GET | 動作令牌（GDPR_EXPORT_DOWNLOAD，單次） | 訪客下載匯出檔（§3.7.6） |
+| `/tenants/{tenantCode}/guest-privacy/erasure-requests` | POST | 動作令牌（GDPR_ERASURE）＋冪等鍵 | 訪客申請刪除／去識別化（§3.7.6） |
+| `/tenants/{tenantCode}/guest-privacy/erasure-requests/{requestId}/withdraw` | POST | 動作令牌（GDPR_ERASURE，綁定該請求） | 訪客撤回刪除申請（§3.7.6） |
 | `/auth/register` | POST | **限流＋驗證碼** | 自助註冊（寄驗證信） |
 | `/auth/email-verifications` | POST | 限流 | 驗證 Email 一次性權杖 |
 | `/auth/login` | POST | **限流＋失敗鎖定** | 登入，回 Access JWT＋Refresh Cookie |
@@ -681,10 +894,14 @@ sequenceDiagram
 | `/me/registrations/{id}/payment-reports` | POST | JWT＋冪等鍵 | 匯款回報 |
 | `/me/todos` | GET | JWT | 站內待辦 |
 | `/me/privacy/consents` | GET／POST | JWT | 同意紀錄查詢與授予／撤回 |
-| `/me/privacy/export-requests` | POST | JWT＋**重新驗證**＋冪等鍵＋每日上限 | 建立非同步個資匯出作業（回 202＋狀態連結） |
-| `/me/privacy/export` | GET | JWT＋重新驗證 | 取得最近一次匯出作業狀態；完成時回限時、限本人、限次下載連結 |
-| `/me/privacy/erasure-requests` | POST | JWT＋**重新驗證**＋冪等鍵 | 申請刪除／去識別化 |
-| `/me/privacy/erasure-requests/{id}` | GET | JWT | 查詢刪除申請進度 |
+| `/me/privacy/export-requests` | POST | JWT＋**重新驗證**＋冪等鍵＋每日上限（1 次進行中、每日 3 次） | 本人自助申請個資匯出，建立非同步作業，回 202＋`exportId`（§5.3） |
+| `/me/privacy/export` | GET | JWT | 取得最近一次匯出作業狀態（等同 `/me/privacy/exports/{latestId}`） |
+| `/me/privacy/exports/{exportId}` | GET | JWT（本人 RLS） | 匯出作業狀態；`READY` 時回 `sha256`、`sizeBytes`、`fileExpiresAt`、`remainingDownloads`（不含下載位址） |
+| `/me/privacy/exports/{exportId}/download-links` | POST | JWT＋**重新驗證（10 分鐘內）**＋冪等鍵＋限流 | 簽發**一次性下載令牌**（15 分鐘、單次、計入 3 次上限；§5.3） |
+| `/me/privacy/exports/{exportId}/download` | GET | JWT＋`X-Export-Ticket` 標頭（令牌）＋限流 | 串流下載匯出檔；**令牌於開始傳輸前即原子消耗**；回 `X-Content-SHA256` |
+| `/me/privacy/erasure-requests` | POST | JWT＋**重新驗證**＋冪等鍵 | 本人自助申請刪除／去識別化 |
+| `/me/privacy/erasure-requests/{requestId}` | GET | JWT（本人 RLS） | 查詢刪除申請進度（`SUBMITTED／VERIFYING／UNDER_REVIEW／PROCESSING／COMPLETED／REJECTED／WITHDRAWN`） |
+| `/me/privacy/erasure-requests/{requestId}/withdraw` | POST | JWT＋冪等 | **撤回刪除申請**（僅 `PROCESSING` 前可撤回；§5.3；MEDIUM-04） |
 
 **C. 管理後台端點（`/api/admin/v1/tenants/{tenantCode}` 前綴；JWT＋RBAC＋Scope）**
 
@@ -709,7 +926,8 @@ sequenceDiagram
 | `/registrations/{id}/payment-confirmations` | POST | 付款確認權限＋冪等鍵 | 人工確認付款 |
 | `/registrations/{id}/refund-status` | PUT | 付款確認權限 | 待退款／已退款紀錄（不執行銀行交易） |
 | `/registrations/{id}/attendance` | PUT | 簽到權限 | 簽到與更正（須填原因） |
-| `/privacy/erasure-reviews`、`/privacy/erasure-reviews/{id}/decision` | GET／POST | DA | 審查刪除請求（保留事由） |
+| `/privacy/erasure-reviews`、`/privacy/erasure-reviews/{id}/decision` | GET／POST | DA | 審查會員刪除請求（保留事由；已 `WITHDRAWN` 之審查單標記 `VOID` 不再受理） |
+| `/privacy/guest-requests`、`/privacy/guest-requests/{id}/decision` | GET／POST | DA | 審查訪客刪除請求、查看訪客匯出請求（僅本租戶；§3.7.6） |
 | `/audit-logs` | GET | DA（唯讀、游標分頁） | 地區業務稽核 |
 
 **D. 平台端點（`/api/admin/v1/platform`，僅 PA）**
@@ -722,13 +940,133 @@ sequenceDiagram
 | `/tenants/{tenantId}/usage` | GET | 彙總使用量（僅計數，無個資） |
 | `/audit-logs` | GET | 平台稽核（化名、經 `rmp_platform_ro` 唯讀） |
 
+### 3.7 訪客（免登入）報名完整契約（MEDIUM-02，2026-12-13 董事長定案：採方案 B）
+
+> **定案**：Phase 1 保留並完善免登入訪客報名；訪客取消、匯款回報、GDPR 匯出／刪除皆須**Email 所有權證明（OTP）＋一次性動作令牌**，嚴禁僅憑報名編號、手機號或 ID 操作。
+> **路徑決策**：訪客端點一律掛於 `/api/public/v1/tenants/{tenantCode}/…`，**不提供僅憑 `eventId` 之無租戶路徑**——租戶上下文（RLS）必須由白名單 `tenantCode` 解析後才能設定（§4.3），無租戶路徑將迫使以繞過 RLS 之方式查活動，違反 §4.1。
+
+**3.7.1 設計原則**
+
+| # | 原則 | 落地 |
+| :-: | :--- | :--- |
+| 1 | **證明郵箱所有權** | 任何訪客操作（新報名、取消、匯款回報、GDPR）前，須通過對該 Email 之 6 位數 OTP 驗證；OTP 僅寄送至**報名時登錄之 Email**（非請求者任意指定位址，REGISTER 除外） |
+| 2 | **防列舉** | 驗證請求端點一律回 `202` 與相同本文、相近延遲；寄信採非同步佇列；僅在「報名編號＋Email 盲索引相符」時才實際寄出 OTP；錯誤一律 `GUEST_VERIFICATION_FAILED`，不區分「編號不存在／Email 不符／OTP 錯誤／已過期」 |
+| 3 | **一次性動作令牌** | 驗證成功換發不透明 256-bit 令牌（CSPRNG），資料庫僅存 SHA-256；**15 分鐘、單次使用、綁定 `purpose`＋對象（`registration_id`／`event_id`／`guest_privacy_request_id`）＋Email 盲索引**；僅以 `X-Guest-Action-Token` 標頭傳遞，**禁止出現在 URL、日誌、Referer**；消耗採條件式更新 `WHERE consumed_at IS NULL AND expires_at > now()`，與業務狀態轉移同一交易 |
+| 4 | **OTP 保護** | 6 位數 CSPRNG；僅存 HMAC-SHA256（金鑰佔位 `kms://rmp/<env>/guest-otp-pepper`）；10 分鐘過期；單一 challenge 最多嘗試 5 次、超過即 `LOCKED`；重寄間隔 ≥ 60 秒、單一 challenge 最多寄 3 次；常數時間比對 |
+| 5 | **冪等與稽核** | 所有訪客 `POST` 必帶 `Idempotency-Key`；每次驗證請求、驗證成功／失敗、令牌簽發／消耗、狀態變更寫稽核（化名：Email 盲索引、IP 以 HMAC 化名；不記錄 OTP、令牌、明文 Email） |
+| 6 | **回應最小化** | 回應僅含 `registrationRef`、狀態與必要時間；Email 與電話一律遮罩（例：`g***@e***.<tld>`），不回傳加密欄位或內部 ID |
+| 7 | **租戶與 RLS** | 新增三表皆含 `tenant_id` 並於同一遷移檔 `ENABLE`＋`FORCE ROW LEVEL SECURITY`＋範本 A 政策（§4.4）；公開端點以路徑租戶設定上下文，`access_mode=TENANT` |
+
+**3.7.2 驗證端點**
+
+`POST /api/public/v1/tenants/{tenantCode}/guest-verifications`
+
+```json
+{
+  "purpose": "CANCEL",
+  "email": "<guest-email>",
+  "registrationRef": "<registration-ref>",
+  "eventId": null,
+  "captchaToken": "<captcha-token>"
+}
+```
+
+| `purpose` | 必填欄位 | 綁定對象 | 備註 |
+| :--- | :--- | :--- | :--- |
+| `REGISTER` | `email`、`eventId` | `event_id`＋Email 盲索引 | 活動須為 `PUBLISHED`、對訪客開放且報名期間內；OTP 寄至所填 Email（驗證即證明所有權，防假 Email 佔名額與濫發信） |
+| `CANCEL`／`PAYMENT_REPORT` | `email`、`registrationRef` | `registration_id` | 僅 `source=GUEST` 之報名；Email 盲索引須與報名相符才寄信 |
+| `GDPR_EXPORT`／`GDPR_ERASURE` | `email`；撤回刪除另帶 `requestId` | Email 盲索引（撤回綁定 `guest_privacy_request_id`） | 範圍限**本租戶**下以該 Email 為聯絡人之訪客資料 |
+| `GDPR_EXPORT_DOWNLOAD` | `email`、`requestId` | `guest_privacy_request_id` | 匯出就緒後下載用；每次驗證計入簽發上限 3 次；作用等同下載令牌 |
+
+- **回應**：一律 `202` `{"code":"SUCCESS","message":"OK","data":{"challengeId":"<uuid>","expiresInSeconds":600,"resendAfterSeconds":60},"timestamp":"…"}`（即使條件不符，`challengeId` 亦為隨機 UUID，驗證時失敗）。
+- **限流**：同 Email 盲索引每小時 5 次、同 `registrationRef` 每小時 5 次、同來源 IP（`ClientIpResolver`，§7.6）每小時 10 次，皆需先通過驗證碼；超限回 `429 RATE_LIMITED`（附 `Retry-After`）。
+
+`POST /api/public/v1/tenants/{tenantCode}/guest-verifications/{challengeId}/verify`，本文 `{"otp":"<6-digit>"}`
+
+- **成功**：`200` `data = { "actionToken": "<opaque-256bit>", "purpose": "CANCEL", "expiresInSeconds": 900 }`（令牌僅此一次出現於回應本文，`Cache-Control: no-store`）。
+- **失敗**：`401 GUEST_VERIFICATION_FAILED`（不分原因）；累計 5 次失敗 → challenge `LOCKED`，並對同 Email 盲索引暫停新驗證 15 分鐘。
+
+**3.7.3 訪客報名（保留並完善）**
+
+`POST /api/public/v1/tenants/{tenantCode}/events/{eventId}/guest-registrations`｜標頭：`X-Guest-Action-Token`（purpose＝`REGISTER`，且綁定同一 `eventId`）、`Idempotency-Key`
+
+```json
+{
+  "displayName": "<guest-display-name>",
+  "phone": "<guest-phone-optional>",
+  "answers": { "<field-key>": "<value>" },
+  "consents": [ { "type": "PRIVACY_NOTICE", "policyVersion": "<policy-version>" } ]
+}
+```
+
+- Email **取自已驗證之令牌綁定值**，不接受本文另帶，杜絕「驗 A 信箱、報 B 信箱」。
+- 成功 `201`：`data = { "registrationRef", "status": "PENDING|WAITLISTED|CONFIRMED", "holdExpiresAt", "payment": { "status": "NOT_REQUIRED|PENDING" } }`；名額規則同 §六（`FOR UPDATE`＋`CHECK`）。
+- 同 Email 於同活動已有進行中報名 → `409 REGISTRATION_DUPLICATE`（令牌已消耗）；同 Email 於本租戶進行中訪客報名上限 5 筆（租戶可調）。
+- 同意紀錄寫入 `privacy_consent_records`（訪客以 Email 盲索引關聯，無 `account_id`）；聯絡資料以 AES-256-GCM 加密。
+
+**3.7.4 訪客取消報名**
+
+`POST /api/public/v1/tenants/{tenantCode}/guest-registrations/{registrationRef}/cancel`｜標頭：`X-Guest-Action-Token`（purpose＝`CANCEL`，綁定該報名）、`Idempotency-Key`｜本文：`{"reason":"<optional-max-200>"}`
+
+| 項目 | 規則 |
+| :--- | :--- |
+| 前置條件 | 報名 `source=GUEST`；狀態 `PENDING／WAITLISTED／CONFIRMED`；活動尚未開始且未結案，否則 `422 INVALID_STATE_TRANSITION` |
+| 驗證 | 令牌有效、未使用、purpose 與綁定報名一致；`registrationRef` 與令牌綁定不符 → `401 GUEST_ACTION_TOKEN_INVALID`（不揭露報名是否存在） |
+| 同交易效果 | 令牌條件式消耗 → 報名 `CANCELLED` → 釋放名額並遞補候補（§六）→ 已付款者付款轉 `REFUND_PENDING`（未入帳者僅於 `payment_events` 記 `REGISTRATION_CANCELLED`，付款狀態機不新增狀態）→ 稽核 |
+| 重放 | 相同 `Idempotency-Key` 回放原結果；令牌重用 `401 GUEST_ACTION_TOKEN_INVALID` |
+| 回應 | `200`：`{ "registrationRef", "status": "CANCELLED", "paymentStatus" }` |
+
+**3.7.5 訪客匯款回報**
+
+`POST /api/public/v1/tenants/{tenantCode}/guest-registrations/{registrationRef}/payment-reports`｜標頭：`X-Guest-Action-Token`（purpose＝`PAYMENT_REPORT`，綁定該報名）、`Idempotency-Key`
+
+```json
+{ "transferredOn": "2026-12-20", "accountLast5": "<5-digits>", "note": "<optional-max-200>" }
+```
+
+| 項目 | 規則 |
+| :--- | :--- |
+| 前置條件 | 報名 `PENDING` 且 `hold_expires_at > now()`；`payments.status ∈ {PENDING（待付款）, REPORTED（待核帳）}` 且 `report_count < 3`；不符回 `422 PAYMENT_REPORT_NOT_ALLOWED` |
+| 同交易效果 | 令牌條件式消耗 → `payments.status = REPORTED`、`report_count + 1`、`reported_at` → `accountLast5` 以欄位加密存 `transfer_ref_ciphertext` → 寫 `payment_events(REPORTED, actor_type=GUEST, ip_pseudonym)` → 為付款確認權限者（主辦社範圍，§4.6）建立 `todo_items` → 稽核 |
+| 冪等與限流 | 必帶 `Idempotency-Key`；同 `registrationRef` 每小時 5 次、同 IP 每小時 10 次；每筆最多 3 次回報（更正誤填用） |
+| 不執行金流 | 僅記錄回報，付款由行政人工核帳（`PAID`）後報名才轉 `CONFIRMED`；不上傳截圖（設計部 D-09＝A） |
+| 回應 | `200`：`{ "paymentStatus": "REPORTED", "reportCount": 1 }` |
+
+**3.7.6 訪客 GDPR 驗證匯出／刪除（範圍限本租戶）**
+
+| 端點 | 令牌／驗證 | 行為 |
+| :--- | :--- | :--- |
+| `POST …/guest-privacy/export-requests` | purpose＝`GDPR_EXPORT` | 建立 `guest_privacy_requests(EXPORT)`；工作者以本租戶、該 Email 盲索引彙整**僅該訪客**之報名／付款（去除他人資料）／同意紀錄，AES-256-GCM 加密封裝並計 SHA-256；就緒後寄「匯出已就緒」通知信（**不含連結與個資**） |
+| `GET …/guest-privacy/exports/{requestId}/download` | purpose＝`GDPR_EXPORT_DOWNLOAD`（須重新 OTP 驗證；綁定該請求） | 令牌於傳輸前原子消耗；檔案自就緒起 72 小時內有效、令牌簽發最多 3 次；回 `X-Content-SHA256`、`Cache-Control: no-store`；過期／用盡回 `410 PRIVACY_EXPORT_EXPIRED`／`409 PRIVACY_EXPORT_LINK_EXHAUSTED` |
+| `POST …/guest-privacy/erasure-requests` | purpose＝`GDPR_ERASURE` | 建立 `guest_privacy_requests(ERASURE)` 並進入 `UNDER_REVIEW`（DA 審查保留事由；`due_at`＝申請日＋30 日）；**審查期間可撤回**；寄「已受理」通知至該 Email；進行中之未來活動報名於執行時先取消 |
+| `POST …/guest-privacy/erasure-requests/{requestId}/withdraw` | purpose＝`GDPR_ERASURE`（綁定該請求，須重新驗證） | 條件式 `WHERE status IN ('SUBMITTED','UNDER_REVIEW')` → `WITHDRAWN`；已 `PROCESSING` 回 `409 PRIVACY_ERASURE_NOT_WITHDRAWABLE` |
+
+- **防冒名刪除**：必須通過該 Email 之 OTP；範圍以「已驗證 Email 盲索引＋本租戶」為界，無法指定他人報名編號或 Email；受理與完成皆寄通知給該 Email 以利本人察覺並撤回。
+- **執行內容**：覆寫 `guest_contact_ciphertext`、清除 `guest_email_blind_index`（釋放重複報名檢查）、移除同意紀錄之可識別欄位；保留報名與付款事實欄位（對帳必要），與會員去識別化一致（§5.2）。
+
+**3.7.7 訪客端點自動化驗收（納入 CI 必過）**
+
+| 編號 | 情境 | 預期 |
+| :--- | :--- | :--- |
+| G-T-01 | 僅憑 `registrationRef`（無令牌）呼叫取消／匯款回報 | `401 GUEST_ACTION_TOKEN_INVALID` |
+| G-T-02 | 僅憑手機號或 Email 呼叫任何訪客操作 | 無對應端點可用；驗證流程仍須 OTP |
+| G-T-03 | 令牌重放（同令牌第二次使用） | `401 GUEST_ACTION_TOKEN_INVALID`；業務狀態不變 |
+| G-T-04 | 令牌用途錯置（CANCEL 令牌打匯款回報）／對象錯置（A 報名令牌打 B 報名） | `401 GUEST_ACTION_TOKEN_INVALID` |
+| G-T-05 | 令牌過期（15 分鐘後）／OTP 過期（10 分鐘後）／連續 5 次錯誤 OTP | 一律 401；第 5 次錯誤後 challenge `LOCKED`，第 6 次即使 OTP 正確亦失敗 |
+| G-T-06 | 列舉：存在與不存在之報名編號、相符與不符之 Email 發驗證請求 | 回應狀態碼、本文結構與延遲（容許抖動）不可區分；僅相符者收到信 |
+| G-T-07 | 匯款回報於 `PAID／REFUND_*／NOT_REQUIRED`、保留逾期、第 4 次回報 | `422 PAYMENT_REPORT_NOT_ALLOWED` |
+| G-T-08 | 並行：同令牌 2 個並行取消請求 | 僅 1 個成功，另一個 401；名額計數正確 |
+| G-T-09 | 訪客 A 以自身驗證嘗試對訪客 B 之報名發起刪除／匯出 | 無法綁定他人資料；結果僅含 A 之資料 |
+| G-T-10 | 日誌／稽核內容掃描 | 無 OTP、令牌、明文 Email、原始 IP |
+| G-T-11 | 刪除請求進入 `PROCESSING` 後撤回 | `409 PRIVACY_ERASURE_NOT_WITHDRAWABLE` |
+
 ---
 
 ## 四、【必納 1】品保與資安部 MEDIUM-01 — 多租戶強制 PostgreSQL `FORCE ROW LEVEL SECURITY`
 
 ### 4.1 設計原則
 
-1. **三層隔離（縱深防禦）**：①應用層授權（五層判斷：認證 → 租戶 → 組織 → 權限 → 資源狀態）；②資料層複合外鍵與 `(tenant_id, id)` 取件；③**PostgreSQL RLS：所有租戶隔離表同時 `ENABLE ROW LEVEL SECURITY` 與 `FORCE ROW LEVEL SECURITY`**，即使應用漏帶條件或以表擁有者身分執行，也無法跨租戶讀寫。
+1. **三層隔離（縱深防禦）**：①應用層授權（五層判斷：認證 → 租戶 → 組織 → 權限 → 資源狀態；其中「組織」層由 §4.6 `actorScope` 強制規則落地，並以 §4.7 IDOR 矩陣驗證）；②資料層複合外鍵與 `(tenant_id, id)` 取件；③**PostgreSQL RLS：所有租戶隔離表同時 `ENABLE ROW LEVEL SECURITY` 與 `FORCE ROW LEVEL SECURITY`**，即使應用漏帶條件或以表擁有者身分執行，也無法跨租戶讀寫。
 2. **fail-closed**：未設定 `app.current_tenant_id` 時，所有租戶表 SELECT 回 0 筆、INSERT／UPDATE 被 `WITH CHECK` 拒絕；設定值非 UUID 時轉型錯誤、交易失敗。
 3. **無繞過角色**：執行期角色非 superuser、非 `BYPASSRLS`、非表擁有者；任何環境（含 UAT）不得以 superuser 執行應用。
 
@@ -759,7 +1097,7 @@ GRANT USAGE ON SCHEMA rmp TO rmp_app, rmp_platform_ro;
 | :--- | :--- |
 | `TenantContextResolver`（請求攔截器） | 由路徑 `{tenantCode}` 解析；以**白名單快取**（`status='ACTIVE'` 之 code→UUID）比對，不接受用戶端直接傳入之 UUID；再驗證主體於該租戶具備對應授權，或該端點為本人／公開允許之跨租戶操作 |
 | `TenantTransactionAspect`（交易切面） | 每個 `@Transactional` 開始後、第一個 SQL 前執行 `SELECT set_config('app.current_tenant_id', ?, true)`（第三參數 `true` 等同 `SET LOCAL`，且可參數化綁定，**禁止字串拼接 SQL**）；同時設定 `app.current_account_id` 與 `app.access_mode`（`TENANT`／`SELF`） |
-| 格式驗證 | 寫入前以 UUID 解析並比對白名單；不符即 404／`RMP-TENANT-500-CONTEXT` |
+| 格式驗證 | 寫入前以 UUID 解析並比對白名單；不符即 404／`TENANT_CONTEXT_MISSING` |
 | 交易強制 | Hikari `auto-commit=false`；租戶 Repository 於非交易環境被呼叫時直接拋例外（ArchUnit＋執行期守衛） |
 | 殘留防護 | `SET LOCAL` 只在交易內有效，COMMIT／ROLLBACK 後自動復原；**禁止 session 層 `SET`**（CI grep 規則阻擋）；連線歸還時可選加 `RESET ALL` 雙保險 |
 | 非同步／排程 | 排程與匯出作業逐租戶開啟獨立交易並設定上下文；禁止跨租戶批次單一交易 |
@@ -858,6 +1196,92 @@ WHERE n.nspname = 'rmp' AND pg_get_userbyid(c.relowner) = 'rmp_app';
 | T-TLS-01 | DB TLS | 以 `sslmode=disable` 或非 SSL 連線 | **拒絕連線** |
 | T-TLS-02 | 通道綁定 | `channelBinding=require` 對 RSA／ECDSA 憑證；對 Ed25519 測試憑證 | 前者成功；後者 **失敗**（佐證禁用理由） |
 
+### 4.6 組織層（分區 Zone／扶青社 Club）查詢強制規則（MEDIUM-01，2026-12-13 董事長定案）
+
+> **問題**：§4.1～§4.5 之 RLS 隔離的是「地區租戶」；同一租戶內，A 社管理員不得讀寫 B 社資料屬**應用層授權**責任，不能只靠前端或 RLS。本節規範 `actorScope` 強制注入與跨社讀寫隔離，並以 §4.7 負向測試驗證。
+
+**4.6.1 `actorScope` 強制規則**
+
+| # | 規則 | 說明 |
+| :-: | :--- | :--- |
+| 1 | **`actorScope` 只能由伺服端推導** | `ScopeResolver` 於每個請求由已驗證主體（`sid／sv` 通過後）與**即時計算之 `role_assignments`**（`valid_from <= now() < valid_to AND revoked_at IS NULL`）推導；**嚴禁**取自請求參數、標頭、JWT 自訂 claim 或前端傳入之 `club_id`／`zone_id`；結果僅限單一請求內快取，不得跨請求快取，撤權後下一請求即生效 |
+| 2 | **值物件** | `ActorScope { level: DISTRICT｜ZONE｜CLUB｜SELF; tenantId; accountId; scopeOrgPaths（由 `scope_org_id` 之 `org_path` 前綴展開，含轄下社與委員會）; perPermission: Map<權限碼, scopeOrgPaths> }`；多重角色以**權限碼為單位**取聯集（例：同人於 A 社為 CA、於 Z2 為 ZO，`event.edit` 與 `membership.read` 範圍可不同） |
+| 3 | **Controller 層** | 路徑／查詢／本文中的 `clubId`、`zoneId`、`hostOrgId` 僅是「篩選條件」或「目標指定」，**不得直接傳入 Repository**；必先與 `actorScope` 求交集或驗證包含於範圍內 |
+| 4 | **Service 層** | 所有租戶業務 Service 之公開方法首參為 `ActorScope`（不可為 null）；以 ArchUnit 強制 |
+| 5 | **Repository 層** | 租戶業務 Repository 一律繼承 `ScopedRepository<T>`：所有查詢方法簽名須含 `ScopeSpec`，統一注入 `club_org_id IN (:scopeOrgIds)` 或 `org_path LIKE :prefix`；不得對 Service 暴露裸 `findById(UUID)`（僅 `findByIdScoped(id, scope)`）；原生 SQL 必含 scope 述詞，並由 `ScopePredicateLinter` 單元測試掃描 |
+| 6 | **寫入隔離** | `UPDATE／DELETE／狀態轉移` 一律條件式 `WHERE id = :id AND tenant_id = :t AND <scope 述詞>`，影響 0 筆 → `404 NOT_FOUND`；新建資源之 `host_org_id／club_org_id` 必須 ∈ `actorScope` 對應權限範圍，且更新 DTO **不含** `tenant_id／club_org_id` 欄位（白名單映射，防 mass assignment） |
+| 7 | **批次、匯入、匯出** | 全有或全無：任一元素超出 scope → 整批 `403 AUTH_SCOPE_FORBIDDEN`，不得部分處理；非同步作業建立時凍結 `scope_snapshot`，**下載或查詢結果時重新驗證**擁有者與當下 scope |
+| 8 | **錯誤碼規則（防列舉）** | 以資源 ID 取單一資源且超出 scope → `404 NOT_FOUND`（與「不存在」之狀態碼、標頭、本文結構、延遲不可區分）；明示 scope 之集合端點（路徑 `{clubId}` 或查詢 `clubId／zoneId`）超出範圍 → `403 AUTH_SCOPE_FORBIDDEN`；範圍內但無該權限 → `403 FORBIDDEN` |
+| 9 | **ArchUnit／CI 規則** | ①Controller 不得依賴 Repository；②租戶業務 Service 公開方法首參須為 `ActorScope`；③`ScopedRepository` 之外不得有租戶業務表之查詢；④`@RequestParam／@PathVariable／@RequestBody` 中之組織 ID 不得流入 Repository 呼叫（以資料流規則或命名白名單檢查）；違反即擋 PR |
+| 10 | **縱深防禦（Stage 4 評估，非 Phase 1 必做）** | 對最敏感表（`memberships`、`payments`）評估把 `app.current_scope_org_paths` 注入 RLS 政策作第二層；是否採用由 Stage 4 PoC 與 QA／SECURITY 決定，不影響本節應用層強制規則之必要性 |
+
+**4.6.2 `actorScope.level` 與角色（依 PRD §2.3 權限矩陣；若凍結版 PRD 與本表衝突，以 PRD 為準並回修本表）**
+
+| level | 典型角色 | 可及範圍 |
+| :--- | :--- | :--- |
+| `DISTRICT` | DA、DO（及 PA 僅限平台端點，**無**租戶個資權） | 本租戶全部組織 |
+| `ZONE` | ZO（及以分區為 `scope_org_id` 之授權） | 該分區及轄下社、委員會（`org_path` 前綴） |
+| `CLUB` | CA、CO、EO（以其 `scope_org_id` 為準） | 該社及其委員會 |
+| `SELF` | 一般社友、已登入非社友 | 僅本人資料（`/api/v1/me/**`、本人報名） |
+
+**4.6.3 跨社讀寫隔離矩陣（Phase 1；✔＝範圍內且具該權限、✘＝一律拒絕、◐＝受限）**
+
+| 資源／動作 | DISTRICT | ZONE | CLUB | SELF／社友 | 匿名公開 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| 公開活動（`PUBLIC`、已發布）讀取 | ✔ | ✔ | ✔ | ✔ | ◐ 僅公開投影白名單欄位（走 `/api/public/**`） |
+| `MEMBERS`／`CLUB` 可見度活動讀取 | ✔ | ✔ | ◐ 本社範圍＋會員資格 | ◐ 依會籍資格過濾 | ✘ |
+| 活動建立／更新／發布／取消／結案（**寫**） | ✔ | ◐ 分區與轄下社主辦之活動 | ◐ 僅主辦組織在本社範圍之活動 | ✘ | ✘ |
+| 報名名冊讀取（含他社社友之報名） | ✔ | ◐ 主辦組織在分區內 | ◐ **僅主辦組織在本社範圍**（報名者所屬社之幹部**不得**憑社友身分讀取他社活動名冊） | ◐ 僅本人報名 | ✘ |
+| 付款確認／退款狀態／簽到（**寫**） | ✔ | ◐ 同上 | ◐ 同上 | ✘ | ✘ |
+| 社友個資（名錄、聯絡欄位）讀取 | ✔（預設遮罩，顯示寫稽核） | ◐ 轄下社、預設遮罩 | ◐ 本社 | ◐ 僅本人 | ✘ |
+| 會籍審核、退社／OB（**寫**） | ✔ | ✘（依 PRD 權限） | ◐ 本社（CA） | ✘ | ✘ |
+| 匯出（`member-exports`、`registrations/export`） | ✔ | ◐ scope 內 | ◐ scope 內 | ✘ | ✘ |
+| 組織維護／幹部任派 | ✔ | ◐ 範圍內 | ◐ 範圍內（依權限） | ✘ | ✘ |
+| 地區稽核日誌 | ✔（DA） | ✘ | ✘ | ✘ | ✘ |
+
+- **跨社報名（他社社友報名本社活動）屬合法跨社互動**：授權依「活動主辦組織」判定，不依「報名者所屬社」；Phase 2 共同主辦（Q9＝B）須另定名冊可見範圍後才開放跨社共管。
+- 任何「✘」格於 §4.7 皆有對應負向案例；矩陣新增資源或端點時，**必須同步新增矩陣列與測試案例**。
+
+### 4.7 同租戶跨社 IDOR 負向測試矩陣（MEDIUM-01；CI 必過門檻）
+
+**測試基礎**：Testcontainers PostgreSQL 17（TLS，§4.5 同基礎）；合成租戶甲（T1）：分區 Z1（含社 A、社 B）、分區 Z2（含社 C）；合成帳號：`ADM-A`（A 社管理員）、`ADM-B`、`OFC-A`（A 社幹部）、`ZO-1`（Z1 分區幹部）、`ZO-2`、`DA-T1`、`MEM-A1`（A 社社友）、`MEM-B1`；B 社資源：社友 `M-B1`、入社申請 `APP-B1`、活動 `EV-B`（`DRAFT／PUBLISHED／MEMBERS／CLUB` 各一）、報名 `REG-B1`、付款 `PAY-B1`、匯出作業 `EXP-B1`。「動作」涵蓋 GET、PUT／PATCH、DELETE（若端點存在）與狀態轉移 POST；日後新增任何 PATCH／DELETE 端點須納入本矩陣。
+
+| 案例 | 發起者 → 目標 | 動作（路徑省略 `/api/admin/v1/tenants/{tenantCode}`） | 預期 |
+| :--- | :--- | :--- | :--- |
+| IDOR-M-01 | ADM-A → 社 B 社友 | `GET /memberships`（無篩選） | `200`，**結果 0 筆社 B**（僅社 A） |
+| IDOR-M-02 | ADM-A → 社 B | `GET /memberships?clubId=<B>` | `403 AUTH_SCOPE_FORBIDDEN` |
+| IDOR-M-03 | ADM-A → `M-B1` | `GET /memberships/{M-B1}/history` | `404 NOT_FOUND` |
+| IDOR-M-04 | ADM-A → `M-B1` | `POST /memberships/{M-B1}/end` | `404`；`M-B1` 狀態與歷程不變 |
+| IDOR-M-05 | ADM-A → `APP-B1` | `POST /membership-applications/{APP-B1}/approve／reject／return` | `404`；申請狀態不變 |
+| IDOR-E-01 | ADM-A → `EV-B` | `GET /events/{EV-B}`（含 `DRAFT`、`MEMBERS`、`CLUB`） | `404` |
+| IDOR-E-02 | ADM-A → `EV-B` | `PUT /events/{EV-B}` | `404`；`version` 與內容不變 |
+| IDOR-E-03 | ADM-A → `EV-B` | `POST /events/{EV-B}/publish／cancel／close／copy` | `404` |
+| IDOR-E-04 | ADM-A → 社 B | `POST /events` 本文 `hostOrgId=<B>`；`PUT` 本社活動將 `hostOrgId` 改為 B | `403 AUTH_SCOPE_FORBIDDEN`；無新資源、無搬移 |
+| IDOR-R-01 | ADM-A → `EV-B` 名冊 | `GET /events/{EV-B}/registrations`（含 A 社社友報名 `EV-B` 之報名） | `404`（授權依主辦組織） |
+| IDOR-R-02 | ADM-A → `EV-B` | `GET /events/{EV-B}/registrations/export` | `404`；**未建立任何匯出作業** |
+| IDOR-R-03 | ADM-A → `REG-B1` | `PUT /registrations/{REG-B1}/attendance` | `404`；簽到狀態不變 |
+| IDOR-P-01 | ADM-A → `PAY-B1` | `POST /registrations/{REG-B1}/payment-confirmations` | `404`；`payments` 與 `payment_events` 不變 |
+| IDOR-P-02 | ADM-A → `REG-B1` | `PUT /registrations/{REG-B1}/refund-status` | `404` |
+| IDOR-X-01 | ADM-A → 社 B | `POST /member-exports` 本文 `clubId=<B>` | `403 AUTH_SCOPE_FORBIDDEN`；無作業建立 |
+| IDOR-X-02 | ADM-A → `EXP-B1`（ADM-B 建立） | 查詢狀態與下載 | `404`；無檔案位元組外洩 |
+| IDOR-X-03 | ADM-A（自有匯出作業，之後被撤權或調離） | 下載 | 下載時重新驗證 scope → `403／404` |
+| IDOR-Z-01 | ZO-1（Z1）→ 社 C（Z2） | `GET /memberships?clubId=<C>`；以 ID 取 C 社社友／活動 | 前者 `403`；後者 `404` |
+| IDOR-Z-02 | ZO-1 → 社 A、社 B（轄下） | 依 §4.6.3 允許之動作 | `200`（正向對照）；超出權限動作 `403 FORBIDDEN` |
+| IDOR-S-01 | MEM-A1（SELF）→ 他人 | `GET /me/registrations`、以他人報名 ID 取消／回報 | 僅回本人資料；他人 ID `404` |
+| IDOR-S-02 | MEM-A1 → 管理端點 | 任一 `/api/admin/v1/**` | `403 FORBIDDEN` |
+| IDOR-N-01 | 任一 404 案例 | 與以隨機不存在 UUID 呼叫比較 | 狀態碼、錯誤碼、標頭集合、本文結構一致（排除 `traceId／timestamp`），延遲差在容許範圍 |
+| IDOR-N-02 | 批次含「社 A 合法＋社 B 越權」混合 ID | 批次端點 | 整批 `403`；**無任何部分寫入** |
+| IDOR-N-03 | 注入 `X-Club-Id`、`?scope=`、本文 `actorScope／tenantId／clubId` | 任一端點 | 一律忽略，結果與未注入相同 |
+| IDOR-N-04 | 角色於中途撤銷（`valid_to`／`revoked_at`） | 撤銷後立即再呼叫 | 下一請求即 `403／404`（無過期 scope 快取） |
+| IDOR-N-05 | 全部拒絕事件 | 稽核檢查 | 每筆拒絕皆寫稽核（`actor_pseudonym`、端點、資源類型、結果）；日誌不含他社個資 |
+
+**CI 必過門檻**
+
+1. 以 `@IdorMatrix` 標記之測試於 Testcontainers 以 `rmp_app` 連線執行，列為**必要狀態檢查**；任一失敗即擋 PR（授權後納入 CI）。
+2. **覆蓋完整性測試**：由 OpenAPI 列舉所有 `/api/admin/v1/**` 與 `/api/v1/**` 之含資源 ID 或組織參數的操作，每個操作須對應至少一個 `@IdorCase` 案例；缺漏即失敗（新增端點未補案例不得合併）。
+3. **金絲雀測試**：以測試專用設定暫時移除某 Repository 之 scope 述詞，對應 IDOR 案例**必須轉紅**，證明測試有效。
+4. 與 §4.5（RLS）、§7.6（IP 還原）、§3.7.7（訪客）矩陣同列為 Stage 4 閘門；品保與資安部複驗 `ScopedRepository`／ArchUnit 規則與本矩陣之完整性。
+
 ---
 
 ## 五、【必納 2】i18n 多語系與 GDPR／個資法預留
@@ -881,20 +1305,84 @@ WHERE n.nspname = 'rmp' AND pg_get_userbyid(c.relowner) = 'rmp_app';
 | 資料表 | 層級 | 用途與關鍵欄位 |
 | :--- | :--- | :--- |
 | `privacy_consent_records` | 帳號層（本人 RLS）；`tenant_id` 可為 null（平台條款）或租戶 ID（地區告知） | `account_id`、`consent_type`（TERMS／PRIVACY_NOTICE／HISTORY_PUBLIC…）、`policy_version`、`action`（GRANTED／WITHDRAWN）、`occurred_at`、`evidence_hash`；**append-only**，以最新事件判定現況 |
-| `privacy_export_jobs` | 帳號層（本人 RLS） | `account_id`、`status`（QUEUED／RUNNING／READY／EXPIRED／FAILED）、`object_key_ciphertext`、`expires_at`、`download_count`、`max_downloads` |
-| `privacy_erasure_requests` | 帳號層（本人 RLS） | `account_id`、`status`（SUBMITTED／VERIFYING／UNDER_REVIEW／PROCESSING／COMPLETED／REJECTED）、`requested_at`、`verified_at`、`completed_at`、`rejection_reason`、`due_at` |
+| `privacy_export_jobs` | 帳號層（本人 RLS） | `account_id`、`status`（QUEUED／RUNNING／READY／EXPIRED／FAILED）、`object_key_ciphertext`、`package_sha256`、`package_size_bytes`、`ready_at`、`file_expires_at`（就緒後 **72 小時**，對齊設計部 D-11＝A）、`issued_count`／`max_issuances`（下載令牌簽發上限 **3 次**） |
+| `privacy_export_download_tickets` | 帳號層（本人 RLS） | `export_job_id`、`account_id`、`ticket_hash`（SHA-256）、`expires_at`（簽發後 **15 分鐘**）、`consumed_at`（**下載即失效**）、`ip_pseudonym`；僅存雜湊，不存令牌明文 |
+| `privacy_erasure_requests` | 帳號層（本人 RLS） | `account_id`、`status`（SUBMITTED／VERIFYING／UNDER_REVIEW／PROCESSING／COMPLETED／REJECTED／**WITHDRAWN**）、`requested_at`、`verified_at`、`withdrawn_at`、`withdraw_reason`、`completed_at`、`rejection_reason`、`due_at`；DB `CHECK` 約束與 §3.3 一致 |
 | `privacy_erasure_tenant_reviews` | 租戶層（租戶 RLS） | 每個有關聯資料之租戶一筆：`erasure_request_id`、`decision`、`retention_basis`（保留事由代碼）、`reviewed_by`、`reviewed_at` |
 
 **流程與邊界**
 
 | 權利 | 設計 |
 | :--- | :--- |
-| 匯出（`GET /api/v1/me/privacy/export`） | 先 `POST /api/v1/me/privacy/export-requests`（重新驗證＋冪等鍵）建立非同步作業 → 工作者逐租戶以 `SELF` 上下文彙整**僅本人**資料（帳號、基本資料、會籍歷程、職務、報名／付款／出席、同意紀錄）→ 產出 JSON＋CSV 封裝，以 AES-256-GCM 加密存物件儲存 → `GET …/export` 回狀態與限時（建議 15 分鐘）、限本人、限次（建議 3 次）下載連結；檔案建議 7 日後刪除（D-17）；**不得夾帶他人個資** |
-| 刪除／去識別化（`POST /api/v1/me/privacy/erasure-requests`） | 申請 → 重新驗證 → 各關聯租戶 DA 審查保留事由（`privacy_erasure_tenant_reviews`）→ 執行 → 完成通知 → 稽核。執行內容：①帳號狀態 `ERASED`、撤銷全部工作階段；②**加密撤銷（crypto-shredding）**：個資欄位以帳號級資料金鑰加密，刪除時銷毀該金鑰，使備份內密文亦不可還原；③可識別欄位覆寫為 null／「已去識別化使用者」；④保留結構關聯（ID、年度事實、統計）；⑤清除盲索引以釋放 Email |
+| 匯出（本人自助申請，MEDIUM-05） | 詳見 §5.3：`POST /api/v1/me/privacy/export-requests`（重新驗證＋冪等鍵）→ 非同步作業，工作者逐租戶以 `SELF` 上下文彙整**僅本人**資料（帳號、基本資料、會籍歷程、職務、報名／付款／出席、同意紀錄）→ JSON＋CSV 封裝，AES-256-GCM 加密存物件儲存並計算 SHA-256 → 就緒後本人於 72 小時內最多簽發 3 次**15 分鐘一次性下載令牌**；**不得夾帶他人個資**；檔案 72 小時後刪除（D-17） |
+| 刪除／去識別化（本人自助申請，MEDIUM-04） | 申請 → 重新驗證 → 各關聯租戶 DA 審查保留事由（`privacy_erasure_tenant_reviews`）→ **處理中前可撤回（`WITHDRAWN`，§5.3）** → 執行 → 完成通知 → 稽核。執行內容：①帳號狀態 `ERASED`、撤銷全部工作階段；②**加密撤銷（crypto-shredding）**：個資欄位以帳號級資料金鑰加密，刪除時銷毀該金鑰，使備份內密文亦不可還原；③可識別欄位覆寫為 null／「已去識別化使用者」；④保留結構關聯（ID、年度事實、統計）；⑤清除盲索引以釋放 Email |
 | 去識別化與稽核留存界線 | 歷屆職務：保留組織與年度事實，個人顯示「已去識別化使用者」；報名／付款／出席：保留對帳必要欄位（狀態、時間、金額欄位），個人欄位去識別化；**稽核日誌不刪除、不覆寫**，本即僅存化名；備份：依輪替週期淘汰，並維護「去識別化請求清單」於還原後重放 |
 | 處理時限 | GDPR 一般為一個月內回應；`due_at` 預設申請日＋30 日並以待辦提醒 DA（D-18 由董事長／法務確認） |
 | PA 限制 | 平台管理者不得代查、代匯出租戶內個資；匯出／刪除全程稽核 |
 | 更正與限制處理 | Phase 1 預留更正入口（`PATCH /api/v1/me`）與同意版本欄位；限制處理與異議列 Phase 2 |
+
+### 5.3 本人自助 GDPR API 契約與設計部（PR #88）對齊（MEDIUM-04／05，採方案 A）
+
+**5.3.1 與設計部 S-15／S-16 之對齊對照**
+
+| 項目 | 設計部 PR #88（S-15／D-11／D-12） | 本規格 v1.1 | 結論 |
+| :--- | :--- | :--- | :--- |
+| 入口與身分 | 個人中心「隱私與資料權利」；匯出與刪除皆須重新驗證（輸入密碼） | 本人自助申請；`AUTH_STEP_UP_REQUIRED`（10 分鐘內重新驗證）＋冪等鍵 | 一致 |
+| 匯出格式 | JSON＋CSV 壓縮檔（D-11＝A） | JSON＋CSV 封裝 | 一致 |
+| 匯出可取得期間與次數 | 72 小時、最多 3 次下載（D-11＝A；UI「下載（剩 N 次）」；明示「數值可於架構定案時微調」） | 匯出檔就緒後 **72 小時**內有效；下載令牌最多簽發 **3 次**（`remainingDownloads` 對應 UI 剩餘次數） | 一致（本規格於此定案） |
+| 下載連結形態 | 「連結限時、限本人、限次」 | **每次簽發之令牌 15 分鐘、單次使用、綁定本人 JWT**；下載即失效；失敗傳輸需重新簽發（占用 1 次額度） | 一致；細化為 15 分鐘一次性令牌 |
+| 刪除流程狀態 | 驗證中／審查中（**可撤回**）→ 處理中（**不可撤回**）→ 已完成／已拒絕 | `SUBMITTED／VERIFYING／UNDER_REVIEW` 可撤回 → `PROCESSING` 不可撤回 → `COMPLETED／REJECTED`；新增 `WITHDRAWN` | 一致 |
+| 撤回截止點 | D-12＝A：轉「處理中」前可隨時撤回，無額外冷靜期（DA 審查即緩衝） | 同 D-12＝A；撤回端點見 §5.3.3 | 一致 |
+| 撤回衝突提示 | ST-CONFLICT：「此請求已開始處理，無法撤回」 | `409 PRIVACY_ERASURE_NOT_WITHDRAWABLE` | 一致（錯誤碼對應） |
+| 進行中請求衝突 | 「你已有一筆刪除申請正在審查中」 | `409 PRIVACY_REQUEST_IN_PROGRESS`（部分唯一索引保證） | 一致 |
+| 連結失效提示 | 「連結已失效，請重新申請」；他人帳號開啟 → 通用無權限頁 | `410 PRIVACY_EXPORT_EXPIRED`；非本人令牌／資源 → `404 NOT_FOUND`（不透露檔案存在） | 一致 |
+| 訪客報名入口 | S-02 報名流程第 ① 步寫「訪客需先登入／註冊」 | MEDIUM-02 採方案 B：Phase 1 免登入訪客報名（§3.7） | **差異**：設計部 S-02 之流程文字須改為「免登入，Email OTP 驗證後報名」；此為設計部文件修訂項，不影響本規格 |
+
+> **殘餘文字差異（非契約衝突）**：設計部 S-15 線框之匯出列文字「下載連結有效至 12/23 10:30」宜改為「檔案可下載至 12/23 10:30，每次下載連結 15 分鐘內有效」；由設計部於其文件修訂，ARCHITECT 不代改設計部文件。
+
+**5.3.2 匯出（MEDIUM-05）**
+
+| 步驟 | 端點與規則 |
+| :-: | :--- |
+| 1 申請 | `POST /api/v1/me/privacy/export-requests`｜JWT＋重新驗證（10 分鐘內）＋`Idempotency-Key`｜每帳號同時僅 1 筆進行中、每日 3 次 → `202` `{ "exportId" }`；稽核 `PRIVACY_EXPORT_REQUESTED` |
+| 2 查詢 | `GET /api/v1/me/privacy/exports/{exportId}`（或 `GET /api/v1/me/privacy/export` 取最近一次）｜本人 RLS｜`READY` 回 `sha256`、`sizeBytes`、`fileExpiresAt`、`remainingDownloads`；`QUEUED／RUNNING` 僅回狀態 |
+| 3 簽發令牌 | `POST /api/v1/me/privacy/exports/{exportId}/download-links`｜JWT＋重新驗證＋冪等鍵＋限流｜檢查：屬本人、`READY`、`now() < file_expires_at`、`issued_count < max_issuances`（條件式 `UPDATE … SET issued_count = issued_count + 1 WHERE issued_count < max_issuances`）→ `201` `{ "ticket": "<opaque-256bit>", "expiresAt": "…（+15 分鐘）", "remainingDownloads" }`；令牌僅存 SHA-256；稽核 `PRIVACY_EXPORT_LINK_ISSUED` |
+| 4 下載 | `GET /api/v1/me/privacy/exports/{exportId}/download`｜JWT＋標頭 `X-Export-Ticket`（**不放 URL**）＋限流｜驗證：令牌雜湊存在、`account_id` 等於 JWT 本人、未過期、`consumed_at IS NULL`；**傳輸前以條件式更新原子消耗令牌**（`UPDATE … SET consumed_at = now() WHERE ticket_hash = ? AND consumed_at IS NULL AND expires_at > now() RETURNING …`）；回 `200 application/zip`、`Content-Disposition: attachment`、`Cache-Control: no-store`、`X-Content-SHA256: <hex>`；稽核 `PRIVACY_EXPORT_DOWNLOADED`／`PRIVACY_EXPORT_DOWNLOAD_DENIED` |
+| 失敗語意 | 非本人、令牌不存在 → `404 NOT_FOUND`；令牌過期／已使用、檔案逾 72 小時 → `410 PRIVACY_EXPORT_EXPIRED`；簽發次數用盡 → `409 PRIVACY_EXPORT_LINK_EXHAUSTED`；未就緒 → `409 PRIVACY_EXPORT_NOT_READY`；重新驗證逾時 → `401 AUTH_STEP_UP_REQUIRED`；限流 → `429 RATE_LIMITED` |
+
+- **SHA-256 校驗**：封裝完成時計算套件 SHA-256 存 `package_sha256`；下載回應標頭與狀態端點皆回同一雜湊，供使用者離線比對完整性（雜湊本身不含個資）。
+- **綁定本人**：下載需**同時**具備本人有效 JWT 與令牌（令牌 256-bit 高熵不可預測，且僅存雜湊）；他人持令牌無法下載。
+- **限流**：簽發每帳號每小時 5 次；下載每帳號每小時 10 次、同 IP 每小時 20 次（`ClientIpResolver`，§7.6）。
+- **管理端匯出（`member-exports`、`registrations/export`）** 採同一令牌機制（15 分鐘、單次、綁定建立者），並於下載時重新驗證 `actorScope`（§4.6.1 #7）。
+
+**5.3.3 刪除申請與撤回（MEDIUM-04）**
+
+| 端點 | 規則 |
+| :--- | :--- |
+| `POST /api/v1/me/privacy/erasure-requests` | JWT＋重新驗證＋冪等鍵；已有進行中請求（`SUBMITTED／VERIFYING／UNDER_REVIEW／PROCESSING`）→ `409 PRIVACY_REQUEST_IN_PROGRESS`；成功 `202` `{ "requestId", "status": "SUBMITTED" }`；`due_at`＝申請日＋30 日（D-18） |
+| `GET /api/v1/me/privacy/erasure-requests/{requestId}` | 本人 RLS；回 `status`、`withdrawable`（布林，`PROCESSING` 前為 true）、時間戳、拒絕事由 |
+| **`POST /api/v1/me/privacy/erasure-requests/{requestId}/withdraw`** | JWT＋冪等鍵；本文 `{"reason":"<optional-max-200>"}`；**條件式更新**：`UPDATE rmp.privacy_erasure_requests SET status='WITHDRAWN', withdrawn_at=now(), withdraw_reason=:r, updated_at=now() WHERE id=:id AND account_id=rmp.app_current_account() AND status IN ('SUBMITTED','VERIFYING','UNDER_REVIEW')`；影響 1 筆 → `200`（並將該請求之 `privacy_erasure_tenant_reviews` 標 `VOID`、寄撤回確認通知、稽核 `PRIVACY_ERASURE_WITHDRAWN`）；影響 0 筆 → 再查：非本人或不存在 `404 NOT_FOUND`；`PROCESSING／COMPLETED／REJECTED` → `409 PRIVACY_ERASURE_NOT_WITHDRAWABLE`；已 `WITHDRAWN` 重送 → `200` 冪等回放 |
+
+- **競態處理**：「審查完成轉 `PROCESSING`」與「撤回」皆為對同一列之條件式 `UPDATE … WHERE status IN (…)`，資料庫序列化，同一時刻僅一方成功；轉 `PROCESSING` 後不得撤回。
+- **撤回後**：帳號全程未被停用（刪除僅於 `PROCESSING` 執行）；使用者可重新申請（部分唯一索引僅限進行中狀態）。
+- **審查單同步**：DA 端 `erasure-reviews` 已 `WITHDRAWN` 者標記 `VOID`，決策端點回 `409 INVALID_STATE_TRANSITION`。
+- DB 約束：`status` `CHECK` 含 `WITHDRAWN`；`CHECK ((status='WITHDRAWN') = (withdrawn_at IS NOT NULL))`；狀態機見 §2.4。
+
+**5.3.4 驗收案例（納入 CI）**
+
+| 編號 | 情境 | 預期 |
+| :--- | :--- | :--- |
+| P-T-01 | 下載令牌使用兩次 | 第二次 `410 PRIVACY_EXPORT_EXPIRED`；僅一次位元組輸出 |
+| P-T-02 | 令牌簽發 15 分鐘後使用 | `410`；稽核 `DOWNLOAD_DENIED` |
+| P-T-03 | 他人 JWT＋本人令牌；本人 JWT＋他人令牌 | `404 NOT_FOUND`，不洩漏檔案存在；令牌不被消耗 |
+| P-T-04 | 第 4 次簽發 | `409 PRIVACY_EXPORT_LINK_EXHAUSTED` |
+| P-T-05 | 下載後比對 `X-Content-SHA256` 與實際檔案 | 一致 |
+| P-T-06 | 並行 2 次下載同一令牌 | 僅 1 個成功 |
+| P-T-07 | 匯出內容掃描 | 僅本人資料；無他人個資 |
+| P-T-08 | `UNDER_REVIEW` 撤回 → 再撤回 → 再申請 | 200 → 200（冪等）→ 202；審查單 `VOID` |
+| P-T-09 | `PROCESSING` 時撤回 | `409 PRIVACY_ERASURE_NOT_WITHDRAWABLE` |
+| P-T-10 | 撤回與轉 `PROCESSING` 並行 | 恰一方成功；最終狀態一致 |
+| P-T-11 | 他人帳號撤回本人請求 | `404 NOT_FOUND` |
 
 ---
 
@@ -948,6 +1436,70 @@ WHERE n.nspname = 'rmp' AND pg_get_userbyid(c.relowner) = 'rmp_app';
 | 會籍申請 | 帳號 | 每日 5 筆（沿用 WF-01 參考值，租戶可調） |
 | 一般已登入 API | 帳號 | 每分鐘 120 次 |
 | 公開查詢 | IP | 每分鐘 60 次 |
+| 訪客驗證請求（OTP 寄送） | Email 盲索引／報名編號／IP | 每小時 5／5／10 次＋驗證碼；單一 challenge 重寄 ≥ 60 秒、最多 3 次 |
+| 訪客 OTP 驗證 | challenge | 5 次錯誤即鎖定；同 Email 盲索引暫停 15 分鐘 |
+| 訪客取消、匯款回報 | 報名編號／IP | 每小時 5／10 次；匯款回報每筆最多 3 次 |
+| 訪客 GDPR 請求（匯出／刪除／撤回） | Email 盲索引／IP | 每日 3 次／每小時 10 次 |
+| 本人匯出令牌簽發／下載 | 帳號／IP | 簽發每小時 5 次；下載每帳號每小時 10 次、每 IP 每小時 20 次 |
+| 租戶級 OTP 寄信總量 | 租戶 | 每日上限（預設 500 封，超過告警並暫停訪客驗證請求，防郵件炸彈與成本濫用） |
+
+### 7.6 `ClientIpResolver` 與受信代理清單（MEDIUM-03，2026-12-13 董事長定案）
+
+> **問題**：反向代理後方 `getRemoteAddr()` 恆為代理位址 → 全站共用同一限流桶（一人可耗盡全站額度）；反之若無條件信任 `X-Forwarded-For`（XFF）→ 攻擊者可偽造來源繞過限流與登入鎖定。本節為 `xk-base-security`（L1）`ClientIpResolver` 之規格來源（§1.6）。
+
+**7.6.1 組態與單一入口**
+
+| 項目 | 規則 |
+| :--- | :--- |
+| `app.security.trusted-proxies` | 受信代理 **CIDR 清單**（IPv4／IPv6）；**僅經環境變數（`APP_SECURITY_TRUSTED_PROXIES`，逗號分隔）或部署組態注入**，**預設為空＝不信任任何 `X-Forwarded-For`／`Forwarded`**；Git 內範本僅以 `<proxy-cidr>` 佔位，不得提交實值 |
+| 啟動驗證 | CIDR 格式錯誤 → fail-fast；拒絕 `0.0.0.0/0`、`::/0` 等「全信任」設定（例外須 ADR）；啟動日誌僅輸出受信條目**數量**，不輸出內容 |
+| 內建轉發處理 | `server.forward-headers-strategy=none`；停用容器／框架內建 RemoteIp 處理，避免與 resolver 雙重解析 |
+| 單一入口 | 全系統取得來源 IP 僅能經 `ClientIpResolver`；ArchUnit 禁止其他類別呼叫 `getRemoteAddr()` 或讀取 `X-Forwarded-For／Forwarded／X-Real-IP`；登入鎖定、限流、稽核化名、訪客 OTP、令牌簽發皆須使用其輸出 |
+| 支援標頭 | 僅 `X-Forwarded-For`（多行標頭依序串接）；`Forwarded`、`X-Real-IP`、`CF-Connecting-IP` 等一律忽略（需要時另以 ADR 擴充） |
+
+**7.6.2 還原規則（演算法描述；不含實作程式碼）**
+
+1. `peer` ＝ 正規化後之 `remoteAddr`。
+2. **若 `peer` 不在受信清單 → 直接採用 `peer`，忽略所有轉發標頭**（防 XFF 偽造）。
+3. 若 `peer` 在受信清單 → 將 XFF 串接後以逗號切分為 hop 列（上限 20 hop 且總長 ≤ 2 KB，超過視為異常）。
+4. **由右向左**逐一檢視：每個 hop 解析為 IP（去除埠與 `[]`、IPv6 正規化、IPv4-mapped 轉 IPv4；主機名稱、`unknown`、空字串、非法值視為異常）；若該 hop 屬受信清單 → 剝離並繼續向左；**第一個非受信 IP 即為真實客戶端 IP**。
+5. 所有 hop 皆受信（內部呼叫）→ 採用 `peer`。
+6. **異常（無法解析、過長）→ fail-safe 採用 `peer`**，累計指標 `rmp_client_ip_anomaly_total`、寫稽核並告警；此類請求使用專屬「異常桶」（鍵前綴 `anomaly:`），不擠占正常使用者額度。
+7. **輸出與鍵值**：IPv6 之限流鍵以 /64 聚合；稽核與日誌僅記 HMAC 化名，不記原始 IP。
+
+| 情境（IP 皆為文件保留位址之合成值） | remoteAddr | X-Forwarded-For | 受信清單 | 還原結果 |
+| :--- | :--- | :--- | :--- | :--- |
+| 預設（清單空） | 203.0.113.10 | 198.51.100.7 | （空） | 203.0.113.10（忽略 XFF） |
+| 單層受信代理 | 10.0.0.5 | 198.51.100.7 | 10.0.0.0/24 | 198.51.100.7 |
+| **XFF 左側偽造** | 10.0.0.5 | 192.0.2.99, 198.51.100.7 | 10.0.0.0/24 | 198.51.100.7（偽造值位於左側，被忽略） |
+| 多層受信鏈 | 10.0.0.5 | 198.51.100.7, 10.0.0.9 | 10.0.0.0/24 | 198.51.100.7 |
+| 非受信來源帶 XFF | 203.0.113.10 | 192.0.2.99 | 10.0.0.0/24 | 203.0.113.10 |
+| 全部受信 | 10.0.0.5 | 10.0.0.8 | 10.0.0.0/24 | 10.0.0.5 |
+| 異常 hop | 10.0.0.5 | not-an-ip | 10.0.0.0/24 | 10.0.0.5＋異常計數與告警 |
+| IPv6 | fd00::5 | 2001:db8:abcd:12::7 | fd00::/64 | 2001:db8:abcd:12::7（限流鍵 /64） |
+
+**7.6.3 部署要求（防偽造與防共用桶）**
+
+1. 反向代理必須將其所見之對端 IP **附加於 XFF 最右側**（或覆寫整個 XFF），不得原樣轉送用戶端自帶之 XFF 當作可信值。
+2. 應用埠僅對反向代理開放（網路 ACL／安全群組）；直連來源因不在受信清單，其 XFF 一律被忽略。
+3. 受信 CIDR 由維運依實際代理或託管平台範圍設定，試點環境於 D-15 實測確認；清單異動屬部署組態變更，須記錄並覆核。
+4. **偵測全站共用桶**：監控 `rmp_ratelimit_top_key_share`（單一限流鍵占請求比例）；於 UAT／PROD 若單一鍵占比 > 30% 且該鍵屬私網或受信範圍 → 告警（代表受信清單遺漏或代理未傳遞 XFF）。
+
+**7.6.4 整合測試驗收案例（Stage 4 必測，CI 必過）**
+
+| 編號 | 情境 | 預期 |
+| :--- | :--- | :--- |
+| IP-T-01 | 清單為空，同一 `remoteAddr` 連送不同偽造 XFF 超過登入限流額度 | 第 11 次起 `429 RATE_LIMITED`；偽造 XFF **無法繞過** |
+| IP-T-02 | 受信代理，兩個不同真實 IP（XFF 最右非受信）各自發送 | 各自獨立桶：A 耗盡額度後 B 仍可通過（證明**無全站共用桶**） |
+| IP-T-03 | 受信代理，XFF 左側偽造＋右側真實 | 以最右非受信 IP 計；偽造值不影響桶與稽核 |
+| IP-T-04 | 非受信來源帶 XFF／`Forwarded` | 忽略，採 `remoteAddr` |
+| IP-T-05 | 多層受信鏈（多個受信 hop） | 逐層剝離，得第一個非受信 IP |
+| IP-T-06 | 異常 hop、空值、超過 20 hop、超長標頭 | fail-safe 採 `peer`；異常計數＋告警；使用異常桶；不拋例外、不耗盡記憶體 |
+| IP-T-07 | IPv6 與 IPv4-mapped 位址 | 正規化一致；IPv6 以 /64 聚合限流 |
+| IP-T-08 | 組態：空、單／多 CIDR、非法 CIDR、`0.0.0.0/0` | 非法與全信任 → **啟動失敗**；其餘依規則 |
+| IP-T-09 | 稽核與日誌掃描 | 僅化名，無原始 IP、無 XFF 原文 |
+| IP-T-10 | 全部限流點（登入鎖定、公開查詢、訪客 OTP、匯出令牌簽發／下載） | 皆使用 resolver 輸出（ArchUnit＋行為測試） |
+| IP-T-11 | 多行 XFF 標頭與逗號混用 | 串接後與單行等價 |
 
 ---
 
@@ -959,7 +1511,8 @@ WHERE n.nspname = 'rmp' AND pg_get_userbyid(c.relowner) = 'rmp_app';
 2. **嚴禁複製、搬移或引用**任何舊倉（盤點摘要所列三個舊倉）之：程式碼、設定檔（含各環境設定檔）、SQL 與資料傾印、種子／測試腳本、建置與部署封裝檔、Git 歷史（禁止 fork、禁止以舊倉為 template、禁止 subtree／子模組）。
 3. **嚴禁沿用舊帳密與示範帳密**：舊倉、雲端簡述文件或簡報中出現之任何登入帳號、密碼、金鑰、Token 均視為已洩漏，不得出現在新倉、文件、測試或種子中；新倉所有帳密由新環境重新產生並置於 Secret Manager。
 4. **需求參考僅限已去識別化文件**：舊規則只能透過本總部庫已核定之 PRD 與盤點摘要（文字規則）引用，不得回頭讀取舊倉內容作為實作來源。
-5. **全新識別**：新倉使用全新名稱（D-12）、全新 JWT 簽章金鑰、全新 PII 主金鑰、全新資料庫與角色。
+5. **全新識別**：新倉使用全新名稱（D-12：`xk2022/xk-app-rmp`，Private，2026-12-13 已建立）、全新 JWT 簽章金鑰、全新 PII 主金鑰、全新資料庫與角色。
+6. **L1 公司底座引用不違反本鐵律**：僅限 `xk-base`／`xk-upms`／`xk-adm`／`xk-ops-template` 之固定 Commit SHA（§1.6.3），不含任何 RMP 舊倉內容；引入前由 `SECURITY_AGENT` 對各 SHA 做秘密掃描與相似度檢查，並記錄來源倉與 SHA。
 
 ### 8.2 新倉開立前零殘留資安檢核清單（交 `SECURITY_AGENT` 逐項勾核）
 
@@ -1047,11 +1600,11 @@ stateDiagram-v2
 
 ## 十一、【必納 6】PRD 剩餘開放題與技術預設建議 — 董事長一次拍板清單
 
-> 使用方式：董事長可回覆「全部採 ARCHITECT 預設」或逐題改選；改選者由 ARCHITECT 依「影響」欄調整本規格書後升版。D-01～D-10 為 PRD 既有題（Q6–Q10、N-1～N-5），D-11 起為 Stage 3 技術題。
+> **2026-12-13 董事長核定定案**：D-01～D-28 全數依 ARCHITECT 推薦預設值定案（其中 D-10、D-11、D-12、D-17 依最新拍板與 v1.1 修訂調整，見各列）。日後如需改選，須經 ADR 與規格書升版。D-01～D-10 為 PRD 既有題（Q6–Q10、N-1～N-5），D-11 起為 Stage 3 技術題。
 
-| 題號 | 議題 | ARCHITECT 預設技術方案 | 若改選之影響 |
+| 題號 | 議題 | **2026-12-13 董事長核定定案** | 若改選之影響（備查） |
 | :--- | :--- | :--- | :--- |
-| D-01（Q6） | 多租戶隔離策略 | **A**：共用 PG＋共用 Schema＋`tenant_id`＋複合外鍵＋**ENABLE＋FORCE RLS**（MEDIUM-01） | B（每租戶 Schema）：遷移逐 Schema、連線路由複雜；C（每租戶 DB）：連線池、備份、監控成本隨租戶線性成長；RLS 矩陣需改寫 |
+| D-01（Q6） | 多租戶隔離策略 | **定案 A**：共用 PG＋共用 Schema＋`tenant_id`＋複合外鍵＋**ENABLE＋FORCE RLS**（MEDIUM-01），並於同租戶內加上 §4.6 組織層 `actorScope` 強制規則與 §4.7 IDOR 矩陣 | B（每租戶 Schema）：遷移逐 Schema、連線路由複雜；C（每租戶 DB）：連線池、備份、監控成本隨租戶線性成長；RLS 矩陣需改寫 |
 | D-02（Q7） | 會籍規則 | **A**：全平台單一有效扶青會籍、所屬社審核；預留 `membership_type` | B：唯一約束改（租戶、人）；C：需主社別與權限疊加；D：兩階段審核狀態機＋複審角色 |
 | D-03（Q8） | 候任幹部權限 | **B**：候任可管理下一年度草稿，7/1 正式生效 | A：移除候任草稿權限（較簡單）；C：與卸任失效原則衝突；D：租戶規則引擎，測試組合大增 |
 | D-04（Q9） | 跨地區共同主辦 | **Phase 1＝A 能力**（單一主辦＋他地區帳號可報名），模型預留 `event_host_relations`，**B 之共同管理延 Phase 2** | Phase 1 即採 B：需活動級跨租戶授權與名冊可見範圍，RLS 增跨租戶政策，範圍與風險上升 |
@@ -1060,22 +1613,22 @@ stateDiagram-v2
 | D-07（N-2） | 三段式轉社 | **A**：Phase 2；Phase 1 以退社＋重新申請替代，預留狀態機與歷程 | B：Phase 1 需跨租戶受控交易函式與雙方核准流程 |
 | D-08（N-3） | 註冊門檻 | **A**：自助註冊＋Email 驗證＋幹部審核；推薦碼 Phase 2 評估 | B：需推薦碼發放、驗證、稽核與防濫用 |
 | D-09（N-4） | 年度確認 | **A**：Phase 1 納入，7 月寬限／8/1 待確認，日期即時推導 | B：移除後名冊年度正確性下降，地圖曝光連動失去依據 |
-| D-10（N-5） | 舊倉與雲端資產治理 | 董事長親辦或指派 `SECURITY_AGENT` 處置；**阻擋 PROD 上線、不阻擋設計** | 不處置：方案 B 風險持續 |
-| D-11 | 共用模組（BASE／UPMS／ADM）引用策略 | **預設自建**對齊 SB 4.2.x 之認證／RBAC 基礎；依 `shared-module-inventory.md` 評估後，僅引入已對齊 4.2.x 且通過資安檢核之版本（記錄倉／分支／SHA） | 直接引入未對齊版本：相依衝突與升級成本；全部自建：初期工時較高但耦合最低 |
-| D-12 | 新專案倉名稱與可見性 | `xk2022/xk-app-rmp`、**Private**（依 `XK-DOC-0049`；不沿用舊倉名） | 改名僅影響文件索引；設 Public 須另做揭露審查 |
+| D-10（N-5） | 舊倉與雲端資產治理 | **定案**：董事長親辦或指派 `SECURITY_AGENT` 處置；**阻擋 PROD 上線、不阻擋設計**；新專案倉已從零建立（`https://github.com/xk2022/xk-app-rmp`，Private），**維持 N-5 從零建倉、零舊碼、零舊帳密鐵律** | 不處置：方案 B 風險持續 |
+| D-11 | 共用模組（BASE／UPMS／ADM）引用策略 | **改定案（取代原「預設自建」）**：以扶青 RMP 為第 3 案實戰驗證，**同步抽出 L1 公司底座**——`xk-base` 8 模組（`xk-bom`、`contract`、`web`、`persistence`、`datasource-tls`、`security`、`pii`、`audit`；含語意字串錯誤碼、DB TLS、Security、PII、Audit）、`xk-upms` 3 模組（`core`／`starter`＋選配 `xk-upms-tenant` 啟用 PostgreSQL `FORCE ROW LEVEL SECURITY`）、`xk-adm`（`@xk-system/*` 前端基礎套件 F0–F7）＋`xk-ops-template`；初期**原始碼快照鎖定 Commit SHA** 快速驗證，跑穩後升 GitHub Packages＋Maven BOM／npm（§1.6） | 全部自建：初期工時較高但耦合最低、無共用資產沉澱；直接引入未對齊版本：相依衝突與升級成本 |
+| D-12 | 新專案倉名稱與可見性 | **定案並已建立**：`xk2022/xk-app-rmp`、**Private**（`https://github.com/xk2022/xk-app-rmp`；依 `XK-DOC-0049`；不沿用舊倉名）；骨架與本檔移入依 §1.6.5 順序 2 | 改名僅影響文件索引；設 Public 須另做揭露審查 |
 | D-13 | 正式網域與 DNS | 試點採公司既有網域下之子網域（名稱待定）；自訂網域 Phase 2 | 獨立網域屬採購，須董事長核准 |
 | D-14 | SMTP 服務 | 具 SPF／DKIM／DMARC 之交易信服務；開發／UAT 用沙盒 | 自架 SMTP：送達率與維運風險高 |
 | D-15 | 試點環境與 PG 17 TLS | 於 XK 既有免費試點環境實測 PG 17.x、`verify-full`＋`channelBinding=require`、RSA／ECDSA 憑證與容量；不符即改用可驗證 TLS 之環境 | 放寬 TLS：違反公司 DB TLS 公版，不建議 |
 | D-16 | RPO／RTO 與備份 | RPO 24 小時、RTO 8 小時；每日加密備份、每季還原演練 | RPO 1 小時：需 WAL 連續歸檔與更高成本 |
-| D-17 | 資料留存期限 | 稽核日誌 3 年；付款與報名紀錄 5 年（去識別化後保留）；未驗證帳號 30 日清除；被拒申請 1 年；匯出檔 7 日；刪除請求紀錄 5 年 | 縮短：稽核與爭議舉證能力下降；延長：最小保存原則風險上升（需法務意見） |
+| D-17 | 資料留存期限 | 稽核日誌 3 年；付款與報名紀錄 5 年（去識別化後保留）；未驗證帳號 30 日清除；被拒申請 1 年；**匯出檔 72 小時（v1.1 對齊設計部 D-11＝A，原 7 日）**；刪除請求紀錄 5 年；訪客 OTP challenge 與動作令牌紀錄 30 日後清除（稽核事件依稽核期限） | 縮短：稽核與爭議舉證能力下降；延長：最小保存原則風險上升（需法務意見） |
 | D-18 | 個資請求處理時限 | 受理後 30 日內完成（待辦提醒 DA） | 縮短增加 DA 負擔；延長可能不符 GDPR |
 | D-19 | Phase 1 第二語系 | `en`（僅驗證切換機制） | 改其他語系：僅影響翻譯資源 |
 | D-20 | 工作階段策略 | 10 分鐘 Access JWT（ES256）＋輪替式 Refresh Token（14 日、閒置 7 日失效）＋`sid/sv` 即時撤銷 | 改純伺服端 Session：需 Session 儲存與全面 CSRF 防護；延長 JWT 效期：風險窗口增加 |
-| D-21 | Rate Limiting 參數 | 依 §7.5 預設值 | 放寬：濫用風險；收緊：誤擋正常使用者 |
+| D-21 | Rate Limiting 參數 | 依 §7.5 預設值（v1.1 已補訪客驗證、OTP、取消／匯款回報、GDPR、匯出令牌之限流）；限流鍵一律取自 `ClientIpResolver`（§7.6） | 放寬：濫用風險；收緊：誤擋正常使用者 |
 | D-22 | 防機器人驗證供應商 | Cloudflare Turnstile（金鑰佔位） | 改其他供應商：僅影響介接層 |
 | D-23 | 前端套件組合 | React Router、TanStack Query、react-i18next、React Hook Form＋Zod；UI 元件庫待 UI/UX 定案 | 改選：影響開發切片，不影響 API 契約 |
 | D-24 | KMS／Secret Manager | 採託管環境 Secret Manager；PII 主金鑰與 JWT 金鑰分離、可輪替 | 以環境變數直存金鑰：輪替與稽核不足，不建議 PROD |
-| D-25 | 個資匯出物件儲存 | 私有加密物件儲存＋限時簽名連結 | 存資料庫：體積與備份膨脹 |
+| D-25 | 個資匯出物件儲存 | 私有加密物件儲存＋**15 分鐘一次性下載令牌**（§5.3；取代原「限時簽名連結」） | 存資料庫：體積與備份膨脹 |
 | D-26 | Redis 導入時機 | Phase 1 不導入；多實例時導入 | Phase 1 即導入：多一元件之維運與 TLS 設定 |
 | D-27 | PA 限時代查（客服支援） | Phase 2 評估；Phase 1 PA 無租戶個資讀取權 | Phase 1 納入：需限時授權、雙人覆核與完整稽核 |
 | D-28 | 合成資料容量驗收 | 依 PRD §1.3（2 地區、30 社、3,000 人、500 報名）建立合成資料產生器 | 調整容量：影響效能測試基準 |
@@ -1086,13 +1639,16 @@ stateDiagram-v2
 
 | 編號 | 阻塞／前置 | 負責 | 影響 |
 | :--- | :--- | :--- | :--- |
-| B-01 | 董事長一次拍板 §十一（至少 D-01～D-09、D-11～D-13） | 董事長 | PRD 升版凍結與本規格書升版 |
-| B-02 | `SECURITY_AGENT` 架構安檢（含 MEDIUM-01 落實確認）、`QA_AGENT` 覆核 §4.5 測試矩陣 | SECURITY／QA | 本規格書過關門檻 |
+| B-01 | ~~董事長一次拍板 §十一~~ **已完成（2026-12-13 核定 D-01～D-28）** | 董事長 | 已關閉；PRD 升版凍結仍待 GM（B-03） |
+| B-02 | `SECURITY_AGENT` 架構安檢（含 MEDIUM-01 FORCE RLS 落實確認）、`QA_AGENT` 複驗 v1.1 新增之 §4.6／§4.7（組織層與 IDOR 矩陣）、§3.7（訪客）、§5.3（GDPR 撤回與一次性下載）、§7.6（IP 還原）及 §4.5 測試矩陣 | SECURITY／QA | 本規格書過關門檻；ARCHITECT 不自審、不自留 PASS |
 | B-03 | GM 對齊凍結版 PRD 審查（PRD 目前仍為 DRAFT） | GM | 交付 DEVELOPER 拆卡 |
 | B-04 | 試點環境 PG 17.x DB TLS 與容量實測（D-15） | 維運／架構 | PROD 可行性 |
 | B-05 | N-5 舊資產治理處置（D-10） | 董事長／SECURITY | 阻擋 PROD 上線 |
 | B-06 | 補建 `engineering/frontend_react_vite.md` 技能切片 | GM 指派 | DEVELOPER 前端交底 |
-| B-07 | 新專案倉開立（D-12）須另經管理授權；開立後本檔移入新倉 `docs/architecture/` | GM／董事長 | R2 落點合規 |
+| B-07 | 新專案倉 `xk-app-rmp` 已建立（Private）；**本檔移入新倉 `docs/architecture/`、八目錄骨架初始化**須另經管理授權，且須先完成 §8.2 零殘留檢核 | GM／董事長／SECURITY | R2 落點合規 |
+| B-08 | L1 對位差異 AD-1～AD-4（ID 策略、JWT 演算法、路徑分區、稽核表結構）之 ADR 定稿與品保／資安覆核（§1.6.4） | ARCHITECT／QA／SECURITY | 阻擋 Stage 4 開工，不阻擋本規格 |
+| B-09 | 設計部文件修訂：S-02 訪客流程改為免登入＋Email OTP；S-15 匯出列文字改為「檔案可下載至…、每次連結 15 分鐘」（§5.3.1） | 設計部（UI/UX）經 GM 派工 | 設計與架構文字完全一致 |
+| B-10 | 受信代理 CIDR 與反代 XFF 行為於試點環境實測（§7.6.3、D-15） | 維運／ARCHITECT | 避免全站共用限流桶 |
 
 ---
 
@@ -1101,15 +1657,20 @@ stateDiagram-v2
 > ARCHITECT 僅勾選「草稿已涵蓋」之項目，**不代表覆核通過**；覆核狀態由 SECURITY／QA／GM 填寫。
 
 - [x] 前端自動選型（React + Vite + TypeScript SPA）與後端 `Java 21 + Spring Boot 4.2.x + PostgreSQL 17.x` 已於草稿定案（待拍板項見 §十一）。
-- [x] 三張 Mermaid 藍圖（`erDiagram`、`stateDiagram-v2`、`sequenceDiagram`）皆已產出，另附系統與部署邊界圖及 Phase 2 轉社狀態圖。
+- [x] 三張 Mermaid 藍圖（`erDiagram`、`stateDiagram-v2`、`sequenceDiagram`）皆已產出，另附系統與部署邊界圖及 Phase 2 轉社狀態圖；v1.1 再增 GDPR 刪除申請狀態圖（§2.4）與訪客驗證時序圖（§2.5）。
 - [x] 所有資料表皆包含 `id`、`created_at`、`updated_at`、`is_deleted` 與高頻查詢複合索引（§3.1、§3.4）。
 - [x] API 已落實統一回傳格式＋ProblemDetail、`public`／`v1`／`admin` 路徑隔離、Spring Security + JWT（可即時撤銷）與公開表單限流＋驗證碼（§1.3、§3.5、§3.6）。
 - [x] MEDIUM-01：租戶表 `ENABLE`＋`FORCE ROW LEVEL SECURITY`、非 superuser／非 `BYPASSRLS` 角色分離、`SET LOCAL` 上下文注入、防跨租戶驗證矩陣（§四）。
 - [x] DB TLS：`sslmode=verify-full`、`channelBinding=require`、RSA／ECDSA 禁 Ed25519、`hostssl`、`SCRAM-SHA-256`、禁回退明文（§1.4）。
 - [x] i18n／GDPR 預留與資料表邊界（§五）；N-5 零舊碼建倉鐵律與檢核清單（§八）；Phase 2 BizMap／轉社預留（§九）。
 - [x] 嚴格遵循 `XK-DOC-0023` 方案 B（零憑證、零帳密、零真實個資、零特定雇主或客戶資料）。
-- [ ] **資安部 `SECURITY_AGENT` 架構安檢狀態**：`待檢`
-- [ ] **品保 `QA_AGENT` 測試矩陣覆核狀態**：`待檢`
+- [x] **v1.1 MEDIUM-01**：組織層 `actorScope` 強制規則、跨社讀寫隔離矩陣（§4.6）與同租戶跨社 IDOR 負向測試矩陣／CI 門檻（§4.7）。
+- [x] **v1.1 MEDIUM-02**：保留 Phase 1 免登入訪客報名；訪客取消、匯款回報、GDPR 驗證匯出／刪除之 API 契約、令牌雜湊表與限流（§3.7、§3.3、§7.5）。
+- [x] **v1.1 MEDIUM-03**：`ClientIpResolver`、受信代理清單、XFF 防偽造與整合測試案例（§7.6）。
+- [x] **v1.1 MEDIUM-04／05**：刪除撤回端點與 `WITHDRAWN`（DB `CHECK`、§2.4 狀態圖）、本人自助申請與 15 分鐘一次性下載令牌；與設計部 PR #88 對照（§5.3）。
+- [x] **v1.1 D-01～D-28 定案**與 L1 公司底座銜接（§十一、§1.6）；錯誤碼改採語意字串碼（§3.5）。
+- [ ] **資安部 `SECURITY_AGENT` 架構安檢狀態**：`待複驗`（含 MEDIUM-01～05 關閉確認）
+- [ ] **品保 `QA_AGENT` 測試矩陣覆核狀態**：`待複驗`（§4.5、§4.7、§3.7.7、§5.3.4、§7.6.4）
 - [ ] **總經理 `GROK GM` 對齊凍結版 PRD 審查狀態**：`待審`（PRD 尚未凍結）
 
 ---
@@ -1119,3 +1680,4 @@ stateDiagram-v2
 | 版本 | 日期 | 變更 | 作者 |
 | :--- | :--- | :--- | :--- |
 | v0.1 | 2026-12-13 | 初稿：依總部庫 `main@3597276` 與 Stage 3 公版產出；納入 MEDIUM-01 FORCE RLS、DB TLS、i18n／GDPR 預留、N-5 零舊碼建倉鐵律、Phase 2 BizMap／轉社預留、Mermaid 藍圖、DB Schema、API 契約與董事長一次拍板清單（D-01～D-28） | ARCHITECT_AGENT |
+| v1.1 | 2026-12-13 | **2026-12-13 董事長定案（關閉 QA/SECURITY MEDIUM-01～05）**：①MEDIUM-01 組織層 `actorScope` 強制規則與同租戶跨社 IDOR 負向測試矩陣（§4.6、§4.7）；②MEDIUM-02 訪客報名方案 B，補訪客取消／匯款回報／GDPR 驗證刪除與匯出契約、驗證令牌表與限流（§3.7）；③MEDIUM-03 `ClientIpResolver` 與受信代理清單、XFF 防偽造測試（§7.6）；④MEDIUM-04／05 GDPR 方案 A：撤回端點、`WITHDRAWN`、15 分鐘一次性下載令牌，與設計部 PR #88 對齊（§2.4、§5.3）；⑤D-01～D-28 核定定案、新倉 `xk-app-rmp`（Private）、銜接 L1 公司底座（§1.6）；錯誤碼改語意字串碼 | ARCHITECT_AGENT |
