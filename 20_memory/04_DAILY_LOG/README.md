@@ -28,7 +28,8 @@
 1. 以 repo 實存 commit、決議檔與董事長已拍板事實為準；查不到的數字、時刻或連結不臆測，改註明「未留存」。
 2. 候選稿或草稿不得寫成正式交付；待核准事項一律標註「【待董事長核准後執行】」。
 3. 合併一律採標準 Merge Commit，禁用 Squash Merge／Rebase（`XK-DOC-0046`）。
-4. 併行任務可能同時推送 `main`，推送前先同步遠端，遇 non-fast-forward 重新同步後再推，不覆蓋他人新檔。
+4. **專案狀態同步（強制）**：各部門於任務結案、PR 送審或階段交付前，須同步更新專案主狀態表與對應 GitHub Issue 狀態標籤，禁止僅留散落日誌。專案主狀態表見 [PROJECT_MASTER_STATUS.md](../03_PROJECTS/PROJECT_MASTER_STATUS.md)。
+5. 併行任務可能同時推送 `main`，推送前先同步遠端，遇 non-fast-forward 重新同步後再推，不覆蓋他人新檔。
 
 ## 四、 日誌索引
 
