@@ -17,6 +17,7 @@
 | `02_TASKS/active/`、`blocked/`、`completed/` | 工單狀態機追蹤區（`XKS-YYYY-NNNN.yaml`） |
 | `02_TASKS/README.md`、`02_TASKS/legacy/` | 工單索引與歷史舊工單整併歸檔（`XS-N`，依專案分子資料夾；2026-12-11 XS-56） |
 | `03_PROJECTS/PROJECT_MASTER_STATUS.md` | 《XK SYSTEM 專案主狀態表》：全專案單一固定格式狀態總表，連結各專案主追蹤 Issue（草稿，待董事長核准） |
+| `03_PROJECTS/<專案>/INDEX.md`（搬遷後） | 依 [專案歷程記錄規範（方案 A）](../00_governance/project-lifecycle-record-standard.md)（`XK-DOC-0077`，草稿【待董事長核准後執行】）：Stage 3 開倉搬遷後，專案資料夾只保留 1 張極簡索引頁（專案代號、專案 repo 連結、搬遷日、里程碑狀態）；報價單與合約草稿仍留總部庫；總部庫僅於 4 里程碑節點登記 |
 | `03_PROJECTS/_TEMPLATE_PROJ-YYYY-NNN-slug/` | 客戶專案記憶夾與環境／Drive 憑證連結範本 |
 | `05_APPROVALS/pending/`、`history/` | 董事長待簽核事項與歷史簽核憑證 |
 | `04_DAILY_LOG/` | 公司每日日誌（`YYYY-MM-DD.md`：日期、通話／對齊時段、拍板決策含 DEC 編號、派工與部門交接、進行中任務狀態、待辦事項；2026-12-11 XS-56 建立） |

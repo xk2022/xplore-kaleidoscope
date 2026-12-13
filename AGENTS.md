@@ -30,6 +30,7 @@ source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取�
 4. **重大變更須有管理依據**：涉及 `R01～R06` 服務定義、新政策、未核准 pending 轉正式或跨庫架構遷移時先取得核准；已明確核准決策直接落文，不重複審批。
 5. **寫入分級、覆核與合併（`XK-DEC-0009`，2026-12-11 董事長拍板）**：依 [XK-DOC-0046 v1.12](06_engineering/development-workflow.md) §1.2 三級寫入矩陣——A 級 `20_memory/**` 授權直推 `main`；B 級（`confirmed` 規範、`10_decisions/`、`company-brain-docs`）一律 `doc/<XS或XKS編號>-<slug>` PR；C 級程式倉 PR 進 `dev`。單帳號覆核採 §1.3 固定首行 PR COMMENT，董事長核准留 `CHAIRMAN-APPROVED <SHA>`；一律標準 Merge Commit（`--merge`），AI 不得自行合併 B 級 PR。分支統一 `<type>/<XS或XKS編號>-<slug>`、Commit 採 Conventional Commits。
 6. **專案狀態同步（強制）**：各部門於任務結案、PR 送審或階段交付前，須同步更新專案主狀態表與對應 GitHub Issue 狀態標籤，禁止僅留散落日誌。專案主狀態表見 [PROJECT_MASTER_STATUS.md](20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md)，統一狀態標籤為 `進行中`、`待董事長拍板`、`卡關`、`已完成`。
+7. **專案歷程記錄規範（方案 A，`XK-DOC-0077`，董事長 2026-12-13 核定，【待董事長核准後執行】）**：Stage 1–2 文件暫放總部庫；進 Stage 3 開新 repo 時將工程規格、PRD、UIUX 整批搬入專案 repo，其後進行中紀錄一律於專案 repo 作業；總部庫專案資料夾只留 1 張極簡索引頁；報價單與合約草稿留總部庫；總部庫僅於 4 里程碑節點一次開 PR 登記。與第 6 點之銜接：已適用專案之進行中狀態以專案 repo 與總部庫主追蹤 Issue 反映，總部庫主狀態表僅於 4 里程碑更新。全文與過渡原則見 [專案歷程記錄規範（方案 A）](00_governance/project-lifecycle-record-standard.md)。
 
 ## 3. V9品質契約與 V8 持續治理
 
