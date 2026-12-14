@@ -1631,3 +1631,294 @@ Golden Path、首案RMP／LeadFlow、三振、ADMIN七模組、DEC0012例外、�
 | F05 工單索引仍只列首輪Phase1～6未跑 | C33：標前輪首輪快照，區分後續只讀1／1A／1B與現104發布前驗收；工程2～6仍NOT_RUN | 不把只讀來源當工程通過、不新增工單 |
 
 上述為與起草者隔離的技術缺失回饋及原作者修正，不是正式QA／Security簽認；本章不填Reviewer角色PASS。最終受影響重核、遠端全文與固定Hash由PR驗收留言持久化。
+
+---
+
+<a id="final-review-2026-12-14"></a>
+
+## FINAL-REVIEW｜正式覆核與發布呈核（2026-12-14，本輪狀態）
+
+結論：**BLOCKED — 正式隔離覆核載體未具備。** 本輪AB／A／A管理決策已落文；Codex限縮例外已授權，但真正執行環境／角色隔離前提未證明，因此未啟用例外、未執行正式QA或Security，不產生正式Reviewer PASS／FAIL或原生Checks。本章與同PR最終固定Hash留言合為本輪呈核報告，不以候選文案、舊技評或管理內容核准冒充正式覆核。
+
+### 1. 開始時重新確認之固定來源
+
+| 來源 | Base／Head／Tree與實際狀態 |
+| --- | --- |
+| 主庫main | `d29780231e9a497edd69f0d1bc73e33a69ed84bc`／Tree `248bdf29d73420d91c006745cc94e3d6c817eee6` |
+| PR104 | Base同main；Head `2c9d0211379acb1006605ef3f5dddad0e0a26c2b`／Tree `fe80a6338bf7179eae8ef27862d17c1006bc5e1d`；Draft/open、merged=false |
+| PR103 | Base `63c8584a6e0133a313a72ffe245a948fad693b01`；Head `70b580090ef21a49b9b569c19afd51f67e3cc9a0`／Tree `6d45975f25bd50ee263400480c0904a368eec416`；open、未合併 |
+| brain32 | Base／brain main `3aaa89181347a59e90df83c40074af53b1327930`；Head `fd7ea86e02341647a01c6762d50e25440a2cedda`／Tree `3b327f091e43ef622b1381d6bd085871cf0c80e3`；open、未合併 |
+| Issue99 | open、卡關／專案主追蹤；既有XKS-2026-0009，未建立平行工單 |
+
+本輪重新讀PR Diff／29 changed files、5則評論及0個原生review、Issue、最新main AGENTS／DOC0046／0068、INFRA001／002及最新固定brain角色／工具規範；29份開始時候選全文重新讀回，Git blob與既有2c9manifest一致。27份patch可讀、2大檔patch由GitHub省略，以固定全文補足；不把省略當已審patch。此為來源查核支援，不是正式QA／Security重新判定。前次88link／139ID／五項修正及兩份NOT_FORMAL_GATE記錄只留歷史，舊Head不套新Head。
+
+### 2. 本輪AB／A／A與例外執行結果
+
+管理原文及限制在ADR0014 FINAL-REVIEW節，原A/A/A/A、V2 B/A/A/B與Enterprise分組不改。FR-Q1已核准「先現行合規角色，不能執行才限縮Codex例外」；FR-Q2的103後續關閉須等104正式發布與完整性驗收後另行處理，本輪不關不合；FR-Q3依實際純引用責任判定32獨立待辦。
+
+**優先現行角色的派工結果**：公司仍有GM／QA／Security制度，不能寫成公司沒有合規角色。但本session可呼叫工具沒有非Codex角色執行通道，也沒有可呼叫的遠端task建立／派發介面；沒有實際成功派審、獨立run ID或合規覆核者交件。這是目前可用執行載體限制，不是撤銷公司角色。既有非Codex合規角色若可在其獨立載體完成，優先採用，不需啟用Codex例外。
+
+**條件式Codex例外結果**：授權存在，隔離前提未滿足，`exception_activated=false`。不能由原起草代理改名、把共享workspace子代理當正式QA／Security、或以提示詞唯讀代替環境隔離。即使改用Codex，也只可用於本工單PR104固定Head及必要重測之文件QA／文件架構Security；不得延至其他工單、產品runtime、安全發布、工程、CI/CD或部署。正式覆核結束或撤銷時失效，不自動續期，不改永久工具政策。
+
+### 3. 角色、載體與隔離證據
+
+| 欄位 | 實際記錄 |
+| --- | --- |
+| 協調職責 | 依本輪GM優先派工流程做準備／能力核實；沒有聲稱已透過外部GM系統成功派發 |
+| 起草／修訂代理 | `/root`；原三階段與整合候選之起草協調者，本輪不得自審 |
+| 載體可行性支援 | `/root/final_isolation_feasibility`，fresh context；只查能力／最小true探測，不是正式Reviewer |
+| 來源／相依支援 | `/root/final_dependency_audit`及其唯讀角色規範子查核；只查固定來源，不是正式Reviewer |
+| 實際環境 | 單一Cloud environment `ccarenv_b64_Y2NhcmVudl83MTEwNTIxOTRkNzg4MTkxOWYzYWRjNTU5ZDA1ZDMyNw`；collaboration代理明確共用directory／filesystem |
+| 正式QA代理／run | 未成功建立；無合格獨立環境或run ID，正式結果NOT_RUN／BLOCKED |
+| 正式Security代理／run | 未成功建立；無合格獨立環境或run ID，正式結果NOT_RUN／BLOCKED |
+| 固定受測版本 | 正式受測Head尚未成立；開始時來源2c9及本輪保存後新Hash由PR最終留言記錄，均不稱正式已測 |
+| 權限限制 | 不新增Token／App／帳號／服務／權限，不改外部設定，不呼叫新增遠端任務、部署或工程；現有角色工具政策僅有本輪條件式例外 |
+
+本輪使用者額外要求「真正隔離的執行環境及角色」，不等於修改公司永久規則。相同Cloud下另一路徑、副本、worktree、agent名字或fresh prompt不能單獨證明該額外條件；本章只判斷當前可證能力，不主張任何平台永遠不能隔離。
+
+### 4. Finding與未結案清單
+
+| ID | 文件／受影響規範 | 實際證據 | 嚴重程度／分類 | 是否阻擋 | 最小補救與重測結果 |
+| --- | --- | --- | --- | --- | --- |
+| FR-EXEC-001 | 本輪PhaseA/B/H；DOC0046§1.3／QA、Security角色隔離 | 共用workspace；無create_remote_task/list_environments工具；Docker socket拒絕；unshare uid_map唯讀；bwrap namespace失敗；Codex最小sandbox未初始化 | 程序性發布前置阻擋，非產品漏洞；正式漏洞分級不適用，不冒正式QA／Security定級 | 是，阻正式雙覆核與發布呈核就緒 | 使用已授權且可證獨立runner或現行合規人員載體；需獨立環境／代理／run、唯讀固定snapshot、工具權限及負向寫入測試。所測替代載體仍未成功，OPEN／BLOCKED，沒有假重測PASS |
+| FR-GOV-002 | DOC0046實際Required Checks／平台保護或有效補償 | main/protection仍403 integration不可讀；rulesets403方案限制，空checks不是無Required Checks；未取得本輪有效有限補償閉環 | 治理證據缺口，沿用原阻擋；非產品漏洞分級 | 是，正式合併前必補 | 管理者提供實際強制檢查及有效保護／有限補償之必要證據；未補認PASS |
+| FR-BRAIN-003 | DOC0070及本輪PhaseG／brain32 | 32純引用單檔，外部安全基線仍UNKNOWN | 獨立引用待辦，非主庫必要前置；不等於其安全已通過 | 不阻主庫正文自身生效，但阻brain更新 | 有效基線／主庫正式版本／適用覆核與精確核准後另案；本輪不推送、不改UNKNOWN |
+
+以上由協調者登記執行前置問題，不是正式Reviewer產生之產品Finding；不自訂公司嚴重程度枚舉。前輪五項正文技評缺失維持原修正／重核紀錄；因本輪新Head尚無正式受測，不用其閉環替代此次正式判定。沒有為取得PASS降低標準。
+
+### 5. 正式QA二十項交接與未執行範圍
+
+| QA項 | 本輪來源／交接責任 | 正式獨立判定 |
+| --- | --- | --- |
+| 1 原A/A/A/A | DOC0078／ADR0014及原管理來源 | NOT_RUN，待合格隔離載體 |
+| 2 本輪AB/A/A | ADR0014追加、同工單與本章限縮邊界 | 同上，不能因落文當已覆核 |
+| 3 三階段 | Foundation→Module→Product，未重規劃 | 同上 |
+| 4 六底座／三庫 | DOC0074§11、DOC0078，後三底座不立即建庫 | 同上 |
+| 5 五產業 | DOC0079 Retail／Restaurant／Logistics／Sales／Membership | 同上 |
+| 6 全面命名 | Repository／Maven／Java／npm映射只遷移規劃 | 同上 |
+| 7 139能力 | DOC0080資料未擴充，唯一ID／原映射／證據 | 同上；歷史計數只作來源 |
+| 8 Catalog權威 | 0074全量資料移出，0080唯一正文／其他引用 | 同上 |
+| 9 103有效成果 | 下附原24檔→104來源責任對照 | 同上；來源查核非正式QA |
+| 10 衝突矩陣 | 原30項＋後續C31～34／F01～05保留 | 同上 |
+| 11 文件責任索引 | 0066／0071／0072／0074／0080／主戰略／產業／路線分工 | 同上 |
+| 12 ADR配號狀態 | 沿0013／0014，不新增號，管理確認與publication分開 | 同上 |
+| 13 正式／候選 | main候選文字不因存在而自動生效 | 同上 |
+| 14 歷史缺證 | 原備案／失敗／核准缺口／hold留存 | 同上 |
+| 15 29檔範圍 | 無新策略／Capability或工程；本輪只必要文件修訂 | 同上 |
+| 16 連結錨點 | 對最新候選重跑技術檢查，前88為歷史來源 | 同上，不補正式PASS |
+| 17 Master／GoldenPath | 同Master、原8/3/9及啟動卡不啟工程 | 同上 |
+| 18 KPI／商務IP | 目標／假設／實績分離，現約不改 | 同上 |
+| 19 diff-check | 協調者可執行文件差異檢查；結果由PR固定留言記錄 | 同上，命令成功不替代角色覆核 |
+| 20 固定Hash／讀回 | 本輪最終Base／Head／Tree／候選合併樹及全文讀回由PR保存 | 同上，不以舊Hash評語套用 |
+
+### 6. 正式Security十五項交接與未執行範圍
+
+正式Security未執行；以下全部待合格隔離角色對最終Head判定，不以協調者或舊技評勾PASS：①憑證／Token／金鑰／未授權資料；②認證授權不降；③租戶／客戶隔離不降；④產品安全hold不解；⑤第三方候選不當已驗收；⑥Registry未啟；⑦外部整合／CI權限不擴；⑧SSO／共享資料不擅授權；⑨合約IP不改；⑩無新增付費採購；⑪外部UNKNOWN保留；⑫三振／ADMIN七模組；⑬DEC0012例外限縮；⑭全面改名另案；⑮文件Security結果不得延成產品runtime PASS。本輪沒有正式Security PASS或產品資安結論。
+
+### 7. 發布呈核結果與停止點
+
+本輪不回報READY_FOR_CHAIRMAN_APPROVAL，不提供可當即放行的SHA核准文字，因正式隔離覆核及必要治理證據未完成。待可證獨立載體後，由實際QA／Security分別提交固定格式與實際代理／工具例外／隔離／Finding／重測；原起草者不代發冒名Reviewer COMMENT，不偽造Approved／Checks／Statuses。Head改變需重核最新版本。
+
+最終Repository／PR／Branch、完整Base／Head／Tree、適用候選Merge Tree、29檔遠端全文及技術檢查由本輪PR最終留言固定；管理AB/A/A落文不是該SHA合併核准。Issue99與既有工單／L1主狀態列同步卡關，禁止新增平行任務。103保留open，僅待104正式發布與完整性驗收後另案處理；32獨立引用待辦，UNKNOWN不變且不推腦庫。
+
+正式發布後計畫仍為：所有前置成立且董事長另核精確Head後，僅有權人標準Merge；立即讀回main Merge SHA／Tree／雙parent／來源可達性／真merged_at，對核定候選；不符立即停止、留證並另B級PR回復，不force/reset/刪歷史。無資料庫或部署變更需要回復。GoldenPath工程啟動卡仍為候選且未啟動；所有工程／產品／改名／新庫／DB／Registry／套件／Tag／release／CI/CD／部署／採購／合約與其他hold保持未執行／未解除，新增現金NT$0。
+
+
+### 隔離載體可行性證據附錄（非正式覆核）
+
+# XKS-2026-0009 / PR104：隔離覆核載體可行性檢查
+
+狀態：**BLOCKED（目前沒有可驗證、可啟動的合格隔離載體）**
+
+檢查時間：2026-12-14 16:09:21 UTC。執行者：`/root/final_isolation_feasibility`，僅負責載體可行性檢查，**不是正式 QA 或 Security 覆核者**。本文件不是 QA/Security PASS、豁免核准或覆核執行紀錄。
+
+## 判定範圍
+
+本次依委派指令，僅檢查目前可呼叫工具、CLI 說明、非秘密 runtime/mount/namespace 中繼資料，以及以 `/bin/true` 進行的短暫 sandbox 啟動探測。未執行工程或正式覆核，未讀取 credential/token 值、環境變數值、登入狀態或診斷日誌，未新增 token、App、服務、Repo 或遠端 task，未變更安全設定或要求提權。
+
+必要條件為：獨立新代理、與原起草者真正隔離的執行環境/角色、強制唯讀且固定的 snapshot、獨立 run ID，以及能證明上述條件的可保存證據。工具存在或文件列出選項，均不等同此條件已可執行或已成立。
+
+本次使用的說明來源：
+
+- [cloud-environment-runtime SKILL.md](skill://plugin_connector_1p_c5b7d5df5d7081918f2c4be5a633ed5d/cloud-environment-runtime/SKILL.md)：要求核實選定機器與目前狀態。
+- [create-codex-task SKILL.md](skill://plugin_connector_1p_9c7811ec68508191b6cd3047f18e1ba7/create-codex-task/SKILL.md)：記載遠端 task 的 `list_environments` / `create_remote_task` 與 `sandbox: read-only` 工作流程；本次檢查發現這些所需工具實際未暴露，未建立 task。
+
+## 已取得的實際證據
+
+| 檢查 | 實際觀察 | 可支持的結論與限制 |
+| --- | --- | --- |
+| collaboration 執行模型 | 本次 developer 指令明載：「All agents share the same directory」、「edits made by one agent are immediately visible to all other agents」。 | 同一 collaboration tree 的 agent 名稱/角色/ID 不提供獨立 filesystem；本子代理不可被當作合格正式覆核者。 |
+| 已連接 Cloud runtime | `environment_status({})` 回報 `provider=cloud`、`observed_phase=running`、`connectivity=connected`、`observations_current=true`、`spec_revision=1`。environment ID：`ccarenv_b64_Y2NhcmVudl83MTEwNTIxOTRkNzg4MTkxOWYzYWRjNTU5ZDA1ZDMyNw`。 | 核實目前機器可用；沒有第二個環境、獨立覆核角色或新 task run 的證據。此 environment ID 不是獨立 QA/Security run ID。 |
+| 實際可呼叫 Codex Tasks 工具 | `ALL_TOOLS` 僅含 `mcp__codex_apps__codex_tasks_create_attachment`、`...list_attachments`、`...remove_attachment`。全表按名稱查詢 `create_remote_task`、`list_environments`、`start_task_turn`、`read_task`、`list_tasks`、`create_task`、`delegate` 的結果為空。 | attachment 工具只做顯示/連結，無法建立獨立代理或環境。Skill 中提及的方法目前不能據此假設可呼叫。 |
+| Cloud Environment 工具 | 可用工具為狀態、診斷讀取與 `request_changes`；後者修改本 task instance 的設定。 | 沒有暴露「配置/建立第二個隔離實例＋提交唯讀 task」的工具。本次未呼叫變更或診斷日誌工具。 |
+| Codex CLI | `/opt/codex/bin/codex`；`codex --version` 為 `codex-cli 0.172.0-alpha.2`。`codex exec --help` 列出 `--sandbox read-only`、`--ephemeral`、`--json`、`--no-daemon`（全域）等。 | CLI 存在；未啟動新模型代理，未驗證其憑證或模型連線。CLI 的 shell sandbox 選項本身不能證明整個代理、MCP/connector 或外部工具皆被唯讀限制，也不是與起草者分離的 runtime 證明。 |
+| Codex Cloud CLI | `codex cloud exec --help` 列出 `--env <ENV_ID>`、`--branch <BRANCH>`、`--attempts <ATTEMPTS>`。 | 說明顯示有遠端提交入口；未列出可用環境、未驗證權限、未提交 task。該 help 沒有宣告固定 commit 的 immutable snapshot、強制 read-only、禁外部寫入或隔離證據回傳介面；不能依 `--branch` 推定固定 snapshot。 |
+| 本機可執行檔 | 有 `bwrap`、`unshare`、`nsenter`、`docker`、`runc`、`ctr`、`containerd`、`chroot`、`systemd-run`、`setpriv`；沒有 `podman`、`nerdctl`、`firejail`。 | 僅是已安裝證據；沒有憑此宣告其可用或不可用。未啟動 container/service、未安裝套件。 |
+| 目前 process 權限 | UID/EUID/GID 為 1000；supplementary groups 為空；`CapEff=0`、`CapBnd=0`、`NoNewPrivs=1`、`Seccomp=2`。 | 目前 process 受到既有外層限制；未變更或繞過這些限制。 |
+| 目前 mounts | `/` 為 `ro,nosuid,nodev`；`/workspace` 與 `/tmp` 為 `rw,nosuid,nodev`。`/workspace/.git`、`.agents`、`.codex`、`.aws` 為唯讀子掛載。 | 目前工作區整體仍可寫；特定隱藏目錄唯讀並不使覆核內容 snapshot 不可變。共用 workspace 的另一路徑/副本/worktree 不自動構成強制唯讀隔離。 |
+| Docker 唯讀連線探測 | `docker version --format '{{json .}}'`：client 29.9.2；Server 為 null，exit 1，`permission denied while trying to connect to the docker API at unix:///var/run/docker.sock`。socket 路徑存在。 | 目前呼叫無法存取 daemon；沒有成功建立 container 的證據。不從 permission denied 推論整個平台永遠不能提供 container。 |
+| unshare 最小探測 | `unshare --user --map-root-user --mount --pid --fork /bin/true`：exit 1，`cannot open /proc/self/uid_map: Read-only file system`。 | 所測 user/mount/PID namespace 啟動方式不可用；沒有修改 uid map 或系統設定。 |
+| bubblewrap 完整 namespace 探測 | `bwrap --unshare-all --ro-bind / / --proc /proc --dev /dev --tmpfs /tmp --clearenv /bin/true`：exit 1，`loopback: Failed to create NETLINK_ROUTE socket: Operation not permitted`。 | 此啟動方式未成功；沒有可保存的子 namespace/唯讀掛載執行證據。 |
+| bubblewrap 不分離 network 的對照探測 | `bwrap --unshare-user --unshare-pid --unshare-ipc --unshare-uts --ro-bind / / --proc /proc --dev /dev --tmpfs /tmp --clearenv /bin/true`：exit 1，`setting up uid map: Read-only file system`。 | 去除 network namespace 並未讓所測 namespace 路徑成功；未將缺少 network 隔離的方式視為合格替代。 |
+| Codex 自帶 sandbox 探測 | `codex sandbox -- /bin/true`：exit 1，`error building bubblewrap command: app-server socket directory must be a user-owned directory with mode 0700`。 | 原設定下最小 sandbox 未初始化；沒有修正權限、重配 socket 或推論修復後必定符合條件。 |
+
+可追溯 tool output chunk：CLI version `ffa790`；exec help `344877`；cloud help `60eb03`；cloud exec help `8d1ea5`；Docker `e482ce`；process/namespace `cf2fb5`；mount/socket metadata `8159a8`；unshare `6a74cf`；bwrap 全隔離 `04a1e1`；bwrap 對照 `687fba`；Codex sandbox `69b8da`。這些是可行性檢查的工具輸出標記，**不是正式覆核 run ID 或獨立 runner attestation**。
+
+## 條件差距
+
+| 必要條件 | 本次狀態 |
+| --- | --- |
+| 與起草者分離的新代理角色 | 沒有正式建立；本 collaboration 子代理明確共享工作區。 |
+| 真正隔離的執行環境 | 未找到可呼叫的遠端建立介面；本機所測 namespace/container 入口失敗或未驗證。 |
+| 固定 snapshot 且系統強制唯讀 | 未建立；目前 `/workspace` 可寫。固定 SHA/manifest 可標識內容，但不能單獨強制不可修改或防止與起草者共享。 |
+| 全代理唯讀及無遠端寫入能力 | 未驗證；CLI `read-only` help 只宣告 model-generated shell commands 的 sandbox 政策，無法據此證明其餘工具受同樣限制。 |
+| 獨立 run ID 與隔離證據 | 未產生；新名稱、UUID、thread ID 或本報告的時間戳不能替代隔離執行證據。 |
+
+## 推薦的後續載體
+
+本輪應維持 **BLOCKED**，將此可行性結果交回主代理；不得以共享 workspace 的角色改名或額外子代理執行紀錄填補正式 QA/Security 欄位。
+
+若後續已有符合授權的獨立 runner/遠端 Codex task 能力，啟動前須核實以下可執行條件；本次沒有建立或要求新增任何基礎設施：
+
+1. 獨立環境 ID/runtime ID、獨立新代理與新 run ID，可與原起草執行環境對照；不沿用起草者的會話與可寫共享 filesystem。
+2. 由不可變的 commit/tree 與檔案 SHA-256 manifest 指定唯一輸入 snapshot；以唯讀 mount/等效系統機制強制輸入不可寫，輸出寫入獨立位置。保留 mount/namespace 或平台等效證明與唯讀負向測試結果。
+3. 覆核角色只授予所需讀取能力；不繼承可寫 GitHub/MCP/connector、deploy 或帳號管理工具。以可驗證的 runner policy/permissions 證明，不能只靠 prompt。
+4. 保存執行時間、代理/環境/角色識別、精確 base/head、manifest、sandbox policy、工具清單與結果來源。QA 與 Security 的角色與執行隔離須各自符合使用者條件。
+
+若現有正式平台無法提供以上證據，應交由既有獨立人員/系統完成覆核，或回報尚未具備條件。**本文件不認定任何未驗證平台必定有或沒有上述能力。**
+
+### FINAL-REVIEW來源對照附錄（固定2c9來源支援，非正式覆核）
+
+# PR104 固定來源與依賴唯讀查核
+
+查核時間：2026-12-14 16:13:42 UTC。查核角色：與本輪起草分離的 Codex 來源／依賴支援，**NOT_FORMAL_QA_SECURITY_GATE**。未修改候選正文、遠端、PR 狀態或分支；未合併／關閉任何 PR。本報告只約束下列固定來源，不套用共享工作區其後新增的 FINAL-REVIEW 草稿。
+
+**結論：#103 的有效獨立規則、Master 設計與固定來源實證已被 #104 承接，未找到必須先合 #103 的剩餘獨占正文。可在報告描述為 `SUPERSEDED_CANDIDATE_PENDING_PUBLICATION`，只代表「候選內容已被吸收、等待104正式發布」，不是 GitHub 狀態機、正式 superseded 生效、關閉指令或正式 PASS。brain #32 為非必要的引用／路由待辦，外部基線仍 UNKNOWN／BLOCKED。**
+
+## 1. 重新取得的固定 GitHub 來源
+
+全部透過本輪 GitHub connector GET 重新取得，不以舊報告敘述取代讀回。PR metadata、完整 changed filenames、合併討論時間線、reviews、review threads 皆已取得。
+
+| 來源 | Base／Tree | Head／Tree | 實際狀態 |
+| --- | --- | --- | --- |
+| [SSOT PR104](https://github.com/xk2022/xplore-kaleidoscope/pull/104) | `d29780231e9a497edd69f0d1bc73e33a69ed84bc`／`248bdf29d73420d91c006745cc94e3d6c817eee6` | `2c9d0211379acb1006605ef3f5dddad0e0a26c2b`／`fe80a6338bf7179eae8ef27862d17c1006bc5e1d` | open、draft=true、merged=false、merged_at=null；29檔 |
+| [SSOT PR103](https://github.com/xk2022/xplore-kaleidoscope/pull/103) | `63c8584a6e0133a313a72ffe245a948fad693b01`／`8d327b561c58bb87210d9d1f8fa956ee73987de4` | `70b580090ef21a49b9b569c19afd51f67e3cc9a0`／`6d45975f25bd50ee263400480c0904a368eec416` | open、merged=false、merged_at=null；24檔 |
+| [brain PR32](https://github.com/xk2022/company-brain-docs/pull/32) | `3aaa89181347a59e90df83c40074af53b1327930`／`d687fac9b3dd083fdce524ab958453b0819f9028` | `fd7ea86e02341647a01c6762d50e25440a2cedda`／`3b327f091e43ef622b1381d6bd085871cf0c80e3` | open、merged=false、merged_at=null；只1檔 |
+| [SSOT 最新 main](https://github.com/xk2022/xplore-kaleidoscope/commit/d29780231e9a497edd69f0d1bc73e33a69ed84bc) | 同104 Base | `d29780231e9a497edd69f0d1bc73e33a69ed84bc`／`248bdf29d73420d91c006745cc94e3d6c817eee6` | 結束前再讀仍相同 |
+| [brain 最新 main](https://github.com/xk2022/company-brain-docs/commit/3aaa89181347a59e90df83c40074af53b1327930) | 同32 Base | `3aaa89181347a59e90df83c40074af53b1327930`／`d687fac9b3dd083fdce524ab958453b0819f9028` | 本輪取得正式角色規範的基準 |
+
+PR104 候選 merge `dd2545ece96d8ab669b7dab1b45e6650c095fc58` 之 Tree 等於 Head Tree，parents 精確為104 Base／Head；它是 GitHub 測試合併，不是 main 實際合併。Head parent 為 `f9697e161b5619b953cceca0b080065e83a69d30`，該整合提交的兩 parent 精確為前輪104 `b223bd5bcbf17f2e49a2b629a5f9844d1342c9df` 與103 `70b580090ef21a49b9b569c19afd51f67e3cc9a0`。因此103來源歷史在104保持可達；可達性不能單獨取代內容完整性驗證。
+
+**全文與 byte 身分**：104全部29檔＋103全部24檔＋32唯一1檔＋SSOT正式規範6檔＋brain正式規範10檔，共70檔，均已 connector 固定 ref 全文取回，另存唯讀證據副本；70/70 重新計算 Git blob 與 connector SHA 相同。完整路徑、固定 ref、blob、canonical URL 見 `file-readback.json`（本地重現資料；來源與必要結果已隨報告保存），逐檔結果見 `exact-identity.json`（本地重現資料；來源與必要結果已隨報告保存）。早先 acceptance 來源副本有39檔各多一個結尾 newline，本報告不拿它們當 byte 原件；本輪副本已保留實際遠端內容，未動舊來源。
+
+## 2. #103 有效成果對應 #104
+
+此處「有效」指有獨立規範／來源價值的候選內容，不將103未合併候選稱為已正式生效。
+
+以下8檔原103全文在104 **Git blob完全相同**：
+
+- `06_engineering/api-and-data.md`
+- `06_engineering/architecture.md`
+- `06_engineering/development-workflow.md`
+- `06_engineering/website-project-readme-template.md`
+- `06_engineering/xk-l1-foundation-module-blueprint.md`
+- `10_decisions/2026-11-30-shared-modules.md`
+- `10_decisions/2026-12-08-infra-002-v9.md`
+- `10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md`
+
+其餘16檔逐一比較，對應如下。所有路徑皆相對各固定Head；完整逐檔增刪數見 `migration-file-summary.json`（本地重現資料；來源與必要結果已隨報告保存）。
+
+| #103原檔 | #104承接與判讀 |
+| --- | --- |
+| `00_governance/repository-authority-split.md` | 原權責分工保留；末行明分brain32前輪候選、本輪未推送及UNKNOWN，未創新角色 |
+| `06_engineering/README.md` | 原工程路由保留；唯一Catalog改0080，增加104戰略入口與正式待覆核 |
+| `06_engineering/shared-module-development-standard.md` | 原完整工程規則保留，含八分支、8/3/9、版本／相容／封裝／Consumer／三振與Registry門檻；修正本輪未開工，恢復禁止複製已發布套件且保留DEC0012整包固定SHA快照例外，唯一Catalog改0080 |
+| `06_engineering/shared-module-inventory.md` | 原1166行來源實證保留，僅原234及1166行把當前資料權威改0080；其餘原文逐行相同，再追加三階段及發布前驗收 |
+| `06_engineering/shared-module-roadmap.md` | 原SM歷史與有效工程順序／停止點在整合Stage／Phase／SM表保留；先前不同輪次狀態改明示固定103歷史，不當本輪重測 |
+| `06_engineering/shared-modules-product-plan.md` | §0～7及附錄A/B逐位相同；§9～10完整原文同樣保留，其後只加分隔線／§11錨點；§8全量資料遷0080，新增§11戰略／命名設計 |
+| `06_engineering/shared-modules.md` | 只把原97行Catalog路由改0080；頂層責任／三振／ADMIN七模組與四擴充規則未刪 |
+| `09_knowledge/work-index.md` | 原有效導航保留；Catalog路由0080及新增104候選索引，歷史與當前分開 |
+| `10_decisions/README.md` | 原決議保留；0013當前發布條件改主庫完整候選並依真必要依賴判斷，非雙庫機械綁定 |
+| `10_decisions/XK-DEC-0013-shared-modules-v2.md` | 原V2 B/A/A/B、Enterprise C／16優先及獨立停止點保留；新增本輪A/A/A/A分組，唯一Catalog0080，104單一整合入口，未自行解安全／法律／Registry hold |
+| `20_memory/01_COMPANY/operating-status.md` | 原前輪全文保留，追加本輪發布前驗收狀態 |
+| `20_memory/02_TASKS/README.md` | 原工單不重建；修正不同輪次來源狀態及104呈核路由 |
+| `20_memory/02_TASKS/active/XKS-2026-0009.yaml` | 原工單／管理決策／hold保留；覆核者改適用隔離角色、Catalog0080、追加本輪管理與發布狀態 |
+| `20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md` | 僅原L1／Issue99列更新，原客戶列保留；104待正式覆核而非工程完成 |
+| `20_memory/04_DAILY_LOG/2026-12-14.md` | 原歷史全文保留，追加本輪文件驗收；不當主狀態替代品 |
+| `README.md` | 原全文保留，追加各唯一責任導航及104候選入口 |
+
+來源原全文、每一條重大安全／契約／法律缺失、三庫固定來源、16×3實證、26組第三方候選／25個npm direct鎖版均仍由104 DOC0072原來源前綴承接。此結論不重測其產品runtime、實際第三方案需求、乾淨Build、傳遞SCA或法律權利。
+
+## 3. Catalog遷出完整性及未遷移事項
+
+原103為 **138能力**；新增CRM SFC-0139後，104的 **139項唯一Catalog** 是DOC0080。原DOC0074 §8全量表／canonical JSON已移出，當前§8改權威遷移說明，沒有第二份JSON或可編輯全量表。DOC0066 §5、0071 §12、0074 §8、ADR0013、工程／工作索引與同工單當前路由已改0080。原固定Head內歷史文句維持歷史來源，不改寫。
+
+以本輪重新下載的固定103 JSON獨立解析並對104逐卡比較：
+
+- 138原ID全保留；139卡、原ID無缺失。
+- 148具名輸入映射、23 alias字串均出現在相應原ID卡；不把映射數當獨立能力數。
+- 4,449個指定必要標量逐值核對，missing=0，範圍含名稱、責任／非責任、落點、相依字串、第三方候選、三振狀態、安全／測試／相容要求、生命週期、原證據與限制。
+- 原125 reuseEvidence紀錄、16項×3產品48來源cell、全部163個不同GitHub URL均有承接，無失落URL。
+- DOC0074 §0～7／附錄及§9～10原獨立規則完整保留；DOC0072原證據只改兩個Catalog路由，不因遷資料而丟失實證。
+- 原JSON加結尾newline SHA256重新計算為 `8ad58e640cfd2a6acdfd3801ae5e003d07e7b936a54ead8a99845c3c0dd1e411`，與103公開聲明一致。
+
+實際腳本與結果：`check-migration.py`（本地重現資料；來源與必要結果已隨報告保存）、`migration-check-result.json`（本地重現資料；來源與必要結果已隨報告保存）。這是來源語義／保留核對，沒有對139項能力實作、Build或安全給PASS。
+
+**沒有遷成新可編輯資料格式的內容**：原JSON schema、JSON-pointer defaults／規格化格式、部分分類scope／placement notes／sourceType與kind等原始機器欄位、原permission枚舉與歷史規劃統計不主張全部leaf逐byte可逆。原資料仍在103固定DOC0074 §8可讀；新卡及共同門檻承接必要語義。來源歷史原評論、原失敗、舊Head技評、原72.5／77.5評分及不同輪次狀態亦不被改成新Head正式PASS。原歷史維護band／區間、key／分類映射已補在0080各卡，非本輪實際人時或預算。
+
+這些保留在固定來源的機器格式／歷史原件不是本次唯一Catalog管理責任的缺口；若日後需要原JSON schema機器匯出，必須明確另驗，不宣稱目前Markdown是無損JSON替身。
+
+## 4. #103處理結論
+
+可使用報告描述 **SUPERSEDED_CANDIDATE_PENDING_PUBLICATION**，因為原24檔每檔已對應、必要獨立正文及證據承接，來源歷史可達，唯一Catalog路由已完成。它不能表示104已發布、103已正式關閉或103原Gate已被追認。
+
+剩餘事項不是「103必須先合併」：104的正式適用雙覆核、最終Head核准、平台必要證據及實際標準Merge／遠端讀回仍未成立。104正式發布後，應重新核對main精確Merge／Tree及103來源完整性，再由有權人另決103關閉／差異處理。本輪保持103 open，不原樣再合，避免恢復舊Catalog權威與過時候選耦合條件。
+
+## 5. brain #32是否必要依賴
+
+已全文讀32唯一異動 `05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md`（blob `7860af2734a61d1e357328b92de8253d57295934`）及main原檔（blob `dabbf9d4006a85c821fe766fa96365b9073f0ef1`）。
+
+其§一明說本頁僅指標、不自訂工程鐵律；32新增0040／0066／0071／0074／DEC0012／0013／0068連結，以及同Master的候選派工路由。Library分支、成熟度、版本、能力保留、三振／封裝及停止點均回指SSOT，沒有在32新增主庫欠缺的獨占規範、權利、技術契約或QA／Security工具授權。原main本已要求以SSOT confirmed為準。
+
+32第27行與103原effective_when曾寫「兩治理庫」；兩者都是未生效候選。本輪104 ADR0013第10、32～34行及0074 effective_when已逐項改判真正必要依賴，而非用候選互引創造必合條件。32末段仍指DOC0074為Catalog路由，正式更新時須改0080並固定已發布版本，不能原樣當最新正式路由。
+
+因此32的引用／導航更新可以獨立追蹤，**不是104內容發布的必要前置**。正式角色仍依brain現行main，不因32非必要就繞過正式角色政策或本輪額外隔離條件。未找到實際必要跨庫規則被刪除；未來若發現真必要權利／規範依賴，仍阻擋相應生效。
+
+brain外部基線保留 **UNKNOWN／INTEGRATION_NOT_VERIFIED／BLOCKED**。本輪兩庫main protection endpoint均403「Resource not accessible by integration」，rulesets均403方案限制；branch摘要protected=false不能證明所有有效保護／Required Checks／外部整合不存在，也不能預填COMPENSATING_CONTROL_PASS。沒有從零run、未找到或缺權限推出PASS。本輪未推送brain、未改設定／權限，不能移植SSOT人工基線給brain。
+
+## 6. 正式規範與本輪額外隔離條件
+
+**公司既有正式規範**（全部固定brain main `3aaa89181347a59e90df83c40074af53b1327930`）：
+
+- `00_CHARTER/AUTHORITY_AND_APPROVAL.md:15`：GM既有AI員工調度自主權；`01_EXECUTIVE/GM_ROUTING_MANUAL.md:44,56,57`沿既有角色派工。制度上可直接派合規非Codex QA／SECURITY，無需新增角色。
+- `02_ORGANIZATION/ORG_AND_RACI.md:61～68`：QA可用檔案系統／Shell／測試工具，Security可用檔案系統／Shell／資安工具；一般政策Codex只允DEVELOPER。
+- `02_ORGANIZATION/prompts/QA_AGENT.md:11～15`、`SECURITY_AGENT.md:14,16,19`、`departments/QA_SECURITY.md:15,16,29`：作者／設計者不得自審，無硬證據不得PASS，B級doc PR同樣要作者隔離，明文禁Codex。
+- `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md:27～30`：GATE2只傳凍結規格、產出與實際測試日誌，不傳開發者辯解。
+- SSOT正式main `06_engineering/development-workflow.md:86,97～100`：固定完整新Head COMMENT、PASS/FAIL與GATE2隔離；Head變動即失效；董事長精確Head核准、標準Merge且AI不合B級。§3.1的UNKNOWN維持及§4純文件適用範圍繼續有效。
+
+**本輪使用者額外明文條件／授權**：依root轉達的本輪AB/A/A，先用現行合規角色；無可執行載體時允此工單Codex文件QA／Security限縮例外。Phase B同時要求「覆核須使用與原起草者真正隔離的執行環境及角色」；工具／環境不能提供真正隔離時維持BLOCKED、不得模擬獨立覆核。此為本輪條件，不解讀為公司永久禁止所有共享filesystem。
+
+本支援代理與原代理仍用共享workspace且為Codex；本session可用工具未見可呼叫的既有非Codex QA／Security派審執行connector，亦無本固定Head的合規派審、真正隔離載體及實際正式覆核證據。不能因另建同型子代理、改角色名稱或此報告完成就啟用正式例外。這是**本session未能證明可執行通道**，不是宣稱公司沒有合規角色。公司制度允許的GM既有派工可行性與目前工具實際可派遣能力要分開記載。
+
+## 7. 討論／覆核與Issue來源
+
+重新讀到104共5則、103共6則、32共6則時間線項；三PR的原生reviews皆空、review threads皆空。單帳號COMMENT制度本來可成立正式覆核，所以「reviews空」本身不是缺陷；本案實際COMMENT也沒有新Head適用正式雙PASS或精確Head董事長核准。
+
+- 104舊Head技評：`7703714310`、`7703720297`；綁 `b223bd5...`，不套新Head。
+- 104新Head技評：[7705071381](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7705071381)、[7705075835](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7705075835)，皆明示NOT_FORMAL_GATE。
+- 104最終報告：[7705133913](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7705133913)，BLOCKED_FORMAL_REVIEW，未冒正式PASS。
+- 103最新QA／Security：[7702815253](https://github.com/xk2022/xplore-kaleidoscope/pull/103#issuecomment-7702815253)、[7702819598](https://github.com/xk2022/xplore-kaleidoscope/pull/103#issuecomment-7702819598)，完整Head `70b580...`均正式FAIL／WAITING_TOOL_ROLE_DECISION；讀回 `7702871339`保留。
+- 32最新QA／Security：[7702824158](https://github.com/xk2022/company-brain-docs/pull/32#issuecomment-7702824158)、[7702828813](https://github.com/xk2022/company-brain-docs/pull/32#issuecomment-7702828813)，完整Head `fd7ea...`均正式FAIL；讀回 `7702875676`仍UNKNOWN。
+- [Issue99](https://github.com/xk2022/xplore-kaleidoscope/issues/99) open，標籤卡關／專案主追蹤。正文仍為原103/32凍結描述；最新[7705085894](https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705085894)明確以104精確Head及Tree補充當前139／0080狀態，糾正早先Master主狀態N/A，沒有假稱工程完成。前則 `7703702533`保留為歷史。
+
+原始讀回詳 `dependency-sources/pr104*.json`、`pr103*.json`、`pr32*.json`、`issue99*.json`；每則完整body／URL及reviews／threads空集都有保存，不只摘要。
+
+## 8. 實際缺口與限制
+
+本次固定來源／遷移核對**未新增發現需要補正文的必要成果遺漏或真必要依賴缺口**。目前正式發布仍待：
+
+1. 本輪明文要求的真正隔離執行載體、適用QA／Security角色與實際正式覆核；限縮工具例外授權不自動證明隔離成立。
+2. 最終完整Head董事長核准、實際Required Checks及保護／有效有限補償證據、由有權人標準Merge與main遠端讀回。未合併不填正式生效。
+3. brain自己的外部基線及更新後Head覆核維持獨立待辦；不以純引用身份補PASS，也不機械阻擋已無實際必要依賴的主庫正文。
+
+產品工程、合法複用／分發、既有HIGH、Build／傳遞SCA、RMP／LeadFlow真實首驗、Registry／release／部署等原hold未被此來源查核解除。未重新驗全部163 URL的實際產品程式或runtime；本輪驗的是固定來源承接與責任分工。後續Base／Head改變時，本報告不可直接當新候選正式驗收。
