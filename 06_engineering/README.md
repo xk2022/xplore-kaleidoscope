@@ -97,3 +97,11 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 ## V9 品質證據候選
 
 [L3 正式發布證據驗收](development-workflow.md#41-l3-正式發布證據驗收) 與[狀態契約](development-workflow.md#42-狀態契約與發布判定)為候選單一權威；Actions 可選，平台實際 Required Checks、L0～L2／L4、獨立覆核、安全及發布授權不減。歷史 AQG／403／失敗保留，不建立 Publisher／App／PAT。詳見 [V8→V9 精確差異](../10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異)；[交接母版 v1.1](../11_templates/acceptance-and-handoff.md)分開驗收與發布狀態。
+
+## 三階段戰略候選路由
+
+- [主戰略](../04_products/product-development-strategy.md)／[產業路線](../04_products/industry-product-roadmap.md)：公司／產品責任，不作本次工程令。
+- [DOC0074 技術設計候選](shared-modules-product-plan.md#三階段戰略技術設計候選2026-12-14)：六底座、A0～A4、全面命名映射與遷移；A 分類不等於品質 L0～L4。
+- [DOC0080 Shared Capability Catalog](shared-capability-catalog.md)：承接原 PR #103 的138能力與148映射，新增CRM候選；合併協調時原 DOC0074 §8 改引用，禁止雙份正文。
+- [DOC0069 整合路線](shared-module-roadmap.md)：V2／Enterprise／Golden Path／Foundation Rename 與工程停止點，沿用同一 XKS-2026-0009。
+- [DOC0072 查核與衝突矩陣](shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14)：真實合併／缺證／基線、腦庫引用待辦；[ADR0014](../10_decisions/XK-DEC-0014-three-stage-product-strategy.md) 全案 pending，不擴 DEC0012 例外。

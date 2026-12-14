@@ -64,3 +64,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 [任務、分支與合併 v1.9 候選](06_engineering/development-workflow.md) 定義強制GitHub保存、一般DEV持續整合及Release獨立管理授權；[工程持久化 v1.2 候選](06_engineering/engineering-persistence.md) 定義必要工程／驗收紀錄。已確認、未變且有效的外部整合基線沿用，未知不冒充PASS。工作區不是唯一交付，WIP／FAIL／BLOCKED也須在安全條件成立後保存。V8不自動解除產品安全、法律、合約或發布阻擋，不批次觸發全庫CI/CD；正式生效以實際公司PR合併及遠端讀回為據。
 
 V9 候選只將 L3 改為工具無關正式發布證據驗收，停止獨立 AQG／Publisher 依賴；實際 Required Checks、完整測試、安全、發布授權與 L4 保留。[差異及精確部分取代](10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異) 不代表已生效或產品已發布。
+
+## 三階段技術資產與產品化戰略候選入口（2026-12-14）
+
+[公司主戰略 DOC0078](04_products/product-development-strategy.md) 統一投資、三階段及商業邊界；[五大產業路線 DOC0079](04_products/industry-product-roadmap.md)、[技術設計 DOC0074](06_engineering/shared-modules-product-plan.md#三階段戰略技術設計候選2026-12-14)、[能力目錄 DOC0080](06_engineering/shared-capability-catalog.md)、[工程路線 DOC0069](06_engineering/shared-module-roadmap.md)、[查核矩陣 DOC0072](06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) 與 [ADR0014 候選](10_decisions/XK-DEC-0014-three-stage-product-strategy.md) 各有唯一責任。全部新增內容為 pending 候選，未授權工程／改名／新庫／發布，不把原 PR #103／#32 當現行規範；本輪不合併 main。原始備案全文保留。

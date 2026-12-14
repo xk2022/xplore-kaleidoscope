@@ -66,3 +66,9 @@ DEC0007 配號已核對正式索引、全庫及 Git 歷史，未與既有1～6�
 ## 2026-12-11 GitHub 與分支治理修訂與 20_memory 裁示轉正
 
 [DEC0009](2026-12-11-git-governance-fixes.md) 記錄董事長 2026-12-11 逐題拍板的 GitHub 與分支治理修訂（R1–R7、R9–R10、延伸確認 1–2；**R8 跳過、DEC0005 未改**），並依 R10「兩邊並記」索引及轉正 `20_memory/01_COMPANY/decisions/` 之 `DEC-2026-1211-01`～`05`。DEC0009 配號已核對正式索引與全庫，無衝突（既有為 0001～0008）；本分支僅登記候選，須取得董事長 `CHAIRMAN-APPROVED <SHA>` 並以 `--merge` 實際合併讀回後生效，生效前維持現行 XK-DOC-0046 v1.11。
+
+## 三階段戰略 ADR 候選（2026-12-14）
+
+[XK-DEC-0014：技術資產與產業產品化三階段戰略及 Foundation 命名遷移規劃](XK-DEC-0014-three-stage-product-strategy.md) 為 pending／publication candidate，分列原管理確認、新戰略候選與工程另授權。原未合併 PR #103 的 XK-DEC-0013 已占號，本案不重用、不取代其 Master。DOC0078／0079／0080 配號範圍及歷史證據限制見 [DOC0072](../06_engineering/shared-module-inventory.md#本次配號與文件驗收範圍)。
+
+V8／V9、DEC0009／0011／0012 等實際合併與本索引舊candidate敘述的差異，依 [本輪真實merge與生效查核](../06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) 判讀；保留歷史文字，不將缺少覆核證據補認PASS。

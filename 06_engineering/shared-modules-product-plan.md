@@ -529,3 +529,158 @@ Step 3 僅需 Step 1 的回應／錯誤碼契約與 Step 2 的權限碼契約**�
 ## 附錄 B：零敏資自檢
 
 本文件已以正則與人工複檢：零真實個資、零憑證／密碼／Token／API Key、零金額類商務敏感資料、零特定雇主或客戶敏感名稱、零禁用工具字眼、零簡體異體字。檢查結果：**0 命中**（自檢命令與結果見 PR 說明）。
+
+---
+
+<a id="三階段戰略技術設計候選2026-12-14"></a>
+
+## 11. 三階段技術資產與產業產品化架構整合（V1.0 候選）
+
+本章為 2026-12-14 三階段戰略之技術設計候選，保留 main 原第 0～7 章；第 8～10 章編號預留給 PR #103 固定候選，僅以固定來源引用並存，不表示該 PR 已合併；不改寫原核准、失敗、工程或合併紀錄。公司方向由 [戰略主文件](../04_products/product-development-strategy.md) 維護，產品線由 [產業路線](../04_products/industry-product-roadmap.md) 維護，能力資料由 [Shared Capability Catalog](shared-capability-catalog.md) 維護，任務與實際停止點由 [工程路線](shared-module-roadmap.md) 維護。本章不另定報價、角色授權或驗收制度。
+
+### 11.1 決策、候選與工程授權分開判讀
+
+| 類別 | 可確認內容 | 本章處置與界線 |
+| --- | --- | --- |
+| 既有正式規範 | DOC0066／0071 之底座優先、三振法則、ADMIN 核心 3＋擴充 4 上限、單租戶優先、產品獨立部署；DOC0046／0068 之分級寫入、持久化與 V9 品質要求 | 持續適用；同議題後續決策須依真實合併、覆核及生效條件查證，不只看 `status` |
+| 已確認管理方向 | 原備案所載 V2.0 三庫全面重構、完整八分支 Library 語意、庫內統一／跨庫獨立版本；完整能力目錄及 16 項優先評估；三庫 Foundation 全面命名重整方向 | 保留；V2.0 Master／Enterprise 原候選依 PR #103 固定 Head `70b580090ef21a49b9b569c19afd51f67e3cc9a0` 及 ADR0013 引用，不冒稱已合併或本次取得工程開工令 |
+| 本次新增戰略候選 | 六大 Foundation、A0～A4 目標分類、`xk-module-*`／`xk-product-*`、產業產品組裝、完整命名映射與遷移策略 | 待正式文件 PR 覆核及董事長核准，不自動取代 DOC0049 或開立新庫 |
+| 工程另案 | 實際改名、三庫改碼、產品採用、Registry、release、正式 Tag、外部整合或部署 | 本次全部未執行；不能因文件完成或候選合併推定所有工程與發布已獲授權 |
+
+原備案完整保留於 [2026-12-14 公司記憶](../20_memory/01_COMPANY/foundation-to-product-three-stage-plan-2026-12-14.md)。原 Master Q1=B、Q2=A、Q3=A、Q4=B 與擴充 E-Q1=C、16 項優先評估不是兩組互相取代的 Q1。治理生效與實際工程仍依原候選之停止條件及本次文件限定範圍判定。
+
+### 11.2 六大 Foundation 藍圖與維護邊界
+
+| Foundation | 技術責任與目標封裝 | 非責任／邊界 | 現階段落點與獨立條件 |
+| --- | --- | --- | --- |
+| Core | 純 Java Contract、Web 適配、Persistence 共通支援、DB TLS、通用 Security、PII、Audit；BOM 在 A0 管理依賴版本 | 無商品、訂單、客戶流程、業務角色；Contract 無 Spring Bean／JPA；不變成所有工具的集合 | 沿用 `xk-base`；目標名 `xk-foundation-core`；維持原 8 個 Maven 目標（含 BOM），先保留有效能力再遷移 |
+| Identity | Identity／User／Role／Permission／Session／Credential 與既有組織能力；core、starter、tenant 選配 | 產品保留業務角色、組織語意、資料範圍與政策；無獨立中央帳號服務或 SSO；不依 Admin | 沿用 `xk-upms`；目標名 `xk-foundation-identity`；維持原 3 個 Maven 目標；Tenant 不是全案必裝 |
+| Admin | 共用 Admin Shell、權限體驗、表格、表單、CRUD／Dictionary 擴充契約、前端 SDK；原 9 套 npm 套件 | 不持有產業頁面、客戶品牌或業務流程；前端 Guard 不取代後端授權；Admin 後端仍屬條件式設計 | 沿用 `xk-adm`；目標名 `xk-foundation-admin`；原 9 套件及合成 playground；不因改名擴張 B10 工程 |
+| Storefront | 共用顧客前台元件、品牌 Token、可存取性、SEO、頁型與產業模板的技術掛點 | 商品選購、餐飲取餐等流程屬 Product；不得以 SPA 取代公司公開 SEO 選型 | 長期候選；先在現有授權 Package／模板內累積證據，不新庫；原 F8 `storefront-kit` 的 L2 候選與三振門檻保留 |
+| Integration | HTTP／事件技術契約、外部適配 SPI、逾時、有限重試、追蹤、可測替身 | 金流商務、物流規則與客戶同步政策屬 Module／Product；不預設 broker 或外部服務 | 長期候選；原能力的責任與測試仍留來源模組；正式抽離前驗證實質重用及獨立維護價值 |
+| Testing | Test Support、合成 Fixture、契約回放、Consumer Test、品質驗證與安全測試支援 | 不進營運執行期依賴；不以共用測試通過取代各產品 UAT／發布驗收 | 長期候選；先在既有庫 test scope／devDependencies 管理；獨立封裝與建庫均須正式工程授權 |
+
+Storefront、Integration、Testing 必須同時具備可追溯重用證據、清楚責任、獨立維護價值、負責人、相容策略、測試與工程授權，才可由 Package 升 Artifact；獨立 Repository 再確認發布與權限隔離必要性。六大分類不表示六個 Repository，也不增加 ADMIN 上限。Infrastructure、DevOps、Developer Tools 優先沿用既有 Template；DOC0076 所載 `xk-ops-template` 建立回執保留為歷史事實，不因本案刪除、重建或改名。
+
+### 11.3 A0～A4 目標架構與既有層級對照
+
+為避免與既有架構 L0～L3 及工程品質 L0～L4 混淆，本戰略使用 **A（Architecture）分類**；A0～A4 均為目標候選，不能在規格中省略前綴。
+
+| 本戰略分類 | 目標責任 | 舊架構對照（DOC0074／0075） | 品質層級關係 |
+| --- | --- | --- | --- |
+| A0 治理與基礎設施 | BOM、工程治理、品質資產、Template 與基礎設施規範 | 舊 L0 版本治理；納入治理與範本視角 | 不等於品質 L0；品質 L0 仍為語法／Lint／型別 |
+| A1 Foundation | 六大技術底座分類；目前三核心庫 | 舊 L1 技術底座；Storefront 等未成立者仍是候選 | 與品質 L1 單元／契約測試無對應等號 |
+| A2 Module | 共用領域或技術能力，依證據與成熟度封裝 | 舊 L1 中擴充能力須逐項分類；沒有可直接重編的單一舊層級 | 與品質 L2 整合／Build 無對應等號 |
+| A3 Product | Retail／Restaurant／Logistics／Sales／Membership 標準產品候選 | 舊 L2 行業模板之後續產品化視角 | 不等於品質 L3 正式發布證據驗收 |
+| A4 App | 客戶品牌、配置、專屬規則與交付系統 | 舊 L3 客戶產品／專案 | 不等於品質 L4 實際目標環境發布驗收 |
+
+允許依賴由較高 A 編號指向較低 A 編號，可跳過無需使用的層；禁止低層反向依賴高層與循環。A0 的治理適用、BOM 版本管理及範本同步是不同關係，不是把文件或範本當 runtime library。測試支援用 test scope／devDependencies，不建立正式執行期依賴。
+
+```mermaid
+flowchart TD
+  APP["A4 App：客戶品牌與交付"] --> PRODUCT["A3 Product：產業標準產品候選"]
+  APP --> MODULE["A2 Module：共用領域能力"]
+  PRODUCT --> MODULE
+  MODULE --> FOUNDATION["A1 Foundation：技術底座"]
+  PRODUCT --> FOUNDATION
+  APP --> FOUNDATION
+  FOUNDATION -. "版本管理／治理引用" .-> GOV["A0 BOM、治理、品質及Template"]
+```
+
+同分類內若有協作，只經穩定 Contract／SPI 並證明無循環；例如 Identity 只依 Core 公開契約，Core 不依 Identity／Admin，Identity 不依 Admin，Admin 透過 HTTP／型別契約使用後端，沒有 Java runtime 依賴。產品間不得以共用資料表或直接讀寫另一產品資料庫整合；透過授權 API／事件契約與自有資料隔離完成。Module 不得引用客戶 App 型別或資料庫。
+
+### 11.4 Module 與產品組裝原則
+
+Commerce、CRM、OSS、Notify、Payment、Report、Import、Workflow、Scheduler、RAG 是領域能力分類候選，不是各自新建 Repo／Artifact 的核准名單。Commerce 商品、價格、訂單、交易、庫存等不放入 Foundation Core；產品持有交易規則與狀態機。Notify 與 Payment 的 Provider 技術可有 Integration SPI，業務通知內容、收付款政策與交易狀態由產品負責。既有 `xk-pay` 金物流／庫存／退款責任與新 Commerce／Payment 切分有重疊，須先在 Catalog 與衝突矩陣定責，不可同建兩套相同核心。
+
+優先 Package 隔離，三振成立後再論證 Artifact 的相容、測試、版本與獨立消費價值；獨立 Repository 須再有維護／發布／權限邊界必要性與正式授權。第三個「相同需求」須為獨立產品的實質責任，不以三個方法、測試或同案三個端點充數；規格候選不等於已實作採用。DEC0012 例外僅其首批 8／3／9 與範本；L2 產業模板不破例，tenant 首建選配不得推為所有能力先抽離的先例。TOM／FMS 與 ADMIN 平級之既有例外不可擴張為其餘模組自動豁免。
+
+顧客前台以共用元件＋產業模板＋客戶品牌組裝，公開 SEO 按 DOC0045 採 Next.js；需登入後台依正式選型採 React／TypeScript／Vite，使用 Admin Shell 與產業功能擴充。後端優先 Modular Monolith，組裝 Foundation、經核准 Module 及產業專屬模組。客戶現階段各自部署、資料隔離；特定已核准 SaaS 個案的 tenant 選配不代表全公司改為統一多租戶平台。中央管理入口、SSO、統一 SaaS 是後續另案。
+
+### 11.5 Repository 分類候選與新舊名稱映射
+
+DOC0049 §12 目前共用庫沿用 `xk-<模組>`，網站／應用鎖定五前綴；本章不能直接改動其正則或追溯現有名稱。下列為需正式命名決議之候選分類：`xk-foundation-*` 技術底座、`xk-module-*` 共用能力、`xk-product-*` 標準產品、`xk-app-*` 客戶交付、`xk-template-*` 工程範本、`xk-lp-*` 一頁式網站。既有合法 `xk-corp-*`、`xk-brand-*`、`xk-shop-*`、文件庫與歷史例外保留，不因新的 App 視角強制改名。網站主要交付目的仍依 DOC0049 判定。
+
+| 原 Repository | 目標候選 | 改名不等於 |
+| --- | --- | --- |
+| `xk-base` | `xk-foundation-core` | 新建／刪除重建或擴增業務責任 |
+| `xk-upms` | `xk-foundation-identity` | 啟用中央身分服務、SSO 或所有案多租戶 |
+| `xk-adm` | `xk-foundation-admin` | 啟動 Admin 後端或新增產業模組 |
+
+三庫沿原 Repository ID 遷移，保留 Commit、Tree、分支、PR、Issue、Tag 與歷史核准。新舊 URL 對照須登錄，GitHub redirect 不能代替 Remote／文件／整合更新驗收，不刪舊歷史或另庫搬移。
+
+#### Maven 與 Java 完整映射候選
+
+公司 `groupId=com.xk` 保留為候選設計；不更動產品的 groupId。下表是座標／命名遷移，不代表列示模組皆已實作或發布；parent 聚合 POM 不額外計入首批能力數。
+
+| 舊／原目標 Artifact | 新 Artifact 候選 | Java 根套件候選 |
+| --- | --- | --- |
+| `xk-base`／`xk-base-parent`（聚合） | `xk-foundation-core-parent` | 原 `com.xk.base.*` 對應 `com.xk.foundation.core.*` |
+| `xk-bom` | `xk-foundation-bom` | 無 Java 程式碼；A0 版本管理 |
+| `xk-base-contract` | `xk-foundation-core-contract` | `com.xk.foundation.core.contract` |
+| `xk-base-web` | `xk-foundation-core-web` | `com.xk.foundation.core.web` |
+| `xk-base-persistence` | `xk-foundation-core-persistence` | `com.xk.foundation.core.persistence` |
+| `xk-base-datasource-tls` | `xk-foundation-core-datasource-tls` | `com.xk.foundation.core.datasource.tls` |
+| `xk-base-security` | `xk-foundation-core-security` | `com.xk.foundation.core.security` |
+| `xk-base-pii` | `xk-foundation-core-pii` | `com.xk.foundation.core.pii` |
+| `xk-base-audit` | `xk-foundation-core-audit` | `com.xk.foundation.core.audit` |
+| `xk-upms-parent`（聚合） | `xk-foundation-identity-parent` | 原 `com.xk.upms.*` 對應 `com.xk.foundation.identity.*` |
+| `xk-upms-core` | `xk-foundation-identity-core` | `com.xk.foundation.identity.core` |
+| `xk-upms-starter` | `xk-foundation-identity-starter` | `com.xk.foundation.identity.starter` |
+| `xk-upms-tenant` | `xk-foundation-identity-tenant` | `com.xk.foundation.identity.tenant` |
+| `xk-adm-backend`（條件式，未授權首批實作） | `xk-foundation-admin-backend` | 原 `com.xk.adm.*` 對應 `com.xk.foundation.admin.*`；僅保留設計 |
+
+#### npm 完整映射候選
+
+`@xk-system` scope 保留為候選，須由 SM-005 驗證 Registry 擁有者／命名空間與發布、消費權限；不因既有套件名存在就推定可發布。所有九套件改用 `foundation-admin-*` 前綴；屬 Admin 歸屬不表示未來技術拆分已核准。
+
+| 舊／原目標 Package | 新 Package 候選 |
+| --- | --- |
+| `@xk-system/tsconfig` | `@xk-system/foundation-admin-tsconfig` |
+| `@xk-system/eslint-config` | `@xk-system/foundation-admin-eslint-config` |
+| `@xk-system/design-tokens` | `@xk-system/foundation-admin-design-tokens` |
+| `@xk-system/api-client` | `@xk-system/foundation-admin-api-client` |
+| `@xk-system/auth-session` | `@xk-system/foundation-admin-auth-session` |
+| `@xk-system/rbac` | `@xk-system/foundation-admin-rbac` |
+| `@xk-system/ui` | `@xk-system/foundation-admin-ui` |
+| `@xk-system/admin-shell` | `@xk-system/foundation-admin-shell` |
+| `@xk-system/i18n` | `@xk-system/foundation-admin-i18n` |
+| `@xk-system/admin-starter`（既有整包） | 依能力保留矩陣拆往上述套件；不另自動保留第十套新 package |
+
+原 F8 `@xk-system/storefront-kit` 仍為後續候選，待 Storefront 責任、三振及工程授權後另定，不提前命名或建立。原套件 `exports` 子路徑、型別命名、CSS／Token、配置鍵與公開 API 需要逐項相容分析，不能僅搜尋替換。
+
+### 11.6 遷移順序、版本與相容性
+
+1. **只讀凍結**：逐庫固定 Repository ID、所有有效來源 ref／Commit／Tree、未合併 PR、Tag、能力與測試路徑、Maven／npm／Java imports、AutoConfiguration／ServiceLoader、反射、序列化類名、設定鍵、Migration、腳本、Remote、內外連結與平台整合；不要只查 main 文件樹。
+2. **契約與合法來源凍結**：能力保留矩陣逐項決定沿用／遷移／替換／待決；客戶來源須有合約／IP 複用證據，第三方有授權／分發／傳遞依賴及安全證據。保留歷史原件與失敗，不因重命名作廢有效工程。
+3. **隔離設計演練**：依賴改名圖、雙名稱相容期、Consumer 測試、回復清單及影響範圍送審；不建立正式改名 ref、Tag、套件或發布。確認 DOC0049 差異、Registry scope 與相容取捨後另取得工程令。
+4. **未來經授權才執行三庫工程**：先 Core 公開契約，再 Identity、Admin 消費；同一工作包同步來源座標、Java roots、npm imports、POM／Lock／exports／型別／文件／測試。Repository URL 變更按管理排程獨立核准；禁止用刪庫重建模擬改名。
+5. **驗收與漸進消費**：乾淨 Maven／npm 產物、API／ABI／型別、配置、Migration、單租戶／tenant、安全及 Golden Path 全部留證；實際產品導入另案，舊案維持原交付優先與觸發式漸進替換。無需採用的產品不強迫切換。
+
+庫內全部 artifact／package 統一 SemVer，Core／Identity／Admin 跨庫獨立版本。BOM 明確列每庫固定版本與相容矩陣，不以 `${project.version}` 把 Identity 強制綁至 Core 同號。BOM import 僅管理版本、不引入未選功能。Java package、Maven／npm 座標及 exports 改名有破壞性風險：已發布者按 SemVer 評估 major；未發布 0.x 亦須凍結新契約與 Consumer 基準，不因沒有正式版就跳過驗收。舊正式產物不可覆寫、搬號或以相同版本發布不同內容；若需 relocation POM／相容 facade／棄用期，必須另有測試與發布授權，不預設兩個命名空間長期平行維護。
+
+快照過渡仍記來源庫＋完整 SHA＋Tree，整包同步、不局部私改；產物另記 SHA-256／npm integrity、固定依賴與 Lock、SBOM、CHANGELOG、Migration Guide、相容矩陣。Git 固定 SHA 快照不是 Maven 動態 `-SNAPSHOT`。尚未核准 Registry 時不得以本機 package／install／pack 成功稱正式發布。SM-005、RMP 實戰、董事長 Registry 啟用與對應 release 授權門檻全部保留。
+
+回復採還原上一個已驗收固定來源、相依與產物，保留新工作分支與失敗證據；不 Reset 共享分支、Force Push、刪除新舊 Tag 或重寫 Migration。資料庫如涉及不可逆變更，先停止採用並提出可驗證備份／還原方案；本次未改任何資料庫。
+
+### 11.7 Golden Path 整合驗收候選與停止點
+
+Golden Path 為三庫組裝的隔離合成 Consumer，置於未來已授權工程分支／fixture，不新建 Repository、不連客戶資料。Consumer 必須從真正 package／tarball 安裝，不能依 workspace symlink、未宣告全域依賴或直接 import 原始碼取得假成功。現階段只有驗收設計，未執行 Build／Consumer／TLS／RLS。
+
+| 情境 | 必要證據與負向案例 |
+| --- | --- |
+| 起盤與契約 | 固定三庫 SHA／Tree／版本／Hash；Core Contract 純 Java 單獨引用不帶 Spring；四欄位、成功碼、錯誤碼、分頁／Dictionary 與 HTTP／前端型別回放 |
+| 登入與權限 | Login／Refresh／Logout／Session 撤銷、失效與重放拒絕；Admin Shell 顯示與後端每次授權一致，無權限 CRUD／IDOR 被拒 |
+| 標準 CRUD | 合成 Entity、表格／表單／驗證／分頁與五態 UI，傳輸 URL 與品牌由宿主注入；客戶流程與真實訂單不在 fixture |
+| Migration／資料安全 | 模組提供設計、Consumer 唯一排序執行；空庫與支援版本升級、回復；已套用檔不改寫；PG17 DB TLS 正反向實測 |
+| 單租戶與選配 Tenant | 不掛 Tenant 回歸；掛載時 FORCE RLS、非表擁有者／無 BYPASSRLS、缺 context 預設拒絕、跨租戶／連線池清理／IDOR 與完整 17 項基準 |
+| 前端／封裝相容 | Next.js server-safe 與 Vite browser-only 宿主；exports／型別／樣式／peer／React 不重複、乾淨安裝；具體宿主版本以鎖檔及已核准矩陣確認 |
+| 安全與可維護性 | 秘密掃描、SAST／SCA／授權分發、PII／Audit 防線、架構無循環／反向依賴、來源與重建一致；原失敗與有效重測留存 |
+
+合成驗收只代表其明定範圍；RMP／LeadFlow 首驗次序仍待決，不能取消任一真實實戰門檻或將 fixture PASS 寫成客戶 UAT。品質 L0～L4、V9 實際 Required Checks、獨立 QA／Security、管理授權、平台保護／有效有限補償及發布狀態契約仍逐項適用；候選分數、文件數或通過案例數不抵銷硬性失敗。
+
+下列差異須在改碼或消費前解決：成功碼 `0000`／`SUCCESS`；四欄位錯誤／Problem 十欄；1-based `page/pageSize/total`／0-based `page/size/totalElements`；API 路徑分區；`app.tenant_id`／`app.current_tenant_id`；JWT／Refresh 預設；Audit before／after 值與化名欄位；鎖檔五欄／擴充 schema；npm Workspaces 與舊 pnpm／Turborepo；跨庫同版本與獨立版本；舊碼「逐模組新寫」與 V2「保留有效能力」。這些差異分屬契約、工程策略及治理生效問題，不由本章自行裁決。完整判定見本次規範衝突矩陣。
+
+治理未生效、未取得相應工程授權、合法來源不明、能力遺失風險、重大契約破壞、隔離失敗、適用 HIGH／CRITICAL、必要證據或強制檢查缺失，均停止受影響採用／整合／穩定宣告／發布。原 DEC0012「RMP 因 L1 缺陷連續兩次 GATE 退回或 HIGH 以上即凍結後續抽離」停損保留；安全保存與其他無依賴的唯讀規劃按原授權繼續。本次沒有解除任何既有安全、法律、合約或發布 hold。
+
+本次能力正文唯一遷出候選：PR #103 固定 Head 的 DOC0074 §8 及其附錄資料，合併協調時須改為 [DOC0080](shared-capability-catalog.md) 引用；原固定 Head 作歷史來源保留。PR #103 尚未合併，本次不複製其 §8～10 全文；其完整 V2 Master 與 Enterprise 治理／工程紀錄請查 [固定原文件](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md)。兩 PR 未完成交疊差異重審前，不得直接依序合併造成雙份目錄或內容遺失。
