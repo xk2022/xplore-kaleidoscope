@@ -47,6 +47,21 @@ QA 原文 §5 D-2（下方逐字稿）所述「UAT 種子僅 `UatCatalogRunner` 
 | 限制 | 不開店、不啟用付款、不發通知；價格、付款代碼與時段皆為測試占位；**嚴禁真實資料與正式備份匯入** |
 | 證據 | `docs/evidence/pr-d08-uat-seed-gate1.md`：分類／品項 3／12、一般訂單 200（8 種狀態）、團訂 20（9 種狀態）、通知 0；重啟兩次摘要一致 |
 
+### 0.0.3 綁定 Head 更新紀錄（CHAIRMAN-APPROVED，董事長 2026-12-14 專案倉 PR #48／#49）
+
+| 欄位 | 內容 |
+|---|---|
+| 簽核紀錄 | **CHAIRMAN-APPROVED `4983e49255fdc42aceb92e9a108156ee4cbe8a82`**（董事長 2026-12-14 10:52，Asia/Taipei；`xk2022/xk-app-yupinyuan-ordering` PR #48、#49 留言）：核准本例外綁定 Head 由舊版改綁涵蓋 `b9bc5d1`／`4983e49` |
+| 前次綁定 | `c240f9e68f26477ec7d68afa6e7b364d964f28c6`（`release/dev`，PR #21 `D-08`，見 §0.0.1；tree `0b3281a735bf92efc26e07186f8dd7081d262397`）→ 由本紀錄取代 |
+| 新綁定 Head（涵蓋） | `xk2022/xk-app-yupinyuan-ordering` `release/dev` **`b9bc5d17334694594b42cc454012cbebb2731e23`**；`release/sit` **`4983e49255fdc42aceb92e9a108156ee4cbe8a82`**；`release/uat` **`1e4b924c345d6de5fe7c9fded183efb682d4009e`** |
+| 合併結果說明 | `1e4b924c345d6de5fe7c9fded183efb682d4009e` 為 PR #49（`uat@0d6180a888f7494db08db6da2fa3811b34a9b8cb` ➔ `release/uat`）之標準雙父 merge commit；PR #48、#49 核准留言原文未逐字列出 `1e4b924`，本次依 XK SYSTEM 總經理 2026-12-14 裁示（董事長 12/14 核准之改綁範圍）將其列為涵蓋範圍 |
+| 對應部署基線 | `release/uat` **`1e4b924c345d6de5fe7c9fded183efb682d4009e`** |
+| 晉升鏈（全 SHA，標準雙父 merge，由總經理推進） | `release/dev@b9bc5d17334694594b42cc454012cbebb2731e23`（PR #45）➔ `sit@c112885394bf9e65ecb1a727e558bc40caf6430d`（PR #46）➔ `release/sit@4983e49255fdc42aceb92e9a108156ee4cbe8a82`（PR #47）➔ `uat@0d6180a888f7494db08db6da2fa3811b34a9b8cb`（PR #48）➔ `release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`（PR #49） |
+| 內容同一性 | 工程開發部唯讀核對：`b9bc5d1／c112885／4983e49／0d6180a／1e4b924` 之 git tree 皆為 `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`（內容相同，僅 merge 拓撲不同） |
+| `c240f9e..1e4b924` 差異 | 32 檔、+11,147／−45；Flyway 遷移檔未變動；涵蓋期間各次晉升之中間改綁未另於本檔留存紀錄，本紀錄以前次留存之 `c240f9e` 為前次綁定 |
+| 不變條件 | 30 日有效期（自首次部署核准日起算）、僅合成資料、正式站零降級、M-02 書面接受、TLS 紅線，均不變；實際部署仍須董事長逐次核准 |
+| 備註 | 本紀錄僅新增；表頭、§0 其他小節與 QA 草稿原文均未改寫。工程開發部僅作文件核對，未合併、未部署 |
+
 ### 0.1 QA 原文 §7 拍板項（E1～E7）紀錄
 
 OPS 僅依總經理轉述之董事長簽核內容記錄；**未逐項明示者標「待確認」，OPS 不代為視同核准**。

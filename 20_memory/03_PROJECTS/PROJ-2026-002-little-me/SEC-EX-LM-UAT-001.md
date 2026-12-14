@@ -146,3 +146,18 @@
 | 變更內容（`b2564cd` ➔ `7df1f3a`） | 僅 4 檔：新增 `infrastructure/Dockerfile.render`、新增 `.dockerignore`、新增 `docs/evidence/pr-render-dockerfile-gate1.md`、修改 `docs/deployment/runbook.md`；**後端程式、Flyway、`infrastructure/deployment/preflight.sh` 未變動** |
 | 不變事項 | 本例外之範圍、有效期、TLS 紅線、§5 部署前實證（M-01、M-03、CORS、標頭）與正式站零降級條款**均不變**；實際部署仍須董事長逐次核准：【待董事長核准後執行】 |
 | 備註 | 容器入口改由 `infrastructure/Dockerfile.render` 之 `ENTRYPOINT` 執行啟動前檢查（含 `DeploymentCheck`），映像內不含 `preflight.sh` 與 `.env.example`；OPS 僅作文件核對，未建置映像、未部署 |
+
+## 10. 綁定 Head 更新紀錄（董事長 2026-12-14 CHAIRMAN-APPROVED，專案倉 PR #61／#62）
+
+| 項目 | 內容 |
+|---|---|
+| 核准 | **CHAIRMAN-APPROVED** `4d820dac583cf2098358190d96168e49cd240595`（董事長 2026-12-14 10:50，Asia/Taipei；`xk2022/xk-app-littleme` PR #61、#62 留言）：核准 Little Me 本批 6 項（會員 10 碼、C5 文件、弱密碼黑名單 B1/B1b、C1、C2）進 UAT 並重新部署；本例外綁定 Head 由 `c46a6cd` 更新涵蓋 `e62ea00`／`4d820dac583cf2098358190d96168e49cd240595` |
+| 原綁定 Head | `c46a6cda1024bf18fe7e5dde634aa279a2177ca9`（`release/dev`，PR #31 `Dockerfile.render`，見 §9；tree `4c18304182782710af360292997775d342dfe404`） |
+| 新綁定 Head（涵蓋） | `release/dev` **`e62ea00151e98d9ab5ba3cae45e8dfa22b462235`**；`release/sit` **`4d820dac583cf2098358190d96168e49cd240595`**；`release/uat` **`f729ea14d8782b91bee44968467bff2e466d5ed1`** |
+| 合併結果說明 | `f729ea14d8782b91bee44968467bff2e466d5ed1` 為 PR #62（`uat@7adbb1cec7b41d838776c96b612b47a70d70ce1b` ➔ `release/uat`）之標準雙父 merge commit；PR #61、#62 核准留言原文未逐字列出 `f729ea1`，本次依 XK SYSTEM 總經理 2026-12-14 裁示（董事長 12/14 核准之改綁範圍）將其列為涵蓋範圍 |
+| GATE 2 | 依 PR #61、#62 留言：QA PASS／SECURITY PASS（`e62ea00`）；工程開發部未另行複審 |
+| 已晉升之 UAT 基線 | `release/uat@f729ea14d8782b91bee44968467bff2e466d5ed1`（tree `262807a0aec7b7dd30ca5fb027eaa27227042024`，與 `e62ea00`、`4d820da` **完全相同**，已以 `git` 唯讀核對） |
+| 晉升鏈（標準雙父 `--merge`，由總經理推進） | `release/dev@e62ea00151e98d9ab5ba3cae45e8dfa22b462235`（PR #58）➔ `sit@37a113dfd8295eb0a528e442d6c88d9c8869bf73`（PR #59）➔ `release/sit@4d820dac583cf2098358190d96168e49cd240595`（PR #60）➔ `uat@7adbb1cec7b41d838776c96b612b47a70d70ce1b`（PR #61）➔ `release/uat@f729ea14d8782b91bee44968467bff2e466d5ed1`（PR #62） |
+| 變更內容（`c46a6cd` ➔ `f729ea1`） | 116 檔、+16,724／−159，含新增 Flyway `V8__media_storage_keys.sql`、`V9__admin_must_change_password.sql`；涵蓋期間各次晉升之中間改綁未另於本檔留存紀錄，本紀錄以前次留存之 `c46a6cd` 為原綁定 |
+| 不變事項 | 本例外之範圍、有效期、TLS 紅線、§5 部署前實證（M-01、M-03、CORS、標頭）與正式站零降級條款**均不變**；實際部署仍須董事長逐次核准：【待董事長核准後執行】 |
+| 備註 | 本紀錄僅新增；表頭、§1–§9 原文與歷史紀錄均未改寫。工程開發部僅作文件核對，未合併、未部署 |
