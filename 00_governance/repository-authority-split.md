@@ -49,4 +49,4 @@ visibility: internal
 
 ## 5. 對應連結
 
-- `company-brain-docs` 現行入口為 `01_EXECUTIVE/GM_ROUTING_MANUAL.md`、`05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md`；本次僅後者補必要共用模組正式引用，不複製正文。
+- `company-brain-docs` 現行入口為 `01_EXECUTIVE/GM_ROUTING_MANUAL.md`、`05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md`；前輪brain PR32僅對後者提出共用模組引用候選，未合併。本輪主庫PR104整合全文，brain外部基線仍UNKNOWN且未推送；必要引用patch留主庫待有效基線後另案對齊，不複製正文、不改角色權限。

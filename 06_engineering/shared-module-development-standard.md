@@ -6,7 +6,7 @@ status: confirmed
 version: "2.1"
 source: "既有 XK-DOC-0071 v1.2；XK-DEC-0012；XKS-2026-0009（暫稱 XK-SM-V2-MASTER）董事長 Q1=B／Q2=A／Q3=A／Q4=B 管理決策"
 publication_status: candidate
-effective_when: "XK-DEC-0013 與相關 B 級治理修訂取得精確 Head 董事長核准，以標準 Merge Commit 實際合併公司 main，遠端 SHA／Tree 讀回及生效條件確認完成後，始啟動三庫 V2 工程"
+effective_when: "XK-DEC-0013 與相關 B 級治理修訂取得精確 Head 董事長核准，以標準 Merge Commit 實際合併公司 main，遠端 SHA／Tree 讀回及生效條件確認完成且取得對應工程啟動授權後，才可啟動三庫 V2 工程"
 decision:
   - XK-DEC-0008
   - XK-DEC-0009
@@ -26,6 +26,8 @@ related:
 
 # 共用模組開發規範 V2.0（治理修訂候選）
 
+> **本輪發布前驗收限定**：2026-12-14戰略A/A/A/A僅核內容與候選協調，本次只文件，不執行工程／Build／本機封裝／固定快照交付。下列Phase工程條文為前輪V2設計及未來經相應啟動授權階段的規範，不是本輪完成聲明；文件生效也不等於此次工程開工令。正式QA／Security與最終Head核准仍待適用角色與董事長。
+
 本規範補充 [APP 開發](app-development-standard.md)、[架構](architecture.md)、[API 與資料](api-and-data.md)、[測試與發布](testing-and-release.md)，保留未被本次正式 ADR 明確修訂之既有決議。`status: confirmed` 保留既有規範文件身分，不表示工作分支 V2 文字已發布；本次修訂以 `publication_status`、實際合併、讀回與生效證據判定。治理生效前，不得據此啟動工程重構。本次延續交辦明確允許Phase1／1A／1B必要唯讀盤點與技術評估先行；不含工程改碼、Build或新依賴採用。
 
 > **沿革**：原編號 `XK-DOC-0067` 因撞號於 2026-12-11 重編為 `XK-DOC-0071`。本版在既有正式規範內修訂，不建立平行規範。採用依據、取捨及授權邊界見正式 ADR [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md)，工單為 `XKS-2026-0009`，暫稱 `XK-SM-V2-MASTER` 不代替正式配號。
@@ -43,7 +45,7 @@ related:
 
 本次決策為 **Q1=B 完整 V2 架構、Q2=A 完整八分支與 Library 驗收語意、Q3=A 庫內統一／跨庫獨立版本、Q4=B 三庫全面重構**。工程庫僅 `xk2022/xk-base`、`xk2022/xk-upms`、`xk2022/xk-adm`。全面重構涵蓋既有能力、契約、測試、套件工程與治理的完整重整，不代表刪除重寫所有程式或增加未確認業務功能。
 
-治理修訂限 `xplore-kaleidoscope` 及 `company-brain-docs`；後者僅維護必要工程指引及正式規範引用，不複製本文技術正文。Phase 0／0A 先完成最新 main、AGENTS、索引、開啟中 PR 與生效證據查核、逐條衝突矩陣、正式 ADR、B 級 `doc/*` PR、獨立 QA／Security 覆核、候選 Head／Merge Tree／完整差異及董事長核准。AI 不得自行合併 B 級 PR。治理實際合併、遠端 Commit／Tree 讀回及生效條件確認後，才開始工程實作。Phase1／1A／1B必要唯讀基線及Phase0B目錄依最新交辦於本輪先行，原未執行標示只保留為前輪歷史，不擴張工程授權。
+治理修訂限 `xplore-kaleidoscope` 及 `company-brain-docs`；後者僅維護必要工程指引及正式規範引用，不複製本文技術正文。Phase 0／0A 先完成最新 main、AGENTS、索引、開啟中 PR 與生效證據查核、逐條衝突矩陣、正式 ADR、B 級 `doc/*` PR、獨立 QA／Security 覆核、候選 Head／Merge Tree／完整差異及董事長核准。AI 不得自行合併 B 級 PR。治理實際合併、遠端 Commit／Tree 讀回及生效條件確認，並取得對應工程啟動授權後，才可開始工程實作。Phase1／1A／1B必要唯讀基線及Phase0B目錄依最新交辦於本輪先行，原未執行標示只保留為前輪歷史，不擴張工程授權。
 
 文件、索引、核准與實際合併不一致時，列精確衝突及缺口，不自行補認正式生效。矩陣區分「無衝突」「本次管理決策已授權修訂」「需額外管理決策」「歷史文字未同步」「證據不足」。
 
@@ -51,7 +53,7 @@ related:
 
 ## 1. 責任、依賴與能力保留
 
-三底座及 ADMIN 與 TOM／FMS 的定位仍依 `XK-DOC-0066`。ADMIN「核心三＋擴充四」之七模組上限指資產／領域模組，不是庫內 Maven artifact 或 npm workspace 數量上限；本次拆包不擴增已核准領域能力。產品持有業務角色、資料範圍及流程，共用模組禁止客戶業務規則、反向依賴產品及循環依賴。
+三底座及 ADMIN 與 TOM／FMS 的定位仍依 `XK-DOC-0066`。ADMIN「核心三＋擴充四」之七模組上限指資產／領域模組，不是庫內 Maven artifact 或 npm workspace 數量上限；本次拆包不擴增已核准領域能力。產品持有業務角色、資料範圍及流程，共用模組禁止客戶業務規則、反向依賴產品及循環依賴；保留現行「禁止複製已發布套件」限制，已發布者透過正式固定版本依賴消費，不以複製私改替代。
 
 公開 API 與 SPI 分別列明穩定介面、擴充責任、可見性與相容政策；未宣告 exports 或 implementation package 不得成為消費端依賴。依賴圖須由實際解析與架構測試證明。UPMS 不得依賴 ADM；Contract 不依賴 Spring、Persistence 或產品；Core 公開領域契約不依賴持久化實作，由 Starter 組裝可替換實作。領域 common 僅在實際重用需求下建立純 Java 型別、常數、例外及值物件，不含 Bean、JPA 或業務流程，不另設 XK-COMMON。
 
@@ -84,9 +86,9 @@ Library 四階段表示**套件成熟度與消費端驗收階段**，不要求�
 
 同庫 Maven artifact 或 npm 發布套件統一 SemVer；BASE、UPMS、ADM 跨庫獨立版本，不強制同號升版。變更須更新庫內版本、CHANGELOG、相依鎖定及相容矩陣；依 API／ABI、型別、exports、配置及資料相容影響判定 major／minor／patch，不以拆包掩蓋 breaking change。正式依賴禁止浮動、動態版本或 SNAPSHOT。
 
-保留 `XK-DEC-0012` 固定 SHA 快照過渡：每次交付記來源 Repo、完整 Commit SHA、Git Tree，整包同步，禁止在消費端局部修改共用內容；缺陷回來源庫修正後交付新 SHA。Git SHA 快照不等同 Maven `-SNAPSHOT` 浮動版本。
+保留 `XK-DEC-0012` 固定 SHA 快照過渡：每次交付記來源 Repo、完整 Commit SHA、Git Tree，整包同步，禁止在消費端局部修改共用內容；缺陷回來源庫修正後交付新 SHA。Git SHA 快照不等同 Maven `-SNAPSHOT` 浮動版本。上述禁止複製已發布套件，不取消DEC0012在Registry未啟用且條件成立時的固定整包SHA快照過渡；快照仍須依原授權、合法來源、整包同步與回源修正，不擴張為任意複製正式發布物。
 
-GitHub Packages／Registry 仍須 **SM-005 權限、免費額度及成本驗證通過、RMP Phase 1 實戰（含 DB TLS 與完整 RLS）通過、董事長明確核准啟用 Registry 及對應 release 發版授權**，全部成立後始得依正式流程啟動。本次只做本機封裝與固定快照準備。LeadFlow 首個整合驗證與 RMP L1 首驗之順序依正式決議及衝突矩陣確認；不得自行取消任一未完成實戰門檻，SM-005 與 RMP 另案授權執行。
+GitHub Packages／Registry 仍須 **SM-005 權限、免費額度及成本驗證通過、RMP Phase 1 實戰（含 DB TLS 與完整 RLS）通過、董事長明確核准啟用 Registry 及對應 release 發版授權**，全部成立後始得依正式流程啟動。前輪V2設計所限的本機封裝與固定快照準備，僅可在未來取得相應工程啟動授權後執行；本輪均NOT_RUN。LeadFlow 首個整合驗證與 RMP L1 首驗之順序依正式決議及衝突矩陣確認；不得自行取消任一未完成實戰門檻，SM-005 與 RMP 另案授權執行。
 
 ## 3. Phase 1：工程基線盤點（本輪僅唯讀）
 
@@ -181,7 +183,7 @@ React 等宿主框架採合理 `peerDependencies`，開發依賴分列，驗證�
 
 依 `XK-DOC-0068` 將必要產物與證據保存已授權持久位置；本機或到期 Artifact 不作唯一交付。未獲遠端套件發布或新媒介授權時，保留固定來源與重建指令，明列未保存產物的具體阻擋，不擅自把二進位放入文件 main、啟用 Registry 或擴張採購。源碼遠端保存不等於產物已保存，分開記錄。
 
-本次只完成實際「發布準備」，不建正式 Tag、不晉升 release、不啟用 Registry、不遠端發版、不外部部署。SM-005、RMP 實戰依正式規範及另案授權完成；缺項維持 NOT_RUN／BLOCKED，不宣稱全部發布準備通過。
+本節為未來另案授權後的「發布準備」工程要求，本輪未執行，不宣稱已完成；不建正式 Tag、不晉升 release、不啟用 Registry、不遠端發版、不外部部署。SM-005、RMP 實戰依正式規範及另案授權完成；缺項維持 NOT_RUN／BLOCKED，不宣稱全部發布準備通過。
 
 ## 9. 可稽核品質評分（每一維度滿分 100）
 

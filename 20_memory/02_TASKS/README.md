@@ -40,4 +40,4 @@
 
 ## 共用模組V2治理子任務（2026-12-14）
 
-[XKS-2026-0009](active/XKS-2026-0009.yaml)（XK-SM-V2-MASTER）：關聯既有L1 Issue #99，Phase0／0A治理候選送獨立覆核與B級PR；待董事長核准，Phase1～6未執行；未另編專案號。RMP既有XKS0008保留，不重用。
+[XKS-2026-0009](active/XKS-2026-0009.yaml)（XK-SM-V2-MASTER）：關聯既有L1 Issue #99，前輪首輪Phase0／0A治理及Phase1～6未執行是原歷史快照，後續1／1A／1B唯讀來源已留證，不能當本輪工程實績。本輪由PR104整合發布前驗收，戰略Q1～Q4 A/A/A/A已核准，正式QA／Security、最終Head核准與實際發布條件待辦；工程2～6仍NOT_RUN，未另編專案號。RMP既有XKS0008保留，不重用。
