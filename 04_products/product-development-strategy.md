@@ -5,6 +5,9 @@ title: XK SYSTEM 技術資產與產業產品化發展戰略 V1.0
 status: pending
 version: "1.0"
 publication_status: candidate
+management_decision_status: confirmed
+management_decision_date: "2026-12-14"
+publication_approval_status: awaiting_final_head_approval
 source: "董事長 2026-12-14 本次文件規劃授權；原始備案 d29780231e9a497edd69f0d1bc73e33a69ed84bc；V2 Master PR #103 固定 Head 70b580090ef21a49b9b569c19afd51f67e3cc9a0"
 related: [XK-DOC-0079, XK-DOC-0080, XK-DOC-0074, XK-DOC-0069, XK-DOC-0072, XK-DEC-0014]
 visibility: internal
@@ -13,9 +16,21 @@ indexable: true
 
 # XK SYSTEM 技術資產與產業產品化發展戰略 V1.0
 
-本文件為公司長期發展主企劃候選：由客戶委託開發，逐步累積可版本化技術資產、可組裝領域能力及可重複銷售的產業標準產品。三階段代表成熟度與投資門檻，可在不同能力上交錯進行，不是同時啟動的建庫清單或承諾時程。
+本文件記錄已核准的三階段公司戰略，文件發布仍為候選：由客戶委託開發，逐步累積可版本化技術資產、可組裝領域能力及可重複銷售的產業標準產品。三階段代表成熟度與投資門檻，可在不同能力上交錯進行，不是同時啟動的建庫清單或承諾時程。
 
 **本次只授權公司文件規劃、唯讀查核及 B 級候選 PR。新增現金支出 NT$0；完成候選保存即停止，等待適用獨立覆核與董事長精確 SHA 核准。** 未執行產品／共用庫工程、Repository 改名／新建／刪除／搬遷、資料庫變更、新外部服務、Registry、套件發布、Tag、release 晉升、CI/CD、部署、採購或合約異動，不解除任何工程、安全、法律或發布阻擋。
+
+
+## 2026-12-14 董事長正式管理決策（本輪權威狀態）
+
+| 本次決策 | 已核准內容 | 未包含授權 |
+| --- | --- | --- |
+| Q1：A | Foundation → Module → Product 三階段發展戰略 | 不等於任何工程、產品立項或最終 Head 合併核准 |
+| Q2：A | 長期六大 Foundation；現階段維持既有三核心 Repo；全面改名另案 | 不建六庫，不改 Repository／Artifact／Java／npm 名稱 |
+| Q3：A | 139項 Capability 統一由 [DOC0080 Catalog](../06_engineering/shared-capability-catalog.md) 管理，其他文件僅摘要／引用 | 不是139項立即開發工單，不擴大三振例外或工程授權 |
+| Q4：A | 協調 PR #104、#103、#32，保留有效成果、不重複建設；優先沿用 #104 | 不修改其他候選分支，不關閉／刪除／合併其他PR，不改寫歷史 |
+
+來源為董事長本輪直接指令，經同工單 Issue #99／PR #104持久記錄。這組「戰略 Q1～Q4 A／A／A／A」與原 V2 Master B／A／A／B、Enterprise Q1 C／16項評估屬不同決策集合，原決策保留。內容管理已核准，正式文件仍為 publication candidate；未取得最終完整 Head 的董事長合併核准，也未補認正式 QA／Security。
 
 ## 一、已確認方向與候選邊界
 
@@ -23,7 +38,7 @@ indexable: true
 
 V2 Master／Enterprise 位於 [PR #103](https://github.com/xk2022/xplore-kaleidoscope/pull/103)，Head `70b580090ef21a49b9b569c19afd51f67e3cc9a0`；brain 對齊位於 [PR #32](https://github.com/xk2022/company-brain-docs/pull/32)，Head `fd7ea86e02341647a01c6762d50e25440a2cedda`。兩者查核時未合併，不作現行規範。既有 Q1 B／Q2 A／Q3 A／Q4 B 及 Enterprise Q1 C／16項唯讀評估方向保留，原決策全文依固定 Head 回查，不另立工程 Master。
 
-六大 Foundation、A0～A4 架構分類、五大產業產品線、`xk-foundation-*／xk-module-*／xk-product-*` 分類與新收費產品均為**候選**。`com.xk` groupId、`@xk-system` scope 為保留候選；本輪不擅自轉為 confirmed。
+三階段戰略與六大 Foundation 長期方向已依上述 Q1／Q2 核准，現階段維持三庫。A0～A4 架構分類、五大產業產品線的立項與實作、`xk-foundation-*／xk-module-*／xk-product-*` 分類細節及新收費產品仍依相應候選與另案授權判定。`com.xk` groupId、`@xk-system` scope 為保留候選；本輪不擅自轉為 confirmed。
 
 DEC-0011／0012 的 main 合併事實、管理決策及覆核缺證分列於[衝突與查核矩陣](../06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14)。未改寫舊 publication_status，亦不因其尚標 candidate 就否認實際合併。
 
@@ -31,7 +46,7 @@ DEC-0011／0012 的 main 合併事實、管理決策及覆核缺證分列於[衝
 
 建立統一、穩定、可版本化、可重用的開發底座，先完成既有三庫責任與契約收斂。
 
-| 長期底座候選 | 責任 | 現階段載體及投資界線 |
+| 已核准長期底座方向 | 責任 | 現階段載體及投資界線 |
 | --- | --- | --- |
 | Foundation Core | 後端契約、Web、Persistence、DB TLS、Security、PII、Audit、BOM | `xk-base`；不收訂單、客戶計價或客戶專屬流程 |
 | Foundation Identity | 身分、組織、認證、授權；單租戶預設、Tenant 選配 | `xk-upms`；SSO／集中身份另案，不預設中央認證服務 |
@@ -50,7 +65,7 @@ Infrastructure、DevOps、Developer Tools 優先沿用 Template。Storefront／I
 
 候選領域為 Commerce（商品、價格、訂單、交易、庫存）、CRM、OSS、Notify、Payment、Report、Import、Workflow、Scheduler、RAG。採 **Package → Artifact → Repository**：先產品內責任隔離；確有跨消費端契約及獨立版本維護收益才評估 Artifact；最後才評估獨立 Repository。成熟度提高不自動授權抽離。
 
-優先評估 Test Support、Idempotency、Observability、HTTP Integration、Cache、Validation、Crypto、Import、Notify、Workflow、Scheduler、Report、OSS、Time、Lock、Event。[完整能力目錄](../06_engineering/shared-capability-catalog.md)承接 PR #103 的 138 canonical 與 148 alias 映射，保留資料庫、交易、事件、可靠性、UPMS、ADM、文件、在地化及 DX 候選；新增 CRM 僅規劃，未虛構第三案或測試成果。
+優先評估 Test Support、Idempotency、Observability、HTTP Integration、Cache、Validation、Crypto、Import、Notify、Workflow、Scheduler、Report、OSS、Time、Lock、Event。[完整能力目錄](../06_engineering/shared-capability-catalog.md)承接 PR #103 的 138 canonical 與 148 個具名輸入映射，保留資料庫、交易、事件、可靠性、UPMS、ADM、文件、在地化及 DX 候選；新增 CRM 僅規劃，未虛構第三案或測試成果。
 
 遵守三振法則、既有責任與 ADMIN 核心 3＋擴充 4 上限。DEC-0012 僅既定 8／3／9 與 template 的時序破例及 Tenant 首建選配，不延伸至目錄所有候選；TOM／FMS 平級例外也不能廣推。三案須為獨立且實質同需求，RMP 草稿或同一產品不同分支不得灌算。
 
@@ -129,14 +144,14 @@ Infrastructure、DevOps、Developer Tools 優先沿用 Template。Storefront／I
 | 原始備案 | 原路徑原內容保留，連結本案追溯，不覆蓋歷史討論 |
 | company-brain-docs | 僅必要索引／引用方式，正文以本庫為唯一權威；不新增 CTO／PM 平行角色 |
 
-同一議題仍由既有工單 `XKS-2026-0009`／[Issue #99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)追蹤。原 PR #103／#32 不因本案自動核准或關閉；合併前須協調 DOC-0074 §8 目錄遷出及衝突，避免兩份能力正文並存。正式門檻：適用獨立 QA／Security、固定 Base／Head／候選 Merge Tree、實際 Required Checks 與保護／有效有限補償、董事長 `CHAIRMAN-APPROVED <SHA>`、標準雙父節點 Merge Commit 與遠端讀回。AI 不自行合併。
+同一議題仍由既有工單 `XKS-2026-0009`／[Issue #99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)追蹤。原 PR #103／#32 不因本案自動核准或關閉；本輪已在 #104 整合 #103 的有效獨立規範與實證，DOC-0074 §8完整清單遷至 Catalog，ADR0013等路由同步；原#103／#32保留未改動。#104可作主庫唯一整合發布入口，原兩PR不必機械先合併；若日後採用其他候選改動，先對當時main重核重疊責任與固定Hash，不重複套入。正式門檻：適用獨立 QA／Security、固定 Base／Head／候選 Merge Tree、實際 Required Checks 與保護／有效有限補償、董事長 `CHAIRMAN-APPROVED <SHA>`、標準雙父節點 Merge Commit 與遠端讀回。AI 不自行合併。
 
 ## 九、最小待董事長確認清單與下一步
 
-1. 是否核准本三階段主企劃、五產業候選、A 分類及六底座長期邊界；此核准不含工程或新庫。
+1. Q1／Q2戰略與六底座方向已核准，不重複請示；五產品線的正式立項／開發及架構細節依實際必要範圍另核，現階段均不新增庫。
 2. 是否採用 Foundation／Module／Product 命名分類及全面遷移候選；實際改名、套件與 Java namespace 變更仍另授權。
-3. 本案與 PR #103／#32 的合併協調、唯一 Catalog 遷出，以及現行 QA／Security 工具角色限制下的適用獨立覆核安排。
+3. Q3／Q4的Catalog唯一責任與候選協調已核准並整合，不重複請示；仍需符合現行工具政策的獨立 QA／Security 或精確例外，以及最終Head的合併核准。
 4. RMP／LeadFlow 首驗順序與原 V2 重大 API／錯誤碼／分頁相容取捨，連同合法來源、安全與 Registry 前置條件，於工程啟動前最小化逐項核定。
 5. 第一次實際 KPI 取樣範圍與觀察期；收費／IP／SaaS 契約另案審核，維持現約。
 
-下一階段先補正式覆核、效力與來源／安全缺證，再針對固定三庫版本提出 Golden Path 與命名影響唯讀盤點及工程啟動卡。只有原 Master 治理生效、各項工程授權與實際阻擋條件均滿足，才可依原路線啟動；新增能力逐項核准。本次在文件候選保存與呈核後停止。
+下一階段先補正式覆核、效力與來源／安全缺證，再針對固定三庫版本提出 Golden Path 與命名影響唯讀盤點及工程啟動卡。只有原 Master 治理生效、各項工程授權與實際阻擋條件均滿足，才可依原路線啟動；新增能力逐項核准。本次在文件整合、獨立評閱證據與發布前驗收保存後停止；正式角色覆核無法取得時明列待覆核，不進工程。

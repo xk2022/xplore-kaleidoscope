@@ -98,10 +98,16 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 
 [L3 正式發布證據驗收](development-workflow.md#41-l3-正式發布證據驗收) 與[狀態契約](development-workflow.md#42-狀態契約與發布判定)為候選單一權威；Actions 可選，平台實際 Required Checks、L0～L2／L4、獨立覆核、安全及發布授權不減。歷史 AQG／403／失敗保留，不建立 Publisher／App／PAT。詳見 [V8→V9 精確差異](../10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異)；[交接母版 v1.1](../11_templates/acceptance-and-handoff.md)分開驗收與發布狀態。
 
+## Shared Foundation Master延續路由（本次B級候選）
+
+同XKS0009／[ADR0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md)，不另立平行任務。139項去重能力資料唯一在[DOC0080 Catalog](shared-capability-catalog.md)；[DOC0066](shared-modules.md)管理頂層責任／三振／七模組，[DOC0071](shared-module-development-standard.md)§12管理依賴／實證／封裝及條件式抽離，[DOC0072](shared-module-inventory.md)記最新固定來源／保留矩陣／16優先三案／依賴技評。最新交辦只允必要唯讀1／1A／1B先行；正式合併讀回前不以候選開工程，完整規劃不自動核准新能力或封裝。
+
 ## 三階段戰略候選路由
 
 - [主戰略](../04_products/product-development-strategy.md)／[產業路線](../04_products/industry-product-roadmap.md)：公司／產品責任，不作本次工程令。
 - [DOC0074 技術設計候選](shared-modules-product-plan.md#三階段戰略技術設計候選2026-12-14)：六底座、A0～A4、全面命名映射與遷移；A 分類不等於品質 L0～L4。
-- [DOC0080 Shared Capability Catalog](shared-capability-catalog.md)：承接原 PR #103 的138能力與148映射，新增CRM候選；合併協調時原 DOC0074 §8 改引用，禁止雙份正文。
+- [DOC0080 Shared Capability Catalog](shared-capability-catalog.md)：承接原 PR #103 的138能力與148映射，新增CRM候選；本整合候選DOC0074 §8已改引用，禁止雙份正文。
 - [DOC0069 整合路線](shared-module-roadmap.md)：V2／Enterprise／Golden Path／Foundation Rename 與工程停止點，沿用同一 XKS-2026-0009。
 - [DOC0072 查核與衝突矩陣](shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14)：真實合併／缺證／基線、腦庫引用待辦；[ADR0014](../10_decisions/XK-DEC-0014-three-stage-product-strategy.md) 全案 pending，不擴 DEC0012 例外。
+
+> **本輪發布前驗收狀態（2026-12-14）**：戰略Q1～Q4 A/A/A/A已核准，非最終Head合併令；PR104為主庫整合入口，吸收103有效規範／實證，能力資料唯一[DOC0080 Catalog](shared-capability-catalog.md)，原103／brain32分支不改不關不合。正式QA／Security待適用隔離角色，publication仍candidate；brain純引用更新外部基線UNKNOWN為獨立待辦，不繞過正式角色或實際必要依賴。

@@ -3,7 +3,7 @@ id: XK-DOC-0048
 kind: document
 title: XK SYSTEM 網站專案 README 範本
 status: confirmed
-version: "1.3"
+version: "1.4"
 source: "XK-DEC-0009; doc/04_engineering/website-project-readme-template.md"
 decision: [XK-DEC-0009]
 related:
@@ -14,6 +14,8 @@ related:
   - XK-DOC-0071
 visibility: internal
 indexable: true
+publication_status: candidate
+effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # XK SYSTEM 網站專案 README 範本
@@ -297,3 +299,9 @@ main 為純文件入口；上列程式目錄及啟動指令適用 dev 或核准�
 ## 版本修訂紀錄｜v1.3（2026-12-11）
 
 - 依董事長 2026-12-11 拍板（[XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md) R4、R5）：紅線 1 由「一體適用」改為依專案類型適用；新增 §2.1 專案類型目錄適用表；`.github/workflows/` 骨架階段改選配。其餘章節不變；須經 B 級 PR 與董事長核准合併後生效。
+
+## 共用模組 V2.0 適用補充（候選）
+
+> **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
+
+Library README 應區分「目標規劃／既有實作／實測證據」，列套件、依賴、來源分支／SHA／Tree、相容矩陣、成熟度及發布索引；不得套用網站 production 或四套服務概念。目錄依 DOC-0071 實際需求，不建立空模組。三共用庫八分支見 DOC-0046 §1.4，main 仍純文件。

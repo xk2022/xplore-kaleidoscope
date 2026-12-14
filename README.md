@@ -15,7 +15,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 本儲存庫為**探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）**之唯一正式規範庫（Single Source of Truth, SSOT）。所有 AI Agent（如 Codex）與協作者在本庫維護文件，或於其他程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）進行開發、設計與提案時，一律以本庫確認（`confirmed`）文件為最高執行準則。
 
 > **AI 進入本庫第一步（Mandatory First Step）**：  
-> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。本分支 [V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 為已核准方案 C 的文件候選，尚無本次 main 合併授權；實際合併及讀回前仍遵守 V8。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／標準 Merge Commit（`--merge`）為持續授權；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
+> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。[V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 已依 PR #43 實際合併並完整讀回生效，後續合併治理依 DEC0009；歷史候選文字與實證差異見 [DOC0072 Phase0](06_engineering/shared-module-inventory.md)。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／標準 Merge Commit（`--merge`）為持續授權；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
 
 ---
 
@@ -59,12 +59,18 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 2. **歷史與原稿**：早期 M1／M2 原始中英文文件集中封存於 `doc/99_archive/`，僅供歷史溯源，AI 嚴禁直接引用作為現行規範；`12_data/` 與 `13_automation/` 保留為結構化參考資料。
 3. **事實誠實原則**：部署成功、展示預覽或本機測試通過，均不等於正式商業上線或全部驗收關閉；任何指標與狀態必須具備可核對之實測證據。
 
-## V8 正式治理與 V9 候選入口
+## V8／V9 治理沿革（下列為原候選過程）
 
 [任務、分支與合併 v1.9 候選](06_engineering/development-workflow.md) 定義強制GitHub保存、一般DEV持續整合及Release獨立管理授權；[工程持久化 v1.2 候選](06_engineering/engineering-persistence.md) 定義必要工程／驗收紀錄。已確認、未變且有效的外部整合基線沿用，未知不冒充PASS。工作區不是唯一交付，WIP／FAIL／BLOCKED也須在安全條件成立後保存。V8不自動解除產品安全、法律、合約或發布阻擋，不批次觸發全庫CI/CD；正式生效以實際公司PR合併及遠端讀回為據。
 
 V9 候選只將 L3 改為工具無關正式發布證據驗收，停止獨立 AQG／Publisher 依賴；實際 Required Checks、完整測試、安全、發布授權與 L4 保留。[差異及精確部分取代](10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異) 不代表已生效或產品已發布。
 
+## 共用模組V2.0候選
+
+[DEC0013](10_decisions/XK-DEC-0013-shared-modules-v2.md)／[DOC0071](06_engineering/shared-module-development-standard.md)為XKS-2026-0009本次B級修訂候選；董事長精確Head核准、實際Merge及遠端生效讀回前不開始三庫工程。
+
 ## 三階段技術資產與產品化戰略候選入口（2026-12-14）
 
 [公司主戰略 DOC0078](04_products/product-development-strategy.md) 統一投資、三階段及商業邊界；[五大產業路線 DOC0079](04_products/industry-product-roadmap.md)、[技術設計 DOC0074](06_engineering/shared-modules-product-plan.md#三階段戰略技術設計候選2026-12-14)、[能力目錄 DOC0080](06_engineering/shared-capability-catalog.md)、[工程路線 DOC0069](06_engineering/shared-module-roadmap.md)、[查核矩陣 DOC0072](06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) 與 [ADR0014 候選](10_decisions/XK-DEC-0014-three-stage-product-strategy.md) 各有唯一責任。全部新增內容為 pending 候選，未授權工程／改名／新庫／發布，不把原 PR #103／#32 當現行規範；本輪不合併 main。原始備案全文保留。
+
+> **本輪發布前驗收狀態（2026-12-14）**：戰略Q1～Q4 A/A/A/A已核准，非最終Head合併令；PR104為主庫整合入口，吸收103有效規範／實證，能力資料唯一[DOC0080 Catalog](06_engineering/shared-capability-catalog.md)，原103／brain32分支不改不關不合。正式QA／Security待適用隔離角色，publication仍candidate；brain純引用更新外部基線UNKNOWN為獨立待辦，不繞過正式角色或實際必要依賴。

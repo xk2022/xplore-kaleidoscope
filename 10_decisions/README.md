@@ -3,7 +3,7 @@ id: XK-DOC-0012
 kind: document
 title: 決議紀錄
 status: confirmed
-version: "1.6"
+version: "1.7"
 source: "XK-DEC-0009; XK-DEC-0007 候選; doc/98_decisions/README.md"
 related:
   - XK-DEC-0001
@@ -40,12 +40,13 @@ related:
 | **`XK-DEC-0004`** | [2026-11-26 Logo V2.0 母稿決議](2026-11-26.md) | XK Logo V2.0 母稿、色彩（黑／金／藍）、字標及數位尺寸（取代 V1.0）               |
 | **`XK-DEC-0005`** | [2026-12-06 INFRA-002 V7](2026-12-06.md) | 八分支、方案C、純文件與補償控制；衝突授權部分由V8後決議取代 |
 | **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 已依 PR #42 生效；強制GitHub保存、一般DEV持續整合預授權、Release各自核准、有效基線復用 |
-| **`XK-DEC-0007`** | [INFRA-002 V9 候選](2026-12-08-infra-002-v9.md) | 方案 C 已核准；工具無關 L3、停止獨立 AQG；候選待公司 main 合併核准，未生效 |
+| **`XK-DEC-0007`** | [INFRA-002 V9](2026-12-08-infra-002-v9.md) | PR #43 已於2026-12-08T06:42:39Z合併並有完整讀回；工具無關L3、停止獨立AQG；歷史候選過程保留 |
 | **`XK-DEC-0008`** | [2026-11-30 共用模組架構決議](2026-11-30-shared-modules.md) | 共用模組沿用 BASE／UPMS／ADM、版本化 Library、產品獨立部署與資料隔離、LeadFlow 首案驗證、SSO 暫緩（SM-001／SM-002；原誤編 `XK-DEC-0005`，2026-12-11 重編） |
-| **`XK-DEC-0009`** | [2026-12-11 GitHub 與分支治理修訂](2026-12-11-git-governance-fixes.md) | 三級寫入矩陣、Stage 3 順序、單帳號覆核格式、骨架 workflows 選配、目錄適用表、九卡 SOP 邊界、三庫關閉 Squash／Rebase、分支與 Commit 命名統一、兩邊並記；追認當日 9 筆 B 級直推；索引並轉正 DEC-2026-1211-01～05；R8 跳過未改；候選，待 PR 合併生效 |
+| **`XK-DEC-0009`** | [2026-12-11 GitHub 與分支治理修訂](2026-12-11-git-governance-fixes.md) | 三級寫入矩陣、Stage 3 順序、單帳號覆核格式、骨架 workflows 選配、目錄適用表、九卡 SOP 邊界、三庫關閉 Squash／Rebase、分支與 Commit 命名統一、兩邊並記；追認當日 9 筆 B 級直推；索引並轉正 DEC-2026-1211-01～05；R8 跳過未改；PR #52與brain #17已合併讀回，原覆核限制保留 |
 | **`XK-DEC-0010`** | [GM 接案強制 SOP 條文（2026-12-12）](XK-DEC-0010-gm-intake-mandatory-sop.md) | GM 收到新案後必須製作①新專案資料夾②《新案件立項評估檔》（套用 `11_templates/project-initiation-assessment.md`），不得省略或延後；方案 A 已核准，候選待 PR 合併生效 |
 | **`XK-DEC-0011`** | [PostgreSQL 17.x 鎖版與資料庫 TLS 標準（2026-12-12）](XK-DEC-0011-postgresql-17-and-db-tls-standard.md) | 技術公版正式鎖定 PostgreSQL 17.x（支援至 2029/11/08，小版本隨官方修補；2027 下半年新案評估 18.x；19.0 不採用）、對齊 Spring Boot 4.2.x（Java 21）、DB 連線強制 `sslmode=verify-full`＋`channelBinding=require`、DB TLS 憑證限 RSA／ECDSA 禁用 Ed25519；候選，待 PR 合併生效 |
-| **`XK-DEC-0012`** | [共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回填與多租戶預設（2026-12-13）](XK-DEC-0012-shared-modules-l1-extraction-and-productization.md) | 董事長 2026-12-13 對 Stage 4 共用模組規劃之 5/5 拍板：L1 以扶青 RMP 為第 3 案同步抽離（L2 待同業第 3 案）、先快照鎖 SHA 後升 GitHub Packages＋BOM、全公司採語意字串錯誤碼、舊案漸進替換、`xk-upms` 預設單租戶並以選配 `xk-upms-tenant` 啟用 `FORCE ROW LEVEL SECURITY`；規劃書見 [XK-DOC-0074](../06_engineering/shared-modules-product-plan.md)；候選，待 PR 合併生效 |
+| **`XK-DEC-0012`** | [共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回填與多租戶預設（2026-12-13）](XK-DEC-0012-shared-modules-l1-extraction-and-productization.md) | 董事長 2026-12-13 對 Stage 4 共用模組規劃之 5/5 拍板：L1 以扶青 RMP 為第 3 案同步抽離（L2 待同業第 3 案）、先快照鎖 SHA 後升 GitHub Packages＋BOM、全公司採語意字串錯誤碼、舊案漸進替換、`xk-upms` 預設單租戶並以選配 `xk-upms-tenant` 啟用 `FORCE ROW LEVEL SECURITY`；規劃書見 [XK-DOC-0074](../06_engineering/shared-modules-product-plan.md)；PR #90已核准合併，publication_status仍candidate／QA及Security歷史缺證，不補認生效 |
+| **`XK-DEC-0013`** | [Shared Foundation V2 Master與Enterprise Capability治理（2026-12-14）](XK-DEC-0013-shared-modules-v2.md) | XKS-2026-0009；B／A／A／B，既有三庫完整八分支、庫內統一跨庫獨立版本、完整能力Catalog與16優先、1/1A/1B必要唯讀先行，工程仍待正式治理，三振例外不擴大；本次B級候選待雙庫獨立覆核／董事長核准合併及遠端讀回，未生效 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 
@@ -67,8 +68,14 @@ DEC0007 配號已核對正式索引、全庫及 Git 歷史，未與既有1～6�
 
 [DEC0009](2026-12-11-git-governance-fixes.md) 記錄董事長 2026-12-11 逐題拍板的 GitHub 與分支治理修訂（R1–R7、R9–R10、延伸確認 1–2；**R8 跳過、DEC0005 未改**），並依 R10「兩邊並記」索引及轉正 `20_memory/01_COMPANY/decisions/` 之 `DEC-2026-1211-01`～`05`。DEC0009 配號已核對正式索引與全庫，無衝突（既有為 0001～0008）；本分支僅登記候選，須取得董事長 `CHAIRMAN-APPROVED <SHA>` 並以 `--merge` 實際合併讀回後生效，生效前維持現行 XK-DOC-0046 v1.11。
 
+## 2026-12-14 生效索引讀取說明
+
+上述V9／DEC0009歷史候選段落是原過程紀錄，當前查證以本表與 [DOC0072 Phase0](../06_engineering/shared-module-inventory.md) 的實際合併／核准／SHA／Tree／讀回為準。V9已生效；DEC0012已合併但歷史覆核缺證，不自行補認。新DEC0013及其原文修訂仍待本次B級發布流程。
+
 ## 三階段戰略 ADR 候選（2026-12-14）
 
 [XK-DEC-0014：技術資產與產業產品化三階段戰略及 Foundation 命名遷移規劃](XK-DEC-0014-three-stage-product-strategy.md) 為 pending／publication candidate，分列原管理確認、新戰略候選與工程另授權。原未合併 PR #103 的 XK-DEC-0013 已占號，本案不重用、不取代其 Master。DOC0078／0079／0080 配號範圍及歷史證據限制見 [DOC0072](../06_engineering/shared-module-inventory.md#本次配號與文件驗收範圍)。
 
 V8／V9、DEC0009／0011／0012 等實際合併與本索引舊candidate敘述的差異，依 [本輪真實merge與生效查核](../06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) 判讀；保留歷史文字，不將缺少覆核證據補認PASS。
+
+> **本輪發布前驗收狀態（2026-12-14）**：戰略Q1～Q4 A/A/A/A已核准，非最終Head合併令；PR104為主庫整合入口，吸收103有效規範／實證，能力資料唯一[DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，原103／brain32分支不改不關不合。正式QA／Security待適用隔離角色，publication仍candidate；brain純引用更新外部基線UNKNOWN為獨立待辦，不繞過正式角色或實際必要依賴。

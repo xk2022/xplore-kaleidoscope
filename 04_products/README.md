@@ -34,3 +34,5 @@ related:
 - [五大產業產品線規劃](industry-product-roadmap.md)（XK-DOC-0079，pending）：Retail／Restaurant／Logistics／Sales／Membership；不授權新庫或立即開發。
 
 原 AI Assistant 與衣序 SELECT 的既有實證狀態保留，不因新戰略升格商業上線；正式交付參考庫與歷史原型依候選產業路線分列。
+
+> **本輪發布前驗收狀態（2026-12-14）**：戰略Q1～Q4 A/A/A/A已核准，非最終Head合併令；PR104為主庫整合入口，吸收103有效規範／實證，能力資料唯一[DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，原103／brain32分支不改不關不合。正式QA／Security待適用隔離角色，publication仍candidate；brain純引用更新外部基線UNKNOWN為獨立待辦，不繞過正式角色或實際必要依賴。

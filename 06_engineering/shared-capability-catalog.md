@@ -3,9 +3,10 @@ id: XK-DOC-0080
 kind: document
 title: 共用技術能力目錄
 status: pending
-version: "1.0"
+version: "1.1"
 publication_status: candidate
-source: "2026-12-14 三階段戰略交辦；原始備案 d297802；PR #103 固定 Head 70b580090ef21a49b9b569c19afd51f67e3cc9a0 DOC0074 §8"
+management_decision_status: "2026-12-14 Q3=A：139項Capability統一由本Catalog管理；非工程／最終Head合併授權"
+source: "董事長2026-12-14 Q1=A／Q2=A／Q3=A／Q4=A及正式發布前驗收授權；原始備案 d297802；PR #103 固定 Head 70b580090ef21a49b9b569c19afd51f67e3cc9a0 DOC0074 §8"
 related: [XK-DOC-0066, XK-DOC-0069, XK-DOC-0071, XK-DOC-0072, XK-DOC-0074, XK-DEC-0008, XK-DEC-0012, XK-DEC-0014]
 visibility: internal
 indexable: true
@@ -17,12 +18,12 @@ indexable: true
 
 ## 1. 唯一責任、來源與保存方式
 
-- 本候選將尚未合併的 [PR #103 DOC0074 §8](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md) 的能力資料獨立編排；同步於 DOC0074 改用此處索引後，本檔才是該候選文件群的唯一可編輯能力目錄。原固定 Head、原始 JSON、原證據與歷史判讀保留作不可覆寫來源，不在兩份文件各維護完整目錄。合併協調同時須調整原 ADR0013 及 PR #103／brain #32 仍稱 DOC0074 為 Catalog 唯一權威的引用，僅遷目錄正文責任，不改原 Master 管理決策。
+- 董事長2026-12-14 Q3＝A已核准139項Capability統一由本Catalog管理；Q4＝A授權候選協調，非最終Head合併核准。本輪在PR #104整合候選將DOC0074全量資料遷出、ADR0013與相關路由改為引用DOC0080，**本檔為該整合候選唯一可編輯能力資料權威**；DOC0074／0071／0066仍各保留獨立架構／工程／頂層治理責任，不因資料遷移刪除有效條文。原 [PR #103 DOC0074 §8固定來源](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md) 及原始JSON只作歷史唯讀來源，不在兩份文件維護完整能力清單；PR #103／brain #32原分支本輪不改、不關、不合併。
 - 沿用 SFC-0001～SFC-0138 資料鍵，完整保留原 138 項能力及 148 個具名輸入映射；SFC-0139 是本次新增的 CRM 戰略候選。SFC 是能力資料鍵，非公司正式文件 ID、工單、Artifact 名或建庫授權。ID 不重用；重名者以 alias／子責任映射，不重複建立工程模組。
 - 原來源記錄的實碼存在、未找到、規格草稿、相容或法律缺口均以「來源判讀」保留；本次未重新驗證各產品或共用庫 runtime，不把轉載證據當新實測或最新分支狀態。未檢查不等於不存在。原 16 項三案共 48 筆紀錄含正例、負例與 draft，不能當 48 項已驗收成果。
-- 原第三方選型與版本／授權／安全／官方可取得性證據在 [PR #103 固定 Head DOC0072 Phase1B（26組候選矩陣）](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-module-inventory.md#L1010)，逐項 technologyOptions／assessmentRef 依此固定來源回查；本輪主庫 DOC0072 只追加三階段查核，未匯入該 Phase1B 全文。來源技評非本輪重測或依賴可用／授權安全 PASS；實際工程前須依最新固定依賴重驗。
+- 原第三方選型與版本／授權／安全／官方可取得性證據本輪已承接至 [DOC0072 Phase1B（26組候選矩陣）](shared-module-inventory.md#phase1b第三方依賴選型與官方讀回)，逐項technologyOptions／assessmentRef依此回查；[PR #103固定Head之原Phase1B](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-module-inventory.md#L1010) 保留歷史對照。承接來源技評不等於本輪重測或依賴可用／授權安全PASS；實際工程前仍須依最新固定依賴、版本、授權、傳遞相依、安全與成本重驗。
 - 本候選所有逐項資料共同繼承第 2 節的工程授權、維護、測試、抽離與退場欄位。第 4 節載明每項差異、來源證據及特有門檻；共同欄位不是另一套治理制度。
-- 正式文件核准、獨立 QA／Security 工具角色、董事長精確 Head 核准及實際合併讀回均另核對。本檔狀態為待覆核、待核准，不能自行標 confirmed 或正式 PASS。
+- 正式文件核准、獨立 QA／Security 工具角色、董事長精確 Head 核准及實際合併讀回均另核對。Catalog唯一責任已獲管理確認，但最終候選仍待適用正式QA／Security及董事長精確Head核准；不能自行標confirmed、冒充正式PASS或將Q3視為139項工程開工令。
 
 ## 2. 所有能力繼承的欄位與門檻
 
@@ -39,7 +40,7 @@ indexable: true
 | 通用測試與安全 | 契約、單元、整合、架構、相容、Migration、隔離、消費端真包／固定快照、安全及供應鏈證據按能力適用範圍全部驗收。本次測試 `NOT_RUN`，舊測試路徑只是證據索引。合成資料、最小權限、後端授權、預設拒絕、敏資最小化、零憑證／真實客戶資料。 |
 | 抽離條件 | 三振或原清單限縮例外可證、來源複用權查實、獨立封裝價值成立、責任與非責任明確、有維護 Owner 與明確工程授權，且契約／隔離／安全／消費端驗收完整。逐能力決定是否維持產品內 Package、直接使用第三方或不自建，無需全部升 Artifact。 |
 | 維護責任 | 候選技術 Owner 由現有架構／工程責任鏈承接、GM 排程、QA／Security 獨立覆核，不新增組織或 AI 授權。每能力實際維護人與支援版本於工程啟動前指名；目前 `OWNER_ASSIGNMENT_PENDING`。保留相容矩陣、變更紀錄、安全公告處理、Consumer 回歸、依賴移除與復原指南。 |
-| 維護效益與成本 | 實際工時、現金成本、重複維護時間、缺陷、導入時間與效益尚未量測，不預填節省比例或 ROI。原 PR103 逐項低信心維護負擔假設僅保留在固定歷史來源，不作預算、報價、承諾或績效實績，不把重疊估算機械加總。 |
+| 維護效益與成本 | 實際工時、現金成本、重複維護時間、缺陷、導入時間與效益尚未量測，不預填節省比例或 ROI。原 PR103 逐項低信心維護負擔假設依原值在各能力卡保留，僅為歷史容量假設，不是本輪新估工、預算、報價、承諾、已投入工時或績效實績，也不構成支出／工程授權；不可把重疊估算機械加總。 |
 | 淘汰與退場 | 需求消失、責任重複或標準官方能力可取代時評估；先盤所有消費端、資料、安全及法律依賴，公告 deprecated、替代與支援週期，完成遷移／回復／Consumer 回歸並取得適用核准才退場。已發布碼保留政策、必要歷史與既有有效能力不得因整理目錄而刪除。 |
 | 停止點 | HIGH／CRITICAL、隔離失敗、重大契約破壞、必要證據或複用權未確認即停受影響整合／穩定標記／發布；原連續兩次 Gate 失敗凍結擴張規則保留。既有安全、法律、合約或發布 hold 不因規劃完成解除。 |
 
@@ -92,6 +93,8 @@ indexable: true
 - Alias／輸入覆蓋：Contract、Pagination、Response Envelope、Semantic ErrorCode；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_DIFFERENT_CONTRACTS`：[固定證據 1](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/ApiResponse.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java)。Legacy success0000/four-field errors/String timestamp and constructors versus dev SUCCESS/ten-field Problem/OffsetDateTime, changed parameter order. Major source/binary/wire compatibility not established.（僅繼承來源紀錄，本次未重測。）
 - 原共享來源紀錄 `DEV_IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java)。13 base codes and duplicate/conflicting HTTP checks are code evidence; not all consumer adoption or backward compatibility.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=contract`；原分類 `A`；具名輸入 A → Contract。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0002｜Web
 
@@ -104,6 +107,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「共用框架適配與一致錯誤處理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Web；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `LEGACY_IMPLEMENTED_NEW_DEV_PACKAGE_METADATA_ONLY`：[固定證據 1](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java)；[固定證據 6](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java)。New Web POM/smoke is not HTTP implementation. Preserve name-based conditions, bean backoff, null data retention, missing-cookie400 mapping, default-off override and host Security401/403 responsibility.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=web`；原分類 `A`；具名輸入 A → Web。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0003｜Persistence
 
@@ -116,6 +121,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少重複持久化基礎設施」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：BaseEntity / Entity Audit fields、Persistence；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `DEV_SIX_FUNCTION_MODULES_METADATA_AND_SMOKE_ONLY_INCLUDING_WEB`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java)。No actual DB/TLS/JDBC connection, RLS, credential/security, PII encryption, append-only audit implementation established by these package-info files; source rights/extraction require separate scoped evidence.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=persistence`；原分類 `A`；具名輸入 A → Persistence。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0004｜Datasource TLS
 
@@ -128,6 +135,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中資料庫連線安全防線」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Datasource TLS；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `DEV_SIX_FUNCTION_MODULES_METADATA_AND_SMOKE_ONLY_INCLUDING_WEB`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java)。No actual DB/TLS/JDBC connection, RLS, credential/security, PII encryption, append-only audit implementation established by these package-info files; source rights/extraction require separate scoped evidence.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=datasource-tls`；原分類 `A`；具名輸入 A → Datasource TLS。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0005｜Security
 
@@ -141,6 +150,8 @@ indexable: true
 - Alias／輸入覆蓋：Client IP literal parsing / trusted proxy adapter、Rate Limiting SPI (existing evidence required)、Security；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `DEV_SIX_FUNCTION_MODULES_METADATA_AND_SMOKE_ONLY_INCLUDING_WEB`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java)。No actual DB/TLS/JDBC connection, RLS, credential/security, PII encryption, append-only audit implementation established by these package-info files; source rights/extraction require separate scoped evidence.（僅繼承來源紀錄，本次未重測。）
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/LoginThrottleService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/TrustedSourceResolver.java)；[固定證據 3](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuditService.java)；[固定證據 4](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/application-production.yml)。DB-persistent account/source throttling, trusted-proxy parsing, CSRF Secure HttpOnly refresh cookie, StepUp single-use grants, append-only transaction-bound audit, controlled offline bootstrap, production TLS fail closed.；僅此UPMS實作範圍，不宣稱BASE目標artifact已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=security`；原分類 `A`；具名輸入 A → Security。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0006｜PII
 
@@ -153,6 +164,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低跨案個資洩漏風險」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：PII；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `DEV_SIX_FUNCTION_MODULES_METADATA_AND_SMOKE_ONLY_INCLUDING_WEB`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java)。No actual DB/TLS/JDBC connection, RLS, credential/security, PII encryption, append-only audit implementation established by these package-info files; source rights/extraction require separate scoped evidence.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=pii`；原分類 `A`；具名輸入 A → PII。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0007｜Audit
 
@@ -166,6 +179,8 @@ indexable: true
 - Alias／輸入覆蓋：Audit、Operation Log；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `DEV_SIX_FUNCTION_MODULES_METADATA_AND_SMOKE_ONLY_INCLUDING_WEB`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java)。No actual DB/TLS/JDBC connection, RLS, credential/security, PII encryption, append-only audit implementation established by these package-info files; source rights/extraction require separate scoped evidence.（僅繼承來源紀錄，本次未重測。）
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/LoginThrottleService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/TrustedSourceResolver.java)；[固定證據 3](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuditService.java)；[固定證據 4](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/application-production.yml)。DB-persistent account/source throttling, trusted-proxy parsing, CSRF Secure HttpOnly refresh cookie, StepUp single-use grants, append-only transaction-bound audit, controlled offline bootstrap, production TLS fail closed.；僅此UPMS實作範圍，不宣稱BASE目標artifact已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=audit`；原分類 `A,F`；具名輸入 A → Audit、F → Operation Log。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0008｜BOM
 
@@ -178,6 +193,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中相容版本、減少依賴漂移」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：BOM；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `DEV_IMPLEMENTED_VERSION_DECLARATIONS`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/pom.xml)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-bom/pom.xml)。BASE artifacts use0.1.0-SNAPSHOT; three UPMS managed coordinates also use project.version. Managed versions do not create dependency edges, but currently assume identical cross-repo version. No new dependency resolution or immutable release proven.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=bom`；原分類 `A`；具名輸入 A → BOM。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0009｜Validation（優先評估）
 
@@ -194,6 +211,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。Jakarta約束和全局異常映射已存在。 路徑：[backend/src/main/java/com/xk/littleme/upms/dto/AdminAuthDtos.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/upms/dto/AdminAuthDtos.java)；[backend/src/main/java/com/xk/littleme/common/api/GlobalApiExceptionHandler.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/common/api/GlobalApiExceptionHandler.java)；[backend/src/test/java/com/xk/littleme/auth/AdminAuthIntegrationTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/auth/AdminAuthIntegrationTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。Jakarta約束已存在，產品規則留service。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/order/dto/OrderDtos.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/order/dto/OrderDtos.java)；[backend/app/src/main/java/com/xk/yupinyuan/common/api/GlobalApiExceptionHandler.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/common/api/GlobalApiExceptionHandler.java)；[backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。已有strict解析/TLS/JSON consumer驗證，不能宣稱完整Jakarta DTO Validation已落地。 路徑：[backend/src/main/java/com/xk/rmp/security/IpLiteral.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/main/java/com/xk/rmp/security/IpLiteral.java)；[backend/src/main/java/com/xk/rmp/database/DatabaseTls.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/main/java/com/xk/rmp/database/DatabaseTls.java)；[backend/src/test/java/com/xk/rmp/security/IpLiteralTest.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/security/IpLiteralTest.java)；[backend/src/test/java/com/xk/rmp/contract/ResponseContractTest.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/contract/ResponseContractTest.java)。
+- 原資料鍵與歷史映射：`key=validation`；原分類 `A,G`；具名輸入 A → Validation、G → 台灣 Validation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0010｜Time（優先評估）
 
@@ -210,6 +229,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。Clock注入與測試已有。 路徑：[backend/src/main/java/com/xk/littleme/security/throttle/InMemoryLoginAttemptLimiter.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/security/throttle/InMemoryLoginAttemptLimiter.java)；[backend/src/test/java/com/xk/littleme/security/throttle/InMemoryLoginAttemptLimiterTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/security/throttle/InMemoryLoginAttemptLimiterTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。Clock/ZoneId產品用途存在。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/groupbuy/service/PublicGroupOrderService.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/groupbuy/service/PublicGroupOrderService.java)；[backend/app/src/main/java/com/xk/yupinyuan/report/service/ReportPeriod.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/report/service/ReportPeriod.java)；[backend/app/src/test/java/com/xk/yupinyuan/report/service/ReportPeriodTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/report/service/ReportPeriodTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_AND_CONTRACT`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。目前只有OffsetDateTime契約檢查與時區spec，未有runtime Clock策略。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)；[backend/src/test/java/com/xk/rmp/contract/ResponseContract.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/contract/ResponseContract.java)；[backend/src/test/java/com/xk/rmp/contract/ResponseContractTest.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/contract/ResponseContractTest.java)。
+- 原資料鍵與歷史映射：`key=time`；原分類 `A`；具名輸入 A → Time。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0011｜Serialization
 
@@ -222,6 +243,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「避免跨庫序列化差異」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Serialization；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=serialization`；原分類 `A`；具名輸入 A → Serialization。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0012｜Crypto（優先評估）
 
@@ -238,6 +261,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。JDK Cipher/Mac等已有實作；不複製實值或客戶程式。 路徑：[backend/src/main/java/com/xk/littleme/security/pii/PiiCipher.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/security/pii/PiiCipher.java)；[backend/src/main/java/com/xk/littleme/security/TokenHashing.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/security/TokenHashing.java)；[backend/src/test/java/com/xk/littleme/security/pii/PiiCipherTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/security/pii/PiiCipherTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。JDK-only AES/HMAC既有；module新建無必要。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/common/pii/PiiProtector.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/common/pii/PiiProtector.java)；[backend/app/src/test/java/com/xk/yupinyuan/common/pii/PiiProtectorTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/common/pii/PiiProtectorTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。D-24及§3.3/5.3規格有PII與OTP加密hash需求，無新Crypto執行碼。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=crypto`；原分類 `A`；具名輸入 A → Crypto。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0013｜Cache（優先評估）
 
@@ -254,6 +279,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`NO_GENERAL_IMPLEMENTATION_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。掃描@Cache/Caffeine未命中；session存取不算通用cache實作。 路徑：[frontend/admin/src/lib/api/client.ts](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/frontend/admin/src/lib/api/client.ts)；[frontend/admin/src/lib/auth/session.ts](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/frontend/admin/src/lib/auth/session.ts)；[frontend/admin/src/lib/auth/session.test.ts](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/frontend/admin/src/lib/auth/session.test.ts)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`NO_GENERAL_IMPLEMENTATION_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。cache:no-store明確要求不快取；未找到Spring Cache/Caffeine runtime實作。 路徑：[frontend/admin/src/api.ts](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/frontend/admin/src/api.ts)；[backend/app/src/main/java/com/xk/yupinyuan/security/SecurityConfig.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/security/SecurityConfig.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§1.1/1.3 Caffeine撤銷快取與後續多實例方案；POM/main source未落實。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=cache`；原分類 `A`；具名輸入 A → Cache。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0014｜Lock（優先評估）
 
@@ -270,6 +297,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。PESSIMISTIC_WRITE與並行/約束測試存在。 路徑：[backend/src/main/java/com/xk/littleme/order/repository/OrderRepository.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/order/repository/OrderRepository.java)；[backend/src/main/java/com/xk/littleme/catalog/repository/ProductRepository.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/catalog/repository/ProductRepository.java)；[backend/src/test/java/com/xk/littleme/order/CheckoutOrderApiTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/order/CheckoutOrderApiTest.java)；[backend/src/test/java/com/xk/littleme/persistence/SchemaConstraintTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/persistence/SchemaConstraintTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。實際JPA鎖與quota concurrency測試，不算多個專案。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/quota/repository/DailyQuotaRepository.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/quota/repository/DailyQuotaRepository.java)；[backend/app/src/main/java/com/xk/yupinyuan/order/repository/CustomerOrderRepository.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/order/repository/CustomerOrderRepository.java)；[backend/app/src/test/java/com/xk/yupinyuan/quota/QuotaConcurrencyIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/quota/QuotaConcurrencyIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§2.3/3.3/6鎖/容量CHECK有明確設計，runtime lock/容量驗收未落實。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=lock`；原分類 `A`；具名輸入 A → Lock。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0015｜Idempotency（優先評估）
 
@@ -286,6 +315,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。測試檔有idempotentRetry與並行不超賣；不是本輪執行PASS。 路徑：[backend/src/main/java/com/xk/littleme/order/service/CheckoutService.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/order/service/CheckoutService.java)；[backend/src/main/java/com/xk/littleme/order/domain/CheckoutGroup.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/order/domain/CheckoutGroup.java)；[backend/src/test/java/com/xk/littleme/order/CheckoutOrderApiTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/order/CheckoutOrderApiTest.java)；[docs/evidence/pr4b-gate1.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/evidence/pr4b-gate1.md)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。測試含同key重播與8個並行請求恰一筆；測試案例數不計專案數。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/order/service/PublicOrderService.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/order/service/PublicOrderService.java)；[backend/app/src/main/java/com/xk/yupinyuan/common/domain/RequestFingerprint.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/common/domain/RequestFingerprint.java)；[backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/groupbuy/GroupOrderIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/groupbuy/GroupOrderIntegrationTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§3.3 idempotency_keys、§3.6／3.7規格與錯誤碼實在；實際執行管線未實作。規格D項載核定但文件仍draft/待複驗，不自行補認第三案完整核准。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)；[backend/src/main/java/com/xk/rmp/shared/RmpErrorCode.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/main/java/com/xk/rmp/shared/RmpErrorCode.java)。
+- 原資料鍵與歷史映射：`key=idempotency`；原分類 `A`；具名輸入 A → Idempotency。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0016｜Query
 
@@ -298,6 +329,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一查詢契約而保留產品語意」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Query；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_DIFFERENT_CONTRACTS`：[固定證據 1](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/PageQuery.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/PageResult.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java)。Old page1/pageSize15/sort/order/offset/isDescending versus dev page0/size20 and different response names; no migration adapters verified.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=query`；原分類 `A,F`；具名輸入 A → Query、F → Query。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0017｜Transaction
 
@@ -310,6 +343,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低交易語意誤用」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Transaction；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=transaction`；原分類 `A`；具名輸入 A → Transaction。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0018｜Migration
 
@@ -322,6 +357,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提升可預期升級與回復」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Migration；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=migration`；原分類 `A`；具名輸入 A → Migration。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0019｜Concurrency
 
@@ -334,6 +371,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低資料競態與執行資源風險」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Concurrency；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=concurrency`；原分類 `A`；具名輸入 A → Concurrency。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0020｜Data Scope
 
@@ -346,6 +385,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中隔離契約而讓產品保有政策」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Data Scope；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=datascope`；原分類 `A,E`；具名輸入 A → Data Scope、E → Data Scope。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0021｜Soft Delete
 
@@ -358,6 +399,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「避免每案隱性可見性差異」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Soft Delete；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=softdelete`；原分類 `A`；具名輸入 A → Soft Delete。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0022｜Sequence
 
@@ -370,6 +413,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「將技術識別與業務編號分離」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Sequence；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=sequence`；原分類 `A`；具名輸入 A → Sequence。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0023｜History
 
@@ -382,6 +427,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「使歷史能力可控且可追溯」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：History；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=history`；原分類 `A`；具名輸入 A → History。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0024｜Batch
 
@@ -394,6 +441,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低大批資料處理風險」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Batch；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=batch`；原分類 `A`；具名輸入 A → Batch。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0025｜Archive
 
@@ -406,6 +455,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「讓必要長期資料可驗證取回」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Archive；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=archive`；原分類 `A`；具名輸入 A → Archive。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0026｜Datasource
 
@@ -418,6 +469,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少重複連線資源管理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Datasource；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=datasource`；原分類 `A`；具名輸入 A → Datasource。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0027｜Reconciliation
 
@@ -430,6 +483,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提升跨來源一致性查核效率」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Reconciliation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=reconciliation`；原分類 `A`；具名輸入 A → Reconciliation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0028｜HTTP Integration（優先評估）
 
@@ -446,6 +501,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。前端fetch與S3 SDK adapter存在，不能互當三個HTTP消費者。 路徑：[frontend/admin/src/lib/api/client.ts](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/frontend/admin/src/lib/api/client.ts)；[backend/src/main/java/com/xk/littleme/media/R2Storage.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/media/R2Storage.java)；[frontend/admin/src/lib/api/client.test.ts](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/frontend/admin/src/lib/api/client.test.ts)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。現有自家API fetch adapter，不是通用server HTTP整合。 路徑：[frontend/admin/src/api.ts](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/frontend/admin/src/api.ts)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。D-22 Turnstile及D-14 SMTP具需求規格；backend RestClient adapter未見。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=httpintegration`；原分類 `B`；具名輸入 B → HTTP Integration。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0029｜Retry
 
@@ -458,6 +515,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在明確安全條件下吸收短暫失敗」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Retry；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=retry`；原分類 `B`；具名輸入 B → Retry。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0030｜Resilience
 
@@ -470,6 +529,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「隔離不穩定相依並控制資源」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Resilience；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=resilience`；原分類 `B`；具名輸入 B → Resilience。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0031｜Event（優先評估）
 
@@ -486,6 +547,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`RULE_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。規約允ApplicationEvent；掃描main Java publishEvent/@EventListener未命中。 路徑：[AGENTS.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/AGENTS.md)；[docs/architecture-and-db-spec.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/architecture-and-db-spec.md)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。Spring publisher/listener可見；註解含outbox字樣不等於可靠outbox dispatcher已完成。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/common/event/NotificationRequestedEvent.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/common/event/NotificationRequestedEvent.java)；[backend/app/src/main/java/com/xk/yupinyuan/notify/service/NotificationRecorder.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/notify/service/NotificationRecorder.java)；[backend/app/src/main/java/com/xk/yupinyuan/order/service/OrderLifecycle.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/order/service/OrderLifecycle.java)；[backend/app/src/test/java/com/xk/yupinyuan/notify/NotificationIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/notify/NotificationIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/notify/service/NotificationRecorderTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/notify/service/NotificationRecorderTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`NOT_FOUND_FOR_INFRASTRUCTURE`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。event/registration/payment_events是業務活動與狀態紀錄；未找到ApplicationEvent publisher/listener或通用Event能力。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=event`；原分類 `B`；具名輸入 B → Event。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0032｜Outbox
 
@@ -498,6 +561,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少資料成功但事件遺失窗口」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Outbox；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=outbox`；原分類 `B`；具名輸入 B → Outbox。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0033｜Inbox
 
@@ -510,6 +575,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低事件重送重複副作用」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Inbox；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=inbox`；原分類 `B`；具名輸入 B → Inbox。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0034｜Messaging
 
@@ -522,6 +589,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「將傳輸實作與領域處理分離」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Messaging；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=messaging`；原分類 `B`；具名輸入 B → Messaging。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0035｜Scheduler（優先評估）
 
@@ -538,6 +607,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。@Scheduled已存在；未查得獨立MediaSweepJob重複啟動驗收，此缺口保留。 路徑：[backend/src/main/java/com/xk/littleme/order/service/OverdueOrderReleaseJob.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/order/service/OverdueOrderReleaseJob.java)；[backend/src/main/java/com/xk/littleme/catalog/service/MediaSweepJob.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/catalog/service/MediaSweepJob.java)；[backend/src/test/java/com/xk/littleme/order/OrderCancellationApiTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/order/OrderCancellationApiTest.java)；[docs/evidence/pr4c-gate1.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/evidence/pr4c-gate1.md)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。已有重跑/保留釋放相關測試程式；本輪未跑。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/groupbuy/service/GroupHoldReleaseScheduler.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/groupbuy/service/GroupHoldReleaseScheduler.java)；[backend/app/src/test/java/com/xk/yupinyuan/groupbuy/GroupHoldReleaseIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/groupbuy/GroupHoldReleaseIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/groupbuy/service/GroupHoldReleaseUnitTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/groupbuy/service/GroupHoldReleaseUnitTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§5.3冷靜期、§6每分鐘SKIP LOCKED釋放需求；未見@Scheduled runtime。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=scheduler`；原分類 `B`；具名輸入 B → Scheduler。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0036｜Task
 
@@ -550,6 +621,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少背景工作基礎處理重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Task；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=task`；原分類 `B`；具名輸入 B → Task。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0037｜Lease
 
@@ -562,6 +635,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「避免多執行者重複處理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Lease；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=lease`；原分類 `B`；具名輸入 B → Lease。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0038｜Checkpoint
 
@@ -574,6 +649,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低長工作失敗的重做量」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Checkpoint；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=checkpoint`；原分類 `B`；具名輸入 B → Checkpoint。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0039｜State Machine
 
@@ -586,6 +663,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「讓狀態規則可明確驗證」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：State Machine；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=statemachine`；原分類 `B`；具名輸入 B → State Machine。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0040｜Compensation
 
@@ -598,6 +677,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「可追蹤處理跨邊界部分失敗」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Compensation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=compensation`；原分類 `B`；具名輸入 B → Compensation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0041｜Dead Letter
 
@@ -610,6 +691,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「讓最終失敗可診斷與安全處置」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Dead Letter；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=deadletter`；原分類 `B`；具名輸入 B → Dead Letter。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0042｜Test Support（優先評估）
 
@@ -626,6 +709,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。Spring Security＋真實PG合成帳號fixture；現成程式存在，但本輪未重跑。 路徑：[backend/src/test/java/com/xk/littleme/auth/AuthTestSupport.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/auth/AuthTestSupport.java)；[backend/src/test/java/com/xk/littleme/persistence/PostgresIntegrationTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/persistence/PostgresIntegrationTest.java)；[backend/src/test/java/com/xk/littleme/auth/AdminAuthIntegrationTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/auth/AdminAuthIntegrationTest.java)；[docs/evidence/pr3-gate1.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/evidence/pr3-gate1.md)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。多個fixture仍只算一個餐飲專案。 路徑：[backend/app/src/test/java/com/xk/yupinyuan/support/OrderApiTestSupport.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/support/OrderApiTestSupport.java)；[backend/app/src/test/java/com/xk/yupinyuan/support/AdminApiTestSupport.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/support/AdminApiTestSupport.java)；[backend/app/src/test/java/com/xk/yupinyuan/persistence/PostgresIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/persistence/PostgresIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/order/PublicOrderIntegrationTest.java)；[docs/evidence/pr4b-gate1.md](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/docs/evidence/pr4b-gate1.md)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。現有consumer斷言，不是已完成共用runtime library或通用Spring/PG fixture。 路徑：[backend/src/test/java/com/xk/rmp/contract/ResponseContract.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/contract/ResponseContract.java)；[backend/src/test/java/com/xk/rmp/contract/DbTlsContractTest.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/contract/DbTlsContractTest.java)；[backend/src/test/java/com/xk/rmp/contract/ResponseContractTest.java](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/backend/src/test/java/com/xk/rmp/contract/ResponseContractTest.java)；[docs/evidence/S4-01.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/evidence/S4-01.md)。
+- 原資料鍵與歷史映射：`key=testsupport`；原分類 `C,F`；具名輸入 C → Test Support、F → Test Utils。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0043｜Test Fixtures
 
@@ -638,6 +723,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低建測試環境與樣本成本」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Test Fixtures；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=testfixtures`；原分類 `C`；具名輸入 C → Test Fixtures。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0044｜Consumer Test
 
@@ -650,6 +737,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提早識別封裝與宿主整合缺陷」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Consumer Test；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `LIMITED_IMPLEMENTED_CLASSIFIER_AND_TEST_TOOLING; NOT_A_SEPARATE_TEST_SUPPORT_ARTIFACT`：[固定證據 1](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/pom.xml)；[固定證據 2](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/tests/contract/README.md)；[固定證據 4](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java)；[固定證據 5](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/scripts/run-candidate-gate.py)；[固定證據 6](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/scripts/package-evidence.py)。ResponseContract tests classifier exists; W1-F consumer replay explicitly not run. Legacy candidate runner/archiving/security test tools exist but were removed from dev and preserved in archive. No new xk-base-test-support module or three-project evidence.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=consumertest`；原分類 `C`；具名輸入 C → Consumer Test。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0045｜Database Test
 
@@ -662,6 +751,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「建立可重複資料層安全驗證」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Database Test；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=databasetest`；原分類 `C`；具名輸入 C → Database Test。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0046｜Architecture Test
 
@@ -674,6 +765,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「使架構邊界可持續回歸」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Architecture Test；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=architecturetest`；原分類 `C`；具名輸入 C → Architecture Test。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0047｜Security Test
 
@@ -686,6 +779,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「持續保留安全失敗案例」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Security Test；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=securitytest`；原分類 `C`；具名輸入 C → Security Test。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0048｜Observability（優先評估）
 
@@ -702,6 +797,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`PARTIAL_IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。自訂健康及遮罩可見；POM未宣告Actuator，未見完整metrics/traces管線。 路徑：[backend/src/main/java/com/xk/littleme/HealthController.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/HealthController.java)；[backend/src/main/java/com/xk/littleme/common/logging/PiiMasking.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/common/logging/PiiMasking.java)；[backend/src/test/java/com/xk/littleme/HealthControllerTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/HealthControllerTest.java)；[backend/src/test/java/com/xk/littleme/common/logging/PiiMaskingTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/common/logging/PiiMaskingTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`PARTIAL_IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。健康端點存在，未見Micrometer/OTel整合；API回應不等同metrics。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/health/HealthController.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/health/HealthController.java)；[backend/app/src/test/java/com/xk/yupinyuan/health/HealthControllerTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/health/HealthControllerTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§7.2要求內網health、Micrometer、traceId與拒絕事件告警；本輪來源未有對應實作。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=observability`；原分類 `C`；具名輸入 C → Observability。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0049｜Mock
 
@@ -714,6 +811,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低測試外部依賴與不確定性」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Mock；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=mock`；原分類 `C`；具名輸入 C → Mock。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0050｜Seed
 
@@ -726,6 +825,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「縮短可重現開發環境準備」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Seed；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=seed`；原分類 `C`；具名輸入 C → Seed。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0051｜Codegen
 
@@ -738,6 +839,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在規模需要時減少型別漂移」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Codegen；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=codegen`；原分類 `C`；具名輸入 C → Codegen。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0052｜Preflight
 
@@ -750,6 +853,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提早辨識具體環境阻擋」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Preflight；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=preflight`；原分類 `C`；具名輸入 C → Preflight。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0053｜Lint
 
@@ -762,6 +867,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一低成本靜態品質檢查」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Lint；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=lint`；原分類 `C`；具名輸入 C → Lint。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0054｜SBOM
 
@@ -774,6 +881,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提高供應鏈可追蹤性」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：SBOM；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=sbom`；原分類 `C`；具名輸入 C → SBOM。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0055｜Release
 
@@ -786,6 +895,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低交付不可重建與來源不一致」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Release；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=release`；原分類 `C`；具名輸入 C → Release。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0056｜Scaffold
 
@@ -798,6 +909,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「一致化初始化而不擴張範圍」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Scaffold；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=scaffold`；原分類 `C`；具名輸入 C → Scaffold。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0057｜OSS（優先評估）
 
@@ -814,6 +927,9 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。有R2 adapter與測試，外部整合/雲端實測未於本輪執行。 路徑：[backend/src/main/java/com/xk/littleme/media/MediaStorage.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/media/MediaStorage.java)；[backend/src/main/java/com/xk/littleme/media/R2Storage.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/media/R2Storage.java)；[backend/src/main/java/com/xk/littleme/media/MediaService.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/media/MediaService.java)；[backend/src/test/java/com/xk/littleme/media/ProductMediaTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/media/ProductMediaTest.java)；[docs/r2-image-upload-spec.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/r2-image-upload-spec.md)；[docs/evidence/r2-storage-key-and-sbom-gate1.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/evidence/r2-storage-key-and-sbom-gate1.md)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`NOT_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。本固定snapshot未見upload runtime／OSS adapter，菜單圖片需求不是已實作storage抽象。 路徑：[docs/architecture-and-db-spec.md](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/docs/architecture-and-db-spec.md)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。D-25/§5.3私有加密檔與72小時保留spec；storage runtime未見。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=oss`；原分類 `D`；具名輸入 D → OSS。歷史分類不是新的工程模組。
+- 原藍圖責任對照："xk-oss（DOC0066四擴充之一；本次不建Repo）"；只保留原責任來源，新的Foundation／Module分工不能自動覆寫DOC0066頂層七模組規範。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0058｜Notify（優先評估）
 
@@ -830,6 +946,9 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`NOT_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。只找到畫面通知；沒有共同server通知通道證據。 路徑：[frontend/storefront/src/components/ui/toast.tsx](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/frontend/storefront/src/components/ui/toast.tsx)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。log-only記錄/事件接收存在，不宣稱Email/LINE已上線。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/notify/service/NotificationProvider.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/notify/service/NotificationProvider.java)；[backend/app/src/main/java/com/xk/yupinyuan/notify/service/LogOnlyNotificationProvider.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/notify/service/LogOnlyNotificationProvider.java)；[backend/app/src/main/java/com/xk/yupinyuan/notify/service/NotificationRecorder.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/notify/service/NotificationRecorder.java)；[backend/app/src/test/java/com/xk/yupinyuan/notify/NotificationIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/notify/NotificationIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/notify/service/NotificationRecorderTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/notify/service/NotificationRecorderTest.java)；[docs/evidence/pr4c-gate1.md](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/docs/evidence/pr4c-gate1.md)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§3.7/5.3及D-14 Email/OTP通知需求；無實際sender可驗。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=notify`；原分類 `D`；具名輸入 D → Notify。歷史分類不是新的工程模組。
+- 原藍圖責任對照："xk-notify（DOC0066四擴充之一；本次不建Repo）"；只保留原責任來源，新的Foundation／Module分工不能自動覆寫DOC0066頂層七模組規範。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0059｜Payment
 
@@ -843,6 +962,9 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中高風險支付對接契約」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Payment；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=payment`；原分類 `D`；具名輸入 D → Payment。歷史分類不是新的工程模組。
+- 原藍圖責任對照："xk-pay（DOC0066四擴充之一；本次不建Repo）"；只保留原責任來源，新的Foundation／Module分工不能自動覆寫DOC0066頂層七模組規範。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0060｜RAG
 
@@ -855,6 +977,9 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在第三案證實後集中可追溯檢索」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：RAG；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=rag`；原分類 `D`；具名輸入 D → RAG。歷史分類不是新的工程模組。
+- 原藍圖責任對照："xk-rag（DOC0066四擴充之一；本次不建Repo）"；只保留原責任來源，新的Foundation／Module分工不能自動覆寫DOC0066頂層七模組規範。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0061｜Import（優先評估）
 
@@ -871,6 +996,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`NOT_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。已掃runtime/test路徑與規格，未見通用Excel/CSV import pipeline；合成seed不算。 路徑：[docs/prd-draft.md](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/docs/prd-draft.md)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`NOT_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。CSV export是輸出，不得當Import；Java import語句全部排除。 路徑：[docs/prd-draft.md](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/docs/prd-draft.md)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`NOT_FOUND`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。名冊export與GDPR export不是Import；未找到明確通用匯入驗收。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=import`；原分類 `D`；具名輸入 D → Import。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0062｜Report（優先評估）
 
@@ -887,6 +1014,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`DOMAIN_IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。實作摘要查詢；未證通用Report framework。 路徑：[backend/src/main/java/com/xk/littleme/adminsupport/service/DashboardSummaryService.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/adminsupport/service/DashboardSummaryService.java)；[backend/src/test/java/com/xk/littleme/adminsupport/DashboardSummaryServiceTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/adminsupport/DashboardSummaryServiceTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`DOMAIN_IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。報表/CSV已有，但計算口徑屬餐飲。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/report/service/ReportService.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/report/service/ReportService.java)；[backend/app/src/main/java/com/xk/yupinyuan/report/service/ReportCsvService.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/report/service/ReportCsvService.java)；[backend/app/src/test/java/com/xk/yupinyuan/report/AdminReportIntegrationTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/report/AdminReportIntegrationTest.java)；[backend/app/src/test/java/com/xk/yupinyuan/report/service/ReportCsvServiceTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/report/service/ReportCsvServiceTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`DIFFERENT_SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§3.6/4.7及5.3名冊與個資匯出具有不同授權/隱私生命週期。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=report`；原分類 `D`；具名輸入 D → Report。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0063｜Document
 
@@ -899,6 +1028,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一文件格式邊界與安全處理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Document；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=document`；原分類 `D`；具名輸入 D → Document。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0064｜Workflow（優先評估）
 
@@ -915,6 +1046,8 @@ indexable: true
 - 原三案證據 xk-app-littleme：`release/uat@87282a1daec713ef9904730d8578f0c82e6a614f`／Tree `5e041e914fc6fabdd7941527e5c1d7993c425f8d`；`DOMAIN_IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。訂單業務狀態機，非通用workflow engine。 路徑：[backend/src/main/java/com/xk/littleme/order/service/OrderLifecycleService.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/main/java/com/xk/littleme/order/service/OrderLifecycleService.java)；[backend/src/test/java/com/xk/littleme/order/OrderCancellationApiTest.java](https://github.com/xk2022/xk-app-littleme/blob/87282a1daec713ef9904730d8578f0c82e6a614f/backend/src/test/java/com/xk/littleme/order/OrderCancellationApiTest.java)。
 - 原三案證據 xk-app-yupinyuan-ordering：`release/uat@1e4b924c345d6de5fe7c9fded183efb682d4009e`／Tree `2bf3bfe3c47ee3f398783b3a7488fbe1c10e4793`；`DOMAIN_IMPLEMENTATION`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。餐飲/團訂流程不同且多個子模組只算同案。 路徑：[backend/app/src/main/java/com/xk/yupinyuan/order/service/OrderLifecycle.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/order/service/OrderLifecycle.java)；[backend/app/src/main/java/com/xk/yupinyuan/groupbuy/service/GroupOrderLifecycle.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/main/java/com/xk/yupinyuan/groupbuy/service/GroupOrderLifecycle.java)；[backend/app/src/test/java/com/xk/yupinyuan/order/OrderStateMachineTest.java](https://github.com/xk2022/xk-app-yupinyuan-ordering/blob/1e4b924c345d6de5fe7c9fded183efb682d4009e/backend/app/src/test/java/com/xk/yupinyuan/order/OrderStateMachineTest.java)。
 - 原三案證據 xk-app-rmp：`dev@6d180d5863cf3e444033531f19e4c8dcb57aeb47`／Tree `2141dcccb352cbcc0527d1bcae67bda2165334b4`；`DOMAIN_SPEC_ONLY`；需求核准已確認 `false`；`NOT_RUN_THIS_ASSESSMENT`。§2.4/2.5/5.3活動/報名/隱私流程為spec，非共用workflow實作。 路徑：[docs/architecture/stage3-architecture-db-api-spec-draft.md](https://github.com/xk2022/xk-app-rmp/blob/6d180d5863cf3e444033531f19e4c8dcb57aeb47/docs/architecture/stage3-architecture-db-api-spec-draft.md)。
+- 原資料鍵與歷史映射：`key=workflow`；原分類 `D`；具名輸入 D → Workflow。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0065｜Integration
 
@@ -927,6 +1060,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「可隔離供應商適配而不建立新平台」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Integration；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=integration`；原分類 `D`；具名輸入 D → Integration。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0066｜Search
 
@@ -939,6 +1074,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「先用資料庫原生降低服務成本」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Search；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=search`；原分類 `D`；具名輸入 D → Search。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0067｜Geo
 
@@ -951,6 +1088,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中地理資料格式與誤差限制」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Geo；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=geo`；原分類 `D`；具名輸入 D → Geo。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0068｜Billing
 
@@ -963,6 +1102,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「若有重用實證再降低帳務重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Billing；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=billing`；原分類 `D`；具名輸入 D → Billing。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0069｜Policy
 
@@ -975,6 +1116,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「分離通用決策介面與產品政策」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Policy；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=policy`；原分類 `E`；具名輸入 E → Policy。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0070｜Delegation
 
@@ -987,6 +1130,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在有實證時重用安全代理框架」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Delegation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=delegation`；原分類 `E`；具名輸入 E → Delegation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0071｜Invitation
 
@@ -999,6 +1144,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低各案邀請憑證誤用」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Invitation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=invitation`；原分類 `E`；具名輸入 E → Invitation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0072｜MFA
 
@@ -1011,6 +1158,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中高風險第二因素流程」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：MFA；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=mfa`；原分類 `E`；具名輸入 E → MFA。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0073｜Device
 
@@ -1023,6 +1172,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「改善Session管理可見性與撤銷」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Device；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=device`；原分類 `E`；具名輸入 E → Device。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0074｜Consent
 
@@ -1035,6 +1186,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一同意紀錄完整性」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Consent；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=consent`；原分類 `E`；具名輸入 E → Consent。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0075｜Service Account
 
@@ -1047,6 +1200,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少各案機器主體權限誤用」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Service Account；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=serviceaccount`；原分類 `E`；具名輸入 E → Service Account。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0076｜Access Review
 
@@ -1059,6 +1214,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提升權限治理可追蹤性」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Access Review；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=accessreview`；原分類 `E`；具名輸入 E → Access Review。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0077｜Federation
 
@@ -1071,6 +1228,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「只有跨系統需求成立時減少身份整合差異」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Federation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=federation`；原分類 `E`；具名輸入 E → Federation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0078｜Impersonation
 
@@ -1083,6 +1242,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在明確需求與額外授權下可追蹤支援」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Impersonation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=impersonation`；原分類 `E`；具名輸入 E → Impersonation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0079｜Account Lifecycle
 
@@ -1095,6 +1256,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一帳號狀態安全效果」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Account Lifecycle；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=accountlifecycle`；原分類 `E`；具名輸入 E → Account Lifecycle。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0080｜Identity
 
@@ -1107,6 +1270,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留原有效身份能力」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Identity；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_SHARED_DOMAIN`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/BearerAuthenticationFilter.java)。Authenticated Principal/live Session/User/Membership/Tenant authority; not a dedicated Identity entity.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=identity`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Identity。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0081｜User
 
@@ -1119,6 +1284,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留通用帳號資料管理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：User；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/entity/UserEntity.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java)。User entity/repository/CRUD, activation, protected owner and no self escalation.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=user`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → User。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0082｜Role
 
@@ -1131,6 +1298,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留角色關聯基線」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Role；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/test/java/com/xk/upms/domain/identity/service/ManagementConcurrencyTest.java)。Tenant-scoped role CRUD, protected TENANT_OWNER, role assignments and last-owner concurrency.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=role`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Role。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0083｜Permission
 
@@ -1143,6 +1312,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「維持前後端權限碼一致」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Permission；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/PermissionCatalog.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java)。23 allowlisted permission codes, live permission resolution, grant subset checks.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=permission`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Permission。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0084｜Session
 
@@ -1155,6 +1326,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留有效Session安全能力」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Session；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java)。Authentication_sessions, rotating refresh-token family, replay revoke, idle/absolute expiry and explicit revocation.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=session`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Session。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0085｜Credential
 
@@ -1167,6 +1340,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中憑證安全生命週期」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Credential；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_EMBEDDED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/RuntimeConfig.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java)；[固定證據 3](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/StepUpService.java)。Argon2id password_hash plus refresh/StepUp hashes; not a standalone Credential domain/table.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=credential`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Credential。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0086｜Group
 
@@ -1179,6 +1354,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留既有群組而不混入產品領域」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Group；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `PLAN_ONLY`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/87ecc19f200ea1bde366edf3680e0dd42cd63e8a/README.md)。Listed only in dev README roadmap; no Group class/API/table found in official source, PoC or reachable source-path history.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=group`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Group。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0087｜Department
 
@@ -1191,6 +1368,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留可重用組織層級機制」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Department；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `PLAN_ONLY`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/87ecc19f200ea1bde366edf3680e0dd42cd63e8a/README.md)。Listed only in dev README roadmap; no Department class/API/table found; Organization must not be silently renamed Department.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=department`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Department。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0088｜Organization
 
@@ -1203,6 +1382,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留組織能力與租戶分離」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Organization；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql)。Tenant-scoped parent hierarchy and membership organization association, composite FK isolation.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=organization`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Organization。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0089｜Tenant
 
@@ -1215,6 +1396,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留單租戶簡潔與可驗證選配隔離」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Tenant；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_APPLICATION_ISOLATION_NO_RLS`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java)。Existing code always tenant-scoped with memberships/composite FK/live authorization; no ENABLE/FORCE ROW LEVEL SECURITY or SET LOCAL implementation; cannot label stable V2 tenant.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=tenant`；原分類 `原Master既有能力保留`；具名輸入 原Master既有能力保留 → Tenant。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0090｜tsconfig
 
@@ -1227,6 +1410,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低前端編譯設定漂移」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：tsconfig；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `APPLICATION_TOOL_CONFIG_PRESENT`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/tsconfig.json)。實際應用工具設定，不是已封裝可跨專案消費的config package。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=tsconfig`；原分類 `F`；具名輸入 F → tsconfig。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0091｜eslint-config
 
@@ -1239,6 +1424,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一可維護靜態檢查基線」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：eslint-config；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `APPLICATION_TOOL_CONFIG_PRESENT`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/eslint.config.js)。實際應用工具設定，不是已封裝可跨專案消費的config package。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=eslintconfig`；原分類 `F`；具名輸入 F → eslint-config。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0092｜design-tokens
 
@@ -1251,6 +1438,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低主題與樣式硬編碼」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：design-tokens；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_APPLICATION_CSS`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/styles/index.css)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/crud/StandardCrudPage.tsx)。集中theme色彩與字體、btn/field/card等共用類；非獨立design-tokens包；元件及App仍含XK品牌字樣，需分類可配置；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=designtokens`；原分類 `F`；具名輸入 F → design-tokens。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0093｜api-client
 
@@ -1263,6 +1452,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「維持前後端契約與可替換傳輸」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：api-client；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_LEGACY_CONTRACT`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/types/api.ts)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/lib/http-client.ts)。四欄回應、runtime validator、分頁、型別守衛、GET/POST/PUT/DELETE、Abort及安全錯誤訊息；只接受0000/E數字碼與+08:00 timestamp，拒絕語意錯誤碼；存在import.meta.env耦合；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=apiclient`；原分類 `F`；具名輸入 F → api-client。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0094｜auth-session
 
@@ -1275,6 +1466,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留有效登入與Session整合」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：auth-session；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_WITH_HOLDS`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/auth-session.ts)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/AuthProvider.tsx)；[固定證據 3](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/LoginPage.tsx)。Login/CurrentUser/記憶體Bearer/HttpOnlyRefresh/CSRF/401一次重試/403權限重載/登出確認/跨分頁WebLocks；預設未啟用；依賴既有UPMS API；Secure Context WebLocks不支援時拒絕；非SSO服務；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=authsession`；原分類 `F`；具名輸入 F → auth-session。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0095｜rbac
 
@@ -1287,6 +1480,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一畫面權限展示而不擴權」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：rbac；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_UI_ONLY`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/PermissionProvider.tsx)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/PermissionGuard.tsx)；[固定證據 3](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/use-permission.ts)。hasPermission/Any/All、未載入與未知權限預設拒絕、精確p_action_resource比對；前端Guard不替代後端授權；語意與UPMS契約需相容驗證；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=rbac`；原分類 `F`；具名輸入 F → rbac。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0096｜ui
 
@@ -1299,6 +1494,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低重複UI與可存取性缺陷」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：ui；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_COMPONENT_AND_NARROW_USER_ADAPTER`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/crud/StandardCrudPage.tsx)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/auth-session.ts)；[固定證據 3](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/UserManagementPage.tsx)。查詢/分頁/排序/載入/空/錯誤/重試/權限按鈕；Users查詢建立名稱更新與密碼Step-up軟停用；匯出/刪除等通用按鈕不代表後端API存在；Users無啟用、硬刪除或匯出API；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=ui`；原分類 `F`；具名輸入 F → ui。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0097｜admin-shell
 
@@ -1311,6 +1508,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留後台有效框架與降低重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：CRUD、Layout、admin-shell；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_COMPONENT_STATIC_NAV`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/layout/AdminLayout.tsx)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/IdentityConsole.tsx)。可收合sidebar、行動drawer、focus trap/Escape、breadcrumb/header actions/navItems注入；沒有router套件、動態選單API、menu管理CRUD或後端menu服務；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=adminshell`；原分類 `F,原Master既有能力保留`；具名輸入 F → admin-shell、原Master既有能力保留 → CRUD、原Master既有能力保留 → Layout。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0098｜i18n / Localization
 
@@ -1323,6 +1522,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中語系邊界並降低硬編碼」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Localization、i18n；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `NOT_IMPLEMENTED`：未提供路徑。需明確i18n最小契約與驗收，沒有現成實作（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=i18n`；原分類 `F,G`；具名輸入 F → i18n、G → Localization。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0099｜Forms
 
@@ -1335,6 +1536,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「重用可存取的輸入錯誤互動」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Forms；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_COMPONENT_AND_NARROW_USER_ADAPTER`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/crud/StandardCrudPage.tsx)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/auth-session.ts)；[固定證據 3](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/UserManagementPage.tsx)。查詢/分頁/排序/載入/空/錯誤/重試/權限按鈕；Users查詢建立名稱更新與密碼Step-up軟停用；匯出/刪除等通用按鈕不代表後端API存在；Users無啟用、硬刪除或匯出API；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=forms`；原分類 `F`；具名輸入 F → Forms。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0100｜Data Table
 
@@ -1347,6 +1550,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低列表互動重複與契約漂移」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Data Table；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED_COMPONENT_AND_NARROW_USER_ADAPTER`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/crud/StandardCrudPage.tsx)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/auth-session.ts)；[固定證據 3](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/UserManagementPage.tsx)。查詢/分頁/排序/載入/空/錯誤/重試/權限按鈕；Users查詢建立名稱更新與密碼Step-up軟停用；匯出/刪除等通用按鈕不代表後端API存在；Users無啟用、硬刪除或匯出API；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=datatable`；原分類 `F`；具名輸入 F → Data Table。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0101｜Charts
 
@@ -1359,6 +1564,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在有需求時重用呈現層」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Charts；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=charts`；原分類 `F`；具名輸入 F → Charts。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0102｜Upload
 
@@ -1371,6 +1578,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「統一上傳互動而保留服務端防線」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Upload；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=upload`；原分類 `F`；具名輸入 F → Upload。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0103｜Feedback
 
@@ -1383,6 +1592,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「一致可存取的狀態回饋」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Feedback；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=feedback`；原分類 `F`；具名輸入 F → Feedback。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0104｜Hooks
 
@@ -1395,6 +1606,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「只對實證重複行為降低樣板」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Hooks；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=hooks`；原分類 `F`；具名輸入 F → Hooks。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0105｜Utils
 
@@ -1407,6 +1620,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「有限重用且避免工具包膨脹」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Utils；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=utils`；原分類 `F`；具名輸入 F → Utils。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=L`、`indicativePersonHoursPerMonth=[0.5, 2]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0106｜Print
 
@@ -1419,6 +1634,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少文件與UI列印差異」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Print；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=print`；原分類 `F,G`；具名輸入 F → Print、G → Print。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0107｜Config
 
@@ -1431,6 +1648,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低配置漂移與秘密誤曝」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Config；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=config`；原分類 `F`；具名輸入 F → Config。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0108｜Dictionary
 
@@ -1444,6 +1663,8 @@ indexable: true
 - Alias／輸入覆蓋：CodeLabel / Enum Dictionary、Dictionary；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `LEGACY_IMPLEMENTED_NEW_DEV_ABSENT`：[固定證據 1](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java)；[固定證據 2](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java)；[固定證據 3](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java)；[固定證據 4](https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java)。DTO/consumer tests are not a formal Dictionary service/provider or approved unknown-type policy.（僅繼承來源紀錄，本次未重測。）
 - 原共享來源紀錄 `IMPLEMENTED_CACHE_ADAPTER_CONTRACT_PENDING`：[固定證據 1](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/dictionary/DictionaryProvider.tsx)；[固定證據 2](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/dictionary/dictionary-cache.ts)；[固定證據 3](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/dictionary/dictionary-adapter.ts)；[固定證據 4](https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/IdentityConsole.tsx)。批次字典Adapter、30分鐘TTL、併發合併、失效重載、依User/Tenant/Membership/Org/Permissions隔離；舊預設POST dictionaries/batch adapter存在；IdentityConsole明確注入pendingAdapter，正式service未確認；僅既有app內能力，不代表目標獨立package／通用擴張已完成。（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=dictionary`；原分類 `F`；具名輸入 F → Dictionary。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0109｜Feature Flag
 
@@ -1456,6 +1677,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「控制已核准功能呈現風險」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Feature Flag；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=featureflag`；原分類 `F`；具名輸入 F → Feature Flag。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0110｜Announcement
 
@@ -1468,6 +1691,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「有重用需求時降低公告UI重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Announcement；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=announcement`；原分類 `F`；具名輸入 F → Announcement。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0111｜Preference
 
@@ -1480,6 +1705,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「可替換的偏好呈現與保存邊界」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Preference；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=preference`；原分類 `F`；具名輸入 F → Preference。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0112｜Menu
 
@@ -1492,6 +1719,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留動態選單與導覽框架」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Menu；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `NOT_IMPLEMENTED_BEYOND_STATIC_NAV`：未提供路徑。dynamic menu、menu CRUD、權限樹服務未實作（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=menu`；原分類 `F`；具名輸入 F → Menu。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0113｜Job
 
@@ -1504,6 +1733,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「集中操作介面而不新增任務服務」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Job；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `NOT_IMPLEMENTED`：未提供路徑。沒有Job backend/frontend console，不能列保留已實作能力（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=jobconsole`；原分類 `F`；具名輸入 F → Job。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0114｜Health
 
@@ -1516,6 +1747,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「提供低敏感運作狀態」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Health；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=health`；原分類 `F`；具名輸入 F → Health。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0115｜Export Center
 
@@ -1528,6 +1761,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「重用安全匯出操作體驗」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Export Center；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=exportcenter`；原分類 `F`；具名輸入 F → Export Center。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0116｜Maintenance
 
@@ -1540,6 +1775,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「改善受控運維可見性與操作防誤」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Maintenance；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=maintenance`；原分類 `F`；具名輸入 F → Maintenance。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0117｜Dashboard
 
@@ -1552,6 +1789,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「共用布局和呈現而保留業務指標」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Dashboard；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=dashboard`；原分類 `F`；具名輸入 F → Dashboard。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0118｜Excel
 
@@ -1564,6 +1803,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「有實證時共用安全試算表處理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Excel；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=excel`；原分類 `G`；具名輸入 G → Excel。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0119｜PDF
 
@@ -1576,6 +1817,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低PDF包裝與安全處理重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：PDF；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=pdf`；原分類 `G`；具名輸入 G → PDF。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0120｜CSV
 
@@ -1588,6 +1831,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「一致格式邊界與匯出防護」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：CSV；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=csv`；原分類 `G`；具名輸入 G → CSV。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0121｜Template
 
@@ -1600,6 +1845,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在有重用時降低輸出模板漂移」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Template；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=template`；原分類 `G`；具名輸入 G → Template。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0122｜Barcode
 
@@ -1612,6 +1859,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「避免條碼格式重複與不相容」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Barcode；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=barcode`；原分類 `G`；具名輸入 G → Barcode。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0123｜Label
 
@@ -1624,6 +1873,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「共用輸出技術而保留標籤業務」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Label；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=label`；原分類 `G`；具名輸入 G → Label。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0124｜Image
 
@@ -1636,6 +1887,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低影像處理資源與隱私風險」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Image；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=image`；原分類 `G`；具名輸入 G → Image。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0125｜Watermark
 
@@ -1648,6 +1901,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低非必要敏感浮水印實作」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Watermark；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=watermark`；原分類 `G`；具名輸入 G → Watermark。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0126｜Document Validation
 
@@ -1660,6 +1915,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「共用輸入防線而明列驗證限制」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Document Validation；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=documentvalidation`；原分類 `G`；具名輸入 G → Document Validation。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0127｜Taiwan Calendar / Holiday
 
@@ -1672,6 +1929,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「避免各案維護不同年度假日資料」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Holiday、台灣 Calendar；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=calendar`；原分類 `G`；具名輸入 G → 台灣 Calendar、G → Holiday。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0128｜Taiwan Address
 
@@ -1684,6 +1943,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「降低在地格式及版本資料重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：台灣 Address；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=address`；原分類 `G`；具名輸入 G → 台灣 Address。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0129｜Currency
 
@@ -1696,6 +1957,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「防止浮點與金額格式漂移」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：台灣 Currency；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=currency`；原分類 `G`；具名輸入 G → 台灣 Currency。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=M`、`indicativePersonHoursPerMonth=[2, 6]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0130｜Taiwan Invoice
 
@@ -1708,6 +1971,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在實證與法遵確認後共用發票邊界」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：台灣 Invoice；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=invoice`；原分類 `G`；具名輸入 G → 台灣 Invoice。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0131｜Taiwan Tax
 
@@ -1720,6 +1985,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「減少重複精度與版本管理」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Tax；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=tax`；原分類 `G`；具名輸入 G → Tax。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0132｜Taiwan Bank
 
@@ -1732,6 +1999,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「標準化有限格式而保留金融責任」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Bank；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=bank`；原分類 `G`；具名輸入 G → Bank。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0133｜Taiwan Logistics
 
@@ -1744,6 +2013,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在多產品同Provider需求下隔離供應商」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Logistics；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=logistics`；原分類 `G`；具名輸入 G → Logistics。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0134｜Commerce
 
@@ -1757,6 +2028,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「只有規模證實後減少同業重複」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Commerce；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=commerce`；原分類 `H`；具名輸入 H → Commerce。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0135｜Food Ordering
 
@@ -1769,6 +2042,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「在第三案成立後整理重複行業機制」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Food Ordering；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=foodordering`；原分類 `H`；具名輸入 H → Food Ordering。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0136｜Transport
 
@@ -1781,6 +2056,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「避免技術底座與運輸領域混雜」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Transport；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=transport`；原分類 `H`；具名輸入 H → Transport。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0137｜Membership
 
@@ -1793,6 +2070,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「有證據後重用會員領域而非污染身份底座」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Membership；同義輸入不增加 Artifact。
 - 實際重用證據：本卡原來源未提供可成立的共享實作固定路徑／三案證明，保留未核實，不能當不存在或三振通過。
+- 原資料鍵與歷史映射：`key=membership`；原分類 `H`；具名輸入 H → Membership。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=VH`、`indicativePersonHoursPerMonth=[12, 32]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0138｜Identity Membership
 
@@ -1805,6 +2084,8 @@ indexable: true
 - 維護、抽離及退場：第 2 節全部適用；預期效益僅假設「保留原有效身份能力」，實際效益及維護成本未量測。
 - Alias／輸入覆蓋：Identity Membership、UPMS Tenant Membership；同義輸入不增加 Artifact。
 - 原共享來源紀錄 `IMPLEMENTED`：[固定證據 1](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java)；[固定證據 2](https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql)。User↔Tenant membership, authorization_version, organization and roles; preserve even if not separately listed by new target modules.（僅繼承來源紀錄，本次未重測。）
+- 原資料鍵與歷史映射：`key=identitymembership`；原分類 `EXISTING_RETENTION`；具名輸入 EXISTING_RETENTION → Identity Membership。歷史分類不是新的工程模組。
+- 原來源維護假設（非實際）：PR #103固定來源之 `maintenanceCost.band=H`、`indicativePersonHoursPerMonth=[6, 16]`；低信心穩定後月維護容量假設，非初次實作估工、非實際投入、非現金成本、非預算或工程授權，不與其他能力機械加總。
 
 ### SFC-0139｜CRM（本次新增戰略候選）
 

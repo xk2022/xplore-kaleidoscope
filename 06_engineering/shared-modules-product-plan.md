@@ -3,12 +3,17 @@ id: XK-DOC-0074
 kind: document
 title: 共用模組拆解與公司化產品規劃（定案版）
 status: confirmed
-version: "1.0"
+version: "1.3"
 source: "XK 系統架構部 2026-12-13 草案（Stage 4 專案前後端共用模組拆解）；董事長 2026-12-13 5/5 關鍵取捨拍板（經 XK SYSTEM 總經理轉達）"
 decision:
   - XK-DEC-0012
   - XK-DEC-0008
+  - XK-DEC-0013
+  - XK-DEC-0014
 related:
+  - XK-DOC-0078
+  - XK-DOC-0079
+  - XK-DOC-0080
   - XK-DOC-0066
   - XK-DOC-0071
   - XK-DOC-0072
@@ -17,13 +22,25 @@ related:
   - XK-DOC-0040
   - XK-DOC-0023
 publication_status: candidate
+revision_status: pending
+management_decision_status: "2026-12-14 Q1=A／Q2=A／Q3=A／Q4=A 已確認；非最終Head合併核准"
 recorded_at: "2026-12-13T11:23:27+08:00"
-effective_when: "doc/shared-modules-adr-and-final-plan PR 取得董事長核准並以標準雙父節點 --merge 實際合併 main、完成遠端讀回後生效；以真實 merged_at（Asia/Taipei）記錄"
+effective_when: "本次沿用XKS-2026-0009之PR104整合候選取得適用獨立QA/Security、董事長最終精確Head核准、標準雙父節點Merge Commit合併main與遠端SHA/Tree讀回後方生效；不預設PR103/brain32須全部合併；歷史PR90缺證不補認"
 visibility: internal
 indexable: true
 ---
 
 # 共用模組拆解與公司化產品規劃（定案版）
+
+> **本次管理確認與發布界線（2026-12-14）**：董事長Q1＝A核准Foundation → Module → Product；Q2＝A核准長期Core／Identity／Admin／Storefront／Integration／Testing六大Foundation、現階段維持三核心Repo，全面改名另案；Q3＝A核准139項能力唯一由DOC0080管理；Q4＝A核准協調PR #104／#103／brain #32、保留有效成果且不重複建設。上述是戰略內容及候選協調授權，**不是最終Head SHA合併核准，不含工程、改名或發布操作**。本輪只做文件與架構安全覆核、候選整合及遠端保存，不自行合併任何公司main，新增現金支出NT$0。
+>
+> **歷史／當前閱讀界線**：本整合候選以PR #103固定Head的§0～7、§9～10為有效內容基底，保留原始分析、工程設計、估算、失敗與缺證；歷史「本次」「本PR」「Phase」「已完成」按原記錄日期解讀，不視為本輪執行結果。§8已依Q3遷出逐項資料，§11承接PR #104長期架構與命名遷移規劃。原管理決策、未解契約／來源／安全hold與工程停止點未因整合解除；正式覆核與精確SHA核准狀態依本輪最終驗收紀錄，不沿用舊Head評論。
+
+> **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
+
+> **本次適用界線**（原Master首輪，另見本輪擴充附錄）：下文保留 2026-12-13 歷史規劃及當時 Phase／Step 名稱。本次 Phase 0～6 依 DEC-0013 與 DOC-0071；只用既有 BASE／UPMS／ADM 三庫，不開庫、不搬產品碼。既有有效三庫能力須盤點保留，全面重構非刪除重寫。L1 可先完成隔離工程與本機驗收，產品導入、xk-ops-template、SM-005遠端發布及RMP實戰另案。§7.1 原待修 DOC0040／0066／0071／0069 在本次候選修訂，未合併前不得稱已生效；LeadFlow／RMP先後仍依§7.2第1項待核示，不以該表「改由RMP首驗」自行取消LeadFlow。
+
+> **DEC-0012 生效證據**：PR #90 已核准並實際合併，但 publication_status 仍 candidate，歷史 QA／Security 與讀回時刻缺證；本次只如實登記（見 DOC0072 Phase0），不追認其Gate，也不將本文件自動改為 effective。
 
 > **文件性質**：首席軟體架構師（Chief Software Architect）規劃書**定案版**，已納入董事長 2026-12-13 的 5/5 拍板（第 5 章）；決策依據與取捨詳見正式 ADR [XK-DEC-0012](../10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md)。
 > **撰寫單位**：XK 系統架構部｜**定案日期**：2026-12-13（Asia/Taipei）｜**狀態**：候選（待董事長核准並合併 main 後生效）
@@ -530,13 +547,106 @@ Step 3 僅需 Step 1 的回應／錯誤碼契約與 Step 2 的權限碼契約**�
 
 本文件已以正則與人工複檢：零真實個資、零憑證／密碼／Token／API Key、零金額類商務敏感資料、零特定雇主或客戶敏感名稱、零禁用工具字眼、零簡體異體字。檢查結果：**0 命中**（自檢命令與結果見 PR 說明）。
 
+## 8. Capability Catalog 權威責任遷移（2026-12-14 管理決策 Q3＝A）
+
+董事長已核准 **139 項 Capability 統一由 [Shared Capability Catalog（XK-DOC-0080）](shared-capability-catalog.md) 管理**。本文件只保留底座／產品化設計、Master 工程關係、獨立治理條文與必要摘要；不再維護完整能力索引、逐項原始 JSON 或第二份機器可讀目錄。原 SFC-0001～0138 與148具名歷史映射完整遷入同一 Catalog，CRM 為 SFC-0139，原 ID 不重編不重用。Catalog 是技術資產管理目錄，不是139項立即開發工單。
+
+原完整資料固定保留於 [PR #103 Head 70b5800 的 DOC0074 §8](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md#8-shared-capability-catalog唯一能力資料權威候選)，作歷史唯讀來源，不再當本候選另一個可編輯權威。原 `SHARED_CAPABILITY_CATALOG_BEGIN/END` 資料區、§8.1全量表、§8.2衍生覆蓋數與§8.3 canonical JSON 在本整合候選移出；資料欄位／alias／證據／成熟度與數值驗收由DOC0080負責，不刪除原固定Commit。
+
+權威責任分工維持：DOC0066定頂層責任／ADMIN上限，DOC0071定工程驗收規則，DOC0072存固定來源實證，DOC0069存同一Master任務與停止點，DOC0080存逐項能力管理資料。本章遷出不刪除其他章具有獨立規範責任的8／3／9範圍、契約／相容／資料隔離與停損條文，也不將資料權威遷移擴成新工程授權。
+
+名稱相同不必然責任相同；跨後端／前端／在地化仍以adapter或子責任表示，資料授權、租戶及分發邊界須獨立驗。生命週期、三振證據、工程授權與封裝候選分開判定；Owner或落點待決不能自行建庫，也不把Notify／OSS／Report／Import／Workflow為湊數塞入BASE。全量規劃不擴DEC0012限縮例外、不新增Artifact／Repo／第三方依賴、不補認Build／安全／穩定發布。
+
+PR #104本整合候選一併承接原PR #103有效治理／工程文件及ADR0013之Catalog引用責任；PR #103本身尚未合併、分支不改不關。腦庫PR #32仍未取得有效外部整合基線，現階段只保留其固定歷史來源與最小引用候選，不因本章擅自推送；腦庫更新是否為發布必要依賴依實際責任判定，不預設三PR必須全數合併。
+
+## 9. 三庫最終架構候選與能力遷移界線
+
+本節是送董事長審閱的V2架構候選，仍非已實作或已穩定聲明；完整驗收契約以DOC0071為唯一工程規範。實際dev與封存／未合併工程的SHA／Tree和保留矩陣見DOC0072。本輪必要只讀盤點不能代替未執行的Build、相容或產品UAT。
+
+| Repo | 固定目標封裝 | 依賴與隔離 | 遷移判定 |
+| --- | --- | --- | --- |
+| BASE | com.xk；xk-bom、contract、web、persistence、datasource-tls、security、pii、audit | Contract純Java；BOM僅版本管理、不runtime；框架功能可選Auto-configuration、公開API／SPI分離；無產品反向依賴 | 同時保留當前Contract與legacy有效來源，不能因新dev有測試就刪舊契約；其餘空殼不算功能完成，新增候選不增加artifact |
+| UPMS | com.xk；core、starter、tenant（選配） | core依base-contract與公開SPI；starter裝配合法實作；單租戶預設，tenant選用／FORCE RLS；不依ADM、不部署SSO服務 | dev文件樹不等於無能力；有效未合併線與隔離PoC逐一保留、比較與遷移。Group／Department若只有規劃不能新增未確認功能 |
+| ADM | frontend/packages原九個@xk-system/*；apps/playground | npm Workspaces；server-safe與browser-only入口；api-client／tokens可獨立消費，React宿主依賴合理peer；playground合成隔離不部署 | 既有登入／Session／RBAC／CRUD／Layout／Dictionary逐項保留；app打包≠library封裝；字典服務待契約者不虛構後端 |
+
+```mermaid
+flowchart LR
+  BW[base-web] --> BC[base-contract / pure Java]
+  BP[base-persistence] --> BC
+  BS[base-security] --> BC
+  BT[base-datasource-tls] --> BC
+  BPI[base-pii] --> BC
+  BA[base-audit] --> BC
+  UC[upms-core / API SPI] --> BC
+  US[upms-starter / assembly] --> UC
+  UT[upms-tenant / opt-in] --> UC
+  US -. optional base adapters .-> BS
+  US -. optional TLS adapter .-> BT
+  UT -. persistence SPI .-> BP
+  SH[admin-shell] --> UI[ui]
+  UI --> DT[design-tokens]
+  SH --> RB[rbac]
+  SH --> I18[i18n]
+  SH --> AS[auth-session]
+  AS --> API[api-client]
+  PG[isolated playground] --> SH
+```
+
+箭頭表示候選依賴方向，實際圖需工程解析驗證，不能當現況。跨語言HTTP契約以JSON／型別回放連接，ADM不runtime依賴Java artifact。RBAC策略及租戶Data Scope由產品／後端判定，前端Guard只控制體驗。tsconfig／eslint-config為工具型dev依賴，BOM為版本型管理，不是執行期服務；不得用BOM引入未選功能。BASE不以`${project.version}`把UPMS固定到BASE版本，跨庫以明確版本／相容矩陣管理；目前BOM耦合須工程遷移，不能只改文件宣稱解除。
+
+### 9.1 重大相容差異與停止條件
+
+| 差異 | 目前只讀證據 | 必要處理 |
+| --- | --- | --- |
+| 成功碼 | BASE新Contract／RMP測試用SUCCESS；DOC0040與ADM實作／legacy用0000 | 原Master四欄位及已生效契約維持，凍結雙向映射／版本相容與Consumer回放後才遷移；未授權前不改產品、不直接強推SUCCESS或刪舊測試 |
+| 錯誤格式 | BASE Problem十欄與舊四欄位錯誤信封不同；ADM validator只接0000或E四碼 | 語意錯誤碼與格式是兩個不同breaking風險；明列API／型別／HTTP／JSON字段相容矩陣，必要產品契約改動另案核准 |
+| 分頁 | 新page／size／totalElements及0-based與原page／pageSize／total等1-based不同 | 不以相似DTO名視相容；升版、adapter與完整正反例／邊界驗收，產品不得未授權切換 |
+| 能力／來源 | BASE legacy／UPMS未合併來源／ADM歷史Squash造成ancestry差異 | 按Tree與逐能力比對，保留原ref及測試。合併狀態不自動證明行為等效或授權可複用 |
+| 安全與法律 | BASE受管JDBC版本公告、UPMS已有HIGH及分發hold、來源LICENSE缺口 | 每庫解析適用性／修補／合法分發證據；重構、BOM升版文字或direct OSV空結果不自動解除hold |
+
+## 10. 工時、成本、風險與長期路線
+
+以下為未來工程工作量估算區間（person-hours），不是已投入、報價或交期承諾；並行代理wall-clock不等於人工工時，未追蹤部分標UNKNOWN。已授權本輪讀取起始顯式時間2026-12-14T14:23:03Z，結束觀察點另記PR；模型帳務／人工監督時數不可見，UNKNOWN。新增現金NT$0，未採購或啟用外部服務。
+
+| 工作包 | 估計person-hours | 不確定性與前置 |
+| --- | ---: | --- |
+| 正式治理覆核與候選補證 | 6～12 | QA／Security工具角色裁定、Required Checks／保護或有限補償、董事長精確Head核准 |
+| BASE原核准範圍重整 | 40～80 | 雙契約／分頁遷移、legacy能力、非Contract六模組實作深度與JDBC修補 |
+| UPMS原核准範圍重整 | 64～120 | 未合併有效能力、RLS、來源法律hold與Session／Credential回歸 |
+| ADM原九套件工程化 | 56～104 | app轉library、型別／exports／peer、舊數字錯誤碼及CRUD／字典相容 |
+| 三庫Consumer與完整驗收 | 48～88 | 真實PG TLS／RLS環境、乾淨依賴、Migration與跨模式回歸；不含產品UAT |
+| 本機封裝與固定快照準備 | 16～32 | 產物／來源manifest、SBOM／Lock、文件及授權分發；不含Registry或release |
+| 原Master工程合計（含治理） | 230～436 | 只作容量規劃；來源／介面或法律未決可能增加重評，不能先承諾交期 |
+| 16優先項進一步需求／PoC規格深化（非實作） | 每項2～6；共32～96 | 逐項另確認範圍，不把16項直接納入已核准工程或合計隱性加碼 |
+
+新增候選實作未估工，需三振、責任、合法來源、具體驗收及工程授權後逐項估；不能把完整Catalog候選乘固定時數當實作承諾。Catalog內維護成本是相對量級與估算，非實測ROI；需產品採用後用缺陷／升版／工時證據校正。
+
+| 風險 | 影響 | 控制／最小決策 |
+| --- | --- | --- |
+| 新舊API／分頁／錯誤契約漂移 | 重大破壞，原高測試數不代表消費相容 | 凍結能力矩陣與雙向Consumer回放；必要契約取捨另決策 |
+| UPMS有效工程不在dev | 只看dev將遺失Identity等能力 | 固定所有有效候選與封存Tree，不覆蓋或淘汰未判定來源 |
+| JDBC及既有安全hold | 隔離／身份風險，不得以分數抵銷 | 實際依賴與公告、有效修補／控制及覆核；未解除阻擋適用整合／發布 |
+| License／客戶共用碼複用權未知 | 分發／抽離受阻 | 只讀需求證據不等於授權複製；管理者提供合約／LICENSE依據 |
+| Catalog被誤作實作清單 | 空模組、責任膨脹與新外部成本 | 六類狀態、工程授權分欄、8／3／9與七模組不變；新責任另核 |
+| 官方依賴可取得但未乾淨Build | false PASS／重複框架 | 版本、維護、授權、transitive／公告與Build分欄；本輪NOT_RUN |
+
+### 10.1 Phase7路線圖判讀
+
+- 已存在能力：以DOC0072固定來源程式／測試路徑與Catalog具體evidence成立者為準；可能仍帶hold，不稱穩定。
+- 本輪核准重構能力：原8／3／9的既有有效責任，不擴充客戶業務能力；先處理契約、JDBC／TLS、安全與分發。
+- 下一階段可抽離能力：三案實質重用及封裝價值成立者仍需工程核准；本輪未補認第三案draft需求為正式。
+- 待三振：所有缺第三個獨立合格需求／實作證據的能力，保持DESIGN_ONLY或APPROVAL_REQUIRED，不建空殼。
+- 不宜自建：自創加密、通用完整workflow引擎、為規劃引入事件broker／分散式cache等無需求框架；優先標準技術／既有實作。
+- 第三方直用：JavaTime／JCA、JakartaValidation、PG約束／鎖等，在正式依賴治理與宿主適用證據內採用，不為每功能包一層新artifact。
+- 需額外決策：新Repo／頂層責任、16項新增工程、來源複用權、重大契約取捨、覆核工具角色、產品首驗順序。Catalog lifecycle／授權欄為逐項清單，不另建平行任務體系。
+
 ---
 
 <a id="三階段戰略技術設計候選2026-12-14"></a>
 
 ## 11. 三階段技術資產與產業產品化架構整合（V1.0 候選）
 
-本章為 2026-12-14 三階段戰略之技術設計候選，保留 main 原第 0～7 章；第 8～10 章編號預留給 PR #103 固定候選，僅以固定來源引用並存，不表示該 PR 已合併；不改寫原核准、失敗、工程或合併紀錄。公司方向由 [戰略主文件](../04_products/product-development-strategy.md) 維護，產品線由 [產業路線](../04_products/industry-product-roadmap.md) 維護，能力資料由 [Shared Capability Catalog](shared-capability-catalog.md) 維護，任務與實際停止點由 [工程路線](shared-module-roadmap.md) 維護。本章不另定報價、角色授權或驗收制度。
+本章為 2026-12-14 三階段戰略之技術設計候選；本輪在PR #104承接原PR #103的有效§0～7及§9～10，§8依管理決策Q3改為DOC0080唯一目錄引用。不改寫原核准、失敗、工程或合併紀錄，也不表示原PR #103已合併。公司方向由 [戰略主文件](../04_products/product-development-strategy.md) 維護，產品線由 [產業路線](../04_products/industry-product-roadmap.md) 維護，能力資料由 [Shared Capability Catalog](shared-capability-catalog.md) 維護，任務與實際停止點由 [工程路線](shared-module-roadmap.md) 維護。本章不另定報價、角色授權或驗收制度。
 
 ### 11.1 決策、候選與工程授權分開判讀
 
@@ -544,7 +654,7 @@ Step 3 僅需 Step 1 的回應／錯誤碼契約與 Step 2 的權限碼契約**�
 | --- | --- | --- |
 | 既有正式規範 | DOC0066／0071 之底座優先、三振法則、ADMIN 核心 3＋擴充 4 上限、單租戶優先、產品獨立部署；DOC0046／0068 之分級寫入、持久化與 V9 品質要求 | 持續適用；同議題後續決策須依真實合併、覆核及生效條件查證，不只看 `status` |
 | 已確認管理方向 | 原備案所載 V2.0 三庫全面重構、完整八分支 Library 語意、庫內統一／跨庫獨立版本；完整能力目錄及 16 項優先評估；三庫 Foundation 全面命名重整方向 | 保留；V2.0 Master／Enterprise 原候選依 PR #103 固定 Head `70b580090ef21a49b9b569c19afd51f67e3cc9a0` 及 ADR0013 引用，不冒稱已合併或本次取得工程開工令 |
-| 本次新增戰略候選 | 六大 Foundation、A0～A4 目標分類、`xk-module-*`／`xk-product-*`、產業產品組裝、完整命名映射與遷移策略 | 待正式文件 PR 覆核及董事長核准，不自動取代 DOC0049 或開立新庫 |
+| 已確認戰略內容／仍待精確發布驗收 | Q1＝A三階段、Q2＝A六大Foundation現階段三庫、Q3＝A139項Catalog唯一、Q4＝A三PR協調；A0～A4對照、`xk-module-*`／`xk-product-*`與完整命名映射仍為配套設計候選 | 管理確認已落文，不重問四題；正式文件仍待適用獨立覆核與董事長最終Head核准，不自動取代DOC0049、開庫、改名或啟動工程 |
 | 工程另案 | 實際改名、三庫改碼、產品採用、Registry、release、正式 Tag、外部整合或部署 | 本次全部未執行；不能因文件完成或候選合併推定所有工程與發布已獲授權 |
 
 原備案完整保留於 [2026-12-14 公司記憶](../20_memory/01_COMPANY/foundation-to-product-three-stage-plan-2026-12-14.md)。原 Master Q1=B、Q2=A、Q3=A、Q4=B 與擴充 E-Q1=C、16 項優先評估不是兩組互相取代的 Q1。治理生效與實際工程仍依原候選之停止條件及本次文件限定範圍判定。
@@ -564,7 +674,7 @@ Storefront、Integration、Testing 必須同時具備可追溯重用證據、清
 
 ### 11.3 A0～A4 目標架構與既有層級對照
 
-為避免與既有架構 L0～L3 及工程品質 L0～L4 混淆，本戰略使用 **A（Architecture）分類**；A0～A4 均為目標候選，不能在規格中省略前綴。
+為避免與既有架構 L0～L3 及工程品質 L0～L4 混淆，本戰略使用 **A（Architecture）分類**；A0～A4為區分架構與品質驗收的目標分類設計候選，不能在規格中省略前綴。
 
 | 本戰略分類 | 目標責任 | 舊架構對照（DOC0074／0075） | 品質層級關係 |
 | --- | --- | --- | --- |
@@ -683,4 +793,4 @@ Golden Path 為三庫組裝的隔離合成 Consumer，置於未來已授權工�
 
 治理未生效、未取得相應工程授權、合法來源不明、能力遺失風險、重大契約破壞、隔離失敗、適用 HIGH／CRITICAL、必要證據或強制檢查缺失，均停止受影響採用／整合／穩定宣告／發布。原 DEC0012「RMP 因 L1 缺陷連續兩次 GATE 退回或 HIGH 以上即凍結後續抽離」停損保留；安全保存與其他無依賴的唯讀規劃按原授權繼續。本次沒有解除任何既有安全、法律、合約或發布 hold。
 
-本次能力正文唯一遷出候選：PR #103 固定 Head 的 DOC0074 §8 及其附錄資料，合併協調時須改為 [DOC0080](shared-capability-catalog.md) 引用；原固定 Head 作歷史來源保留；原 ADR0013 與 PR #103／brain #32 路由內仍稱 DOC0074 是 Catalog 唯一權威之處須同步改為 DOC0080 引用，只遷目錄責任、不改原 Master 管理決策。PR #103 尚未合併，本次不複製其 §8～10 全文；其完整 V2 Master 與 Enterprise 治理／工程紀錄請查 [固定原文件](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md)。兩 PR 未完成交疊差異重審前，不得直接依序合併造成雙份目錄或內容遺失。
+本次已依Q3完成候選內容的目錄責任遷出：§8改為 [DOC0080](shared-capability-catalog.md) 唯一引用，不保留全量清單／JSON副本；原固定Head保留歷史。原ADR0013及本候選路由須對齊同一權威，只遷目錄責任、不改原Master管理決策。PR #103與brain #32原分支不改、不關、不合併；後續如欲合併其剩餘差異，須對新Base／Head／Tree逐段重審，不能把本候選與兩舊PR直接依序合併，造成重複或舊條文回填。
