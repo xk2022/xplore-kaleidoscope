@@ -3,7 +3,9 @@ id: XK-DOC-0072
 kind: document
 title: 共用模組 Repository 盤點
 status: confirmed
-version: "1.3"
+version: "1.4"
+publication_status: candidate_update
+publication_approval_status: awaiting_final_head_approval
 source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）"
 decision:
   - XK-DEC-0008
@@ -1922,3 +1924,52 @@ brain外部基線保留 **UNKNOWN／INTEGRATION_NOT_VERIFIED／BLOCKED**。本�
 3. brain自己的外部基線及更新後Head覆核維持獨立待辦；不以純引用身份補PASS，也不機械阻擋已無實際必要依賴的主庫正文。
 
 產品工程、合法複用／分發、既有HIGH、Build／傳遞SCA、RMP／LeadFlow真實首驗、Registry／release／部署等原hold未被此來源查核解除。未重新驗全部163 URL的實際產品程式或runtime；本輪驗的是固定來源承接與責任分工。後續Base／Head改變時，本報告不可直接當新候選正式驗收。
+
+
+<a id="bc-document-review-2026-12-14"></a>
+## BC｜文件覆核載體治理與 PR104 限期控制（2026-12-14）
+
+本節為最新管理指令的執行紀錄；前述 FINAL-REVIEW／探測失敗／NOT_RUN 均按其時間與當時條件保留，不能直接當成永久公司條文。董事長直接核准 B 長期治理優化與 C 本案限期文件覆核控制，來源為[管理指令轉錄](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387)。轉錄者是執行者，並非董事長帳號簽署、正式 Reviewer 結果或最終 Head SHA 合併核准。
+
+### 最小規範衝突與適用矩陣
+
+| 項目 | 正式來源與原文依據 | 精準適用及本次處置 |
+| --- | --- | --- |
+| 獨立角色／非自審 | DOC0046 §1.3：「覆核角色與撰寫角色隔離、非自審」；brain QA_AGENT §紅線1：「不得覆核自己撰寫的 PR」；SECURITY_AGENT §紅線3：「不得審查自己參與設計之系統模組」 | 不可豁免。原起草者 `/root` 不作正式 Reviewer；QA／Security 各由未參與起草的新角色獨立判定。 |
+| 上下文與任務隔離 | brain QUALITY_GATES §三：「凍結版 PRD 規格」「實際產出」「編譯測試日誌」，「不傳遞開發者的主觀辯解」 | 新任務不繼承起草對話；只傳凍結要求、實際固定來源、實測證據。不以起草者判定代替覆核。 |
+| 可變受測工作區 | 本輪 BC Phase B／F：受測候選唯讀、不共用可變受測工作區、有可辨識獨立執行紀錄 | 只從 GitHub 完整 Commit SHA 讀取不可變 blob；覆核不得讀寫本地候選或修改受測檔。共享唯讀來源不等於共享可變候選。獨立對話本身不足以證明獨立。 |
+| Docker／namespace／獨立 OS | 現行 DOC0046 §1.3、QA_AGENT／SECURITY_AGENT、QUALITY_GATES 無「所有純文件必須獨立 OS」條款；brain AI_SYSTEM_OPS §三要求「開發與測試指令僅限在隔離之本地或測試沙盒環境執行」 | 前輪額外執行環境條件與失敗探測是歷史事實，不擴張為純文件永久規範。本輪 C 允許符合條件的獨立 AI 任務／對話；不重新探測舊 Docker／namespace／sandbox，不執行產品開發／測試指令。 |
+| Codex 禁限 | brain QA_AGENT §紅線5、SECURITY_AGENT §紅線8：「本角色禁用 Codex」；AI_SYSTEM_OPS §三僅 DEVELOPER 可用 | 永久政策不變；本案以董事長 AB 與本輪 BC／C 的直接、特定、限期工具例外為依據，不以尚未合併的長期 B 候選解禁。 |
+| 管理裁示與候選效力 | brain CORPORATE_CHARTER：董事長為唯一最高決策者、具制度修改核准權；AUTHORITY_AND_APPROVAL：董事長保留干預權、規範「未合併前不得作為正式規則執行」 | C 是董事長直接限案執行授權，非 AI 草稿創設規則；B 仍另案候選，須依當時有效規範覆核／精確 Head 核准／合併／讀回才生效。C 不適用 B 治理 PR 本身，B 不驗收自身。 |
+| 固定來源與正式輸出 | DOC0046 §1.3：完整 Head 首行 COMMENT、Head 改變失效；DOC0068：必要紀錄持久化 | 每位覆核者自行讀回 Base／Head／Tree、記實際代理識別、來源 blob／方法／Finding／範圍，自己提交正式 QA 或 SECURITY COMMENT。起草者不冒名代發、不偽造 Checks／Approved。 |
+| 平台控制與正式發布 | DOC0046 §1.1 十三項、§1.3 精確 Head 董事長核准、§4.1 V9 L3／L4 | 全部保留。C 不是平台保護補償，不填 COMPENSATING_CONTROL_PASS；保護403／rulesets403／Required Checks 未知不能寫 PASS。文件雙覆核不等於產品 Security、CI、UAT／PROD或正式發布。 |
+
+上述正式來源固定於 SSOT main `d29780231e9a497edd69f0d1bc73e33a69ed84bc`，brain main `3aaa89181347a59e90df83c40074af53b1327930`；DOC0046 路徑 `06_engineering/development-workflow.md`，brain 角色位於 `02_ORGANIZATION/prompts/`，其餘 Charter／QUALITY_GATES／AI_SYSTEM_OPS 依現行 brain 索引。此矩陣只判讀覆核載體，不修改組織權責、產品安全或既有工程授權。
+
+### C｜本案例外登記與停止條件
+
+| 欄位 | 登記內容 |
+| --- | --- |
+| 適用唯一範圍 | `xk2022/xplore-kaleidoscope`／PR104／XKS-2026-0009；最新固定 Head 及必要重測之純文件 QA、文件與架構 Security，無產品執行期驗收。 |
+| 有效授權 | 本輪董事長 BC／C 直接指令，沿用已核 AB 工具例外；管理原文由執行者轉錄於上方連結，不是 pending B 條文、不等於最終 SHA 核准。 |
+| 確切期限 | `2026-12-14T16:30:15Z` 起至 `2026-12-21T16:30:15Z` 止；以本輪首個 UTC 取樣作授權登記起點，不冒稱董事長訊息精確發出時間。七日、不自動續期。 |
+| 責任人 | 本工單協調執行者 `/root` 管控範圍、來源與期限，沿既有 GM 派工職權；實際 QA／Security 各自負責獨立判定、Finding、正式留言及重測。 |
+| 先行載體查核 | 公司規範已有 QA／Security 人員／角色；本 session 未暴露可派遣既有非 Codex 人員／遠端 runner 的執行工具。Codex Tasks 只有附件能力，不能虛構遠端 task。沿前次證據，不重探同一 Docker／namespace／sandbox。 |
+| 本次載體 | 擬派兩個全新 `fork_turns=none` AI 任務，分別 QA、SECURITY；沒有參與本候選起草／修訂。只用 GitHub connector 讀固定完整 SHA；不得用 shell／filesystem／本地候選，不修改任何候選。實際任務識別、起訖、讀取與獨立判斷／留言連結由 PR104 保存。 |
+| 透明限制 | collaboration 具有共享 filesystem 及可呼叫工具能力；未宣稱不同 OS、物理切除寫權或不存在寫入工具。隔離證據須顯示實際只讀 GitHub 不可變來源、無共享可變受測工作區、無起草對話繼承、各自獨立結論。任何一項不成立，不得 PASS。 |
+| 結果形成 | 受測 Base／Head／Head Tree／候選 Merge Tree 以安全 Commit／Push 後遠端讀回的完整值固定於 PR104，避免自我引用 Commit。QA／Security 在該 Head 上各自出具範圍、方法、逐項結果、Finding／重測與適用限制；凍結本節時正式結果仍 NOT_RUN，不預填 PASS。 |
+| 撤銷／失效 | 覆核完成、董事長撤銷、到期、超範圍、來源／角色／上下文隔離失效或共用可變受測 workspace，立即停止本例外；不自動展延。Head 改變先固定新來源再重審，舊留言失效；Base／Tree／規範改變重核受影響範圍及授權。 |
+| 不適用 | 長期 B 治理 PR、其他工單／產品、程式／DB／外部整合實作、CI/CD、Registry、套件、Tag、release、部署、UAT／PROD、採購、合約、永久工具政策。 |
+
+### B｜獨立長期治理候選與腦庫引用
+
+長期修訂優先以另一 `doc/XKS-2026-0009-*` B 級 PR 更新 DOC0046 §1.3、AGENTS 最小索引、ADR 及決議索引，維持同一 Issue99／工單，不將戰略正文或139項 Catalog 混入治理規則。§1.1 十三項逐字保留、V9 L3／L4不降低，不建立額外 Gate／狀態機。B 自身須依當時有效正式規範或另有明確適用例外完成獨立覆核；本案 C 不覆蓋 B。候選尚未生效，不用來解鎖104或驗收自身。腦庫角色最小引用稿保留待辦，不遠端寫入；32仍非主庫必要引用依賴、外部 UNKNOWN，103仍待104正式發布與遠端成果完整性確認後另處理，不關不合。
+
+### 本輪驗收、Finding 與交接
+
+- 正式 QA 獨立核對：A/A/A/A及AB/A/A/BC、三階段、六底座／三庫、五產品線、命名遷移、Catalog139唯一與責任、103保留、原30衝突及後續修訂、metadata／索引／連結、ADR狀態、歷史、V2 Master／Golden Path、KPI／IP、固定來源、遠端全文與差異空白。
+- 正式 Security 獨立核對：敏感資料、認證／授權／租戶隔離、既有產品hold、第三方候選、Registry／CI/CD／外部整合、SSO／資料共享、合約／IP／付費、UNKNOWN、三振／ADMIN七模組／DEC0012限界、改名另案，以及文件PASS不可延伸產品runtime。
+- 每個 Finding 記唯一ID、文件段落、規範、實際證據、嚴重程度、修正建議、發布阻擋與重測；起草者修正、原獨立角色重測，Head改變重出正式結果，不抹除原失敗。
+- 原 FR-EXEC-001 的前輪 BLOCKED_NOT_RUN 保留；本輪僅於實際獨立角色完成固定 Head 覆核後判定其新條件是否補足。FR-GOV-002 平台／保護／必要檢查缺證仍未解除；FR-BRAIN-003 為獨立引用待辦。此處不創設正式缺失等級或替實際 Reviewer 預判。
+- 若載體仍不合規，正式 QA／Security 維持 NOT_RUN／BLOCKED；唯讀交接包使用本輪固定 SHA 的全部29文件、原始103固定來源對照、Main正式規範／角色、上述逐項要求、139 Catalog及差異／連結證據、例外授權／期限、Finding表。交給既有授權人員自行出具 COMMENT；停止重複探測，不由起草者代發 PASS。
+- 最終 Base／Head／Tree、29檔全文讀回、實際覆核及 Finding 狀態由 PR104 最終報告與 Issue99 同步；凍結文件是執行前快照，動態結果以固定 Head 的正式留言為準。完成本輪後停止，不合main、不啟工程，新增現金NT$0。

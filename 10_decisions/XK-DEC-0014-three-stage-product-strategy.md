@@ -83,3 +83,12 @@ brain 外部整合基線仍 UNKNOWN，本輪保留最小引用 patch 待有效�
 FR-Q1例外不修改永久角色工具政策，不能用於其他工單／產品、執行期資安驗收、工程、CI/CD、套件發布或部署。正式覆核結束或撤銷時失效，不自動續期。實際啟用須記現行合規載體不可執行之具體證據、獨立執行環境／代理識別／唯讀範圍／固定Head與正常異常驗收。無法證明隔離能力時，例外保持未啟用、正式QA／Security保持BLOCKED，不產偽冒Reviewer PASS／Approved／原生Checks。
 
 本輪可用載體與隔離實證、Finding及派工結果見DOC0072 FINAL-REVIEW報告；其最終完整Head／Tree及必要重測由PR104固定留言綁定。本節管理核准不代替精確SHA合併核准，也不解除任何產品／工程／安全／法律／Registry／發布hold。
+
+
+## BC 追加：長期治理與 PR104 限期覆核載體分立（2026-12-14）
+
+董事長本輪直接核准 B 長期文件覆核治理優化與 C PR104 限期補償；[管理指令登記](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387)是執行者轉錄，非最終 Head 合併核准。完整規範原文對照、期限、責任人、撤銷與派工條件以 [DOC0072 本輪紀錄](../06_engineering/shared-module-inventory.md#bc-document-review-2026-12-14) 單一保存，這裡不複製另一套控制。
+
+C 僅限 XKS-2026-0009／PR104 最新固定 Head 與必要重測的純文件 QA／文件架構 Security；有效 `2026-12-14T16:30:15Z` 至 `2026-12-21T16:30:15Z`，正式覆核完成／撤銷／到期或失去隔離條件即停止，不自動續期。直接管理授權與原 AB 工具例外支持使用未參與起草之獨立 AI 任務／對話，並不以 pending B 修訂為依據。不一律要求 Docker／namespace／獨立 OS，但須無起草對話繼承、固定 GitHub Base／Head／Tree、來源唯讀、不共用可變受測工作區、獨立 Finding／判定與可追溯紀錄；角色改名或獨立對話名稱本身不成立隔離。兩位 Reviewer 必須各自提交正式 COMMENT，起草者不得冒名。
+
+B 另提治理文件 PR，依生效正式規範或另有明確適用例外覆核、董事長精確 Head 核准、標準 Merge 及遠端讀回後才生效；C 不適用 B 自身，104不透過修改自身驗收規則取得PASS。DOC0046 §1.1十三項、V9 L3／L4、平台實際強制檢查、原安全／法律／合約／發布hold及精確SHA核准不變；不填 COMPENSATING_CONTROL_PASS。凍結本節時正式QA／Security尚未執行，最新Head之實際結果與Finding另由獨立角色PR留言保存。前輪NOT_RUN／環境探測失敗與當時條件保留，不改為PASS或公司永久OS要求。

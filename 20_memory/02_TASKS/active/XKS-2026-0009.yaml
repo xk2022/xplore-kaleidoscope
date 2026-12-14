@@ -152,3 +152,27 @@ final_review_round:
   pr103_source_audit: 24檔全部對應，70份固定全文blob一致；無必要獨立規範或實證缺口
   pr103_report_description: SUPERSEDED_CANDIDATE_PENDING_PUBLICATION — 僅報告描述，待104正式發布及遠端完整性確認後另決關閉
   catalog_change_this_round: false
+
+bc_document_review_control:
+  management_source: https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387
+  authorization: 董事長直接BC／C，沿既有AB工具例外；非pending B、非最終SHA合併核准
+  owner: /root 協調執行者，沿既有GM派工權限
+  starts_at: '2026-12-14T16:30:15Z'
+  expires_at: '2026-12-21T16:30:15Z'
+  timestamp_basis: 本輪首UTC取樣作登記起點，非董事長訊息精確時間
+  scope: 僅本工單PR104固定最新Head及必要重測之文件QA／文件架構Security
+  carrier: 新fork-none獨立QA／Security任務，只讀GitHub完整SHA，無本地可變受測workspace及起草上下文
+  carrier_proof: 實際任務識別、起訖、固定Base/Head/Tree、讀取blob／Finding／各自COMMENT保存PR104
+  transparent_limit: 工具與filesystem能力存在，未宣稱不同OS或物理切除寫權；以實際唯讀來源及執行紀錄證明
+  no_self_review: 起草者不任Reviewer，覆核者不修改候選，各自獨立判定與留言
+  qa_at_freeze: NOT_RUN — 固定新Head後由實際獨立角色判定
+  security_at_freeze: NOT_RUN — 固定新Head後由實際獨立角色判定
+  revocation: 覆核結束、撤銷、到期、超範圍或隔離失效即停止；不自動續期；Head變更重審
+  long_term_B: 獨立B級治理PR，pending，不以新規驗收自身；C不涵蓋B本身
+  report: 06_engineering/shared-module-inventory.md#bc-document-review-2026-12-14
+  platform_controls: §1.1十三項與V9不變；不填COMPENSATING_CONTROL_PASS，保護／Required Checks缺證待補
+  brain: 32非必要純引用待辦，UNKNOWN保留；不推送腦庫
+  pr103: SUPERSEDED_CANDIDATE_PENDING_PUBLICATION，報告描述；本輪不關不合
+  main_merge_executed: false
+  engineering_status: NOT_RUN
+  new_cash_spend_twd: 0

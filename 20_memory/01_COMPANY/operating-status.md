@@ -59,3 +59,8 @@
 本輪AB/A/A已落ADR0014及同工單：先現行合規角色，無可執行載體時允本工單Codex文件QA／Security限縮例外，但真正執行環境與角色隔離仍為前提。工具例外已授權，未因缺隔離證據而啟用；不可將共享workspace子代理或原代理改名當正式覆核。正式QA／Security未執行、保持BLOCKED，不填PASS。最新固定候選、隔離探測、Finding、103來源對照／32純引用判定及最小補救見DOC0072 FINAL-REVIEW與PR104最終留言。
 
 103僅待104正式發布與完整性確認後另案處理關閉，本輪不關／合／刪歷史；32若非必要純引用則獨立追蹤，UNKNOWN保留且不推送腦庫。Issue99與既有L1列／工單同步，不新增平行任務。main、工程、產品、改名、DB、Registry、套件／Tag／release、CI/CD、部署、採購與合約均未動；新增現金NT$0。
+
+
+## BC 文件覆核治理與本案七日控制（2026-12-14）
+
+董事長直接核准B長期治理與C限期文件覆核控制，[管理指令登記](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387)。B另提pending治理候選，不以新規自我解鎖。C僅限XKS0009／PR104文件雙覆核，`2026-12-14T16:30:15Z`→`2026-12-21T16:30:15Z`，覆核結束／撤銷／到期／隔離失效即止，不續期。擬派未起草的fresh fork-none QA與Security，只讀GitHub完整SHA，不用本地可變受測workspace；實際run／來源／獨立Finding與各自正式留言由PR104保存。凍結此紀錄時正式結果NOT_RUN，不預填PASS；前次BLOCKED及探測失敗保留。§1.1十三項／V9不變，平台缺證仍未解除，不填COMPENSATING_CONTROL_PASS；董事長最終SHA核准仍待。本輪無工程、main合併、103關閉或腦庫推送，32純引用待辦UNKNOWN，Catalog139未擴；新增現金NT$0。
