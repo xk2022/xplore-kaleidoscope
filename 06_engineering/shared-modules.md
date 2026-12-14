@@ -4,6 +4,9 @@ kind: document
 title: 共用技術資產與底座規範
 status: confirmed
 version: "2.0"
+source:
+  - "XK-DEC-0008：既有已確認底座責任與 Library／資料隔離方向"
+  - "XK-DEC-0013／XK-DEC-0014：董事長已核 V2／三階段管理方向之候選紀錄；本次修訂仍待 B 級正式發布，非工程或最終 Head 核准"
 related:
   - XK-DOC-0008
   - XK-DOC-0040

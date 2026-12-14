@@ -176,3 +176,20 @@ bc_document_review_control:
   main_merge_executed: false
   engineering_status: NOT_RUN
   new_cash_spend_twd: 0
+
+bc_independent_findings_and_rework:
+  tested_head: 7bebfab79afb459d6a3f6ccae7ceb32d0f2da276
+  qa_role: /root/bc_qa_independent
+  security_role: /root/bc_security_independent
+  isolation: 新fork-none、未起草、只讀GitHub完整SHA；未使用filesystem/shell/可變受測workspace，各自取證判定與本人COMMENT
+  qa_initial: FAIL — QA104-001 Medium，confirmed source必填缺口
+  qa_evidence: https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706662953
+  security_initial: FAIL — SEC104-001 Medium，受限客戶識別欄位，Base亦存
+  security_evidence: https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706691761
+  author_rework: 補DOC0066真實source及效力界線；移除本候選索引受限欄位
+  retest_at_freeze: 待安全保存新Head後由原獨立角色重測並親自留言；不預填PASS
+  historical_data: main/Base/歷史殘留未改，SEC104-001整體OPEN；需Owner資料事件評估與明確處置授權，不以C解除
+  long_term_B: https://github.com/xk2022/xplore-kaleidoscope/pull/105
+  long_term_B_review: NOT_RUN／待現行合規角色或明確適用授權；C不涵蓋
+  publication: BLOCKED — 未完成資料事件處置、適用最新Head覆核、平台必要證據與最終SHA核准
+  final_result_location: PR104各實際覆核者最新固定Head COMMENT與Issue99，同工單不新增平行任務

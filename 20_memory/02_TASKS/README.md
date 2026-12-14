@@ -19,7 +19,7 @@
 | :--- | :--- | :--- |
 | `XKS-2026-0002` | Little Me（`PROJ-2026-002-little-me`，全新客戶立案） | [active/XKS-2026-0002.yaml](./active/XKS-2026-0002.yaml) |
 | `XKS-2026-0003` | 御品園便當（`PROJ-2026-003-yupinyuan-bento`，全新客戶立案） | [active/XKS-2026-0003.yaml](./active/XKS-2026-0003.yaml) |
-| `XKS-2026-0004` | 青雲商店（統編 98143185；`PROJ-2026-004-qingyun-packaging`，董事長 2026-12-12 裁示正式立案） | [active/XKS-2026-0004.yaml](./active/XKS-2026-0004.yaml) |
+| `XKS-2026-0004` | 青雲商店（`PROJ-2026-004-qingyun-packaging`，董事長 2026-12-12 裁示正式立案） | [active/XKS-2026-0004.yaml](./active/XKS-2026-0004.yaml) |
 
 ## 歷史舊工單整併清單（`legacy/`，2026-12-11 歸檔）
 

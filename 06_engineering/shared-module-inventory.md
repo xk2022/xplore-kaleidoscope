@@ -1973,3 +1973,21 @@ brain外部基線保留 **UNKNOWN／INTEGRATION_NOT_VERIFIED／BLOCKED**。本�
 - 原 FR-EXEC-001 的前輪 BLOCKED_NOT_RUN 保留；本輪僅於實際獨立角色完成固定 Head 覆核後判定其新條件是否補足。FR-GOV-002 平台／保護／必要檢查缺證仍未解除；FR-BRAIN-003 為獨立引用待辦。此處不創設正式缺失等級或替實際 Reviewer 預判。
 - 若載體仍不合規，正式 QA／Security 維持 NOT_RUN／BLOCKED；唯讀交接包使用本輪固定 SHA 的全部29文件、原始103固定來源對照、Main正式規範／角色、上述逐項要求、139 Catalog及差異／連結證據、例外授權／期限、Finding表。交給既有授權人員自行出具 COMMENT；停止重複探測，不由起草者代發 PASS。
 - 最終 Base／Head／Tree、29檔全文讀回、實際覆核及 Finding 狀態由 PR104 最終報告與 Issue99 同步；凍結文件是執行前快照，動態結果以固定 Head 的正式留言為準。完成本輪後停止，不合main、不啟工程，新增現金NT$0。
+
+
+### BC 實際獨立首輪與作者修正（受測7bebfab7；重測待新Head）
+
+兩個真正新建、未起草且 `fork_turns=none` 的覆核任務已分別執行：`/root/bc_qa_independent`（QA）、`/root/bc_security_independent`（SECURITY）。它們只從 GitHub 完整 SHA 讀固定規範及29份候選全文，以各自記憶體作檢查、獨立 Finding／判定；未使用 shell／filesystem／本地可變候選、沒有候選修改。共享底層工具／filesystem能力仍存在，沒有宣稱物理OS或權限切除。此處是作者轉錄執行事實，不冒充獨立角色正式結果。
+
+首輪固定 Head `7bebfab79afb459d6a3f6ccae7ceb32d0f2da276`／Tree `6a081d1612ad00bd5452cdd2ce5dd862ad5ef888`；Base `d29780231e9a497edd69f0d1bc73e33a69ed84bc`。QA本人 [FAIL正式COMMENT](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706662953)，Security本人 [FAIL正式COMMENT](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706691761)／[完整報告](https://github.com/xk2022/xplore-kaleidoscope/pull/104#pullrequestreview-6335159906)；均非APPROVED／原生Checks／董事長核准。正式結果及代理起訖／方法／每檔blob／負向案例以各角色原文為準，原FAIL永久保留。
+
+| Finding | 角色／嚴重度／首輪證據 | 作者文件修正與尚未完成部分 |
+| --- | --- | --- |
+| QA104-001 | QA／Medium／DOC0066 v2.0 confirmed缺source，DOC0021 §1明定必填；原Base既有缺口不抵銷本候選完整metadata驗收 | 補真實DEC0008既有依據、DEC0013／14管理方向候選來源及效力界線；不偽造生效或工程核准。待原QA對新Head獨立重測，不由作者關Finding或宣告PASS。 |
+| SEC104-001 | SECURITY／Medium／工單索引README存在公司規範禁止的客戶識別欄位，原Base亦有；不複述受限數值 | 本候選索引移除該欄位，保留客戶案名／原任務連結。最新Tree移除子項待原Security重測。main、原Base與可達Git歷史未改，整體Finding保持OPEN；不因舊資料或立追蹤而PASS。 |
+
+Security引用 brain固定main `03_SKILLS/qa_security/owasp_security_audit.md` §2：違規資料須FAIL並要求清除Git歷史；`SECURITY_AGENT`不得自行批准風險例外。SSOT `00_governance/security-policy.md` §3要求停止並通報Owner、由管理者依事件程序處置，必要時清理歷史。DOC0046與本輪禁令禁止Force Push／刪除／改寫歷史，C只調整覆核載體，沒有資料事件處置例外。因此本輪不擅改main、原候選103／其他refs或Git歷史，不將來源連結／安全文件修正冒稱完整歷史清除；由Owner評估main與歷史殘留範圍、必要處置／影響／保全與驗證，再取得董事長明確資料事件授權。實際處置與獨立重測證據未完成前，Security整體FAIL／本案發布BLOCKED保留。
+
+長期治理候選已另保存 [PR105](https://github.com/xk2022/xplore-kaleidoscope/pull/105)，固定Head `63842b22299fa0dd6926aaa30b31b676a5d39b05`／Tree `b83b533ecdf30d08857932e87486872f80bec4b0`、四文件、ADR0015；尚未正式覆核／生效，C不覆蓋105。§1.1與§4逐字保留及遠端讀回證據在105，腦庫最小引用交接稿也保存105評論、不推腦庫。104不必先合105，但若104正式發布後再整合105，須保留104對0046／索引的有效內容、處理版本與候選衝突，重新受影響覆核，不改寫歷史。
+
+本次作者修正僅原29檔內文件，Catalog139及戰略不擴；受測新Head／Tree由Commit／Push後PR104固定，兩位原獨立角色須對新Head重新出具適用結果，舊FAIL不能改成新Head PASS。平台必要證據FR-GOV-002、最終Head董事長核准及既有工程／安全／法律／合約／發布hold仍保留。未合併main、不關103、不推腦庫、不工程，新增現金NT$0。
