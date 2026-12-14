@@ -17,9 +17,10 @@ indexable: true
 
 ## 1. 唯一責任、來源與保存方式
 
-- 本候選將尚未合併的 [PR #103 DOC0074 §8](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md) 的能力資料獨立編排；同步於 DOC0074 改用此處索引後，本檔才是該候選文件群的唯一可編輯能力目錄。原固定 Head、原始 JSON、原證據與歷史判讀保留作不可覆寫來源，不在兩份文件各維護完整目錄。
+- 本候選將尚未合併的 [PR #103 DOC0074 §8](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md) 的能力資料獨立編排；同步於 DOC0074 改用此處索引後，本檔才是該候選文件群的唯一可編輯能力目錄。原固定 Head、原始 JSON、原證據與歷史判讀保留作不可覆寫來源，不在兩份文件各維護完整目錄。合併協調同時須調整原 ADR0013 及 PR #103／brain #32 仍稱 DOC0074 為 Catalog 唯一權威的引用，僅遷目錄正文責任，不改原 Master 管理決策。
 - 沿用 SFC-0001～SFC-0138 資料鍵，完整保留原 138 項能力及 148 個具名輸入映射；SFC-0139 是本次新增的 CRM 戰略候選。SFC 是能力資料鍵，非公司正式文件 ID、工單、Artifact 名或建庫授權。ID 不重用；重名者以 alias／子責任映射，不重複建立工程模組。
 - 原來源記錄的實碼存在、未找到、規格草稿、相容或法律缺口均以「來源判讀」保留；本次未重新驗證各產品或共用庫 runtime，不把轉載證據當新實測或最新分支狀態。未檢查不等於不存在。原 16 項三案共 48 筆紀錄含正例、負例與 draft，不能當 48 項已驗收成果。
+- 原第三方選型與版本／授權／安全／官方可取得性證據在 [PR #103 固定 Head DOC0072 Phase1B（26組候選矩陣）](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-module-inventory.md#L1010)，逐項 technologyOptions／assessmentRef 依此固定來源回查；本輪主庫 DOC0072 只追加三階段查核，未匯入該 Phase1B 全文。來源技評非本輪重測或依賴可用／授權安全 PASS；實際工程前須依最新固定依賴重驗。
 - 本候選所有逐項資料共同繼承第 2 節的工程授權、維護、測試、抽離與退場欄位。第 4 節載明每項差異、來源證據及特有門檻；共同欄位不是另一套治理制度。
 - 正式文件核准、獨立 QA／Security 工具角色、董事長精確 Head 核准及實際合併讀回均另核對。本檔狀態為待覆核、待核准，不能自行標 confirmed 或正式 PASS。
 

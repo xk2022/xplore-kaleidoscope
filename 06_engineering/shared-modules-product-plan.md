@@ -683,4 +683,4 @@ Golden Path 為三庫組裝的隔離合成 Consumer，置於未來已授權工�
 
 治理未生效、未取得相應工程授權、合法來源不明、能力遺失風險、重大契約破壞、隔離失敗、適用 HIGH／CRITICAL、必要證據或強制檢查缺失，均停止受影響採用／整合／穩定宣告／發布。原 DEC0012「RMP 因 L1 缺陷連續兩次 GATE 退回或 HIGH 以上即凍結後續抽離」停損保留；安全保存與其他無依賴的唯讀規劃按原授權繼續。本次沒有解除任何既有安全、法律、合約或發布 hold。
 
-本次能力正文唯一遷出候選：PR #103 固定 Head 的 DOC0074 §8 及其附錄資料，合併協調時須改為 [DOC0080](shared-capability-catalog.md) 引用；原固定 Head 作歷史來源保留。PR #103 尚未合併，本次不複製其 §8～10 全文；其完整 V2 Master 與 Enterprise 治理／工程紀錄請查 [固定原文件](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md)。兩 PR 未完成交疊差異重審前，不得直接依序合併造成雙份目錄或內容遺失。
+本次能力正文唯一遷出候選：PR #103 固定 Head 的 DOC0074 §8 及其附錄資料，合併協調時須改為 [DOC0080](shared-capability-catalog.md) 引用；原固定 Head 作歷史來源保留；原 ADR0013 與 PR #103／brain #32 路由內仍稱 DOC0074 是 Catalog 唯一權威之處須同步改為 DOC0080 引用，只遷目錄責任、不改原 Master 管理決策。PR #103 尚未合併，本次不複製其 §8～10 全文；其完整 V2 Master 與 Enterprise 治理／工程紀錄請查 [固定原文件](https://github.com/xk2022/xplore-kaleidoscope/blob/70b580090ef21a49b9b569c19afd51f67e3cc9a0/06_engineering/shared-modules-product-plan.md)。兩 PR 未完成交疊差異重審前，不得直接依序合併造成雙份目錄或內容遺失。
