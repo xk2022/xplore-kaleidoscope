@@ -46,7 +46,7 @@ related:
 | **`XK-DEC-0010`** | [GM 接案強制 SOP 條文（2026-12-12）](XK-DEC-0010-gm-intake-mandatory-sop.md) | GM 收到新案後必須製作①新專案資料夾②《新案件立項評估檔》（套用 `11_templates/project-initiation-assessment.md`），不得省略或延後；方案 A 已核准，候選待 PR 合併生效 |
 | **`XK-DEC-0011`** | [PostgreSQL 17.x 鎖版與資料庫 TLS 標準（2026-12-12）](XK-DEC-0011-postgresql-17-and-db-tls-standard.md) | 技術公版正式鎖定 PostgreSQL 17.x（支援至 2029/11/08，小版本隨官方修補；2027 下半年新案評估 18.x；19.0 不採用）、對齊 Spring Boot 4.2.x（Java 21）、DB 連線強制 `sslmode=verify-full`＋`channelBinding=require`、DB TLS 憑證限 RSA／ECDSA 禁用 Ed25519；候選，待 PR 合併生效 |
 | **`XK-DEC-0012`** | [共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回填與多租戶預設（2026-12-13）](XK-DEC-0012-shared-modules-l1-extraction-and-productization.md) | 董事長 2026-12-13 對 Stage 4 共用模組規劃之 5/5 拍板：L1 以扶青 RMP 為第 3 案同步抽離（L2 待同業第 3 案）、先快照鎖 SHA 後升 GitHub Packages＋BOM、全公司採語意字串錯誤碼、舊案漸進替換、`xk-upms` 預設單租戶並以選配 `xk-upms-tenant` 啟用 `FORCE ROW LEVEL SECURITY`；規劃書見 [XK-DOC-0074](../06_engineering/shared-modules-product-plan.md)；PR #90已核准合併，publication_status仍candidate／QA及Security歷史缺證，不補認生效 |
-| **`XK-DEC-0013`** | [共用模組V2.0全面重構與Library治理（2026-12-14）](XK-DEC-0013-shared-modules-v2.md) | XKS-2026-0009；B／A／A／B，既有三庫完整八分支、庫內統一跨庫獨立版本、先治理後工程；本次B級候選待雙庫獨立覆核／董事長核准合併及遠端讀回，未生效 |
+| **`XK-DEC-0013`** | [Shared Foundation V2 Master與Enterprise Capability治理（2026-12-14）](XK-DEC-0013-shared-modules-v2.md) | XKS-2026-0009；B／A／A／B，既有三庫完整八分支、庫內統一跨庫獨立版本、完整能力Catalog與16優先、1/1A/1B必要唯讀先行，工程仍待正式治理，三振例外不擴大；本次B級候選待雙庫獨立覆核／董事長核准合併及遠端讀回，未生效 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 

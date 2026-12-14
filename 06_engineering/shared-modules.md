@@ -91,3 +91,9 @@ V2.0 庫內 artifact／package 工程清單統一見 [DOC-0071](shared-module-de
 - [ ] 新建 `xk-app-*` 系統時，是否已優先沿用 `xk-base`、`xk-upms` 與 `xk-adm` 之結構與契約，未重複手寫基礎權限或回應封裝？
 - [ ] 若擬將業務程式碼抽離為新共用模組，是否已確認符合「三振法則」（至少三個專案有明確重複需求）？
 - [ ] 共用模組內是否嚴格零包含特定客戶名稱、真實憑證或業務硬編碼（Hardcoded Business Logic）？
+
+## 5. Enterprise Capability Catalog的責任與授權（本次候選）
+
+完整規劃所有能力，不等於核准artifact／package／Repo或新增第三方依賴；不擴大DEC0012首批清單或三振破例。唯一canonical能力資料在[DOC0074附錄](shared-modules-product-plan.md)，本文件只管理頂層責任／三振／七模組；[DOC0071 §12](shared-module-development-standard.md)管理實證、依賴、封裝與條件式抽離，DOC0072記固定來源證據，不複製平行目錄。
+
+ADMIN核心3＋擴充4仍是責任邊界；完整Catalog可列超出這七項的候選，但需新頂層模組、Repo或責任擴張者全部APPROVAL_REQUIRED，不以規劃名目自動增加核准上限。原OSS／Notify／RAG／Payment藍圖本身不等於此次可實作；Import、Report、Workflow等不因候選完整性變成BASE職責。先使用既有package或成熟技術，三振、獨立封裝價值、合法來源與明確工程授權全具備才抽離；禁止空模組。

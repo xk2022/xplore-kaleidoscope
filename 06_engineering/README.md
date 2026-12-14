@@ -97,3 +97,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 ## V9 品質證據候選
 
 [L3 正式發布證據驗收](development-workflow.md#41-l3-正式發布證據驗收) 與[狀態契約](development-workflow.md#42-狀態契約與發布判定)為候選單一權威；Actions 可選，平台實際 Required Checks、L0～L2／L4、獨立覆核、安全及發布授權不減。歷史 AQG／403／失敗保留，不建立 Publisher／App／PAT。詳見 [V8→V9 精確差異](../10_decisions/2026-12-08-infra-002-v9.md#精確取代範圍及-v8--v9-差異)；[交接母版 v1.1](../11_templates/acceptance-and-handoff.md)分開驗收與發布狀態。
+
+## Shared Foundation Master延續路由（本次B級候選）
+
+同XKS0009／[ADR0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md)，不另立平行任務。完整去重能力資料唯一在[DOC0074](shared-modules-product-plan.md)§8；[DOC0066](shared-modules.md)管理頂層責任／三振／七模組，[DOC0071](shared-module-development-standard.md)§12管理依賴／實證／封裝及條件式抽離，[DOC0072](shared-module-inventory.md)記最新固定來源／保留矩陣／16優先三案／依賴技評。最新交辦只允必要唯讀1／1A／1B先行；正式合併讀回前不以候選開工程，完整規劃不自動核准新能力或封裝。

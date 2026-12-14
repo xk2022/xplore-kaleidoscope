@@ -3,7 +3,7 @@ id: XK-DOC-0071
 kind: document
 title: 共用模組開發規範
 status: confirmed
-version: "2.0"
+version: "2.1"
 source: "既有 XK-DOC-0071 v1.2；XK-DEC-0012；XKS-2026-0009（暫稱 XK-SM-V2-MASTER）董事長 Q1=B／Q2=A／Q3=A／Q4=B 管理決策"
 publication_status: candidate
 effective_when: "XK-DEC-0013 與相關 B 級治理修訂取得精確 Head 董事長核准，以標準 Merge Commit 實際合併公司 main，遠端 SHA／Tree 讀回及生效條件確認完成後，始啟動三庫 V2 工程"
@@ -26,7 +26,7 @@ related:
 
 # 共用模組開發規範 V2.0（治理修訂候選）
 
-本規範補充 [APP 開發](app-development-standard.md)、[架構](architecture.md)、[API 與資料](api-and-data.md)、[測試與發布](testing-and-release.md)，保留未被本次正式 ADR 明確修訂之既有決議。`status: confirmed` 保留既有規範文件身分，不表示工作分支 V2 文字已發布；本次修訂以 `publication_status`、實際合併、讀回與生效證據判定。治理生效前，不得據此啟動工程重構。
+本規範補充 [APP 開發](app-development-standard.md)、[架構](architecture.md)、[API 與資料](api-and-data.md)、[測試與發布](testing-and-release.md)，保留未被本次正式 ADR 明確修訂之既有決議。`status: confirmed` 保留既有規範文件身分，不表示工作分支 V2 文字已發布；本次修訂以 `publication_status`、實際合併、讀回與生效證據判定。治理生效前，不得據此啟動工程重構。本次延續交辦明確允許Phase1／1A／1B必要唯讀盤點與技術評估先行；不含工程改碼、Build或新依賴採用。
 
 > **沿革**：原編號 `XK-DOC-0067` 因撞號於 2026-12-11 重編為 `XK-DOC-0071`。本版在既有正式規範內修訂，不建立平行規範。採用依據、取捨及授權邊界見正式 ADR [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md)，工單為 `XKS-2026-0009`，暫稱 `XK-SM-V2-MASTER` 不代替正式配號。
 
@@ -43,7 +43,7 @@ related:
 
 本次決策為 **Q1=B 完整 V2 架構、Q2=A 完整八分支與 Library 驗收語意、Q3=A 庫內統一／跨庫獨立版本、Q4=B 三庫全面重構**。工程庫僅 `xk2022/xk-base`、`xk2022/xk-upms`、`xk2022/xk-adm`。全面重構涵蓋既有能力、契約、測試、套件工程與治理的完整重整，不代表刪除重寫所有程式或增加未確認業務功能。
 
-治理修訂限 `xplore-kaleidoscope` 及 `company-brain-docs`；後者僅維護必要工程指引及正式規範引用，不複製本文技術正文。Phase 0／0A 先完成最新 main、AGENTS、索引、開啟中 PR 與生效證據查核、逐條衝突矩陣、正式 ADR、B 級 `doc/*` PR、獨立 QA／Security 覆核、候選 Head／Merge Tree／完整差異及董事長核准。AI 不得自行合併 B 級 PR。治理實際合併、遠端 Commit／Tree 讀回及生效條件確認後，才開始 Phase 1～6。
+治理修訂限 `xplore-kaleidoscope` 及 `company-brain-docs`；後者僅維護必要工程指引及正式規範引用，不複製本文技術正文。Phase 0／0A 先完成最新 main、AGENTS、索引、開啟中 PR 與生效證據查核、逐條衝突矩陣、正式 ADR、B 級 `doc/*` PR、獨立 QA／Security 覆核、候選 Head／Merge Tree／完整差異及董事長核准。AI 不得自行合併 B 級 PR。治理實際合併、遠端 Commit／Tree 讀回及生效條件確認後，才開始工程實作。Phase1／1A／1B必要唯讀基線及Phase0B目錄依最新交辦於本輪先行，原未執行標示只保留為前輪歷史，不擴張工程授權。
 
 文件、索引、核准與實際合併不一致時，列精確衝突及缺口，不自行補認正式生效。矩陣區分「無衝突」「本次管理決策已授權修訂」「需額外管理決策」「歷史文字未同步」「證據不足」。
 
@@ -88,9 +88,9 @@ Library 四階段表示**套件成熟度與消費端驗收階段**，不要求�
 
 GitHub Packages／Registry 仍須 **SM-005 權限、免費額度及成本驗證通過、RMP Phase 1 實戰（含 DB TLS 與完整 RLS）通過、董事長明確核准啟用 Registry 及對應 release 發版授權**，全部成立後始得依正式流程啟動。本次只做本機封裝與固定快照準備。LeadFlow 首個整合驗證與 RMP L1 首驗之順序依正式決議及衝突矩陣確認；不得自行取消任一未完成實戰門檻，SM-005 與 RMP 另案授權執行。
 
-## 3. Phase 1：工程基線盤點
+## 3. Phase 1：工程基線盤點（本輪僅唯讀）
 
-治理生效後逐庫確認 Repository ID／可見性、分支與 Tag、開啟及相關已關閉 PR、dev、有效工作分支、已核准候選及未整合成果。盤點實際 Maven／npm 模組與依賴圖、原始碼、API／SPI、Migration、測試、建置與套件內容；不以 README 計畫推認實作。
+本輪先依明確唯讀授權逐庫確認 Repository ID／可見性、分支與 Tag、開啟及相關已關閉 PR、dev、有效工作分支、已核准候選及未整合成果。盤點實際 Maven／npm 模組與依賴圖、原始碼、API／SPI、Migration、測試、建置與套件內容；不以 README 計畫推認實作。
 
 重構前固定各來源 Commit SHA／Git Tree，保存適用測試命令、工具與依賴版本、原始結果、失敗、未執行／不適用原因及回復方案。能力矩陣涵蓋舊候選與新架構衝突，不能因未合併而遺失有效成果。未取得或無法重建來源時保留 `SOURCE_RECOVERY_BLOCKED`／`NOT ATTESTED` 的實際範圍，不擴大停止其他安全獨立工作。
 
@@ -226,3 +226,59 @@ Base、Head、Merge Tree 或來源能力改變時，重核受影響驗收與覆�
 - [ ] 各維度評分有證據及獨立覆核，安全／隔離／契約／證據門檻不以分數抵銷。
 - [ ] 必要遠端 Commit／Tree、覆核、失敗／重測、manifest 及 GM 紀錄可讀回，缺項未標 PASS。
 - [ ] 無產品修改、新 Repo、採購、部署、外部設定異動、Registry、遠端套件、正式 Tag 或 release 晉升；新增現金支出 NT$0。
+
+## 12. Enterprise Capability Extension治理與Phase0B
+
+完整能力Catalog唯一資料權威在[DOC0074](shared-modules-product-plan.md)附錄；覆蓋基礎技術、可靠性、品質工程、通用業務、UPMS、ADM、文件與台灣在地化、產業能力，逐項去重、合併同義並保留adapter差異。不因能力數量成立工程績效，不增平行規範。DOC0066仍管理核心3＋擴充4頂層責任上限；本擴充不擴大DEC0012首批清單或三振法則例外。
+
+每筆Capability須有穩定資料ID、名稱／責任／非責任、Repo／package／artifact候選、適用產品與固定SHA重用證據、依賴方向、技術選型及替代、三振狀態、工程授權、安全／測試／相容門檻、估計維護成本／效益、生命週期與抽離／退場／淘汰條件。尚無落點時填待決，不自編新Repo或空模組。Catalog狀態不是已實作宣告；同義、共享責任及產品adapter需有映射，不能抹除不同安全邊界。
+
+### 12.1 Phase1A優先16項與證據分類
+
+優先Test Support、Idempotency、Observability、HTTP Integration、Cache、Validation、Crypto、Import、Notify、Workflow、Scheduler、Report、OSS、Time、Lock、Event。逐項需要三個獨立專案的Repository、固定Commit／Tree、規格／程式／核准需求路徑、相同共用責任、業務差異、既有測試及驗收、預期效益；三方法、子模組、測試或同產品不同分支不算三案。來源未查到標未見、未檢視標UNKNOWN，不把檔名相似或imports存在直接當重用成立。
+
+| 分類 | 可表示事實／限制 |
+| --- | --- |
+| EXISTING_CAPABILITY | 有可定位共用實作，仍查實成熟度、相容與發布阻擋，不等於已穩定 |
+| REFACTOR_EXISTING | 既有核准能力重構，範圍以實證與原授權為準 |
+| EXTRACTION_ELIGIBLE | 三獨立專案具有實質相同責任；仍需明確工程授權、封裝價值與責任審查 |
+| APPROVAL_REQUIRED | 新工程、架構、Repo或責任擴張須額外決策；不得先建模組 |
+| DESIGN_ONLY | 僅規劃；不足三案保留候選，不預建空殼 |
+| REJECTED_DUPLICATE | 同責任已有權威能力或可直接用既有技術，不新增重複模組；保留alias至canonical ID |
+
+分類、工程授權與生命週期分欄；EXTRACTION_ELIGIBLE不自動授權，EXISTING_CAPABILITY也不解除既有finding。新候選能力先評是否屬既有package內部責任；只有三振成立、獨立封裝價值與明確工程授權才增Maven artifact／npm package。首批8／3／9清單維持。
+
+### 12.2 Phase1B第三方依賴治理
+
+按實際目標POM／package.json／lockfile及公司規範：JDK→Spring官方→PostgreSQL原生→已核准既有依賴→經驗證新增第三方。候選至少評JUnit／Testcontainers／ArchUnit／WireMock、Actuator／Micrometer／OpenTelemetry、RestClient／HTTP Interface、Spring Cache／Caffeine、Jakarta Validation、Java JCA／Spring Security Crypto、POI／Commons CSV／PDFBox、Spring Mail、Spring Scheduling／Quartz、NIO／S3相容SDK、Time／Clock、PostgreSQL／JPA Lock、Spring Events／Modulith及Catalog其他候選。
+
+逐項列實際宣告版本、官方可取得性、支援／維護、授權與分發、傳遞依賴、公告與適用性、BOM相容、乾淨Build結果、採用理由及移除替代。不得以公司文字推定Boot4.2.x可用，也不得以官方metadata可取得推定乾淨Build、相容或安全已通過。本輪只讀評估Build記NOT_RUN；工程階段依授權完成必要解析與Build。禁重複框架，無新授權不得預設Redis、Kafka、RabbitMQ、Elasticsearch、付費Workflow引擎或外部服務。既有lock／依賴安全與LICENSE空缺原樣保留，不補認合法分發。
+
+### 12.3 Phase4A條件式抽離的必要防線
+
+| 能力 | 除原品質門檻外必驗 |
+| --- | --- |
+| Test Support | 合成資料、真實assertion與固定來源；mock不得冒充DB／租戶隔離／真TLS，測試工具與production依賴隔離 |
+| Validation | 長度／Unicode／巢狀與批次容量、型別與domain分責、欄位錯誤不洩漏敏感輸入；前端驗證不代替後端 |
+| Notify | 收件範圍與最小PII、模板／header注入、重送防重與provider失敗；不硬編碼客戶收件或觸發真通知 |
+| Time | 注入Clock、UTC／時區／DST、過期邊界；不以可控客端時鐘作授權依據或自行推算台灣法定日曆 |
+| Crypto | JCA／成熟實作優先，不自創算法；與Security及PII分責，key lifecycle與輪替／失敗行為有證據 |
+| Lock | 不取代資料庫唯一、外鍵及check約束；並行、deadlock／timeout／lease失效策略實測 |
+| Idempotency | 重複／並行／失敗重試、key scope／TTL、結果一致性與交易邊界 |
+| Event | 交易邊界、提交／回滾、重複與亂序、交付語意；不得虛稱exactly-once |
+| Scheduler | 重複執行、租約／時區／DST、失敗與重啟／補跑；不擅建外部排程服務 |
+| HTTP Integration／Retry | 不對非冪等操作無條件重試；timeout、取消、敏感headers、SSRF與供應商失敗邊界 |
+| Cache | 不作權限或交易資料唯一來源；tenant key／失效、撤權與過期測試 |
+| Observability | 不記錄憑證、Token、真實敏感資料；基數、sampling與容量／關閉導出控制 |
+| Import | 格式、檔案／批次容量、錯誤回報、暫存／隔離及交易邊界；拒絕公式／壓縮炸彈等適用案例 |
+| OSS | 授權／隔離、大小與格式／路徑、惡意檔、下載與刪除權限；不放憑證或硬編碼bucket |
+| Workflow | 通用狀態與產品流程分離，不硬編碼客戶審批／法規流程；相容與中途升版策略 |
+| Report | 不繞過資料範圍／租戶授權；查詢容量、輸出檔隱私與注入、下載生命週期 |
+
+Notify、OSS、Report、Import、Workflow若需新Repo或擴大既有三庫責任，只完成規劃並列管理決策，不能為迴避七模組或新庫核准而塞入BASE。產品保有業務角色、資料範圍政策及流程，UPMS不吸收客戶流程，ADM前端能力先歸既有九套件內部邊界。
+
+### 12.4 Phase5及7擴充衡量
+
+原100分權重不變。新增DESIGN_ONLY／待核准候選未實作不自動扣工程分；已納正式工程範圍的能力必須列適用並行／冪等／事件／排程與原契約隔離驗收。設計完成度、工程成熟度、發布準備度、能力覆蓋率分開：能力覆蓋率＝已有固定來源實作且證據成立的canonical能力數／明確凍結評估範圍數；另列Catalog欄位完整率與三振證據達標率，不用規劃項當已實作。未知項不得算分子，不藉把失敗列N/A縮分母。
+
+Phase7路線圖依實證列既有能力、本輪核准重構、下一階段可抽離、待三振、不宜自建、第三方直用、需管理決策；各項標成本／風險／依賴／退場與覆核時機。此路線圖不構成新能力工程授權或Registry啟用。Phase6原固定來源、產物hash、Lock／SBOM／CHANGELOG／Migration／Consumer、SM005／RMP及管理授權條件全部保留。

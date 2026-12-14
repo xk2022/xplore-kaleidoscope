@@ -43,3 +43,7 @@
 
 
 正式覆核工具政策：QA_AGENT §5／SECURITY_AGENT §8仍禁Codex。本次獨立子代理技術評閱不冒充正式公司雙PASS；董事長需明示此案例外或另派授權覆核者。技術評閱規範候選72.5／100，實際三庫設計／工程未評，發布BLOCKED。
+
+## Master延續交辦（Enterprise Capability Extension）
+
+同XKS0009／ADR0013／PR103、brain32。最新main與原PR核對未變，新增完整Catalog與16項優先只讀實證；三庫固定SHA/Tree及能力保留、16×3產品48條證據、26組依賴技評已整合DOC0072／0074。0B為資料候選；1/1A/1B只讀完成不等於工程開工。2～6 NOT_RUN，HIGH／契約／法律／發布hold與正式QA/Security角色限制保留。候選數與完整率以DOC0074由資料計算，實作覆蓋不拿規劃湊數。成本NT$0新增現金，模型與人工總時數UNKNOWN；後續工程估230～436person-hours另含條件依賴，非已投入或報價。

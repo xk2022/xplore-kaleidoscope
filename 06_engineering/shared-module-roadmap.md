@@ -57,3 +57,22 @@ effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董�
 | 6 | SM-005 的本機準備部分 | 本機 Maven/npm、固定 SHA 快照及必要證據；不含 Registry、正式Tag、release晉升或遠端發布；NOT_RUN |
 
 原 SM-005→006→007→008 順序不再阻擋本次三庫本機工程及合成驗收；SM-005遠端發布、SM-007真實首驗、SM-010舊案回填與SM-012 SSO門檻保留另案。LeadFlow與RMP實戰先後未決，兩者均不得補認PASS。Library artifact數不增加頂層七模組數。RMP或任何產品碼、xk-ops-template或新庫均不在本次工程修改範圍。
+
+## Master延續：Enterprise Capability Extension（同工單／同PR）
+
+本輪明確允許Phase0B完整Catalog及Phase1／1A／1B必要唯讀基線／三案實證／依賴技評先行；原表Phase1～6 NOT_RUN是前輪快照。工程改碼、Build、採用新依賴及Phase2～6實作仍須治理正式合併讀回生效，不因read-only完成提前開工。
+
+原8／3／9目標及品質／安全／持久化條件保留。新增Phase4A只允既有三庫內、已生效規範及明確工程授權範圍的條件式抽離，不能由16優先項推定授權。Phase7以Catalog生命週期列長期路線，不新增平行工單或以模組數作績效。正式資料見DOC0074，實際盤點及狀態見DOC0072；SM005、RMP／LeadFlow、舊案回填及Registry等原門檻不變。
+
+### 目前階段總表（以本輪候選PR最新證據為準）
+
+| Phase | 本輪實際狀態 | 未完成／阻擋 |
+| --- | --- | --- |
+| 0 | 最新main／索引／原PR／V9與DEC0012證據再查，矩陣已擴充 | 歷史缺證不補認；原工具角色政策與首驗順序未決 |
+| 0A | 同ADR0013／同工單0009／同PR103及32更新候選 | 正式QA／Security與精確Head董事長核准、合併讀回尚未完成 |
+| 0B | 完整Catalog資料與去重映射整合DOC0074，待本輪固定Head覆核 | 規劃不等於工程、artifact或Repo授權 |
+| 1 | BASE／UPMS／ADM所有可讀ref／Tag／PR與能力保留唯讀盤點完成，固定SHA／Tree見DOC0072 | 沒有工程改碼、Build／測試重跑；舊有效／未合併來源不能遺失 |
+| 1A | 16項×3獨立產品共48份實證條目，正反／規格差異已列 | 第三案draft／同責任證據缺口不補認；新增工程未授權 |
+| 1B | 實際POM／lock、官方版本／部分公告／license與替代矩陣完成只讀評估 | 乾淨Build、全傳遞SCA／完整分發查核NOT_RUN，不宣稱可發布 |
+| 2／3／4／4A／5／6 | NOT_RUN | 治理未正式發布；新增能力還需明確工程授權，安全／法律／契約hold保留 |
+| 7 | Catalog生命週期與成本／風險路線為候選 | 非新增工作授權，不以模組數量計績效 |

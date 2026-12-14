@@ -35,3 +35,5 @@ indexable: true
 ## 品質驗收與共用模組路由
 
 [DOC0046 §4.1](../06_engineering/development-workflow.md#41-l3-正式發布證據驗收)與[V9決議](../10_decisions/2026-12-08-infra-002-v9.md)已依PR #43正式合併讀回；實際Required Checks、安全、環境及發布授權逐項核對，不改歷史AQG／CI／403結果。共用模組V2.0見[DOC0071](../06_engineering/shared-module-development-standard.md)及[DEC0013候選](../10_decisions/XK-DEC-0013-shared-modules-v2.md)；本次B級候選未生效前不得工程重構。發布查核及缺證見[DOC0072](../06_engineering/shared-module-inventory.md)。
+
+Shared Capability Catalog資料路由：[DOC0074 §8](../06_engineering/shared-modules-product-plan.md)，治理見DOC0066／0071、只讀實證見DOC0072；同一Master，不新建平行目錄或任務。
