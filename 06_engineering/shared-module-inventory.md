@@ -138,7 +138,7 @@ DEC0009 另要求雙庫均合併讀回：[company-brain-docs PR17](https://githu
 
 ### 補充查核：DEC0011與治理庫遠端保存
 
-####### DEC0011／遠端保存基線
+#### DEC0011／遠端保存基線
 
 查核者 `/root/publication_audit`；2026-12-14 UTC；全程只讀，未改設定、未觸發CI。GitHub plugin不能列 workflow collections，該項改用已授權 `gh api` GET；未讀取任何secret值。
 
