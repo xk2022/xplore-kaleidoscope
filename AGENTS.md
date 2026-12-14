@@ -2,12 +2,15 @@
 id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
-status: confirmed
-version: "1.7"
-source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
+status: pending
+publication_status: pending
+version: "1.8"
+source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
+
+> **長期 B 索引候選｜publication_status: pending。** 既有 [main v1.7](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/AGENTS.md) 的正式效力保留；本次僅新增 §2 第 5 項末尾之 DOC0046 §1.3 路由，須與長期 B 正文完成正式程序後才生效，不適用 PR #104 單次 C 例外。
 
 本儲存庫為探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）之唯一正式規範庫（SSOT）。所有 AI Agent（如 Codex）在本庫維護文件，或於其他儲存庫（`xk-website`、`xk-app-*` 等）開發程式時，必須嚴格遵守以下規則。
 
@@ -28,7 +31,7 @@ source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取�
 2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **重大變更須有管理依據**：涉及 `R01～R06` 服務定義、新政策、未核准 pending 轉正式或跨庫架構遷移時先取得核准；已明確核准決策直接落文，不重複審批。
-5. **寫入分級、覆核與合併（`XK-DEC-0009`，2026-12-11 董事長拍板）**：依 [XK-DOC-0046 v1.12](06_engineering/development-workflow.md) §1.2 三級寫入矩陣——A 級 `20_memory/**` 授權直推 `main`；B 級（`confirmed` 規範、`10_decisions/`、`company-brain-docs`）一律 `doc/<XS或XKS編號>-<slug>` PR；C 級程式倉 PR 進 `dev`。單帳號覆核採 §1.3 固定首行 PR COMMENT，董事長核准留 `CHAIRMAN-APPROVED <SHA>`；一律標準 Merge Commit（`--merge`），AI 不得自行合併 B 級 PR。分支統一 `<type>/<XS或XKS編號>-<slug>`、Commit 採 Conventional Commits。
+5. **寫入分級、覆核與合併（`XK-DEC-0009`，2026-12-11 董事長拍板）**：依 [XK-DOC-0046 v1.12](06_engineering/development-workflow.md) §1.2 三級寫入矩陣——A 級 `20_memory/**` 授權直推 `main`；B 級（`confirmed` 規範、`10_decisions/`、`company-brain-docs`）一律 `doc/<XS或XKS編號>-<slug>` PR；C 級程式倉 PR 進 `dev`。單帳號覆核採 §1.3 固定首行 PR COMMENT，董事長核准留 `CHAIRMAN-APPROVED <SHA>`；一律標準 Merge Commit（`--merge`），AI 不得自行合併 B 級 PR。分支統一 `<type>/<XS或XKS編號>-<slug>`、Commit 採 Conventional Commits。 **新增索引（publication_status: pending）**：純文件獨立覆核之載體、角色獨立性、固定 Base／Head／候選 Merge Tree、唯讀來源、獨立執行紀錄及適用限制，依 [XK-DOC-0046 §1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)；獨立對話不自動成立，候選不得驗收自身，產品、安全關鍵與 UAT／PROD 驗收仍依原規範。
 6. **專案狀態同步（強制）**：各部門於任務結案、PR 送審或階段交付前，須同步更新專案主狀態表與對應 GitHub Issue 狀態標籤，禁止僅留散落日誌。專案主狀態表見 [PROJECT_MASTER_STATUS.md](20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md)，統一狀態標籤為 `進行中`、`待董事長拍板`、`卡關`、`已完成`。
 7. **專案歷程記錄規範（方案 A，`XK-DOC-0077`，董事長 2026-12-13 核定，【待董事長核准後執行】）**：Stage 1–2 文件暫放總部庫；進 Stage 3 開新 repo 時將工程規格、PRD、UIUX 整批搬入專案 repo，其後進行中紀錄一律於專案 repo 作業；總部庫專案資料夾只留 1 張極簡索引頁；報價單與合約草稿留總部庫；總部庫僅於 4 里程碑節點一次開 PR 登記。與第 6 點之銜接：已適用專案之進行中狀態以專案 repo 與總部庫主追蹤 Issue 反映，總部庫主狀態表僅於 4 里程碑更新。全文與過渡原則見 [專案歷程記錄規範（方案 A）](00_governance/project-lifecycle-record-standard.md)。
 
