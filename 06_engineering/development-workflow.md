@@ -3,7 +3,7 @@ id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
 status: confirmed
-version: "1.12"
+version: "1.13"
 source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
 decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0009]
 related:
@@ -16,9 +16,13 @@ related:
   - XK-DOC-0049
   - XK-DOC-0068
   - XK-DOC-0071
+publication_status: candidate
+effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # 任務、分支與合併｜INFRA-002 V9
+
+> **本次v1.13為V2修訂候選**：僅三共用庫Library補充待DEC0013本次B級發布；不重新凍結已實證生效的V9／DEC0009。
 
 V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 品質驗收去工具依賴化方案 C 維持；本次 Merge 策略補充以 PR #44 實際合併為生效條件。
 
@@ -44,7 +48,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | release/uat | UAT 發布 | 對應管理授權後才可執行 | UAT 當次人工發布核准及品質通過後 |
 | release/prod | Production 發布 | 對應管理授權後才可執行 | PROD 當次人工發布核准及品質通過後 |
 
-完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND 採精簡版（main + dev + feat/*）；Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD（專案類型對照見 §1.4）。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
+完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND 採精簡版（main + dev + feat/*）；BASE／UPMS／ADM三共用庫採完整八分支Library語意；Showcase、其他ENGINE與文件庫依核准需求裁減，文件庫無 CI/CD（專案類型對照見 §1.4）。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。
 
 工作分支統一採 `<type>/<XS或XKS編號>-<slug>`（type 限 feat、fix、doc、ci、hotfix；XS 為工單編號，如 doc/XS-62-git-governance-fixes；XKS 為客戶案編號，如 feat/XKS-2026-0002-auth-skeleton；slug 為小寫英數與連字號之簡短主題）；舊 docs/*、feature/* 及舊「任務編號-主題」命名保留歷史、不觸發 CI/CD，不追溯改名。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 在平台支援強制分支保護時必須啟用；免費私有庫確因方案限制不能啟用時，僅得依下列 1.1 節經管理者核准並驗收補償控制。dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；所有分支禁止 Rebase 與 Force Push（依董事長 2026-12-11 裁示禁用 Rebase）。Commit 統一使用 Conventional Commits（`<type>(<scope>): <摘要>`，type 為 feat、fix、docs、ci、chore、refactor、test；scope 與工單編號可置於括號或句尾，如 `docs(governance): …（XS-62）`）；舊「[任務編號][狀態] 說明」格式停用，不追溯改寫歷史。
 
@@ -105,7 +109,8 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | --- | --- | --- |
 | APP、SHOP、SAAS | 完整八分支（`main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod`）＋工作分支 | 依 §1、§2 版本晉升 |
 | LP、CORP、BRAND | 精簡版：`main` + `dev` + `feat/*`（工作分支，type 仍依 §1 之 `<type>/<編號>-<slug>`） | 無預設 sit／uat／release 分支；若需 CI/CD 發布，須另經管理授權補建對應 release 分支，不得由精簡版推定發布授權 |
-| Showcase、BASE、ENGINE、共用庫 | 依核准需求裁減；共用庫另依 [XK-DOC-0071](shared-module-development-standard.md) | 套件發布須指定 release 分支與核准 |
+| BASE、UPMS、ADM 三共用庫（V2.0） | 完整八分支：`main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod` ＋工作分支；不得建立 `develop` 系列 | Library 成熟度與消費端驗收，非四套獨立營運服務；詳 DOC-0071 |
+| Showcase、ENGINE、其他共用庫 | 依核准需求裁減；共用庫另依 [XK-DOC-0071](shared-module-development-standard.md) | 套件發布須指定 release 分支與核准 |
 | 純文件庫（含本庫、`company-brain-docs`） | `main` + `doc/*` | 無 CI/CD；寫入依 §1.2 B 級 |
 
 ### 1.5 骨架階段 workflows 選配（XK-DEC-0009 R4）
@@ -247,3 +252,7 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
   - R9：§1 分支命名統一為 `<type>/<XS或XKS編號>-<slug>`、Commit 統一 Conventional Commits；新增 §1.2 新倉初始化 1 次直推例外與 §1.4 專案類型分支對照表（延伸確認 2：CORP／LP／BRAND 精簡版、APP／SHOP／SAAS 八分支）。
   - R10：新增 §1.7 兩邊並記。
 - 本版為 B 級文件，須經 `doc/XS-62-git-governance-fixes` PR 並由董事長留 `CHAIRMAN-APPROVED <SHA>` 後以 `--merge` 合併生效；不追溯改名既有分支或改寫歷史。
+
+## V2.0 Library 適用補充（候選）
+
+三共用庫 main 僅文件及發布索引，不帶入程式、Workflow 或產物。八分支名稱不改，工作分支仍為 `<type>/<XS或XKS編號>-<slug>`；所有合併為標準雙親 Merge Commit，禁 Squash、Rebase、Force Push、歷史刪除及工作分支自動刪除。DEV／SIT／UAT／PROD 的 Library 成熟度與實際發布判定依 DOC-0071；套件驗收不要求建立四套服務。release-only、逐環境發布分權、V9 L0～L4、三級寫入矩陣、固定 SHA／Merge Tree、獨立覆核及實際 Required Checks 全數保留，main 或一般分支保存不等於 release 授權。

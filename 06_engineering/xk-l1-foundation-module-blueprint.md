@@ -3,7 +3,7 @@ id: XK-DOC-0075
 kind: document
 title: XK SYSTEM L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖
 status: draft
-version: "0.1"
+version: "0.2"
 source: "XK 系統架構部（兼首席軟體架構師）2026-12-13 撰寫；依據 XK-DEC-0012、XK-DOC-0074 定案版，以及 xk2022/xk-app-rmp release/dev@05cbf0b（S4-01）唯讀實地檢視"
 decision:
   - XK-DEC-0012
@@ -27,6 +27,12 @@ indexable: true
 ---
 
 # XK SYSTEM L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖
+
+> **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
+
+> **三庫 V2.0 範圍修訂**：下文的 RMP 契約、G0～G5及四倉／開倉規劃保留為來源藍圖，不是本次新增Repository或產品改碼的授權。本次沿用既有三庫及其有效工程，不將 RMP 的「零舊碼／N-5」擴張為三庫既有成果作廢，也不把 README 或單一 RMP 測試等同三庫完整能力。BASE BOM僅 dependencyManagement，Contract純Java；UPMS既有Identity等能力與ADM既有CRUD／Layout／Dictionary須逐項保留。
+
+> **契約差異不可吞併**：本次通用回應維持 DOC0040 四欄位；本藍圖§4.1 RMP Problem／RFC9457 與成功信封為產品相容來源，需Phase1逐一列入能力／契約矩陣，不得直接套用成所有產品錯誤格式，也不得靜默刪除原有效契約。`app.tenant_id`（DEC0012）與 `app.current_tenant_id`（本藍圖）等設定鍵差異須由契約相容審查固定並保留遷移證據；未有證據前禁止直接更名。BOM內歷史特定版本描述仍需實際解析與安全驗證，不自動宣稱可建置。
 
 > **文件性質**：首席軟體架構師（Chief Software Architect）之 L1 公司底座**模組邊界與介面契約規格**，為 [XK-DOC-0074](shared-modules-product-plan.md)（規劃書定案版）與 [XK-DEC-0012](../10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md)（正式 ADR）之**落地藍圖**。
 > **撰寫單位**：XK 系統架構部｜**日期**：2026-12-13（Asia/Taipei）｜**狀態**：草稿候選（待品保與資安部獨立覆核、董事長核准後生效）

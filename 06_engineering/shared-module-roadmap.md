@@ -3,7 +3,7 @@ id: XK-DOC-0069
 kind: document
 title: 共用模組 SM 任務卡
 status: confirmed
-version: "1.1"
+version: "1.2"
 source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併"
 decision:
   - XK-DEC-0008
@@ -11,9 +11,13 @@ related:
   - XK-DOC-0066
   - XK-DOC-0071
   - XK-DOC-0072
+publication_status: candidate
+effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # SM 任務卡
+
+> **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 
 本文件只記錄**任務、依賴與狀態**；規則見 [共用模組開發規範](shared-module-development-standard.md)（`XK-DOC-0071`），現況證據見 [Repository 盤點](shared-module-inventory.md)（`XK-DOC-0072`），總覽見 [共用技術資產與底座](shared-modules.md)（`XK-DOC-0066`）。
 
@@ -37,3 +41,19 @@ related:
 優先序：Little Me 與隆通貨運交付優先。
 
 > 沿革：原編號 `XK-DOC-0069` 未撞號，沿用；2026-12-11 僅將狀態併入表格並補充文件分工連結。
+
+## V2.0 執行關係與本輪狀態
+
+本次 `XKS-2026-0009` 關聯既有 L1 主追蹤 Issue #99，不重建專案。Phase 0 規範查核與 Phase 0A B級修訂為本輪範圍；正式合併及遠端讀回生效前，Phase 1～6 均 NOT_RUN。舊表 SM 狀態是歷史任務紀錄，不代表最新工程實測，待 Phase 1 查核再更新。
+
+| 本次 Phase | 對應 SM／依賴 | 出口與當前狀態 |
+| --- | --- | --- |
+| 0／0A | SM-001；DEC-0013 | 衝突矩陣、ADR、原文修訂、QA／Security、B級PR待董事長核准；不自動生效 |
+| 1 | SM-002 | 三庫有效程式與未合併成果盤點、固定 SHA／Tree、能力保留矩陣、測試與回復基線；待治理生效 |
+| 2 | SM-003／006 | BASE 工程與本機封裝，不依賴 Registry 啟用；NOT_RUN |
+| 3 | SM-004／006 | UPMS 單租戶與選配隔離，既有能力遷移；NOT_RUN |
+| 4 | SM-008／009 | ADM 九套件及隔離 playground，本次可先於產品導入工程化；NOT_RUN |
+| 5 | SM-003／004／006／008 合成驗收 | 獨立 Consumer fixture；不取代 SM-007 LeadFlow、RMP 實戰及真實 UAT；NOT_RUN |
+| 6 | SM-005 的本機準備部分 | 本機 Maven/npm、固定 SHA 快照及必要證據；不含 Registry、正式Tag、release晉升或遠端發布；NOT_RUN |
+
+原 SM-005→006→007→008 順序不再阻擋本次三庫本機工程及合成驗收；SM-005遠端發布、SM-007真實首驗、SM-010舊案回填與SM-012 SSO門檻保留另案。LeadFlow與RMP實戰先後未決，兩者均不得補認PASS。Library artifact數不增加頂層七模組數。RMP或任何產品碼、xk-ops-template或新庫均不在本次工程修改範圍。

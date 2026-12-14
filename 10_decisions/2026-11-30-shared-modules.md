@@ -21,3 +21,7 @@ related: [XK-DOC-0066, XK-DOC-0071, XK-DOC-0072, XK-DOC-0069, XK-DOC-0045]
 - 開發規則：[共用模組開發規範](../06_engineering/shared-module-development-standard.md)（`XK-DOC-0071`）
 - 現況證據：[Repository 盤點](../06_engineering/shared-module-inventory.md)（`XK-DOC-0072`）
 - 任務進度：[SM 任務卡](../06_engineering/shared-module-roadmap.md)（`XK-DOC-0069`）
+
+## V2.0 後續修訂候選（2026-12-14）
+
+[DEC-0013](XK-DEC-0013-shared-modules-v2.md) 僅於其B級PR正式生效後，對BASE／UPMS／ADM調整為先全面工程重整、完整八分支Library語意、庫內統一／跨庫獨立版本。歷史正文及原始核准完整保留；LeadFlow／RMP實戰門檻與未決順序、Registry條件、舊案回填、安全與法律阻擋不撤銷。DEC0012的實際合併與缺證詳 [DOC0072 Phase0](../06_engineering/shared-module-inventory.md#phase-0規範衝突與生效證據2026-12-14)，不以本次新覆核補認歷史PASS。

@@ -1,0 +1,78 @@
+---
+id: XK-DEC-0013
+kind: decision
+title: 共用模組V2.0三庫全面重構與Library治理
+status: confirmed
+version: "1.0"
+publication_status: candidate
+source: "董事長本次XK-SM-V2-MASTER交辦；Q1 B／Q2 A／Q3 A／Q4 B；XKS-2026-0009"
+recorded_at: "2026-12-14"
+effective_when: "兩治理庫B級PR取得獨立QA及Security覆核、董事長精確Head核准，由有權人標準雙親Merge Commit合併main並遠端讀回SHA／Tree與適用生效條件；AI不得自行合併"
+related: [XK-DEC-0007, XK-DEC-0008, XK-DEC-0009, XK-DEC-0011, XK-DEC-0012, XK-DOC-0040, XK-DOC-0045, XK-DOC-0046, XK-DOC-0048, XK-DOC-0066, XK-DOC-0068, XK-DOC-0069, XK-DOC-0070, XK-DOC-0071, XK-DOC-0072, XK-DOC-0074, XK-DOC-0075]
+visibility: internal
+indexable: true
+---
+
+# XK-DEC-0013｜共用模組 V2.0 三庫全面重構與 Library 治理
+
+本文件記錄已核准的管理方案；`status: confirmed` 表示決策來源已確認，`publication_status: candidate` 表示本次規範修訂尚未正式發布。兩者不可混用。任務 `XKS-2026-0009`（暫稱 XK-SM-V2-MASTER）關聯既有 L1 主追蹤 [Issue #99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)，不另建平行專案。
+
+## 背景與決策
+
+既有 DOC0066／0071 的共用底座、DOC0074／DEC0012 L1 規劃、DOC0075 RMP 藍圖存在抽離時序、錯誤碼及候選發布文字差異。治理查核見 [DOC0072](../06_engineering/shared-module-inventory.md)，不得把歷史規劃或 main 純文件樹當成工程已實作。本次先在既有規範修訂，不增平行規範；工程細則統一於 [DOC0071](../06_engineering/shared-module-development-standard.md)。
+
+| 問題 | 已核准選項 | 決策與取捨 |
+| --- | --- | --- |
+| Q1 | B | 採完整 V2.0 架構；增加完整契約、封裝、能力保留與Consumer驗收工時，降低跨案漂移；不新增未確認業務功能。 |
+| Q2 | A | BASE／UPMS／ADM完整八分支，Library專屬成熟度與消費端驗收；保留治理成本，但不建四套營運服務。 |
+| Q3 | A | 庫內所有artifact／package統一SemVer，三庫跨庫獨立版本；簡化庫內發版，跨庫以機器可讀相容矩陣管理。 |
+| Q4 | B | 治理生效後立即全面重整既有三庫工程架構、能力、契約、測試、套件與治理；保留有效程式及未整合成果，非刪除重寫所有程式。 |
+
+八分支固定為 `main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod`；禁止 `develop` 系列。main僅文件及發布索引。分支、Conventional Commits與所有標準雙親Merge Commit仍依 [DOC0046](../06_engineering/development-workflow.md)，禁Squash、Rebase、Force Push、歷史刪除及工作分支自動刪除。
+
+## 適用與精確修訂範圍
+
+- 治理：`xk2022/xplore-kaleidoscope`原文與決議索引；`company-brain-docs`僅必要工程指引和SSOT引用，依DOC0070不複製正文。
+- 工程：僅 `xk2022/xk-base`、`xk2022/xk-upms`、`xk2022/xk-adm`。目標8個Maven／3個Maven／9個npm套件及隔離playground見DOC0071；不建立空模組。這些是庫內封裝單位，不增加頂層「核心3＋擴充4」上限。
+- DOC0046 §1.4對三共用庫從按需裁減改為完整八分支；V9 release-only、發布分權、L0～L4、三級寫入、固定SHA／Merge Tree、獨立覆核、實際Required Checks及保護／有限有效補償全部保留。
+- DOC0066／0071／0069原工程時序由本次三庫治理後先行重整取代；三振法則仍適用新業務、L2及新增頂層模組。本次例外不解除真實產品首驗或Registry門檻。
+- DOC0040／0066依語意字串錯誤碼候選修訂，保留四欄位、成功碼及已發布碼相容性規則；本次經完整新B級流程重新確認，不追認DEC0012缺失的歷史Gate。DOC0075產品Problem契約需列相容矩陣，不能取代本次四欄位通用契約。
+- DOC0074／0075保留歷史分析與契約來源，明訂本次不開第四庫、不將RMP零舊碼規則擴為三庫有效能力作廢；舊產品不遷移、不改碼。既有Blueprint待核示及租戶鍵差異仍需契約證據，不自動裁決。
+
+## 既有管理決議的保留與未決
+
+DEC0012固定SHA／Tree整包快照過渡策略保留；本機Maven/npm封裝及合成Consumer測試不構成Registry啟用或遠端發版。啟用仍須SM-005權限／額度／零成本驗證、RMP實戰（含DB TLS與完整RLS測試）、董事長Registry啟用及release發布授權全部成立。
+
+DEC0008 LeadFlow首驗、DEC0012 RMP首驗均保留，先後／並行仍需董事長另行確認；本次三庫本機工程與合成驗收可先行，既不修改產品，也不標SM-007或RMP實戰PASS。舊案回填仍是遇變更／修補／升版逐模組、個案核准與回歸。本次不重構Little Me、FoodFlow、Logistics、Rotaract、LeadFlow或其他產品。
+
+DEC0012 PR #90真實合併、核准、merged_at及Tree已查得；publication_status候選與獨立QA／Security歷史缺證分開登記，不自改為effective。INFRA-002 V9依PR #43實證為已生效，後續全Merge及DEC0009另依各自實際紀錄；歷史Squash不追溯改寫。
+
+## 分階段出口與停止條件
+
+| Phase | 必要出口 | 本輪狀態／依賴 |
+| --- | --- | --- |
+| 0 | main／AGENTS／索引／開啟PR查核、逐條衝突矩陣、V9與DEC0012證據 | 查核成果見DOC0072；缺證與未決不得假稱關閉 |
+| 0A | 原文修訂、此ADR、兩治理庫doc PR、固定Base／Head／Merge Tree、完整差異、獨立QA及Security、董事長核准需求 | 候選送審，不自行合併 |
+| 1 | 三庫分支／Tag／PR／有效候選／未合併成果、依賴、程式契約Migration測試、安全法律分發、遠端保存與外部整合、能力保留矩陣、固定基線與回復 | 正式合併及遠端生效讀回前NOT_RUN |
+| 2～4 | BASE／UPMS／ADM既有能力遷移與完整工程化；逐階段測試及相容證據 | 不以README計畫視為實作；不遺失候選成果 |
+| 5 | 隔離Consumer／Fixture、API／ABI／型別／Migration／封裝／依賴／隔離／安全授權SBOM、相容矩陣 | 不修改真實產品、不冒充產品UAT |
+| 6 | 本機Maven/npm與快照準備；來源SHA／Tree、產物SHA256、Lock、SBOM、Changelog、Migration Guide、相容矩陣與Consumer證據 | 不啟用Registry、不Tag、不release晉升、不遠端發版 |
+
+每Phase按DOC0046／0068安全Commit／Push／遠端讀回保存；FAIL／WIP／BLOCKED仍如實保存，不強制日常雙備份。安全保存阻擋只停受影響成果，不擴大停止其他安全獨立工作。工程C級符合條件可按既有DEV持續授權整合；治理B級一律待董事長精確Head核准，由有權人合併。
+
+遇適用HIGH／CRITICAL、跨租戶隔離失敗、重大契約破壞、必要證據缺失、未確認的客戶程式複用權或實際Required Checks無法滿足時，停止該相依整合／穩定標記／發布，不以總分抵銷。既有JDBC HIGH須重查適用性與修補，不因重構或版本文字變動解除；產品安全例外不自動轉授三庫。連續兩次Gate退回保留失敗，凍結受影響擴張並呈報；不以重寫或刪除能力迴避。
+
+## 不授權事項與最小待核准清單
+
+新增現金支出NT$0。不新建Repository、不採購升級、不部署、不遠端套件發布、不擅改外部整合設定、不正式Tag或release晉升、不集中SSO／身分服務或微服務部署；`xk-adm-backend`僅保留既有責任設計，實作另案。公司原技能角色的工具限制僅就本次董事長直接指定Codex架構與執行負責人的範圍適用任務例外，不更動全公司權限。QA_AGENT §5、SECURITY_AGENT §8及DEC-2026-1211-04仍禁用Codex；本次未參與撰寫的Codex子代理可提供獨立技術評閱，但不能自行冒充公司正式QA／Security簽核，工具角色適用範圍待董事長確認。
+
+1. 先確認本案允許未參與撰寫的獨立Codex QA／Security子代理作正式覆核，或另派現行授權覆核者；在此之前獨立技術檢閱不構成正式雙PASS，不得合併。
+2. 核准兩治理PR的精確Head（`CHAIRMAN-APPROVED <SHA>`）並由有權人標準Merge Commit合併、保留工作分支；若Base／Head／Tree變動重核，不沿用舊覆核。
+3. 確認LeadFlow與RMP實戰首驗的先後或並行（不阻擋本次三庫本機工程；未決仍阻擋相應首驗結案與遠端發布準備度判定）。
+4. 如需從客戶產品複用來源，另附合約／智慧財產證據；本次不移動任何產品程式。Registry／Tag／release／部署等不在本次核准清單，另案提出。
+
+## 配號、評分與成本
+
+按DOC0020掃完整388個可達Commit、所有遠端分支、歷史差異、archive及正式索引；正式最大DEC0012，0100／0101是已由DEC0010／0011明列的歷史測試樣本，未有0013實際決議，故配0013。XKS任務檔最高0007，但進行中RMP已佔用0008，故避撞配0009，關聯Issue99；未新編專案號。
+
+100分評分規則與設計／工程成熟度／發布準備度三欄分離見DOC0071；本輪未盤點工程，工程實際分數NOT_ASSESSED、發布準備度BLOCKED，不預填100。治理文件覆核不等於產品L3／L4。研發經手工時以本輪實際時間紀錄，不虛構Token／人工成本；新增現金0，模型實際費用無帳務資料記UNKNOWN，後續逐Phase記錄。

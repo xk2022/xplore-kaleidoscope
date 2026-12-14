@@ -1,0 +1,67 @@
+# XKS-2026-0009 — 既有L1主追蹤Issue99之共用模組V2治理子任務
+# 動態執行紀錄，不取代B級正式規範或董事長SHA簽核。
+task_id: "XKS-2026-0009"
+project_id: "N/A — 關聯既有L1主追蹤Issue99，不新建專案"
+created_at: "2026-12-14"
+updated_at: "2026-12-14"
+alias: "XK-SM-V2-MASTER"
+source:
+  channel: "direct"
+  requester: "chairman"
+  inbox_ref: ""
+  intake_note: "董事長直接交辦B/A/A/B；本次先Phase0及0A，治理生效後才接續1～6。"
+task:
+  title: "BASE／UPMS／ADM共用模組V2治理修訂候選"
+  objective: "查核最新規範與實際生效證據，在既有文件修訂、建立ADR、獨立覆核、B級PR呈核；保留既有能力，不改產品。"
+  level: "T4"
+  priority: "high"
+assignment:
+  owner_role: "ARCHITECT_AGENT — 本次董事長指定Codex兼工程執行負責人"
+  reviewer_role: "QA_AGENT / SECURITY_AGENT — 分離子代理，不參與撰寫"
+  loaded_skills: ["cloud-environment-runtime"]
+budget_and_cost:
+  token_budget_usd: null
+  actual_cost_usd: null
+  new_cash_spend_twd: 0
+  rework_count: 0
+  observation_notes:
+    - "Token成本上限未指定，實際帳務不可見，UNKNOWN；無新增付費服務或現金支出。"
+    - "總研發／監督工時未精確量測，UNKNOWN；首個顯式UTC時間取樣2026-12-14T14:12:23Z，不能冒充任務起始。"
+    - "候選審查修正另記PR，不將一般文字修正當產品Gate退回。"
+governance:
+  approval_required: true
+  status: "REVIEW"
+  acceptance_criteria:
+    - "Phase0逐條衝突矩陣及V9、DEC0012實際核准／merge／Tree／publication狀態分列。"
+    - "Phase0A正式ADR0013及既有規範修訂；brain僅必要引用；獨立QA及Security綁定精確Head。"
+    - "B級doc/XKS-2026-0009-shared-modules-v2 PR，提供Base/Head/MergeTree及完整diff；AI不合併。"
+    - "治理未正式生效前不開始Phase1～6；產品碼、Registry、Tag、release、部署及付費均不動。"
+  hard_evidence:
+    test_report_path: "06_engineering/shared-module-inventory.md#phase-0規範衝突與生效證據2026-12-14"
+    review_report: "以兩治理候選PR與既有Issue99持續留證；本工單不預填PASS。"
+    source_base: "63c8584a6e0133a313a72ffe245a948fad693b01"
+    source_tree: "8d327b561c58bb87210d9d1f8fa956ee73987de4"
+    brain_base: "3aaa89181347a59e90df83c40074af53b1327930"
+    brain_tree: "d687fac9b3dd083fdce524ab958453b0819f9028"
+working_memory_summary:
+  current_state_desc: "Phase0查核已記入DOC0072；Phase0A文件候選送獨立QA／Security，待精確Head覆核、兩庫安全遠端保存及董事長核准；不稱正式生效。"
+  completed_items:
+    - "最新兩庫main、AGENTS／brain現行指標、索引、open PR查核。"
+    - "388個可達GitCommit完整歷史配號及去重；正式ADR0013、工單0009關聯既有Issue99。"
+    - "既有DOC0040/0045/0046/0048/0066/0069/0070/0071/0072/0074/0075、決議索引候選與必要路由同步。"
+    - "V9與DEC0012實際merge／核准／Tree、歷史缺證分列，未追認PASS。"
+  pending_items:
+    - "獨立QA/Security正式Head覆核、實際PR／檢查與遠端SHA/Tree讀回。"
+    - "brain外部整合基線UNKNOWN：403未知，補既有有效基線或管理者本次doc副作用證據；獨立Security確認未知本身不構成具體全doc保存禁令，發現實際副作用則停止受影響操作，不改設定或新增費用。"
+    - "兩治理PR董事長精確Head核准並由有權人標準雙親Merge，遠端讀回及生效確認。"
+    - "LeadFlow／RMP首驗先後或並行另決策；合約來源及舊安全阻擋未解除。"
+    - "Phase1～6 NOT_RUN；設計／工程／發布準備實際評分待獨立證據，不預填100。"
+  key_decisions: ["Q1 B", "Q2 A", "Q3 A", "Q4 B", "治理先行，既有三庫能力保留"]
+  next_step: "完成本次候選覆核與安全保存，呈董事長核准，未正式生效不進工程。"
+  related_files:
+    - "10_decisions/XK-DEC-0013-shared-modules-v2.md"
+    - "06_engineering/shared-module-development-standard.md"
+    - "06_engineering/shared-module-inventory.md"
+    - "https://github.com/xk2022/xplore-kaleidoscope/issues/99"
+
+review_tool_policy: "獨立Codex技術評閱已進行，正式QA/Security角色禁用Codex，需董事長本案例外或另派授權角色；不自留正式PASS。設計規範候選技術評分72.5/100，三庫工程NOT_ASSESSED，發布BLOCKED。"

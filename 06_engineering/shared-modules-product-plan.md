@@ -3,7 +3,7 @@ id: XK-DOC-0074
 kind: document
 title: 共用模組拆解與公司化產品規劃（定案版）
 status: confirmed
-version: "1.0"
+version: "1.1"
 source: "XK 系統架構部 2026-12-13 草案（Stage 4 專案前後端共用模組拆解）；董事長 2026-12-13 5/5 關鍵取捨拍板（經 XK SYSTEM 總經理轉達）"
 decision:
   - XK-DEC-0012
@@ -24,6 +24,12 @@ indexable: true
 ---
 
 # 共用模組拆解與公司化產品規劃（定案版）
+
+> **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
+
+> **本次適用界線**：下文保留 2026-12-13 歷史規劃及當時 Phase／Step 名稱。本次 Phase 0～6 依 DEC-0013 與 DOC-0071；只用既有 BASE／UPMS／ADM 三庫，不開庫、不搬產品碼。既有有效三庫能力須盤點保留，全面重構非刪除重寫。L1 可先完成隔離工程與本機驗收，產品導入、xk-ops-template、SM-005遠端發布及RMP實戰另案。§7.1 原待修 DOC0040／0066／0071／0069 在本次候選修訂，未合併前不得稱已生效；LeadFlow／RMP先後仍依§7.2第1項待核示，不以該表「改由RMP首驗」自行取消LeadFlow。
+
+> **DEC-0012 生效證據**：PR #90 已核准並實際合併，但 publication_status 仍 candidate，歷史 QA／Security 與讀回時刻缺證；本次只如實登記（見 DOC0072 Phase0），不追認其Gate，也不將本文件自動改為 effective。
 
 > **文件性質**：首席軟體架構師（Chief Software Architect）規劃書**定案版**，已納入董事長 2026-12-13 的 5/5 拍板（第 5 章）；決策依據與取捨詳見正式 ADR [XK-DEC-0012](../10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md)。
 > **撰寫單位**：XK 系統架構部｜**定案日期**：2026-12-13（Asia/Taipei）｜**狀態**：候選（待董事長核准並合併 main 後生效）
