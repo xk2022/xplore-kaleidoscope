@@ -2,9 +2,10 @@
 id: XK-DOC-0012
 kind: document
 title: 決議紀錄
-status: confirmed
-version: "1.7"
-source: "XK-DEC-0009; XK-DEC-0007 候選; doc/98_decisions/README.md"
+status: pending
+publication_status: pending
+version: "1.8"
+source: "XK-DEC-0009; XK-DEC-0007 候選; doc/98_decisions/README.md; XK-DEC-0015 長期 B 候選（未生效）"
 related:
   - XK-DEC-0001
   - XK-DEC-0002
@@ -15,9 +16,12 @@ related:
   - XK-DEC-0007
   - XK-DEC-0008
   - XK-DEC-0009
+  - XK-DEC-0015
 ---
 
 # 決議紀錄
+
+> **長期 B 索引候選｜publication_status: pending。** 既有 [main v1.6](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/10_decisions/README.md) 的正式效力與歷史紀錄保留。PR #105 長期 B 索引部分僅新增 XK-DEC-0015 索引及來源，不回改其他決議之生效事實；新決議待獨立 B 級程序完成，不以 PR #104 的 C 例外驗收。
 
 [原始文件](../doc/98_decisions/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/98_decisions/README.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
@@ -47,6 +51,7 @@ related:
 | **`XK-DEC-0011`** | [PostgreSQL 17.x 鎖版與資料庫 TLS 標準（2026-12-12）](XK-DEC-0011-postgresql-17-and-db-tls-standard.md) | 技術公版正式鎖定 PostgreSQL 17.x（支援至 2029/11/08，小版本隨官方修補；2027 下半年新案評估 18.x；19.0 不採用）、對齊 Spring Boot 4.2.x（Java 21）、DB 連線強制 `sslmode=verify-full`＋`channelBinding=require`、DB TLS 憑證限 RSA／ECDSA 禁用 Ed25519；候選，待 PR 合併生效 |
 | **`XK-DEC-0012`** | [共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回填與多租戶預設（2026-12-13）](XK-DEC-0012-shared-modules-l1-extraction-and-productization.md) | 董事長 2026-12-13 對 Stage 4 共用模組規劃之 5/5 拍板：L1 以扶青 RMP 為第 3 案同步抽離（L2 待同業第 3 案）、先快照鎖 SHA 後升 GitHub Packages＋BOM、全公司採語意字串錯誤碼、舊案漸進替換、`xk-upms` 預設單租戶並以選配 `xk-upms-tenant` 啟用 `FORCE ROW LEVEL SECURITY`；規劃書見 [XK-DOC-0074](../06_engineering/shared-modules-product-plan.md)；PR #90已核准合併，publication_status仍candidate／QA及Security歷史缺證，不補認生效 |
 | **`XK-DEC-0013`** | [Shared Foundation V2 Master與Enterprise Capability治理（2026-12-14）](XK-DEC-0013-shared-modules-v2.md) | XKS-2026-0009；B／A／A／B，既有三庫完整八分支、庫內統一跨庫獨立版本、完整能力Catalog與16優先、1/1A/1B必要唯讀先行，工程仍待正式治理，三振例外不擴大；本主庫整合候選待適用QA／Security、最終精確Head董事長核准、標準Merge與遠端讀回；brain純引用另待有效基線，現行角色與實際必要依賴保留，未生效 |
+| **`XK-DEC-0015`** | [純文件獨立覆核載體與實質隔離（2026-12-14）](2026-12-14-independent-document-review-carriers.md) | 長期 B 候選，`status: pending`／`publication_status: pending`；僅增補 DOC0046 §1.3 與 AGENTS 最小索引，不一律要求 Docker／namespace／獨立 OS，保留實質獨立性、固定候選、唯讀與證據；不適用 PR #104 單次 C 例外，不自我驗收，不降低 §1.1 或 V9 L3／L4 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 

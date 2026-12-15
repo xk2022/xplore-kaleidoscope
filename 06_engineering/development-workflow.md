@@ -2,10 +2,11 @@
 id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
-status: confirmed
-version: "1.13"
-source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3"
-decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0009]
+status: pending
+publication_status: pending
+version: "1.14"
+source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）"
+decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0009, XK-DEC-0015]
 related:
   - XK-DOC-0008
   - XK-DOC-0017
@@ -16,11 +17,12 @@ related:
   - XK-DOC-0049
   - XK-DOC-0068
   - XK-DOC-0071
-publication_status: candidate
 effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # 任務、分支與合併｜INFRA-002 V9
+
+> **長期 B 候選｜publication_status: pending。** 長期 B 新增部分僅指 §1.3 第 5–8 項；既有 [main v1.12](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/06_engineering/development-workflow.md) 的正式效力保留。新增條文在獨立 B 級 PR 完成有效覆核、精確 Head 核准、標準 Merge Commit 與遠端 SHA／Tree 讀回前不生效，不能驗收自身。管理指令僅見[執行者轉錄](https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387)，不是董事長最終 Head SHA 核准；PR #104 的 C 例外不適用本修訂。
 
 > **本次v1.13為V2修訂候選**：僅三共用庫Library補充待DEC0013本次B級發布；不重新凍結已實證生效的V9／DEC0009。
 
@@ -102,6 +104,23 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 2. **Head SHA 變動即失效**：PR Head 變更後，舊覆核留言不再適用，須就新 Head 重新留言。
 3. **董事長核准**：董事長核准以 PR COMMENT `CHAIRMAN-APPROVED <SHA>` 記錄，`<SHA>` 須等於合併時的 PR Head SHA。
 4. **合併條件**：B 級 PR 須有對應該 Head SHA 的 PASS 覆核與 `CHAIRMAN-APPROVED <SHA>`，並以 `--merge` 合併；AI 代理不得自行合併。
+
+> **以下第 5–8 項為長期 B 新增候選，publication_status: pending；現行覆核仍依生效規範，不以本候選自我解鎖。**
+
+5. **獨立角色與覆核載體**：純文件覆核可由經授權的獨立 AI 任務、獨立對話、runner 或人工執行；不一律要求 Docker、namespace 或獨立 OS。載體名稱本身不證明獨立性：覆核者不得參與同一候選之撰寫或修訂，不得由原作者換角色名稱、另開任務或另開對話自審，亦不得只轉述原作者結論。覆核者須依凍結需求及固定候選，獨立決定適用檢查、Finding 與 PASS／FAIL；不同應有覆核角色須分別判定並保留紀錄。既有角色任用、工具禁限與授權仍適用，本項不因載體可用而自動授權任何角色或工具。
+6. **固定來源、唯讀與獨立紀錄**：每次覆核須記錄 Repository／PR、完整 Base SHA、Head SHA、實際候選 Merge Tree、適用需求及規範版本、角色與執行者、任務／對話／runner／人工紀錄識別、起訖時間、實際檢查步驟、結果、Finding、必要證據位置及適用 Hash。候選來源唯讀；不得直接修正受測內容，不共用原作者或其他覆核者的可變受測 workspace，僅可共用同一固定候選的唯讀資料，覆核紀錄另行保存。發現問題退回原作者修訂；無法證明獨立性、來源或證據時不得給 PASS。純文件依實際適用內容驗收，不虛構未執行的 Build、測試或原生 Checks；必要紀錄依 XK-DOC-0068 保存於對應 PR 或授權位置，對話不得作唯一紀錄。
+7. **依異動實質選擇載體**：先依下表辨識異動類型；混合異動逐項適用較嚴要求，不得以文件副檔名、角色名稱或載體替換降低門檻。下表為本節載體適用說明，不改寫 §1.2 的寫入分級、各角色職權或原有驗收制度。
+
+   | 異動類型 | 可採覆核載體 | 必要限制與原要求 |
+   | --- | --- | --- |
+   | A 級動態記憶（`20_memory/**`） | 依既有授權記錄；有覆核需求時得採本節之純文件載體 | 維持 §1.2 A 級授權及資料紅線；本表不新增逐筆 PR／覆核義務。記憶內容不能代替正式 B 級規範或決議。 |
+   | B 級戰略／經營等純文件 | 獨立 AI 任務、獨立對話、runner 或人工 | 核對核准範圍、事實、前後決議、規範衝突及必要差異；符合第 5–6 項。仍經 B 級 PR、獨立覆核、董事長對精確 Head 核准及標準 Merge Commit。 |
+   | B 級技術規格等純文件 | 獨立 AI 任務、獨立對話、runner 或人工；按風險配置既有必要領域覆核角色 | 本載體許可僅適用文件本身的一致性、完整性及規範衝突覆核。涉及產品程式、認證／權限、DB、外部整合、安全設計或發布條件者，對應領域之必要覆核、執行驗證及隔離要求仍依原規範；文件覆核不得當作產品測試、架構安全放行或發布驗收完成。 |
+   | 一般程式異動 | 依既有工程規範核准的獨立覆核及執行環境 | 不因本純文件載體許可而減少適用 L0～L2、獨立測試、固定候選、受測 workspace 隔離、§2.1 DEV 整合條件及必要證據；不能只用另一對話代替實際測試。 |
+   | 安全關鍵異動（含認證／權限、DB／Migration、敏感資料、安全設定及外部整合） | 依原規範之獨立專業覆核及符合風險的隔離執行環境 | 不適用以純文件載體取代工程／安全驗收。維持必要威脅、權限、資料隔離、失敗／重測與回滾證據，以及最小權限、憑證隔離、保護及實際強制 Checks；未解除之安全 Finding 或既有阻擋仍阻擋。 |
+   | UAT／PROD 及其發布操作 | 原規範核准之目標環境、獨立驗收角色與管理核准 | 維持每次環境別人工核准、§4.1 L3 證據及實際目標環境 L4 驗收；文件或對話通過不能代替客戶 UAT、實際部署、回滾或發布完成。 |
+
+8. **重審與生效邊界**：Base、Head、候選 Merge Tree、適用範圍或必要規範改變時，重新核對候選、受影響驗收及授權；Head 改變依第 2 項重新出具對應該完整 SHA 的覆核留言。最小權限、資料與憑證隔離、有效平台保護或 §1.1 有限補償、實際強制 Checks、安全阻擋及管理核准不因覆核載體改變而解除。本次長期修訂須另經 B 級候選 PR，依當時有效規範獨立覆核、取得精確 Head 核准、實際合併及遠端 SHA／Tree 讀回後生效，候選條文不得用來驗收自身。PR #104 的單次七日期限例外另行登記及驗收，不因本修訂成立、展延或自動續期。
 
 ### 1.4 專案類型分支對照表（XK-DEC-0009 R9／延伸確認 2）
 
@@ -252,6 +271,12 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
   - R9：§1 分支命名統一為 `<type>/<XS或XKS編號>-<slug>`、Commit 統一 Conventional Commits；新增 §1.2 新倉初始化 1 次直推例外與 §1.4 專案類型分支對照表（延伸確認 2：CORP／LP／BRAND 精簡版、APP／SHOP／SAAS 八分支）。
   - R10：新增 §1.7 兩邊並記。
 - 本版為 B 級文件，須經 `doc/XS-62-git-governance-fixes` PR 並由董事長留 `CHAIRMAN-APPROVED <SHA>` 後以 `--merge` 合併生效；不追溯改名既有分支或改寫歷史。
+
+## 版本修訂紀錄｜v1.13 候選（2026-12-14）
+
+- 依 [XK-DEC-0015 長期 B 候選](../10_decisions/2026-12-14-independent-document-review-carriers.md)，於 §1.3 增補純文件覆核載體、實質獨立性、固定唯讀候選與證據紀錄、六類異動適用矩陣；publication_status: pending。
+- §1.1 十三項控制及 §4 V9 品質／發布契約逐字保留；未新增 Gate 或狀態，未變更 A／B／C 寫入路徑或合併權限。
+- 本長期候選不適用 PR #104 單次 C 例外，須取得現行合規非 Codex 正式覆核或另行明確管理授權；起草者不得自行 PASS。
 
 ## V2.0 Library 適用補充（候選）
 
