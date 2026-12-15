@@ -13,6 +13,14 @@ related:
 
 # XK SYSTEM 專案主狀態表（PROJECT_MASTER_STATUS）
 
+## 公司AI治理修訂增量（2026-12-15）
+
+| 任務 | 目前階段 | 執行模式與責任 | 下一步／待核事項 |
+| --- | --- | --- | --- |
+| [XKS-2026-0011／Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) | [DEC0016](../../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)與公司規範最小修訂候選；不先自驗生效 | DIRECT_AI依董事長直接裁示起草，獨立執行者據實覆核；不冒充CB任用角色 | 固定版本獨立覆核、具體條文及過渡代理合併／正式生效呈核；PCS／CB基線UNKNOWN，各自待保存；新治理生效後重評PR108 |
+
+本增量僅記錄本任務，保留以下既有專案與歷史狀態，不重新派工、不補認舊PASS。
+
 > **狀態**：草稿，【待董事長核准後執行】——本檔隨 `doc/project-master-status-board` PR 送審，經總經理覆核、董事長核准並以標準 `--merge` 合併 `main` 後生效。
 > **維護單位**：XK SYSTEM 總經理統籌；各主責部門於任務結案、PR 送審或階段交付前同步更新。
 > **資料基準**：總部庫 `main@8659e4c` 與各專案倉遠端分支（2026-12-13 21:35 UTC+8 唯讀查核）；派工單所載狀態。

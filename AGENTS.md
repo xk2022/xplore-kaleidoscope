@@ -4,15 +4,26 @@ kind: document
 title: AI 跨庫開發與文件維護最高準則
 status: pending
 publication_status: pending
-version: "1.8"
-source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）"
+version: "1.9"
+source: "XK-DEC-0016 本次治理修訂候選（待生效）; XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）; 2026-12-15 董事長 AI治理適用範圍與分級合併制度改善裁示"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
 
-> **長期 B 索引候選｜publication_status: pending。** 既有 [main v1.7](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/AGENTS.md) 的正式效力保留；本次僅新增 §2 第 5 項末尾之 DOC0046 §1.3 路由，須與長期 B 正文完成正式程序後才生效，不適用 PR #104 單次 C 例外。
+> **AI 運作模式與分級合併修訂候選｜publication_status: pending。** 本版依 [XK-DEC-0016 候選](10_decisions/2026-12-15-ai-governance-modes-and-authorization.md) 所記錄之 2026-12-15 董事長長期治理裁示起草；不是 PR #108 單案例外。既有 [main v1.7](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/AGENTS.md) 與 DOC0046 v1.12 未被有效取代部分的正式效力保留；main 中原 v1.8 長期 B 新增索引仍屬 pending，不能僅因已合併而視為生效。本次條文之替代範圍、精確版本核准及過渡生效程序，依 [DOC0046 §1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)。董事長本次直接裁示是任務授權與起草來源，不讓本候選自授新的公司合併豁免。
 
 本儲存庫為探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）之唯一正式規範庫（SSOT）。所有 AI Agent（如 Codex）在本庫維護文件，或於其他儲存庫（`xk-website`、`xk-app-*` 等）開發程式時，必須嚴格遵守以下規則。
+
+## 0. AI 運作模式與規範適用範圍
+
+本公司權威庫保存公司正式規範正文；`personal-chief-of-staff`（PCS）與 `company-brain-docs`（CB）保存 Grok Bot 的角色協作、任務路由及操作索引，不另建立平行公司 SSOT。
+
+| 模式 | 判定及適用範圍 |
+| --- | --- |
+| **MODE A｜GROK_BOT** | 任務透過 Grok Bot 執行，適用 PCS／CB 的完整角色協作、派工、工具限制及專屬 GATE 流程，並遵守公司正式規範。 |
+| **MODE B｜DIRECT_AI** | 董事長直接使用 ChatGPT、Codex 或其他 AI 工具，依董事長該任務授權及公司正式規範執行。不強制套用 PCS 角色分工、CB 派工及專屬工具禁令、Grok 限定 Reviewer、CB 專屬 GATE 或與任務無關的跨角色交接。不得僅因未經 Grok Bot 而阻擋合法授權的直接 AI 任務。 |
+
+任務紀錄應記明實際模式、授權來源、範圍及執行者；不能藉更換模式避開公司正式資安、工程、法律、客戶契約或資料管理義務。DIRECT_AI 不代表自動取得未核准的合併、生效、工程發布或對外簽署權，也不得偽造驗收、冒充律師、隱藏風險、接受未授權剩餘風險或省略實際必要安全檢查。兩模式的具體授權、獨立覆核與生效界線以 [DOC0046 §1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3) 為唯一正文。
 
 ## 1. 跨 Repo 開發必讀路由（依任務讀取）
 
@@ -31,7 +42,7 @@ source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取�
 2. **客戶資料絕對隔離**：客戶端程式碼、憑證與真實專案資料一律留在各自的獨立個案庫，嚴禁寫入本知識庫或公開 Repo。
 3. **事實與狀態誠實原則**：嚴禁將展示原型、本機 Pilot 或規劃中項目宣稱為「已正式商業上線」；未實際執行測試並留存證據的項目，嚴禁標記為通過。
 4. **重大變更須有管理依據**：涉及 `R01～R06` 服務定義、新政策、未核准 pending 轉正式或跨庫架構遷移時先取得核准；已明確核准決策直接落文，不重複審批。
-5. **寫入分級、覆核與合併（`XK-DEC-0009`，2026-12-11 董事長拍板）**：依 [XK-DOC-0046 v1.12](06_engineering/development-workflow.md) §1.2 三級寫入矩陣——A 級 `20_memory/**` 授權直推 `main`；B 級（`confirmed` 規範、`10_decisions/`、`company-brain-docs`）一律 `doc/<XS或XKS編號>-<slug>` PR；C 級程式倉 PR 進 `dev`。單帳號覆核採 §1.3 固定首行 PR COMMENT，董事長核准留 `CHAIRMAN-APPROVED <SHA>`；一律標準 Merge Commit（`--merge`），AI 不得自行合併 B 級 PR。分支統一 `<type>/<XS或XKS編號>-<slug>`、Commit 採 Conventional Commits。 **新增索引（publication_status: pending）**：純文件獨立覆核之載體、角色獨立性、固定 Base／Head／候選 Merge Tree、唯讀來源、獨立執行紀錄及適用限制，依 [XK-DOC-0046 §1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)；獨立對話不自動成立，候選不得驗收自身，產品、安全關鍵與 UAT／PROD 驗收仍依原規範。
+5. **寫入分級、行為授權與合併**：沿用 [XK-DOC-0046 §1.2](06_engineering/development-workflow.md#12-三級寫入矩陣與新倉初始化例外xk-dec-0009-r1r9) 的 A／B／C 寫入路徑；A 級僅限已授權 `20_memory/**`，B 級文件走 `doc/<XS或XKS編號>-<slug>` PR，C 級程式依適用規範進 `dev`。同一寫入路徑下，工作分支保存、Main 候選文件歸檔、正式公司制度生效、工程版本正式發布、法律文件正式對外使用的授權分開，依 [§1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3) 判定。純文件候選歸檔不自動生效，也不固定要求 CB 正式 ROLE PASS；仍須滿足明確核准、固定來源、實際風險所需覆核、安全及平台門檻。正式制度生效採工具中立的必要獨立覆核及正式核准；需要獨立覆核時不得自審或代發結果。未取得該行為合併執行授權者不得自行合併。全公司維持標準雙親 Merge Commit，禁止 Squash、Rebase、Force Push、改寫歷史及刪除永久工作分支；分支與 Commit 命名沿用 DOC0046。以上為本次修訂候選，未完成明示過渡及生效程序前，不用本段降低既有公司合併門檻。
 6. **專案狀態同步（強制）**：各部門於任務結案、PR 送審或階段交付前，須同步更新專案主狀態表與對應 GitHub Issue 狀態標籤，禁止僅留散落日誌。專案主狀態表見 [PROJECT_MASTER_STATUS.md](20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md)，統一狀態標籤為 `進行中`、`待董事長拍板`、`卡關`、`已完成`。
 7. **專案歷程記錄規範（方案 A，`XK-DOC-0077`，董事長 2026-12-13 核定，【待董事長核准後執行】）**：Stage 1–2 文件暫放總部庫；進 Stage 3 開新 repo 時將工程規格、PRD、UIUX 整批搬入專案 repo，其後進行中紀錄一律於專案 repo 作業；總部庫專案資料夾只留 1 張極簡索引頁；報價單與合約草稿留總部庫；總部庫僅於 4 里程碑節點一次開 PR 登記。與第 6 點之銜接：已適用專案之進行中狀態以專案 repo 與總部庫主追蹤 Issue 反映，總部庫主狀態表僅於 4 里程碑更新。全文與過渡原則見 [專案歷程記錄規範（方案 A）](00_governance/project-lifecycle-record-standard.md)。
 
@@ -54,3 +65,9 @@ main／dev／sit／uat／一般工作分支的 Push、PR、Merge 均不觸發 CI
 平台支援時 main／release/* 必須啟用強制分支保護。免費私有庫確因方案限制無法啟用時，僅依 XK-DOC-0046 第 1.1 節的 13 項控制，經管理者核准並完成前後驗收後登記 `COMPENSATING_CONTROL_PASS`；須保存適用 Repository、分支、責任人、期限及複核條件。禁止直接 Push main／release/*，一律 PR、固定 Base／Head／候選 Merge Tree、獨立覆核及管理授權、合併後遠端 SHA／Tree 讀回；平台保護可用或條件改變時停止沿用例外並重新驗收。流程補償不等同平台保護，不降低產品安全、L0～L4、適用 CI／平台強制檢查及發布門檻，也不把未執行項目或既有阻擋標記為通過。
 
 V8 正式合併後，各產品於下次工程啟動強制讀取；不批次觸發全庫 CI/CD。原 V7 日常保存逐次授權、一般 DEV 逐案 Merge 及 DEV／SIT 由日常開發自動 release 的衝突解讀由 V8 取代，歷史來源保留。一般 DEV 整合依上述持續授權，其餘產品合併／發布與敏感原件複製、證據清理均不自動授權。
+
+
+## 版本修訂紀錄｜v1.9 候選（2026-12-15）
+
+- 依董事長長期治理裁示新增 GROK_BOT／DIRECT_AI 範圍；PCS／CB 專屬協作規則不作為直接 AI 任務的通用限制，公司正式控制持續適用。
+- §2 第 5 項改為 DOC0046 A／B／C 路徑與五種行為授權之索引；候選歸檔與正式制度生效分開。此候選不自行生效、不追認未執行覆核，也不解除既有事件或產品發布阻擋。

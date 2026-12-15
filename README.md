@@ -9,6 +9,8 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 
 # 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
 
+> **AI治理適用範圍修訂候選（XKS-2026-0011／Issue110）**：[DEC0016](10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)及[DOC0046 §1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)整合GROK_BOT／DIRECT_AI與五類行為授權。正式程序完成前維持pending，不以main位置認定生效；公司資安、工程、法律及資料管理在兩模式均適用。
+
 > **Explore Possibilities. Create Digital Value.**  
 > **Building Digital Solutions with Web, Java & AI.**
 

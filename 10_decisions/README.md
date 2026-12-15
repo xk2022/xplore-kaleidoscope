@@ -21,6 +21,10 @@ related:
 
 # 決議紀錄
 
+## 2026-12-15治理修訂候選索引
+
+[XK-DEC-0016｜AI運作模式、分級歸檔與直接授權](2026-12-15-ai-governance-modes-and-authorization.md)（XKS-2026-0011／Issue110）：董事長已核准兩模式及長期調整方向；具體條文替代、獨立覆核、精確Head／過渡執行及生效驗收待完成。此為候選增量，不回改下列歷史決議效力；未以候選條文驗收自身。完整衝突／替代矩陣與逐庫待辦見該決議，正文唯一DOC0046。
+
 > **長期 B 索引候選｜publication_status: pending。** 既有 [main v1.6](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/10_decisions/README.md) 的正式效力與歷史紀錄保留。PR #105 長期 B 索引部分僅新增 XK-DEC-0015 索引及來源，不回改其他決議之生效事實；新決議待獨立 B 級程序完成，不以 PR #104 的 C 例外驗收。
 
 [原始文件](../doc/98_decisions/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/98_decisions/README.md) · 原文待核事項見[遷移報告](../migration-report.md)
