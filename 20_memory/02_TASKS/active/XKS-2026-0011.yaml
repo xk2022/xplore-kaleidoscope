@@ -1,44 +1,50 @@
 task_id: XKS-2026-0011
 project_id: null
-created_at: "2026-12-15"
-updated_at: "2026-12-15"
-source: "董事長2026-12-15 AI治理適用範圍與分級合併制度改善正式裁示；Issue110"
+created_at: '2026-12-15'
+updated_at: '2026-12-15'
+source: 董事長2026-12-15 AI治理適用範圍與分級合併制度改善正式裁示；Issue110；董事長本輪T01/T02/T03精確核准及實際合併/讀回
 task:
-  title: "AI運作模式、候選歸檔與直接授權治理修訂"
-  type: "公司治理正式修訂候選；非產品工程"
-  status: "待董事長拍板"
-  issue_url: "https://github.com/xk2022/xplore-kaleidoscope/issues/110"
+  title: AI運作模式、候選歸檔與直接授權治理修訂
+  type: 公司治理正式修訂候選；非產品工程
+  status: 進行中
+  issue_url: https://github.com/xk2022/xplore-kaleidoscope/issues/110
 execution:
   mode: DIRECT_AI
-  author: "本輪直接AI起草執行者；不冒充PCS或CB角色"
-  independent_review: "固定候選由未參與起草／修訂者實際覆核；結果依PR精確Head紀錄，不以本文預填PASS"
-  governance_source: "XK-DEC-0016候選與XK-DOC-0046權威正文"
+  author: 本輪直接AI起草執行者；不冒充PCS或CB角色
+  independent_review: 本輪工具中立文件及治理差異安全本人PASS；固定Head及範圍見publication record，非CB/產品/法律PASS
+  governance_source: XK-DEC-0016候選與XK-DOC-0046權威正文
 governance:
-  branch: "doc/XKS-2026-0011-ai-governance-modes"
-  base_sha: "7753f87504edbc6d2144185f21f23e4fb83d10b5"
-  base_tree: "d15127f9729d3463f77bcb52e59e7772760135e9"
-  publication_status: pending
-  formal_effect: "NOT_EFFECTIVE；候選不得自驗"
-  main_merge: "待精確Head、條文替代、過渡執行與正式生效核准；保留平台控制"
-  external_baseline_hq: "沿PR42/43同庫純文件保存依據；main仍須本次適用前後驗收"
-  external_baseline_cb: "UNKNOWN；不推送"
-  external_baseline_pcs: "UNKNOWN；不推送"
+  branch: doc/XKS-2026-0011-ai-governance-modes
+  base_sha: 7753f87504edbc6d2144185f21f23e4fb83d10b5
+  base_tree: d15127f9729d3463f77bcb52e59e7772760135e9
+  publication_status: confirmed
+  formal_effect: EFFECTIVE；僅PR111核准治理替代範圍
+  main_merge: 'MERGED: 2ccc6776e8c8ea98c58b2681bd8676ebf7f63f2c'
+  external_baseline_hq: 沿PR42/43同庫純文件保存依據；main仍須本次適用前後驗收
+  external_baseline_cb: UNKNOWN；不推送
+  external_baseline_pcs: UNKNOWN；不推送
+  effective_at: '2026-12-15T09:36:09Z'
+  publication_record: 20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json
 scope:
-  - "GROK_BOT與DIRECT_AI適用範圍"
-  - "整合既有A/B/C寫入矩陣及五類行為授權"
-  - "工具中立且實質獨立的必要覆核"
-  - "明示新舊條文、生效與過渡呈核"
-  - "PCS/CB最小索引候選，依各庫條件保存"
+- GROK_BOT與DIRECT_AI適用範圍
+- 整合既有A/B/C寫入矩陣及五類行為授權
+- 工具中立且實質獨立的必要覆核
+- 明示新舊條文、生效與過渡呈核
+- PCS/CB最小索引候選，依各庫條件保存
 pr108:
-  original_head: "d3041935eeae91b39fc5fc0752e8568474bede48"
-  master_version: "1.1"
-  reassessment: "待新治理正式生效；原八檔Head不改"
+  original_head: d3041935eeae91b39fc5fc0752e8568474bede48
+  master_version: '1.1'
+  reassessment: 'COMPLETED_ARCHIVE_ONLY: 6fbd271337c7c4d44fe8a57527b4d34f53ffa4f7'
   legal_review: NOT_RUN
-  sec104_001: "獨立處理，不解除"
+  sec104_001: 獨立處理，不解除
 budget_and_cost:
   authorized_new_cash_twd: 0
 restrictions:
-  - "不修改產品、不部署、不採購、不擴大共享或修改Settings"
-  - "不補認歷史覆核、不代簽、不解除既有事件及停止補簽"
-  - "永久保留工作分支；禁Squash/Rebase/Force Push/改寫歷史"
-working_memory_summary: "長期管理方向已核；完成具體候選、獨立覆核、安全保存及精確版本呈核後，按實際生效條件推進；未獲過渡授權前不以候選放行自身。"
+- 不修改產品、不部署、不採購、不擴大共享或修改Settings
+- 不補認歷史覆核、不代簽、不解除既有事件及停止補簽
+- 永久保留工作分支；禁Squash/Rebase/Force Push/改寫歷史
+working_memory_summary: 總部治理已正式生效、PR108候選歸檔已完成並讀回；CB/PCS外部基線UNKNOWN，目標庫未推送，不冒認同步完成。此A層僅記錄已授權事實，不另授制度或發布權。
+stages:
+  hq_governance: COMPLETED_EFFECTIVE
+  pr108_archive: COMPLETED_CANDIDATE_ONLY
+  related_repository_indices: WAIT_EXTERNAL_BASELINE

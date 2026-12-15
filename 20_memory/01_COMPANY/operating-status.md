@@ -1,5 +1,14 @@
 # XKSYSTEM 公司即時營運狀態快照 (operating-status.md)
 
+## 2026-12-15｜治理正式生效與法律候選歸檔（當前事實）
+
+- **公司AI治理：EFFECTIVE**。PR111核准Head `26bbf42427d5313d3397f12ae3d1772ed59e98a2` 以Merge Commit `2ccc6776e8c8ea98c58b2681bd8676ebf7f63f2c` 合併，Tree `1c2c1f703fe91b0b1e4285b1c19a46d2aa5d49af`、雙親、16檔全文/Blob、來源Head可達性及永久分支均已讀回。實際正式生效時間 **2026-12-15T17:36:09+08:00**，不是僅依main位置或merged_at推定。[正式生效證據](../02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)。
+- 生效僅限AGENTS v1.9模式/授權、DOC0046 v1.15列明替代、DOC0068 v1.4及DOC0070 v1.1補充、DEC0016 v1.0。核准快照中的pending文字是起草時狀態；effective_when現已實際履行，該核准範圍不再作未生效解讀。其他Library/歷史候選及未取代條件各自保留，不批次轉正。
+- **LEGAL V1.1：ARCHIVED_CANDIDATE**。PR108原Head `d3041935eeae91b39fc5fc0752e8568474bede48` 以Merge Commit `6fbd271337c7c4d44fe8a57527b4d34f53ffa4f7` 歸檔；最新Base、Tree、雙親與八檔讀回見[候選歸檔證據](../02_TASKS/evidence/XKS-2026-0010/archive-2026-12-15.json)。Master Blob `9c45793b240404d608236dbbcf4873f445aaa520` / V1.1原文保持，仍pending/candidate/不可對外使用，法律與未執行原正式覆核NOT_RUN。
+- SEC104-001獨立處理、既有停止補簽及客戶受控文件留Drive不變。CB/PCS兩庫基線UNKNOWN，未推送目標庫；公司只保留通用補丁交接，不冒認外庫同步完成。
+- 本段是董事長明確授權後的A層執行事實與證據索引，不另立SSOT或授予新制度、工程發布、簽署、部署及採購權。下文各次紀錄按其時點判讀，舊待核快照不能覆寫本段已完成事項；其他專案、風險及法律義務不變。新增現金支出NT$0。
+
+
 * **最後更新時間**：2026-12-11 18:29 (Asia/Taipei)
 * **更新者**：GROK GM
 * **系統狀態**：🟢 雙庫重構完成，正式進入營運就緒狀態（Ready for Production Tasks）

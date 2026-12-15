@@ -17,7 +17,7 @@ related:
 
 | 任務 | 目前階段 | 執行模式與責任 | 下一步／待核事項 |
 | --- | --- | --- | --- |
-| [XKS-2026-0011／Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) | [DEC0016](../../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)與公司規範最小修訂候選；不先自驗生效 | DIRECT_AI依董事長直接裁示起草，獨立執行者據實覆核；不冒充CB任用角色 | 固定版本獨立覆核、具體條文及過渡代理合併／正式生效呈核；PCS／CB基線UNKNOWN，各自待保存；新治理生效後重評PR108 |
+| [XKS-2026-0011／Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) | 總部治理EFFECTIVE；PR108歸檔階段完成 | DIRECT_AI依董事長精確核准執行；本人工具中立文件/差異安全覆核已留證 | [正式生效證據](../02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)；CB/PCS基線UNKNOWN，目標庫索引待保存，不再等待本輪T01～T03核准 |
 
 本增量僅記錄本任務，保留以下既有專案與歷史狀態，不重新派工、不補認舊PASS。
 
@@ -95,7 +95,7 @@ related:
 
 | 事項 | 階段與版本 | 主責與待辦 | 狀態 |
 | --- | --- | --- | --- |
-| [XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) | [完整Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.1；LEG責任候選非正式配號 | GM待協調商務、架構、QA／Security正式覆核；安排台灣執業律師、落實D01～D16已核政策及安排法律審閱 | D01～D16已核；法律及正式覆核待完成；不對外生效 |
+| [XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) | Master候選V1.1已歸檔main；LEG仍責任候選非正式配號 | DIRECT_AI候選歸檔完成；本輪scope本人review不代原正式QA/Security或律師 | [八檔歸檔證據](../02_TASKS/evidence/XKS-2026-0010/archive-2026-12-15.json)；法律及正式外用條件待完成，pending/candidate/不可對外使用 |
 
 本補充不更新其他專案之既有契約、事件或工程狀態。SEC104-001維持Medium／OPEN；106原正式QA PASS／Security FAIL，例外不恢復。候選PR不得自動合main。
 

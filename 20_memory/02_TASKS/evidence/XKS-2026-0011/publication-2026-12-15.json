@@ -1,0 +1,175 @@
+{
+  "status": "EFFECTIVE",
+  "effective_at_utc": "2026-12-15T09:36:09Z",
+  "effective_at_taipei": "2026-12-15T17:36:09+08:00",
+  "merged_at": "2026-12-15T09:35:31Z",
+  "base": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "approved_head": "26bbf42427d5313d3397f12ae3d1772ed59e98a2",
+  "merge_commit": "2ccc6776e8c8ea98c58b2681bd8676ebf7f63f2c",
+  "tree": "1c2c1f703fe91b0b1e4285b1c19a46d2aa5d49af",
+  "parents": [
+    "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "26bbf42427d5313d3397f12ae3d1772ed59e98a2"
+  ],
+  "readback": [
+    {
+      "path": "00_governance/repository-authority-split.md",
+      "bytes": 5038,
+      "blob": "801ceb9f7d263c4f616a37f8d9102086daf754eb",
+      "expectedBlob": "801ceb9f7d263c4f616a37f8d9102086daf754eb",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "06_engineering/development-workflow.md",
+      "bytes": 48082,
+      "blob": "5d6c92660652bded170a5d151ce2be7e0264992c",
+      "expectedBlob": "5d6c92660652bded170a5d151ce2be7e0264992c",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "06_engineering/engineering-persistence.md",
+      "bytes": 16537,
+      "blob": "eb2ad70899dea32a5b2a3176b330bdedc5eb4ee0",
+      "expectedBlob": "eb2ad70899dea32a5b2a3176b330bdedc5eb4ee0",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "09_knowledge/work-index.md",
+      "bytes": 7117,
+      "blob": "28f205588c52fd3d5709a98e548f0e47eba8eaf4",
+      "expectedBlob": "28f205588c52fd3d5709a98e548f0e47eba8eaf4",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "10_decisions/2026-12-14-independent-document-review-carriers.md",
+      "bytes": 9537,
+      "blob": "f68c03b4573db38ebe31e409724ae699053a907f",
+      "expectedBlob": "f68c03b4573db38ebe31e409724ae699053a907f",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "10_decisions/2026-12-15-ai-governance-modes-and-authorization.md",
+      "bytes": 12421,
+      "blob": "611cb1d29d379df24bb2fdfd467fdb5f02d8e9c0",
+      "expectedBlob": "611cb1d29d379df24bb2fdfd467fdb5f02d8e9c0",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "10_decisions/README.md",
+      "bytes": 11372,
+      "blob": "a7b5d76f933490511a409954d20ccb4a9367be30",
+      "expectedBlob": "a7b5d76f933490511a409954d20ccb4a9367be30",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/README.md",
+      "bytes": 4048,
+      "blob": "fc5e9ff2874f0aefc8a3fdb50380703574f56c29",
+      "expectedBlob": "fc5e9ff2874f0aefc8a3fdb50380703574f56c29",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/active/XKS-2026-0011.yaml",
+      "bytes": 2256,
+      "blob": "1a75b9a967deac8e187813d531187be999f5b563",
+      "expectedBlob": "1a75b9a967deac8e187813d531187be999f5b563",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0011/related-index-candidates/README.md",
+      "bytes": 1492,
+      "blob": "21b6ae8c53a827b8c8e5add678312d5876e81f2e",
+      "expectedBlob": "21b6ae8c53a827b8c8e5add678312d5876e81f2e",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0011/related-index-candidates/cb-scope.patch",
+      "bytes": 9751,
+      "blob": "32e53e803cf9daf9406f0a77eb05e28b469e65db",
+      "expectedBlob": "32e53e803cf9daf9406f0a77eb05e28b469e65db",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0011/related-index-candidates/manifest.json",
+      "bytes": 7144,
+      "blob": "e7caea47f226b329a0b1f76b14fd25668da9ae11",
+      "expectedBlob": "e7caea47f226b329a0b1f76b14fd25668da9ae11",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0011/related-index-candidates/pcs-scope.patch",
+      "bytes": 6920,
+      "blob": "0483f9a2c301bcb87e4be9f1d1eb1ae9d670b7ec",
+      "expectedBlob": "0483f9a2c301bcb87e4be9f1d1eb1ae9d670b7ec",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+      "bytes": 12165,
+      "blob": "109df89f2572c951fbb0c0b8450d5530a6a69af0",
+      "expectedBlob": "109df89f2572c951fbb0c0b8450d5530a6a69af0",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 12929,
+      "blob": "8801b435d6e0d4e0bbb9cd8099594b8601709b57",
+      "expectedBlob": "8801b435d6e0d4e0bbb9cd8099594b8601709b57",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 16098,
+      "blob": "db61ddd0ce11637adf80cb4fbc730040a91e616e",
+      "expectedBlob": "db61ddd0ce11637adf80cb4fbc730040a91e616e",
+      "fullTextExact": true,
+      "blobExact": true
+    }
+  ],
+  "branch_preserved": true,
+  "scope": [
+    "AGENTS v1.9 approved modes and authority routing",
+    "DOC0046 v1.15 approved 1.2/1.3 replacements",
+    "DOC0068 v1.4 and DOC0070 v1.1 approved scope supplements",
+    "DEC0016 v1.0 approved governance decision"
+  ],
+  "approval_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772",
+  "review_sources": [
+    "https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7729964156",
+    "https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7729973819"
+  ],
+  "publication_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730300170",
+  "controls_record": {
+    "status": "COMPENSATING_CONTROL_PASS",
+    "scope": "PR111 company main only",
+    "precheck_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730242174",
+    "postcheck_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730300170",
+    "native_check_runs": 0,
+    "native_statuses": 0,
+    "limitations": "0 checks is not proof of absent mandatory rules. Known administration403 and effective-rules connector400 are retained. Existing valid limited compensation was individually verified; standard API used without bypass/force."
+  },
+  "kind": "approved_governance_effectiveness_record",
+  "recorded_at": "2026-12-15T09:54:43Z",
+  "metadata_interpretation": "The pending wording in the immutable approved drafting snapshot is historical. The approved effective_when conditions were actually fulfilled; only the stated governance scope is formally effective.",
+  "not_promoted": [
+    "Unrelated Library and historical pending candidates",
+    "PR108 Master legal effectiveness",
+    "CB/PCS target publication",
+    "Unrun product, CB professional and legal gates"
+  ]
+}

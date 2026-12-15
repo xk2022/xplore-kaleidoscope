@@ -1,0 +1,114 @@
+{
+  "status": "ARCHIVED_CANDIDATE",
+  "base": "2ccc6776e8c8ea98c58b2681bd8676ebf7f63f2c",
+  "original_head": "d3041935eeae91b39fc5fc0752e8568474bede48",
+  "merge_commit": "6fbd271337c7c4d44fe8a57527b4d34f53ffa4f7",
+  "tree": "2a45b6401cecf36a84d7db5a792b44865adbb35a",
+  "parents": [
+    "2ccc6776e8c8ea98c58b2681bd8676ebf7f63f2c",
+    "d3041935eeae91b39fc5fc0752e8568474bede48"
+  ],
+  "merged_at": "2026-12-15T09:52:04Z",
+  "archive_completed_at_utc": "2026-12-15T09:52:32Z",
+  "archive_completed_at_taipei": "2026-12-15T17:52:32+08:00",
+  "master_blob": "9c45793b240404d608236dbbcf4873f445aaa520",
+  "master_version": "1.1",
+  "publication_status": "candidate",
+  "legal_review": "NOT_RUN",
+  "original_formal_qa": "NOT_RUN",
+  "original_formal_security": "NOT_RUN",
+  "archive_review_sources": [
+    "https://github.com/xk2022/xplore-kaleidoscope/pull/108#issuecomment-7730627534",
+    "https://github.com/xk2022/xplore-kaleidoscope/pull/108#issuecomment-7730594685"
+  ],
+  "readback": [
+    {
+      "path": "09_knowledge/work-index.md",
+      "bytes": 8222,
+      "blob": "fda38cf19bb8b4fd8d3cb6068489b3e9b08354da",
+      "expectedBlob": "fda38cf19bb8b4fd8d3cb6068489b3e9b08354da",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "10_decisions/README.md",
+      "bytes": 12498,
+      "blob": "d568bdc7fda9ef3905459e57793e31b145d5604a",
+      "expectedBlob": "d568bdc7fda9ef3905459e57793e31b145d5604a",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "11_templates/README.md",
+      "bytes": 4892,
+      "blob": "ecce09eae7c54c69553bdb3f978b79f4f927e30b",
+      "expectedBlob": "ecce09eae7c54c69553bdb3f978b79f4f927e30b",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "11_templates/stage2-ops-mandatory-contract-template.md",
+      "bytes": 231668,
+      "blob": "9c45793b240404d608236dbbcf4873f445aaa520",
+      "expectedBlob": "9c45793b240404d608236dbbcf4873f445aaa520",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/01_COMPANY/operating-status.md",
+      "bytes": 9803,
+      "blob": "84214d3ef5719fd5b22f9766e65bfacc95ef5491",
+      "expectedBlob": "84214d3ef5719fd5b22f9766e65bfacc95ef5491",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/README.md",
+      "bytes": 4985,
+      "blob": "7bb784322f7a6680d1ab5318a6e1e2229d5ca6fd",
+      "expectedBlob": "7bb784322f7a6680d1ab5318a6e1e2229d5ca6fd",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/02_TASKS/active/XKS-2026-0010.yaml",
+      "bytes": 1945,
+      "blob": "15a6e9d8ca7b370917377b3a6fb2951b459ea7ae",
+      "expectedBlob": "15a6e9d8ca7b370917377b3a6fb2951b459ea7ae",
+      "fullTextExact": true,
+      "blobExact": true
+    },
+    {
+      "path": "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+      "bytes": 13604,
+      "blob": "ca53e26c5853044b9c3fd480622938aa2a1dbb9a",
+      "expectedBlob": "ca53e26c5853044b9c3fd480622938aa2a1dbb9a",
+      "fullTextExact": true,
+      "blobExact": true
+    }
+  ],
+  "branch_preserved": true,
+  "governance_branch_preserved": true,
+  "approval_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/108#issuecomment-7730477039",
+  "publication_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/108#issuecomment-7730731800",
+  "candidate_merge_object": "cf691ebb2c25eb4f99bb2561f6f86ac4ebe74595",
+  "candidate_tree": "2a45b6401cecf36a84d7db5a792b44865adbb35a",
+  "legacy_native_test_excluded": "96cca6557a48cdca19344b7f1c8edce62b61b0f3 had the prior Base; not used as new candidate tree",
+  "controls_record": {
+    "status": "COMPENSATING_CONTROL_PASS",
+    "scope": "PR108 candidate archival to company main only",
+    "precheck_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/108#issuecomment-7730670539",
+    "postcheck_source": "https://github.com/xk2022/xplore-kaleidoscope/pull/108#issuecomment-7730731800",
+    "native_check_runs": 0,
+    "native_statuses": 0,
+    "independent_three_way_reconstruction": true,
+    "independent_postmerge_full_readback": true,
+    "no_force_or_bypass": true,
+    "limitations": "This is not a platform-wide, other-repository, product, original formal QA/Security or legal PASS."
+  },
+  "kind": "legal_candidate_archive_record",
+  "recorded_at": "2026-12-15T09:54:43Z",
+  "external_use": "PROHIBITED_PENDING_LEGAL_REVIEW_AND_CASE_APPROVAL",
+  "historical_incident": "SEC104-001 remains independently handled; not resolved by this record",
+  "client_document_storage": "Existing controlled Drive space; no client values or private source URLs in Git"
+}

@@ -1,8 +1,8 @@
 # `20_memory/02_TASKS/` 工單索引
 
-## 公司治理修訂任務（2026-12-15候選）
+## 公司治理修訂任務（2026-12-15現況）
 
-[XKS-2026-0011](active/XKS-2026-0011.yaml)／[Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110)：DIRECT_AI起草AI模式、候選歸檔與授權過渡；董事長長期裁示已取得，精確條文、固定版本、獨立覆核及過渡執行核准待完成。此入口不變更GROK_BOT內部維護者，不強制其專屬角色於DIRECT_AI。
+[XKS-2026-0011](active/XKS-2026-0011.yaml)／[Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110)：總部治理核准範圍已正式生效，PR108候選歸檔完成；[生效/讀回證據](evidence/XKS-2026-0011/publication-2026-12-15.json)固定時間與Merge/Tree。CB/PCS基線UNKNOWN、目標索引未推送，分列後續；本輪不再待T01～T03核准，不冒認所有三庫工作已完成。
 
 - **維護者**：XK SYSTEM 總經理（GROK GM）、營運與專案管理部（PM／文書）
 - **資安**：依 `XK-DOC-0023` 方案 B，零憑證、零底價、零姓名以外個資、零華威／遠雄資料。
