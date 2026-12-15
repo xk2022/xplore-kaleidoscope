@@ -3,7 +3,7 @@ id: XK-DOC-0069
 kind: document
 title: 共用模組 SM 任務卡
 status: confirmed
-version: "1.4"
+version: "1.5"
 source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併；2026-12-15 董事長直接交辦D01～D04（本輪執行範圍，非最終Head合併核准）"
 decision:
   - XK-DEC-0008
@@ -165,3 +165,11 @@ Stage 是公司資產成熟度；Phase 是 Master 工作包，SM 是既有任務
 最新Core直接替換UPMS的實際ABI／API探針不相容；83項舊Web runtime行為未有新Core完整等價實現、shaded SCRAM HIGH、選配RLS／SDK封裝／授權metadata及303 UNRECOVERED仍待處理。SEC104-001 OPEN、原Security FAIL、平台缺證與正式角色工具限制不變。三庫及公司候選只本地提交，四庫外部安全基線UNKNOWN故未Push／PR／DEV或公司main Merge；已備本機恢復交付，不冒遠端保存。
 
 本輪獨立工程同儕為技術內容檢查，不是正式QA／Security／ARCHITECT或Gate2 PASS。三庫穩定後依D04另案命名，Phase5及正式發布未啟動。
+
+### 同Master穩定化續行結果（2026-12-15）
+
+延續D01～D04，本輪停止非必要能力擴充。最新具體結果仍只見[唯一整合報告§13](shared-module-inventory.md#foundation-v2-stabilization-20261215)及原機讀索引`stabilization`欄：Core移除3條unused Contract compile edge，production Java不變、142與27 source／7共存Consumer通過；Identity新PG17完整176／18及原工具／真HTTPS／TLS回歸通過，ADM受影響真auth3重測通過，未受影響125／default8明記沿用。
+
+原83及額外Cookie2均有逐ID來源與三組動態對照：後期保存實作85通過、UPMS實際legacy594為73通過／12失敗，無新五Core控制組完全同結果；新Contract／Web直接替換仍BLOCKED，不把共存當全面等價。SCRAM3.2兩實體HIGH仍OPEN，未降版、重包vendor或接受風險。
+
+四庫Push／PR外部事件基線UNKNOWN仍阻安全保存，正式QA／Security NOT_RUN與平台條件另阻DEV；兩類條件分開，不以發布hold一律禁止安全保存。Core最新Head `4aa822d70f64b8a047015981ec00ad03ddb71f1c`，Identity／ADM來源未變。公司B級候選不合併main，Issue99同步候選已在原工單、遠端未寫。SEC104 OPEN、303 UNRECOVERED、RLS／法律及平台缺證維持；三庫整體尚不具備D04命名或Golden Path條件。

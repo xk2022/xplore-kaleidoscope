@@ -1,5 +1,5 @@
 # 同一Master延續工單；非正式規範或董事長SHA核准。
-# 2026-12-14各批次欄位保留歷史；最新D01～D04執行範圍見execution_round_2026_12_15及working_memory_summary。
+# 歷史輪次保留；最新穩定化實況見stabilization_round_2026_12_15。
 task_id: XKS-2026-0009
 project_id: N/A — 關聯既有L1主追蹤Issue99，不新建專案
 created_at: '2026-12-14'
@@ -47,8 +47,8 @@ governance:
     brain_base: 3aaa89181347a59e90df83c40074af53b1327930
     brain_tree: d687fac9b3dd083fdce524ab958453b0819f9028
 working_memory_summary:
-  current_state_desc: D01 Phase1盤點管理結案；本輪Core142、Identity真PG17完整176/18及Admin125/8/3通過，增量已本地提交。UPMS缺fixture初始化阻擋排除；新Core直接替換不相容、兩shaded
-    SCRAM HIGH、RLS／授權metadata／303未恢復、SEC104 OPEN與平台缺證保留。四庫外部基線UNKNOWN，未Push/PR/DEV或公司main Merge；正式QA/Security NOT_RUN，未改名或啟Phase5。
+  current_state_desc: 穩定化本機Core4aa移3unused邊，142／27編譯／7共存＋7PG TLS通過；Identity新PG176／18與ADM受影響auth3重測通過。原83+2逐案完成判定，actual legacy594為73PASS/12FAIL且無Core5控制組完全相同；新Contract/Web直接替換仍BLOCKED。HIGH／SEC104
+    OPEN／303／RLS／法律／四庫事件基線UNKNOWN與正式QA/SEC NOT_RUN保留；未Push/PR/DEV或公司main Merge，未改名／Phase5。
   completed_items:
   - 2026-12-15 D01核准Phase1盤點結案；前輪65／89／98 unit／8 browser等本機證據與UPMS完整驗證失敗分列，139項Catalog不變。
   - 最新兩庫main、AGENTS／brain現行指標、索引、open PR查核。
@@ -64,14 +64,18 @@ working_memory_summary:
   - 本輪Identity native隔離PG17 fixture及URL安全缺陷修復，原165+11=176／18通過，prod/POM/V1/JAR不變，303保留UNRECOVERED。
   - 本輪Admin URL控制字元與legacy分頁驗證最小修復，125單元、8 default與3真auth通過，未變package/lock/版本。
   - 三庫Conventional local commits、固定Head/Tree／候選Merge Tree與非正式同儕finding修正留證，原失敗／有效重測分列。
+  - 本穩定化輪沿用原4個工作樹；原恢復zip/bundle/patch/完整SHA及Tree唯讀核對，不覆蓋或重建。
+  - 本穩定化輪Core移除3條無實際使用Contract依賴，production Java未變，duplicateFQCN3→0，142／27source／7共存及CorePG_TLS7通過。
+  - 本穩定化輪83原案例＋2Cookie逐ID三組真實對照：後期原保存85PASS、actuallegacy594 73PASS/12FAIL、無五Core控制組逐案相同，原失敗與12既存缺口保留。
+  - 本穩定化輪PG17完整176／18、Python5、component3、live15、TLS4與strictTS通過；ADM原auth3在固定五Core＋legacy組合重測3PASS，載體1/1/1失敗保留。
+  - 本穩定化輪官方SCRAM／pgJDBC實體與API查證，無可直接採用安全相容42.7.x，147本機SCA仍兩HIGH；未重包、降版或私有GAV外送。
   pending_items:
-  - 四庫有效DOC0046 §3.1外部整合基線補證後，依本輪既有授權安全Push／PR／遠端SHA及Tree讀回；本輪未遠端寫入。
-  - 合規且未參與起草的獨立QA/Security對精確最新Head覆核；Codex技術同儕非formal PASS，C／106例外不恢復。
-  - 新Core與UPMS ABI／API／wire版本策略、83歷史Web runtime行為保留及合法來源採用方式，現有Consumer不得破壞。
-  - shaded SCRAM3.2 HIGH、SEC104-001 OPEN、Owner法律／合約、平台Required Checks與授權metadata缺證均未解除。
-  - 303原run／Commit／XML與計數口徑UNRECOVERED；D02允其他已核實來源增量繼續。
-  - 選配RLS17項／RMP實戰及原九npm實際pack／雙宿主出口未完成，不將已有GUI／app build抵充。
-  - 三庫穩定後另案命名遷移；Phase5、Registry、Tag、release、發布／部署／採購未啟動。
+  - 四庫由Repo管理者/integration Owner補有效DOC0046§3.1實際Push／PR事件基線；保存與DEV分別判，不重探已知無權限API。
+  - GM安排現行合規獨立QA/Security對最新精確Head/Tree覆核，正式NOT_RUN；Codex技評不冒正式角色，不續舊例外。
+  - CTO/來源與權利Owner裁定Contract/Web相容與合法來源策略，原83實際legacy72PASS/11FAIL，另2為1/1；12既有缺口未修，直接新Web測試0執行BLOCKED。
+  - Security/依賴Owner等待官方安全相容driver或另案受控vendor策略；兩SCRAM3.2 HIGH、SEC104 OPEN、Owner合規/法律、RLS及平台條件未解除。
+  - 工程未遠端保存，B級公司候選未合併；取得有效基線後安全分支Push及讀回，符合全部適用門檻才DEV Merge Commit。
+  - D04命名另案；Phase5/GoldenPath/Tag/Registry/release/CI/CD/部署/採購均未啟動。
   key_decisions:
   - Q1 B
   - Q2 A
@@ -82,7 +86,7 @@ working_memory_summary:
   - D02：303來源缺證保留，沿核實工程來源增量推進
   - D03：Core優先、Identity補驗、Admin有限並行
   - D04：三庫穩定後且Golden Path前，命名遷移另案
-  next_step: 先補安全保存與合規獨立覆核，沿同一Master處理具體Core相容／安全／來源缺口；不自行啟動命名、Phase5或發布。
+  next_step: 補有效事件基線與合規獨立覆核；裁定受影響Contract/Web合法來源／相容策略並處理12既有缺口、官方SCRAM安全路徑。先安全保存，再依全部適用條件判DEV，不自行命名或Phase5。
   related_files:
   - 10_decisions/XK-DEC-0013-shared-modules-v2.md
   - 06_engineering/shared-module-development-standard.md
@@ -322,3 +326,129 @@ execution_round_2026_12_15:
       core: f7d8316708397466e1ae82ec2c4b4de19cd51904
       identity: a7583c0aad07f79bba25ebabfb06a37b60ca35f1
       admin: 528782c0c4c55668865c969ea2d9d4a543dec1ec
+stabilization_round_2026_12_15:
+  instruction: Foundation V2.0 Phase 2～4 穩定化與 DEV 整合準備
+  observedUtc: '2026-12-15T03:16:46.280469+00:00'
+  sameMaster: true
+  sameIssue: 99
+  managementDecisions:
+  - D01
+  - D02
+  - D03
+  - D04
+  scope: 停止非必要功能擴充，僅相容／資安／保存／DEV準備
+  working_memory_before_stabilization:
+    current_state_desc: D01 Phase1盤點管理結案；本輪Core142、Identity真PG17完整176/18及Admin125/8/3通過，增量已本地提交。UPMS缺fixture初始化阻擋排除；新Core直接替換不相容、兩shaded
+      SCRAM HIGH、RLS／授權metadata／303未恢復、SEC104 OPEN與平台缺證保留。四庫外部基線UNKNOWN，未Push/PR/DEV或公司main Merge；正式QA/Security NOT_RUN，未改名或啟Phase5。
+    completed_items:
+    - 2026-12-15 D01核准Phase1盤點結案；前輪65／89／98 unit／8 browser等本機證據與UPMS完整驗證失敗分列，139項Catalog不變。
+    - 最新兩庫main、AGENTS／brain現行指標、索引、open PR查核。
+    - 388個可達GitCommit完整歷史配號及去重；正式ADR0013、工單0009關聯既有Issue99。
+    - 既有DOC0040/0045/0046/0048/0066/0069/0070/0071/0072/0074/0075、決議索引候選與必要路由同步。
+    - V9與DEC0012實際merge／核准／Tree、歷史缺證分列，未追認PASS。
+    - 本輪三庫完整可讀refs/Tag/PR固定SHA與Tree、能力保留矩陣；dev文件或package-info不當實作。
+    - 16項×三個獨立產品共48實證條目；RMP draft/不同責任不補認三振或工程授權。
+    - 26組第三方技評與25個ADM鎖定直接依賴，官方可取得性／公告與Build NOT_RUN分開。
+    - BASE契約與BOM跨庫耦合、UPMS未合併能力與HIGH、ADM數字碼／app封裝差異已列阻擋。
+    - 前輪Catalog資料在DOC0074；本輪依Q3遷至DOC0080唯一管理，原固定Head保留歷史，不擴工程授權。
+    - 本輪Core八模組最小功能／守衛與明確legacy wire相容邊界，142測試及7舊JAR Consumer／7真PG TLS混合檢查通過。
+    - 本輪Identity native隔離PG17 fixture及URL安全缺陷修復，原165+11=176／18通過，prod/POM/V1/JAR不變，303保留UNRECOVERED。
+    - 本輪Admin URL控制字元與legacy分頁驗證最小修復，125單元、8 default與3真auth通過，未變package/lock/版本。
+    - 三庫Conventional local commits、固定Head/Tree／候選Merge Tree與非正式同儕finding修正留證，原失敗／有效重測分列。
+    pending_items:
+    - 四庫有效DOC0046 §3.1外部整合基線補證後，依本輪既有授權安全Push／PR／遠端SHA及Tree讀回；本輪未遠端寫入。
+    - 合規且未參與起草的獨立QA/Security對精確最新Head覆核；Codex技術同儕非formal PASS，C／106例外不恢復。
+    - 新Core與UPMS ABI／API／wire版本策略、83歷史Web runtime行為保留及合法來源採用方式，現有Consumer不得破壞。
+    - shaded SCRAM3.2 HIGH、SEC104-001 OPEN、Owner法律／合約、平台Required Checks與授權metadata缺證均未解除。
+    - 303原run／Commit／XML與計數口徑UNRECOVERED；D02允其他已核實來源增量繼續。
+    - 選配RLS17項／RMP實戰及原九npm實際pack／雙宿主出口未完成，不將已有GUI／app build抵充。
+    - 三庫穩定後另案命名遷移；Phase5、Registry、Tag、release、發布／部署／採購未啟動。
+    key_decisions:
+    - Q1 B
+    - Q2 A
+    - Q3 A
+    - Q4 B
+    - 治理先行，既有三庫能力保留
+    - D01：Phase1盤點結案，UPMS完整驗收阻擋保留
+    - D02：303來源缺證保留，沿核實工程來源增量推進
+    - D03：Core優先、Identity補驗、Admin有限並行
+    - D04：三庫穩定後且Golden Path前，命名遷移另案
+    next_step: 先補安全保存與合規獨立覆核，沿同一Master處理具體Core相容／安全／來源缺口；不自行啟動命名、Phase5或發布。
+    related_files:
+    - 10_decisions/XK-DEC-0013-shared-modules-v2.md
+    - 06_engineering/shared-module-development-standard.md
+    - 06_engineering/shared-module-inventory.md
+    - https://github.com/xk2022/xplore-kaleidoscope/issues/99
+    - 06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215
+  report: 06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215
+  evidenceIndex: 20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json
+  latestSources:
+  - repository: xk2022/xk-base
+    branch: feat/XKS-2026-0009-core-incremental
+    head: 4aa822d70f64b8a047015981ec00ad03ddb71f1c
+    tree: 94e7cc6836cc799b45cbb24948be393bd8a8a848
+    devBase: fae0903732a39b7275b1ad4b39cea6380ac732aa
+    candidateMergeTree: 94e7cc6836cc799b45cbb24948be393bd8a8a848
+    remotePush: false
+    prUrl: null
+    devMerged: false
+  - repository: xk2022/xk-upms
+    branch: fix/XKS-2026-0009-identity-verification
+    head: a7583c0aad07f79bba25ebabfb06a37b60ca35f1
+    tree: cc859a7cb2f879104ac7814779c28a79831ce6e9
+    devBase: 87ecc19f200ea1bde366edf3680e0dd42cd63e8a
+    candidateMergeTree: cc859a7cb2f879104ac7814779c28a79831ce6e9
+    remotePush: false
+    prUrl: null
+    devMerged: false
+  - repository: xk2022/xk-adm
+    branch: fix/XKS-2026-0009-admin-contract-hardening
+    head: 528782c0c4c55668865c969ea2d9d4a543dec1ec
+    tree: bbec815005b9baa32699cfe505fe92106fcd7fb4
+    devBase: f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded
+    candidateMergeTree: bbec815005b9baa32699cfe505fe92106fcd7fb4
+    remotePush: false
+    prUrl: null
+    devMerged: false
+  web83:
+    matrixOriginalIds: 83
+    additionalCookieCases: 2
+    historicalPhase4WithFive:
+      tests: 85
+      pass: 85
+      fail: 0
+      error: 0
+      skip: 0
+    actualUpmsLegacy594WithFive:
+      tests: 85
+      pass: 73
+      fail: 12
+      error: 0
+      skip: 0
+    actualUpmsLegacy594ControlWithoutFive:
+      tests: 85
+      pass: 73
+      fail: 12
+      sameAll85Outcomes: true
+    original83ActualLegacy594:
+      pass: 72
+      fail: 11
+    additional2ActualLegacy594:
+      pass: 1
+      fail: 1
+    nativeNewWebEquivalentTestsExecuted: 0
+    nativeNewWebEquivalence: BLOCKED_COMPILE_PREREQUISITE_AND_PROFILE_DECISION
+    allOriginal83TestMethodBodiesPreservedBetweenPhase3And4: true
+  officialSafeCompatibleDriver: NOT_AVAILABLE_WITHIN_CURRENT_APPROVED_POLICY
+  high: OPEN
+  formalQA: NOT_RUN
+  formalSecurity: NOT_RUN
+  safePreservation: BLOCKED_EVENT_BASELINES_UNKNOWN
+  devMerge: NOT_RUN
+  companyMainMerge: NOT_RUN
+  issue99RemoteSynchronized: false
+  candidateSynchronizedLocally: true
+  catalogChanged: false
+  cashNTD: 0
+  runtimeClosed: true
+  evidenceField: stabilization

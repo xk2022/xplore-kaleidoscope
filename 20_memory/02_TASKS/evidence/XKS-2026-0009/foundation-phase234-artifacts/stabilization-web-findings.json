@@ -1,0 +1,414 @@
+{
+  "scope": "Actual UPMS legacy594 gap revealed by original later tests; not a regression introduced by the five new Core JARs.",
+  "findings": [
+    {
+      "id": "STAB-WEB-01",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#methodValidationUsesTheDeclaredRequestParamName",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "methodValidationUsesTheDeclaredRequestParamName",
+        "declarationLine": 66,
+        "endLine": 79,
+        "directAssertionOrAssertionHelperLines": [
+          70,
+          71,
+          74,
+          77
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "HTTP400/E0400 with a safe single-field object under declared request-parameter name.",
+      "observed": "HTTP400 but data is null, not required safe single-field object.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-02",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#methodValidationUsesTheRequestParamValueAlias",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "methodValidationUsesTheRequestParamValueAlias",
+        "declarationLine": 82,
+        "endLine": 87,
+        "directAssertionOrAssertionHelperLines": [
+          85
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "HTTP400/E0400 safe single-field object under declared value alias.",
+      "observed": "HTTP400 but data is null, not required safe single-field object.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-03",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#missingRequiredCookieIsASafeFieldErrorRatherThanAServerError",
+      "partOfOriginal83": false,
+      "sourceTest": {
+        "commit": "8a8d6fb6b1873ed2b5ea205748ec1fb665dff7be",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "c3f32beaa21afdd34826e84f623b75555e79b083",
+        "sha256": "994355f2325b7656e983393106132e60c93b1597f9719ba073b125cfd1306153",
+        "method": "missingRequiredCookieIsASafeFieldErrorRatherThanAServerError",
+        "declarationLine": 68,
+        "endLine": 75,
+        "directAssertionOrAssertionHelperLines": [
+          71
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "Missing non-auth required cookie: HTTP400/E0400 safe single-field map.",
+      "observed": "HTTP500/E0500 with null data; does not authorize weakening authentication cookies.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-04",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#missingRequiredHeaderUsesTheSafeFallbackField",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "missingRequiredHeaderUsesTheSafeFallbackField",
+        "declarationLine": 58,
+        "endLine": 63,
+        "directAssertionOrAssertionHelperLines": [
+          61
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "Missing required header: HTTP400/E0400 safe fallback-field map.",
+      "observed": "HTTP500/E0500 with null data.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-05",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#missingRequiredParameterIsAFieldErrorRatherThanAServerError",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "missingRequiredParameterIsAFieldErrorRatherThanAServerError",
+        "declarationLine": 50,
+        "endLine": 55,
+        "directAssertionOrAssertionHelperLines": [
+          53
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "Missing required parameter: HTTP400/E0400 safe single-field map.",
+      "observed": "HTTP500/E0500 with null data.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-06",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#realAopInputConstraintReturnsASafeFieldMap",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "realAopInputConstraintReturnsASafeFieldMap",
+        "declarationLine": 120,
+        "endLine": 132,
+        "directAssertionOrAssertionHelperLines": [
+          124,
+          126,
+          129,
+          130
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "AOP input validation: HTTP400/E0400 safe single-field object.",
+      "observed": "HTTP400 but data is null, not required safe single-field object.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-07",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#realAopReturnConstraintIsASafeServerError",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "realAopReturnConstraintIsASafeServerError",
+        "declarationLine": 135,
+        "endLine": 146,
+        "directAssertionOrAssertionHelperLines": [
+          139,
+          141,
+          144
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "AOP return validation is a safe HTTP500/E0500 server fault.",
+      "observed": "HTTP400/E0400 rather than server fault.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-08",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.ErrorContractRegressionTest#typeMismatchReturnsAFieldMapAndKeepsTheLegacyJavaHelper",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "gitBlob": "1dfdf930c58d30ccbc1294aa7a891df97601f012",
+        "sha256": "a96b345e22eae0860f10bbc0b47f989d974f15c2116959c5a87c8bd0f78054a0",
+        "method": "typeMismatchReturnsAFieldMapAndKeepsTheLegacyJavaHelper",
+        "declarationLine": 90,
+        "endLine": 103,
+        "directAssertionOrAssertionHelperLines": [
+          93,
+          97
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "blob": "77e00c979c04b21804fde7d7161a51302a9d3653"
+      },
+      "expected": "HTTP400/E0400 safe single-field map for type mismatch; old Java helper retained.",
+      "observed": "HTTP400 but data is null, not required safe single-field object.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-09",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.OptionalIntegrationConditionsTest#missingValidationDoesNotActivateWebIntegration",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "gitBlob": "c9c152f651275b2b4fbd98bc4187d4e4021e89af",
+        "sha256": "366c47d000ff9517faab57e158db1ae79826326db7c191d4b870471bdd08ebed",
+        "method": "missingValidationDoesNotActivateWebIntegration",
+        "declarationLine": 62,
+        "endLine": 70,
+        "directAssertionOrAssertionHelperLines": [
+          67,
+          68
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "blob": "42419fd74270304932741d98ae69c5ae1fcb6c6e"
+      },
+      "expected": "Missing Validation API: no xkBaseClock or global handler integration bean.",
+      "observed": "xkBaseClock/integration still activates (expected false, actual true).",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-10",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.OptionalIntegrationConditionsTest#physicallyMissingJacksonDoesNotActivateWebIntegration",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "gitBlob": "c9c152f651275b2b4fbd98bc4187d4e4021e89af",
+        "sha256": "366c47d000ff9517faab57e158db1ae79826326db7c191d4b870471bdd08ebed",
+        "method": "physicallyMissingJacksonDoesNotActivateWebIntegration",
+        "declarationLine": 85,
+        "endLine": 88,
+        "directAssertionOrAssertionHelperLines": [
+          86
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "blob": "42419fd74270304932741d98ae69c5ae1fcb6c6e"
+      },
+      "expected": "Optional Jackson API physically absent: host starts, integration disabled, child exits0.",
+      "observed": "Child probe exits1; old configuration is not safe when the optional Jackson JAR is physically absent.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-11",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.OptionalIntegrationConditionsTest#physicallyMissingMvcDoesNotActivateWebIntegration",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "gitBlob": "c9c152f651275b2b4fbd98bc4187d4e4021e89af",
+        "sha256": "366c47d000ff9517faab57e158db1ae79826326db7c191d4b870471bdd08ebed",
+        "method": "physicallyMissingMvcDoesNotActivateWebIntegration",
+        "declarationLine": 79,
+        "endLine": 82,
+        "directAssertionOrAssertionHelperLines": [
+          80
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "blob": "42419fd74270304932741d98ae69c5ae1fcb6c6e"
+      },
+      "expected": "Optional MVC API physically absent: host starts, integration disabled, child exits0.",
+      "observed": "Child probe exits1; old configuration is not safe when the optional MVC JAR is physically absent.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    },
+    {
+      "id": "STAB-WEB-12",
+      "kind": "Technical case finding, not new task/event/status system",
+      "caseId": "com.xk.base.web.OptionalIntegrationConditionsTest#physicallyMissingValidationApiDoesNotActivateWebIntegration",
+      "partOfOriginal83": true,
+      "sourceTest": {
+        "commit": "d2fcc83938590ca5ccd1331952781a8dbee4c1c8",
+        "path": "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "gitBlob": "c9c152f651275b2b4fbd98bc4187d4e4021e89af",
+        "sha256": "366c47d000ff9517faab57e158db1ae79826326db7c191d4b870471bdd08ebed",
+        "method": "physicallyMissingValidationApiDoesNotActivateWebIntegration",
+        "declarationLine": 73,
+        "endLine": 76,
+        "directAssertionOrAssertionHelperLines": [
+          74
+        ]
+      },
+      "affectedActualSource": {
+        "commit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+        "path": "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "blob": "42419fd74270304932741d98ae69c5ae1fcb6c6e"
+      },
+      "expected": "Optional Validation API physically absent: host starts, integration disabled, child exits0.",
+      "observed": "Child probe exits1; old configuration is not safe when the optional Validation API JAR is physically absent.",
+      "actualWithFiveCore": "FAIL",
+      "actualWithoutFiveCore": "FAIL_IDENTICAL",
+      "historicalPhase4WithFiveCore": "PASS",
+      "attributedToNewCoreChange": false,
+      "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
+      "blocksClaimOfCompleteCurrentConsumer83Retention": true,
+      "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
+      "formalClosure": "NOT_GRANTED"
+    }
+  ],
+  "controlSameAll85Outcomes": true,
+  "historyChanged": false,
+  "formalSecurity": "NOT_RUN"
+}

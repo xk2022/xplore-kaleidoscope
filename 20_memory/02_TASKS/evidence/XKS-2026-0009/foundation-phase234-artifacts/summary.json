@@ -222,5 +222,402 @@
   "additionalCashNTD": 0,
   "renamePerformed": false,
   "releaseOrDeploy": false,
-  "singleReportPath": "06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215"
+  "singleReportPath": "06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215",
+  "latestExecutionRound": "stabilization",
+  "priorTopLevelResultScope": "Previous incremental round; preserved, latest fixed sources/results are in stabilization",
+  "stabilization": {
+    "instruction": "Foundation V2.0 Phase2–4 stabilization and DEV integration preparation",
+    "observedUtc": "2026-12-15T03:16:46.280469+00:00",
+    "sameMaster": true,
+    "sameIssue": 99,
+    "sameTask": "XKS-2026-0009",
+    "sourceCompanyMain": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "previousCompanyLocalHead": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+    "canonicalReport": "06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215",
+    "repositories": [
+      {
+        "repository": "xk2022/xk-base",
+        "branch": "feat/XKS-2026-0009-core-incremental",
+        "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+        "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+        "devBase": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "candidateMergeTree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+        "remotePush": false,
+        "prUrl": null,
+        "devMerged": false
+      },
+      {
+        "repository": "xk2022/xk-upms",
+        "branch": "fix/XKS-2026-0009-identity-verification",
+        "head": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+        "tree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+        "devBase": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+        "candidateMergeTree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+        "remotePush": false,
+        "prUrl": null,
+        "devMerged": false
+      },
+      {
+        "repository": "xk2022/xk-adm",
+        "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+        "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+        "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+        "devBase": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+        "candidateMergeTree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+        "remotePush": false,
+        "prUrl": null,
+        "devMerged": false
+      }
+    ],
+    "core": {
+      "productionJavaChanged": false,
+      "unusedCompileEdgesRemoved": 3,
+      "junit": {
+        "tests": 142,
+        "suites": 19,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "upmsSourceFilesCompiled": 27,
+      "compileExit": 0,
+      "coexistenceConsumerChecks": 7,
+      "duplicateFqcnBefore": 3,
+      "duplicateFqcnAfter": 0,
+      "directReplacement": "BLOCKED_REQUIRES_CONTRACT_PROFILE_SOURCE_DECISION",
+      "fiveModulesOnlyWithLegacyContractAndWeb": true
+    },
+    "web83": {
+      "matrixOriginalIds": 83,
+      "additionalCookieCases": 2,
+      "historicalPhase4WithFive": {
+        "tests": 85,
+        "pass": 85,
+        "fail": 0,
+        "error": 0,
+        "skip": 0
+      },
+      "actualUpmsLegacy594WithFive": {
+        "tests": 85,
+        "pass": 73,
+        "fail": 12,
+        "error": 0,
+        "skip": 0
+      },
+      "actualUpmsLegacy594ControlWithoutFive": {
+        "tests": 85,
+        "pass": 73,
+        "fail": 12,
+        "sameAll85Outcomes": true
+      },
+      "original83ActualLegacy594": {
+        "pass": 72,
+        "fail": 11
+      },
+      "additional2ActualLegacy594": {
+        "pass": 1,
+        "fail": 1
+      },
+      "nativeNewWebEquivalentTestsExecuted": 0,
+      "nativeNewWebEquivalence": "BLOCKED_COMPILE_PREREQUISITE_AND_PROFILE_DECISION",
+      "allOriginal83TestMethodBodiesPreservedBetweenPhase3And4": true,
+      "additionalCookieCaseIds": [
+        "com.xk.base.web.ErrorContractRegressionTest#requiredCookieSucceedsWhenPresent",
+        "com.xk.base.web.ErrorContractRegressionTest#missingRequiredCookieIsASafeFieldErrorRatherThanAServerError"
+      ]
+    },
+    "identity": {
+      "commandExit": 0,
+      "junit": {
+        "tests": 176,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "retainedOriginal": 165,
+      "fixtureJavaRegression": 11,
+      "fixturePython": 5,
+      "sourceAndJarBoundaries": {
+        "PASS": 18,
+        "FAIL": 0
+      },
+      "strictTypeScriptExit": 0,
+      "component": {
+        "numTotalTests": 3,
+        "numPassedTests": 3,
+        "numFailedTests": 0
+      },
+      "realHttpsLiveInvocations": 15,
+      "realHttpsDistinctCases": 5,
+      "childActorStages": 3,
+      "tlsChecks": {
+        "passed": 4,
+        "total": 4
+      }
+    },
+    "admin": {
+      "thisRoundAuthBrowser": {
+        "pass": 3,
+        "fail": 0,
+        "skip": 0,
+        "flaky": 0
+      },
+      "unchangedUnit125AndDefaultBrowser8": "PREVIOUS_VALID_EVIDENCE_RETAINED_NOT_RERUN",
+      "sourceModified": false,
+      "initialCarrierFailure": {
+        "pass": 1,
+        "fail": 1,
+        "skip": 1
+      },
+      "affectedProducerComposition": "Core4aa five noncolliding modules + UPMS c22c/legacy6a on synthetic PG17; newContract/Web not adopted"
+    },
+    "databaseTlsConsumer": {
+      "startedUtc": "2026-12-15T03:07:11.732072+00:00",
+      "coreCommit": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "policyJarSha256": "17d5879cba0257e58d70dcfcd4445183aef5dcbeea4ca6e36c4650bd454efad5",
+      "driverJarSha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+      "consumerSourceSha256": "989421e752ede29c6879a3cae098139b541fa222d18d2ae44e4f1403f61ebd2c",
+      "target": "Dedicated synthetic loopback PostgreSQL17 database, read-only observations only",
+      "credentialsEmitted": false,
+      "formalSecurity": "NOT_RUN",
+      "finishedUtc": "2026-12-15T03:07:13.672794+00:00",
+      "exitCode": 0,
+      "limits": [
+        "No independent negotiated-SCRAM-mechanism attestation.",
+        "Certificate policy reads the fixture leaf; driver tests separately validate trust and hostname.",
+        "No PG18 or Ed25519-server handshake performed. Existing HIGH and release holds remain."
+      ],
+      "result": {
+        "scope": "Core consumer against isolated PostgreSQL17 fixture only; not formal Security or release",
+        "pass": 7,
+        "fail": 0,
+        "cases": [
+          {
+            "name": "strict-url-policy",
+            "kind": "POLICY",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "rsa3072-server-certificate-policy",
+            "kind": "CERTIFICATE_POLICY",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "real-pg17-tls13-runtime-role",
+            "kind": "REAL_JDBC",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "untrusted-ca-rejected-by-driver",
+            "kind": "REAL_JDBC_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "wrong-hostname-rejected-by-driver",
+            "kind": "REAL_JDBC_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "plaintext-rejected-by-server",
+            "kind": "REAL_JDBC_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "weak-url-policy-fails-closed",
+            "kind": "POLICY_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          }
+        ]
+      }
+    },
+    "dependency": {
+      "packageIdentities": 147,
+      "findings": [
+        {
+          "package": "com.ongres.scram:scram-client",
+          "version": "3.2",
+          "advisoryId": "GHSA-p9jg-fcr6-3mhf",
+          "aliases": [
+            "CVE-2026-53712"
+          ],
+          "modified": "2026-07-01T22:11:32.861485Z",
+          "severity": "HIGH",
+          "sources": [
+            "UPMS_ACTUAL_PACKAGED_IDENTITY"
+          ]
+        },
+        {
+          "package": "com.ongres.scram:scram-common",
+          "version": "3.2",
+          "advisoryId": "GHSA-p9jg-fcr6-3mhf",
+          "aliases": [
+            "CVE-2026-53712"
+          ],
+          "modified": "2026-07-01T22:11:32.861485Z",
+          "severity": "HIGH",
+          "sources": [
+            "UPMS_ACTUAL_PACKAGED_IDENTITY"
+          ]
+        }
+      ],
+      "unsupportedRangeAssessments": 0,
+      "privateMetadataNetworkRequests": 0,
+      "officialCompatibleSafetyFixAvailable": false,
+      "driverDowngradeOrVendorRebuild": false,
+      "highStillOpen": true
+    },
+    "governance": {
+      "externalEventBaselines": {
+        "xk-base": "UNKNOWN",
+        "xk-upms": "UNKNOWN",
+        "xk-adm": "UNKNOWN",
+        "xplore-kaleidoscope": "UNKNOWN"
+      },
+      "saveIsSeparateFromDev": true,
+      "formalQA": "NOT_RUN",
+      "formalSecurity": "NOT_RUN",
+      "codexRoleBanUnchanged": true,
+      "expiredExceptionRestored": false,
+      "settingDeniedApiReprobes": 0,
+      "issue99RemoteSynchronized": false,
+      "remoteWrites": false,
+      "companyMainMerged": false
+    },
+    "retained": {
+      "sec104": "Medium/OPEN",
+      "historical303": "UNRECOVERED",
+      "rlsEnabled": 0,
+      "rlsForce": 0,
+      "licenseLegalDistribution": "NOT_APPROVED",
+      "catalogIds": 139,
+      "catalogModified": false,
+      "rename": "NOT_STARTED",
+      "goldenPath": "NOT_STARTED",
+      "releaseDeployProcure": false,
+      "newCashNTD": 0
+    },
+    "closeout": {
+      "rootBackend": "Exact owned argv/UID/session verified, SIGTERM owner PID only; ports closed",
+      "postgres": "Identity ownership marker verified, stopped only this fixture; data retained",
+      "privateValuesIncluded": false
+    },
+    "attachments": {
+      "webCaseMatrix": "stabilization-web83.csv",
+      "existingLegacyFindings": "stabilization-web-findings.json"
+    },
+    "evidenceFiles": [
+      {
+        "path": "core/core-result.json",
+        "sha256": "e6b8c823c8e3ecfea0031061cc4cd9a93084538db720d95df6c021a90ccd2a05",
+        "bytes": 8382
+      },
+      {
+        "path": "core/green-01/candidate.json",
+        "sha256": "59e50bf7448d906d87ffc3ab2f6fea712c11c088d318b4349b92f382ca17ac16",
+        "bytes": 2822
+      },
+      {
+        "path": "core/web83/manifest.json",
+        "sha256": "16ad7c49d2937a5e23d4b3587120daa5033a9b55dc92dc877770042451604543",
+        "bytes": 2502
+      },
+      {
+        "path": "core/web83/web83-matrix.json",
+        "sha256": "1e09c7ecb0932a7dbf0eab8d4f5a83d1adc88aac158b5a334bfdee408e9bcba0",
+        "bytes": 280147
+      },
+      {
+        "path": "core/web83/current-legacy-findings.json",
+        "sha256": "4dacd177f7bcdf65a77a0018401944b020724e90c501da9c729b76fdbfefbbdb",
+        "bytes": 22468
+      },
+      {
+        "path": "identity/identity-stabilization-result.json",
+        "sha256": "2eabf1b318a0eb3c6535801f346b3bd252874a4fa4c5b68c18f1386eab4f2db5",
+        "bytes": 6937
+      },
+      {
+        "path": "identity/official-driver-path-assessment.json",
+        "sha256": "5d9286c7a2ad8d007634a558dc0d9d9ce7ff1c00f31d6fc53f20ba922ab55400",
+        "bytes": 10622
+      },
+      {
+        "path": "identity/artifact-manifest.json",
+        "sha256": "ffe29f8f4f1a467a267edb853b9269d3d205d6fcac32430544608ed5d889ffe3",
+        "bytes": 1436
+      },
+      {
+        "path": "identity/fixture-closeout.json",
+        "sha256": "b241e994d85c6fcd9495128e33b4d8afef297825ab380f9f703da69fd99076f0",
+        "bytes": 743
+      },
+      {
+        "path": "admin/handoff.json",
+        "sha256": "f00b115782f2d2837cc519fd54bceff06c178e63bdb9dd7b70df5b3582f30878",
+        "bytes": 1693
+      },
+      {
+        "path": "admin/auth-browser-02/verification-manifest.json",
+        "sha256": "56e4ae4f4ab32f28084e0748a824853268f2b3f937e59214c0b49faf8f6c47f1",
+        "bytes": 9409
+      },
+      {
+        "path": "admin/auth-browser-01/failure-summary.json",
+        "sha256": "7acae700da55093e53962b8ae4127cd90d679f91a6fcc22a5c63c578cc4b127b",
+        "bytes": 1913
+      },
+      {
+        "path": "auth-fixture/setup-attempt-01.json",
+        "sha256": "1b8001c29a0311133adf34329b6fb70bd0d895f0b6a2dbead96e37125da02718",
+        "bytes": 618
+      },
+      {
+        "path": "auth-fixture/carrier-failure-02.json",
+        "sha256": "2bec7b7be56c268953345ff4f731c62a578f8f0205e675da71880321d75b54cb",
+        "bytes": 625
+      },
+      {
+        "path": "auth-fixture/backend-closeout.json",
+        "sha256": "8c36c32673e9231b074b330f61b449faa956d1fbcefe5d501f297390fdf9a8bf",
+        "bytes": 957
+      },
+      {
+        "path": "fixture-sources/manifest.json",
+        "sha256": "37cd663f4b8b3c4b9ad70cb1b80ae74bfc2c6bc9f1cef41f29f313b3c9a1e4b5",
+        "bytes": 1259
+      },
+      {
+        "path": "fixture-sources/real-jar-preflight-command.json",
+        "sha256": "20de215e67bde1fbac9b1d41ab136746c6a9ee2077d0093231f0e816e7497935",
+        "bytes": 3440
+      },
+      {
+        "path": "governance/governance-readback.json",
+        "sha256": "dac5e5d50d6f1acf41cb1ed0667f0f73106f39a2d23fb428b3b6bd9a53b65a32",
+        "bytes": 64085
+      },
+      {
+        "path": "governance/preservation-dev-matrix.csv",
+        "sha256": "bd72a157c48b0693fcaa38724ad553a05bfedbf9e838b2af28221ac6229f29c4",
+        "bytes": 8498
+      },
+      {
+        "path": "security/local-advisory-match.json",
+        "sha256": "812202fd250dbd098614e7294e1873531f3f977d3640baa9b81d25fd78bb6b1b",
+        "bytes": 121799
+      },
+      {
+        "path": "peer-review/peer-review-summary.json",
+        "sha256": "edd60a8ee58d48cd33a03334584badf156ec7c5788951e7381ff88953c0c4ea1",
+        "bytes": 3836
+      }
+    ]
+  }
 }
