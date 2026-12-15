@@ -3,10 +3,10 @@ id: XK-DOC-0072
 kind: document
 title: 共用模組 Repository 盤點
 status: confirmed
-version: "1.6"
+version: "1.7"
 publication_status: candidate_update
 publication_approval_status: awaiting_final_head_approval
-source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）；2026-12-15 XKS-2026-0009 D01～D04增量及穩定化固定工程證據，候選非最終Head合併核准"
+source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）；2026-12-15 XKS-2026-0009 D01～D04增量及穩定化固定工程證據，候選非最終Head合併核准；2026-12-15 董事長D05～D08收斂與持久化授權（非設定PASS／最終Head核准）"
 decision:
   - XK-DEC-0008
 related:
@@ -1997,6 +1997,8 @@ Security引用 brain固定main `03_SKILLS/qa_security/owasp_security_audit.md` �
 
 ## Foundation V2.0｜Phase 2～4 整合增量工程報告
 
+> **最新輪次**：D05～D08收斂與工程持久化見§14；§1～13為各前輪固定紀錄，保留原文與其當時判定。
+
 > **輪次範圍**：§1～12是前輪增量固定交付，原文保留；最新穩定化與DEV準備見本報告§13，未新建平行報告。
 
 任務沿用 **XKS-2026-0009／[Issue #99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)**。本文件是本輪唯一整合工程報告，既有Master仍由DOC0069／DOC0071等各自權威責任承接，沒有新立項、新Master、新Repo、Capability ID或平行Gate。
@@ -2302,3 +2304,81 @@ Core真TLS Consumer實際驗PG17／TLS1.3／低權runtime角色，並由driver�
 本輪必要新增成果以原恢復包為前置，另附Core及公司候選incremental bundle／patch與必要結果／XML／矩陣；不覆寫前包驗證，不複製舊歷史實作全文或runtime秘密。這是BLOCKED期間的最小本機恢復交付，**不是遠端保存、正式QA／Security或DEV完成**。Issue99同步內容已準備在同工單候選；缺事件基線時沒有遠端寫入，不冒稱已同步。
 
 三庫全面穩定與命名遷移準備仍**未達條件**。依D04，待契約、適用資安／授權、正式覆核與DEV基線穩定後另案命名，之後才評估Golden Path授權；本輪沒有新Repo／Capability／Module、改名、Phase5、Tag、Registry、release、CI/CD、發布、部署或採購。新增現金NT$0，停止於本輪可安全完成的工程與呈核候選。
+
+<a id="foundation-v2-convergence-20261215"></a>
+
+### 14. D05～D08 穩定化收斂與工程持久化（2026-12-15）
+
+本節延續同Master、Issue99／XKS-2026-0009與本份唯一整合報告。董事長本輪直接核准：**D05 Contract／Web暫時共存並漸進遷移；D06 SCRAM HIGH保留、待官方修補／安全替代；D07有效事件基線成立即保存；D08停止新功能，只修既有阻擋及必要回歸**。此為執行範圍，不是設定已安全、正式角色工具例外、剩餘風險接受或最終Head合併核准。
+
+#### 14.1 固定來源、分支與持久化結果
+
+| Repository | 最新完整本機Head | Tree／對原dev候選Merge Tree | 工作分支 |
+| --- | --- | --- | --- |
+| xk-base | 4aa822d70f64b8a047015981ec00ad03ddb71f1c | 94e7cc6836cc799b45cbb24948be393bd8a8a848 | feat/XKS-2026-0009-core-incremental |
+| xk-upms | 13bd1d7f97910fcb658c7a64bf357a373b4573d4 | 8b701bc445afb804a4963af9dcf5c3965c82af3d | fix/XKS-2026-0009-identity-verification |
+| xk-adm | 528782c0c4c55668865c969ea2d9d4a543dec1ec | bbec815005b9baa32699cfe505fe92106fcd7fb4 | fix/XKS-2026-0009-admin-contract-hardening |
+
+三庫dev Base仍為§13固定來源，沒有漂移。公司main仍`7753f87504edbc6d2144185f21f23e4fb83d10b5`／Tree `d15127f9729d3463f77bcb52e59e7772760135e9`；公司本機從`39b9c27f3d3976596d946bbcf5871c5ac9413788`沿原doc分支普通提交，最終完整Head／Tree記於本輪外部交付／恢復清冊，避免自指hash。原恢復包SHA `a85bc73b16be14bf699de9b9281587d89dfbeab05b5cc39038ea0d60f96421a1`已核對，未執行重建或覆蓋。
+
+**四庫均未Push／PR，PR URL不存在，DEV／公司main均未合併。** 這不是D06或未正式QA的一律保存禁令：D07仍缺實際工作分支Push／create事件之完整外部副作用管理證據。基線成立後按原授權保存，不再請示一般Push；若先只有Push範圍成立，可先Push，PR另待其事件證據。
+
+#### 14.2 D07逐庫最小補件
+
+最新公司／brain、三庫main／dev、7份適用政策及Issue99必要讀回未變，沒有新增有效Push-only事實；本輪沒有重探已知403／404設定API或反覆掃全部平台。四庫private、RepoID、權限摘要與既有workflow blob未變等有限事實沿用，不推論所有外部整合皆無。
+
+一次唯讀Cloud Browser訪問Core `settings/hooks`只見GitHub404與Sign in，沒有設定內容。未登入、改設定／權限或探查其他庫頁；結果仍UNKNOWN，不是不存在Webhooks／Apps的證明。
+
+| 庫／保存ref | 最小缺件與責任 | 本輪Save／DEV／Release |
+| --- | --- | --- |
+| Core feat/XKS-2026-0009-core-incremental | Repo管理者與實際integration Owner確認下列事件事實；GM核對有效性 | Save UNKNOWN；DEV待獨立覆核／平台條件；Release未授權 |
+| Identity fix/XKS-2026-0009-identity-verification | 同上，須涵蓋實際backend修補Push／create；不能只套用純文件事件範圍 | Save UNKNOWN；DEV另核HIGH等實際適用性及全部門檻；Release未授權 |
+| Admin fix/XKS-2026-0009-admin-contract-hardening | 同上；沿用已證部分，無需重拍不變workflow | Save UNKNOWN；DEV依自身及上游適用條件，不強制三庫同併；Release未授權 |
+| 公司 doc/XKS-2026-0009-foundation-phase234 | 同上；doc Push與main PR事件分別列範圍 | Save UNKNOWN；B級候選不得自行合main，另需精確Head正式覆核／董事長核准 |
+
+所缺僅為：①實際Webhook／App／PR Agent／Autofix狀態與事件／ref過濾；②外部部署／Preview／DB分支／Migration是否會被該Push／create或PR觸發；③相關事件計費／超額控制；④確認人、RepoID、時間、證據來源及有效／失效條件。若不適用須有實際Owner事實，不以403／404、零run或本段管理授權補PASS。現有一份有效紀錄可涵四庫，但須分清各Repo／ref／事件；不自訂新期限或要求重複截圖。
+
+必要Settings頁與逐庫欄位已存同工單[最小補件清單](../20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/d07-manual-evidence.json)。不收Secret、token、secret-bearing hook URL、客戶或付款資料。保存、DEV、正式發布分判；平台保護／Required Checks及正式角色門檻不是任意工作分支保存的通用前置。
+
+#### 14.3 D06沒有新修補，不重複掃描
+
+官方定點查證仍為pgJDBC42.7.15／SCRAM3.4，metadata bytes、release及公開runtime檔案清單未變，沒有新安全相容42.7.x或unshaded runtime。實際pgJDBC SHA `9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881`及兩個relocated SCRAM3.2、同一HIGH公告完整保留。未改依賴、降版、重包vendor、排除finding或重跑無變化SCA。
+
+本輪新BOOT與舊c22c比對，**84個nested JAR逐byte相同**；原解析圖與SBOM127之相依責任保留。SBOM僅按原pin重產／核對，不稱新安全掃描。Runtime可達路徑仍為UPMS DataSource→該driver→內嵌SCRAM；require／PLUS caller guard只是情境防線。UPMS外部DBURL並未由這次HTTP修復自動受Core TLS policy強制，入站server.ssl也不證明出站DB安全；原strict合成fixture成功不外推正式環境。
+
+目前最小隔離是保留合成loopback測試與發布阻擋。官方安全相容版到位才觸發受影響依賴／PG認證／TLS回歸；若需重大替換或modified-vendor，另行呈核。**BLOCKED_SECURITY／HIGH未解除，沒有接受剩餘風險。**
+
+#### 14.4 D05必要host修復與12項既有缺口
+
+Core4aa不改碼、不重跑未變142；保留legacy BASE `594adfc9…`／JAR `6a662afc…`與五個無Contract傳遞相依的新Core模組，拒同FQCN兩Jar靠順序混用。12項Base缺口仍全部OPEN：7項safe-error觸發未見於當前27份原UPMS source；4項optional裝配涉及1類別過濾與3實體classpath缺失，不能把目前完整宿主成功當作瘦宿主驗收。**未見當前觸發不等於N/A、修復或風險接受。**
+
+唯一確證現有觸發面是ManagementController10處與AuthenticationController.forceLogout1處UUID `id`路徑，對應STAB-WEB-08暴露面。修正前一個JUnit迴圈在首次PUT /users無效UUID就失敗，僅證立該首路由`400/E0400/data=null`反例，沒有冒稱11路由皆已逐一red。
+
+本輪新增必要的**UPMS host-only Adapter**：只攔兩Controller內UUID／@PathVariable／id型別錯誤，沿既有固定Base factory回四欄、400／E0400與固定安全`data.id`文字；不取用／回顯rejected值。未知mismatch委派現有Global handler。裝配在Base AutoConfiguration後、已有Global bean才啟用；非component／非configuration的plain holder持有非static Advice，由單一factory註冊，Clock與既有Controller同樣按type注入。排除Base時不擅自補造Global／Adapter，host override與自訂Clock退讓保持。
+
+原27份production source、62個既有production class bytes、POM、V1、JWT／Session、Cookie、CSRF、RBAC、Audit、租戶／資料庫責任均未改；只增加3個host class及一條host AutoConfiguration metadata。沒有複製Base response／page／error／filter實作，也沒有導入新Core Contract／Web或改名。能力僅對應既有SFC-0001／0002／0009的宿主相容邊界及SFC-0042回歸；Catalog139與ID完全不改。
+
+這只修現有host暴露，**不把Base STAB-WEB-08原query案例或其餘11項結案**。原83＋2、後期85PASS／實際legacy73PASS12FAIL／無五模組控制組的證據完整沿用，未重跑或冒稱本輪新Web全面等價。
+
+#### 14.5 真實驗證與失敗連續性
+
+| 批次／固定來源 | 真實結果 | 不能延伸的聲明 |
+| --- | --- | --- |
+| 中間修補44f49c04155aeca1f777d41e5952ce7635f41a33 | fresh PG17完整184／0 failure/error/skip | 該source commit事後正常固定，7相關class與原受測輸出逐byte驗證；不假造測試時已存在該commit |
+| 最終13bd1d7f97910fcb658c7a64bf357a373b4573d4 | 受影響API19＋Adapter unit4＝23／0 failure/error/skip；封裝18通過 | 與184重疊22、新增1；162未受DI變動影響案例按逐類理由／不變source沿用。185是唯一案例證據聯集，**不是最新完整185重跑，也不加總184＋23** |
+| 新實體BOOT＋Core4aa五JAR＋ADM528 | 原auth3全部通過，0 failure/skip/flaky，configured build成功 | 不重跑未受影響125／default8，不稱native新Contract／Web已替換 |
+| 實際ADM client的外部Vitest | 1案例PASS；CurrentUser權限GET＋2條UUID錯誤HTTP，驗ApiError保留safe id Map、400/E0400、原UI訊息及success validator0次 | 不是3個JUnit；未mock HTTP、未修改client來求PASS，token只在Owner及child記憶體／env |
+
+最終BOOT SHA256為`a1d02bfb142429ec286d9cb2fbb7ca6cdf5963462a4f85756eb8d0dbdc271e1f`。外部前置與真runtime共12類唯一／classbytes hash、legacy`0000`及JARroot metadata綁定，並由上述兩條真路由證明Adapter在packaged BOOT實際生效，不只類存在。
+
+原始失敗均保留：red首路由；初版184中2FAIL／1ERROR（member配置重複註冊及Base排除失效）；DI新testClock污染主context的4unit PASS＋1初始化ERROR；首red collector混入舊XML的錯誤統計；外部Consumer首次PATH缺Node、0案例執行。修正組裝／隔離測試設定／使用原已安裝Node後才取得有效結果，沒有降低檢查或覆寫原FAIL。新fixture各context獨立，失敗01～03與最終04資料均保留；自有backend與PG按完整argv／UID／session或ownership marker停止，秘密留0700／0600私有位置。
+
+#### 14.6 逐庫整合、淘汰出口與停止點
+
+正式QA／Security目前均NOT_RUN；現行角色／工具限制未變，沒有恢復C／106例外。獨立技術peer核對固定source／XML／byte-preservation／實體Consumer，不冒正式Gate2 PASS或原生Checks。Core／Identity／Admin分別固定dev Base／Head／候選Tree，DEV仍待各自適用獨立覆核、平台條件及整合阻擋判讀，沒有強制三庫同合；公司B級候選不自合main。
+
+D05不接受永久雙軌。舊依賴淘汰里程碑放回同Master：來源／權利與版本策略先核定→實際目標83＋2完整驗收及12缺口修正→API／ABI／JSON／安全與Consumer等價→無同FQCN／transitive／BOOT殘留→全部適用覆核與整合條件成立後，才以普通修正提交移除舊依賴及不再需要的host workaround。保留原refs／失敗／回復路徑，不以重排序、刪測試、默認雙profile或未核准Source pin代替；日期未獲Owner指定，不捏造期限或自動展延。D04命名前仍須實證三庫穩定，之後才評估Golden Path。
+
+本輪僅於同工單候選記錄Issue99同步內容，遠端未寫、不冒稱已同步。取得安全事件證據可按D07立即保存；目前仍缺管理事實與合規覆核，SCRAM僅待官方新證據或另核替代，不再重複同樣工程。必要本機增量恢復包以原包為前置，只增Identity／公司候選bundle／patch及必要證據，不含runtime env／state／key／DB／Token或舊Base完整實作。
+
+**SEC104-001 Medium／OPEN、原Security FAIL、303 UNRECOVERED、RLS／法律／平台缺證均保留。** 未啟動命名、Golden Path、release、Tag、Registry、未授權CI/CD、套件發布、部署、採購或公司main合併；新增現金NT$0。完成可安全執行事項後停止，等待管理補件／適用覆核／官方修補或必要另案決策。

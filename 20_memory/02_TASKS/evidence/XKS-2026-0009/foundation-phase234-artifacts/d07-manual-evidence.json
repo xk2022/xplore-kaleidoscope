@@ -1,0 +1,229 @@
+{
+  "kind": "Minimal missing facts, not a permission re-request or new governance system",
+  "task": "XKS-2026-0009",
+  "rows": [
+    {
+      "repository": "xk2022/xk-base",
+      "eventScope": {
+        "repositoryId": 1478104529,
+        "visibility": "private",
+        "branch": "feat/XKS-2026-0009-core-incremental",
+        "push": [
+          "ordinary Push/ref update",
+          "new-ref create event where applicable"
+        ],
+        "pr": [
+          "pull_request opened/synchronize/reopened/ready_for_review to dev"
+        ],
+        "excluded": [
+          "release refs",
+          "workflow_dispatch",
+          "schedule",
+          "tag",
+          "package publication",
+          "deployment"
+        ]
+      },
+      "requiredOnlyForMissingFacts": [
+        {
+          "category": "Webhook and App/Agent event subscriptions",
+          "required": "Existing effective manager evidence of actual active state, subscribed events/ref filters and no unauthorized automatic PR Agent/Autofix or paid compute for the exact Push/create and PR scopes. Redact tokens and secret-bearing URLs.",
+          "owner": "Actual repository administrator and integration owner; GM verifies scope and validity."
+        },
+        {
+          "category": "External deployment / preview / automatic DB branch or migration",
+          "required": "Existing effective evidence of whether such integrations exist and their actual event/ref filters; disabled or not-applicable must have a factual manager/source basis, not403/404 or zero native runs. Do not assume a particular vendor exists.",
+          "owner": "Actual deployment/database integration owner with repository administrator; GM coordinates."
+        },
+        {
+          "category": "Billing / overage side effects for these events",
+          "required": "A non-sensitive control record that these actual events incur no new unauthorized paid activity, or are within an explicitly existing authorized bound; no account numbers, payment data or credentials. If no event-driven paid component applies, establish that scope rather than demanding unrelated billing data.",
+          "owner": "Integration/billing owner and authorized management; GM records applicability."
+        },
+        {
+          "category": "Baseline identity, source and validity",
+          "required": "RepoID/visibility, actual confirming manager, evidence link/export index, observation time, exact refs/events, actual states and change/invalidation conditions. Reuse an unchanged valid existing record; respect its stated expiry where applicable and do not invent a universal renewal period.",
+          "owner": "Repository administrator supplies facts; coordinating GM validates the record."
+        }
+      ],
+      "settingsPages": {
+        "branches": "https://github.com/xk2022/xk-base/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-base/settings/rules",
+        "actions": "https://github.com/xk2022/xk-base/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-base/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-base/settings/installations"
+      },
+      "managerRecordCanCoverMultipleRepos": "One existing valid record may cover all four repositories if it distinguishes each RepoID/ref/event and actual configuration/control; do not demand duplicate screenshots for already-proven unchanged facts.",
+      "nativeChecksAfterSave": "Actual dev/main integration checks are assessed separately before the relevant merge, not mislabeled as a universal work-branch save prerequisite."
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "eventScope": {
+        "repositoryId": 1478104996,
+        "visibility": "private",
+        "branch": "fix/XKS-2026-0009-identity-verification",
+        "push": [
+          "ordinary Push/ref update",
+          "new-ref create event where applicable"
+        ],
+        "pr": [
+          "pull_request opened/synchronize/reopened/ready_for_review to dev"
+        ],
+        "excluded": [
+          "release refs",
+          "workflow_dispatch",
+          "schedule",
+          "tag",
+          "package publication",
+          "deployment"
+        ]
+      },
+      "requiredOnlyForMissingFacts": [
+        {
+          "category": "Webhook and App/Agent event subscriptions",
+          "required": "Existing effective manager evidence of actual active state, subscribed events/ref filters and no unauthorized automatic PR Agent/Autofix or paid compute for the exact Push/create and PR scopes. Redact tokens and secret-bearing URLs.",
+          "owner": "Actual repository administrator and integration owner; GM verifies scope and validity."
+        },
+        {
+          "category": "External deployment / preview / automatic DB branch or migration",
+          "required": "Existing effective evidence of whether such integrations exist and their actual event/ref filters; disabled or not-applicable must have a factual manager/source basis, not403/404 or zero native runs. Do not assume a particular vendor exists.",
+          "owner": "Actual deployment/database integration owner with repository administrator; GM coordinates."
+        },
+        {
+          "category": "Billing / overage side effects for these events",
+          "required": "A non-sensitive control record that these actual events incur no new unauthorized paid activity, or are within an explicitly existing authorized bound; no account numbers, payment data or credentials. If no event-driven paid component applies, establish that scope rather than demanding unrelated billing data.",
+          "owner": "Integration/billing owner and authorized management; GM records applicability."
+        },
+        {
+          "category": "Baseline identity, source and validity",
+          "required": "RepoID/visibility, actual confirming manager, evidence link/export index, observation time, exact refs/events, actual states and change/invalidation conditions. Reuse an unchanged valid existing record; respect its stated expiry where applicable and do not invent a universal renewal period.",
+          "owner": "Repository administrator supplies facts; coordinating GM validates the record."
+        }
+      ],
+      "settingsPages": {
+        "branches": "https://github.com/xk2022/xk-upms/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-upms/settings/rules",
+        "actions": "https://github.com/xk2022/xk-upms/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-upms/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-upms/settings/installations"
+      },
+      "managerRecordCanCoverMultipleRepos": "One existing valid record may cover all four repositories if it distinguishes each RepoID/ref/event and actual configuration/control; do not demand duplicate screenshots for already-proven unchanged facts.",
+      "nativeChecksAfterSave": "Actual dev/main integration checks are assessed separately before the relevant merge, not mislabeled as a universal work-branch save prerequisite."
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "eventScope": {
+        "repositoryId": 1478105432,
+        "visibility": "private",
+        "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+        "push": [
+          "ordinary Push/ref update",
+          "new-ref create event where applicable"
+        ],
+        "pr": [
+          "pull_request opened/synchronize/reopened/ready_for_review to dev"
+        ],
+        "excluded": [
+          "release refs",
+          "workflow_dispatch",
+          "schedule",
+          "tag",
+          "package publication",
+          "deployment"
+        ]
+      },
+      "requiredOnlyForMissingFacts": [
+        {
+          "category": "Webhook and App/Agent event subscriptions",
+          "required": "Existing effective manager evidence of actual active state, subscribed events/ref filters and no unauthorized automatic PR Agent/Autofix or paid compute for the exact Push/create and PR scopes. Redact tokens and secret-bearing URLs.",
+          "owner": "Actual repository administrator and integration owner; GM verifies scope and validity."
+        },
+        {
+          "category": "External deployment / preview / automatic DB branch or migration",
+          "required": "Existing effective evidence of whether such integrations exist and their actual event/ref filters; disabled or not-applicable must have a factual manager/source basis, not403/404 or zero native runs. Do not assume a particular vendor exists.",
+          "owner": "Actual deployment/database integration owner with repository administrator; GM coordinates."
+        },
+        {
+          "category": "Billing / overage side effects for these events",
+          "required": "A non-sensitive control record that these actual events incur no new unauthorized paid activity, or are within an explicitly existing authorized bound; no account numbers, payment data or credentials. If no event-driven paid component applies, establish that scope rather than demanding unrelated billing data.",
+          "owner": "Integration/billing owner and authorized management; GM records applicability."
+        },
+        {
+          "category": "Baseline identity, source and validity",
+          "required": "RepoID/visibility, actual confirming manager, evidence link/export index, observation time, exact refs/events, actual states and change/invalidation conditions. Reuse an unchanged valid existing record; respect its stated expiry where applicable and do not invent a universal renewal period.",
+          "owner": "Repository administrator supplies facts; coordinating GM validates the record."
+        }
+      ],
+      "settingsPages": {
+        "branches": "https://github.com/xk2022/xk-adm/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-adm/settings/rules",
+        "actions": "https://github.com/xk2022/xk-adm/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-adm/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-adm/settings/installations"
+      },
+      "managerRecordCanCoverMultipleRepos": "One existing valid record may cover all four repositories if it distinguishes each RepoID/ref/event and actual configuration/control; do not demand duplicate screenshots for already-proven unchanged facts.",
+      "nativeChecksAfterSave": "Actual dev/main integration checks are assessed separately before the relevant merge, not mislabeled as a universal work-branch save prerequisite."
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "eventScope": {
+        "repositoryId": 1431260636,
+        "visibility": "private",
+        "branch": "doc/XKS-2026-0009-foundation-phase234",
+        "push": [
+          "ordinary Push/ref update",
+          "new-ref create event where applicable"
+        ],
+        "pr": [
+          "pull_request opened/synchronize/reopened/ready_for_review to main"
+        ],
+        "excluded": [
+          "release refs",
+          "workflow_dispatch",
+          "schedule",
+          "tag",
+          "package publication",
+          "deployment"
+        ]
+      },
+      "requiredOnlyForMissingFacts": [
+        {
+          "category": "Webhook and App/Agent event subscriptions",
+          "required": "Existing effective manager evidence of actual active state, subscribed events/ref filters and no unauthorized automatic PR Agent/Autofix or paid compute for the exact Push/create and PR scopes. Redact tokens and secret-bearing URLs.",
+          "owner": "Actual repository administrator and integration owner; GM verifies scope and validity."
+        },
+        {
+          "category": "External deployment / preview / automatic DB branch or migration",
+          "required": "Existing effective evidence of whether such integrations exist and their actual event/ref filters; disabled or not-applicable must have a factual manager/source basis, not403/404 or zero native runs. Do not assume a particular vendor exists.",
+          "owner": "Actual deployment/database integration owner with repository administrator; GM coordinates."
+        },
+        {
+          "category": "Billing / overage side effects for these events",
+          "required": "A non-sensitive control record that these actual events incur no new unauthorized paid activity, or are within an explicitly existing authorized bound; no account numbers, payment data or credentials. If no event-driven paid component applies, establish that scope rather than demanding unrelated billing data.",
+          "owner": "Integration/billing owner and authorized management; GM records applicability."
+        },
+        {
+          "category": "Baseline identity, source and validity",
+          "required": "RepoID/visibility, actual confirming manager, evidence link/export index, observation time, exact refs/events, actual states and change/invalidation conditions. Reuse an unchanged valid existing record; respect its stated expiry where applicable and do not invent a universal renewal period.",
+          "owner": "Repository administrator supplies facts; coordinating GM validates the record."
+        }
+      ],
+      "settingsPages": {
+        "branches": "https://github.com/xk2022/xplore-kaleidoscope/settings/branches",
+        "rulesets": "https://github.com/xk2022/xplore-kaleidoscope/settings/rules",
+        "actions": "https://github.com/xk2022/xplore-kaleidoscope/settings/actions",
+        "webhooks": "https://github.com/xk2022/xplore-kaleidoscope/settings/hooks",
+        "apps": "https://github.com/xk2022/xplore-kaleidoscope/settings/installations"
+      },
+      "managerRecordCanCoverMultipleRepos": "One existing valid record may cover all four repositories if it distinguishes each RepoID/ref/event and actual configuration/control; do not demand duplicate screenshots for already-proven unchanged facts.",
+      "nativeChecksAfterSave": "Actual dev/main integration checks are assessed separately before the relevant merge, not mislabeled as a universal work-branch save prerequisite."
+    }
+  ],
+  "doNotProvide": [
+    "Token/key/credential values",
+    "secret-bearing Webhook URLs",
+    "customer fields",
+    "bank/payment data"
+  ],
+  "noSettingsChangesRequested": true
+}

@@ -272,7 +272,16 @@
       "proposedSeverity": "Medium; formal Security severity/acceptance NOT_RUN",
       "blocksClaimOfCompleteCurrentConsumer83Retention": true,
       "minimumRemedy": "Architecture/source Owner to select legally authorized compatible preserved implementation/version strategy and retest; original legacy source/JAR remains read-only. Do not copy old SM into new Core or weaken API invariants.",
-      "formalClosure": "NOT_GRANTED"
+      "formalClosure": "NOT_GRANTED",
+      "convergenceHostMitigation": {
+        "scope": "Two existing UPMS controllers UUID id only; global BASE query test not repaired",
+        "sourceHead": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+        "sourceTree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+        "state": "PASS_LOCAL",
+        "baseFindingClosure": "NOT_GRANTED",
+        "newNativeWebReplacement": false,
+        "actualHttpEvidence": "Original11RouteJUnitLoop + real packagedADMclient2routes; counts/scopes in current convergence index"
+      }
     },
     {
       "id": "STAB-WEB-09",

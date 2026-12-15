@@ -3,8 +3,8 @@ id: XK-DOC-0069
 kind: document
 title: 共用模組 SM 任務卡
 status: confirmed
-version: "1.5"
-source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併；2026-12-15 董事長直接交辦D01～D04（本輪執行範圍，非最終Head合併核准）"
+version: "1.6"
+source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併；2026-12-15 董事長直接交辦D01～D04（本輪執行範圍，非最終Head合併核准）；2026-12-15 董事長D05～D08收斂與持久化授權（非設定PASS／最終Head核准）"
 decision:
   - XK-DEC-0008
 related:
@@ -173,3 +173,11 @@ Stage 是公司資產成熟度；Phase 是 Master 工作包，SM 是既有任務
 原83及額外Cookie2均有逐ID來源與三組動態對照：後期保存實作85通過、UPMS實際legacy594為73通過／12失敗，無新五Core控制組完全同結果；新Contract／Web直接替換仍BLOCKED，不把共存當全面等價。SCRAM3.2兩實體HIGH仍OPEN，未降版、重包vendor或接受風險。
 
 四庫Push／PR外部事件基線UNKNOWN仍阻安全保存，正式QA／Security NOT_RUN與平台條件另阻DEV；兩類條件分開，不以發布hold一律禁止安全保存。Core最新Head `4aa822d70f64b8a047015981ec00ad03ddb71f1c`，Identity／ADM來源未變。公司B級候選不合併main，Issue99同步候選已在原工單、遠端未寫。SEC104 OPEN、303 UNRECOVERED、RLS／法律及平台缺證維持；三庫整體尚不具備D04命名或Golden Path條件。
+
+### 同Master D05～D08收斂與持久化續行（2026-12-15）
+
+本輪董事長直接核准D05暫共存／漸進遷移、D06保留HIGH待官方修補、D07有效事件基線成立即保存、D08只既有阻擋及必要回歸。具體結果仍只見[唯一整合報告§14](shared-module-inventory.md#foundation-v2-convergence-20261215)與原索引convergence欄；不另立Master或工單。
+
+Identity最新`13bd1d7f97910fcb658c7a64bf357a373b4573d4`只加兩既有Controller的UUID id host Adapter，保留Base fallback／缺省退讓／host Clock；原POM、V1、84 nested庫與62既有production class bytes不變。中間44f49完整184通過；最終13bd受影響23通過，185為證據聯集而非最新全套重跑；封裝18、原auth3及1實際ADM Consumer（2路由＋CurrentUser權限GET）通過。Core4aa與ADM528無源變，不重跑未受影響142／125／default8。
+
+Base12項全OPEN、host暴露只作限定緩解；83＋2原證據不改。淘汰舊依賴須先核合法來源／版本、真目標85與Consumer等價、無重名／transitive殘留及全部適用安全／覆核出口，才普通提交移除；暫共存不自動展為永久雙軌。正式QA／Security NOT_RUN、四庫事件基線UNKNOWN；Save與DEV／Release分判，D07不是設定事實或一般Push重審。公司B級不自合main，原Issue99同步候選已更新但遠端未寫。SEC104 OPEN、303 UNRECOVERED、SCRAM HIGH及平台／法律／RLS缺證不解除；不啟D04命名／Golden Path或發布。
