@@ -1,0 +1,54 @@
+diff --git a/README.md b/README.md
+index d2e8a1e1c67e923aa7d792682f7d2739293f2394..bf9d3f25e8fd60c9aa6aae34e5b95d2be371fdb6 100644
+--- a/README.md
++++ b/README.md
+@@ -15,0 +16,13 @@
++
++## AI 運作模式適用範圍索引（修訂候選）
++
++> **本節為 pending 候選。** 依董事長本輪長期治理裁示準備；公司權威修訂候選為 `xplore-kaleidoscope/10_decisions/2026-12-15-ai-governance-modes-and-authorization.md`。本庫僅提供適用範圍索引，不建立公司規範的平行 SSOT。公司正式規範以 [AGENTS](https://github.com/xk2022/xplore-kaleidoscope/blob/main/AGENTS.md)、[DOC0046](https://github.com/xk2022/xplore-kaleidoscope/blob/main/06_engineering/development-workflow.md) 與 [DOC0070](https://github.com/xk2022/xplore-kaleidoscope/blob/main/00_governance/repository-authority-split.md) 的已生效部分及核准紀錄為準；不能只因文件位於 main 便視為生效。本節正式成為本庫長期規則，須完成公司權威修訂的明確生效／過渡授權及本庫適用審閱、董事長核准、標準 Merge Commit 與遠端讀回；尚未生效的候選條文不得用來降低本次修訂門檻。當次任務另有董事長直接裁示時，據實記錄其範圍與依據。
++
++| 模式 | 本庫協作規則的適用範圍 |
++| --- | --- |
++| `MODE A｜GROK_BOT` | 透過 Grok Bot 執行時，沿用 PCS 與 Company Brain 的完整角色協作、任務路由、專屬工具限制及 GATE 流程。下文指揮鏈、角色卡、必讀協定、私人任務狀態與工具轉交規則屬此運作範圍。 |
++| `MODE B｜DIRECT_AI` | 董事長直接使用 ChatGPT、Codex 或其他 AI 工具時，依當次任務授權及公司已生效規範執行；不強制 PCS 角色分工、CB 派工／專屬工具禁令、Grok 限定 Reviewer、CB 專屬 GATE 或與任務無關的跨角色交接，不因未經 Grok Bot 而阻擋合法直接任務。 |
++
++兩種模式都須遵守實際授權與操作權、敏感資料及憑證保護、客戶保密與法律義務、真實驗收及公司適用的工程／安全／資料規範。DIRECT_AI 不增加資料存取、共享、簽署、部署或採購權限，也不解除既有事件或產品阻擋；本庫舊資料例外不得擴大公司正式規範允許範圍。
++
++文件保存、main 候選歸檔、正式制度生效、工程發布及法律文件對外使用，分別依公司權威授權與分級程序判定；本索引不另定合併或發布門檻，不把候選歸檔當成生效、法律審閱或實際驗收。公司工單與成果使用原公司入口，DIRECT_AI 無須另建 PCS 工單或經企業介面重複轉交。
+diff --git a/ROUTING.md b/ROUTING.md
+index b9319148aba8d8b11a2c5208f4cdf2cf61b16914..269b963f5f2c02674ded44af0e6f18ebde08dc4a 100644
+--- a/ROUTING.md
++++ b/ROUTING.md
+@@ -1,0 +2,2 @@
++
++> **適用範圍索引候選｜pending。** 本檔角色路由、必讀協定、公司收件轉譯及外部工具批次流程屬 `GROK_BOT` 運作模式；董事長直接使用 AI 的 `DIRECT_AI` 任務不強制經此角色鏈、CB 專屬工具限制或 GATE，依 [README 的模式與生效界線](README.md#ai-運作模式適用範圍索引修訂候選) 及公司已生效規範辦理。當次董事長裁示據實記錄；本索引候選不得自動降低尚未修訂的公司門檻。資料隔離、實際授權與必要安全檢查仍適用。
+diff --git a/protocols/permission-matrix.md b/protocols/permission-matrix.md
+index 5cec101e146f830b0eebd41e49a2e66c7bc70b22..8be8a6ef7350b9d3e571d1c148eaf0d9193b4f89 100644
+--- a/protocols/permission-matrix.md
++++ b/protocols/permission-matrix.md
+@@ -1,0 +2,2 @@
++
++> **Git 同步條款修訂候選｜pending。** 本輪僅修訂禁止 Rebase／改寫歷史及推送衝突處理；生效與模式界線見 [README](../README.md#ai-運作模式適用範圍索引修訂候選)。既有其餘授權與資料規則保留，候選不因位於 main 自動生效。
+@@ -35 +37 @@
+-- **規範文件修改**：README、ROUTING、`protocols/` 與角色定義檔等規範類檔案一律走 PR，董事長 merge 後才生效。`logs/` 與 `state/bots/` 依既有規則可直接 commit，寫入前先 `git pull --rebase`；使用者指定僅做本機差異時，就停在本機，不推送或合併。
++- **規範文件修改**：README、ROUTING、`protocols/` 與角色定義檔等規範類檔案一律走 PR，董事長 merge 後才生效。`logs/` 與 `state/bots/` 依既有規則可直接 commit；寫入前先 fetch 並核對遠端來源及本機差異，有衝突或非預期變更時停止受影響寫入、保存現況並呈報，不自動合併 main。禁止 Squash、Rebase、Force Push、改寫歷史或刪除永久工作分支；需要合併時仍須符合現行授權與安全門檻，採標準 Merge Commit。使用者指定僅做本機差異時，就停在本機，不推送或合併。
+diff --git a/protocols/communication.md b/protocols/communication.md
+index a042e7fe61354b5984ce56f090ce537ea8eb7e09..fb8ae7f5fb1e94ed2844933d8cb8cde01a966f59 100644
+--- a/protocols/communication.md
++++ b/protocols/communication.md
+@@ -1,0 +2,2 @@
++
++> **Git 同步條款修訂候選｜pending。** 本輪僅修訂禁止 Rebase／改寫歷史及推送衝突處理；生效與模式界線見 [README](../README.md#ai-運作模式適用範圍索引修訂候選)。既有其餘溝通與資料規則保留，候選不因位於 main 自動生效。
+@@ -86 +88 @@
+-| 寫入前   | 寫入前必先 `git pull --rebase`。                                                                  |
++| 寫入前   | 寫入前先 fetch 並核對遠端來源與本機差異；有衝突或非預期變更時停止受影響寫入，保存現況並呈報。                                                                  |
+@@ -88 +90 @@
+-| 推送衝突 | 若 `git push` 遭拒，自動 `git pull --rebase` 重試一次。                                           |
++| 推送衝突 | 若 `git push` 遭拒，停止該次推送，核對遠端差異並保存現況；不自動 Rebase、Force Push 或合併 main。                                           |
+@@ -107 +109 @@
+-| 權限   | 比照 `logs/`：各助理可直接 commit，免開 PR；寫入前必先 `git pull --rebase`，push 遭拒自動 rebase 重試一次。                                                             |
++| 權限   | 比照 `logs/`：各助理可在原授權內直接 commit，免開 PR；寫入前先 fetch 並核對遠端來源及本機差異，push 遭拒或有衝突時停止受影響操作、保存現況並呈報，不自動 Rebase、Force Push 或合併 main。                                                             |
+@@ -145,0 +148,2 @@
++
++本文件所涉 Git 操作禁止 Squash、Rebase、Force Push、改寫歷史及刪除永久工作分支；需要合併時仍須符合現行授權與安全門檻，採標準 Merge Commit。資料與權限規則不因同步方式改變。

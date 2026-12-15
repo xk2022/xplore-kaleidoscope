@@ -1,0 +1,151 @@
+{
+  "status": "PENDING_NOT_APPLIED_TO_TARGET_REPOSITORIES",
+  "is_parallel_ssot": false,
+  "company_brain": {
+    "repository": "xk2022/company-brain-docs",
+    "base": "3aaa89181347a59e90df83c40074af53b1327930",
+    "base_tree": "d687fac9b3dd083fdce524ab958453b0819f9028",
+    "publication_status": "candidate",
+    "remote_saved": false,
+    "external_baseline": "UNKNOWN",
+    "files": [
+      {
+        "path": "README.md",
+        "base_blob": "00567ff0f31ce7811e378841f4d292e7040e5e41",
+        "candidate_blob": "61b107d286aff2a8b9bc20e8b9ae9f6f6fc08c8e",
+        "bytes": 17462,
+        "sha256": "d738889e402df2d8f884f8f99a20746c8a4cc7905fea3cca1e0c776d427d445c"
+      },
+      {
+        "path": "00_CHARTER/DOCUMENT_GOVERNANCE.md",
+        "base_blob": "53d43779b73e5871338ee9c62581330ce29dfb60",
+        "candidate_blob": "f260bee880882c779583cf496baa7a1b9bdb8751",
+        "bytes": 10486,
+        "sha256": "a58d534fef36d30044f9945df5751b80b65c5d30d0482cc15d0db7e08db38d83"
+      },
+      {
+        "path": "06_SYSTEM_AND_GOV/AI_SYSTEM_OPS.md",
+        "base_blob": "987313e137ec267f9dbfc6a228da53a2b4494f1a",
+        "candidate_blob": "12b0cb1e2e3ec10a032b92c6091fc8c8d9403aa3",
+        "bytes": 4662,
+        "sha256": "9d708d9fa6eac74094ea67e9df02f368467c2a5e53ea17a52ffe306eb0d967c1"
+      }
+    ],
+    "status": "LOCAL_CANDIDATE_NOT_PUSHED_NOT_EFFECTIVE",
+    "remote_head": null,
+    "pr": null,
+    "patch": "cb-scope.patch",
+    "patch_bytes": 9751,
+    "patch_sha256": "e7467b8e31750de405df6ee64a0ea3b58ceb7c4515b6e7c7ea48b571dcbe41b7",
+    "source_copy_boundary": "Full CB base/candidate retained locally; only generic zero-context delta and this manifest for pending handoff",
+    "validation": {
+      "git_apply_check_exit": 0,
+      "privacy_scope": "Changed lines manually reviewed and limited patterns scanned; no private unchanged context",
+      "formal_gate": "NOT_FORMAL_GATE"
+    }
+  },
+  "pcs": {
+    "repository": "xk2022/personal-chief-of-staff",
+    "base_sha": "468d40a3ee0b2b70659d31317d23c3c42edf2fc5",
+    "base_tree": "2f8c382cde08891d0b5e359af8adee7937514352",
+    "status": "LOCAL_CANDIDATE_NOT_PUSHED_NOT_EFFECTIVE",
+    "external_integration_safety_baseline": "UNKNOWN",
+    "remote_head": null,
+    "pr": null,
+    "patch_context_lines": 0,
+    "patch_paths": "a/<path> and b/<path>",
+    "patch_bytes": 6920,
+    "patch_sha256": "334c437c0b734894eaba5e583bbb68d2781cd09561328de5d2c788fc0c220729",
+    "files": [
+      {
+        "path": "README.md",
+        "original_blob_sha": "d2e8a1e1c67e923aa7d792682f7d2739293f2394",
+        "candidate_blob_sha": "bf9d3f25e8fd60c9aa6aae34e5b95d2be371fdb6",
+        "candidate_bytes": 14035,
+        "candidate_sha256": "e7fb89fedc85ce72c474c88a8d5389f7a07216b0705776da0e031db5bf6598ab",
+        "original_bytes": 11587,
+        "original_sha256": "8726260c258c1068d07b51c093523fde7433f2d7215483f57eef03311d22e349",
+        "candidate_state": "LOCAL_PENDING_NOT_REMOTE_HEAD"
+      },
+      {
+        "path": "ROUTING.md",
+        "original_blob_sha": "b9319148aba8d8b11a2c5208f4cdf2cf61b16914",
+        "candidate_blob_sha": "269b963f5f2c02674ded44af0e6f18ebde08dc4a",
+        "candidate_bytes": 9190,
+        "candidate_sha256": "e6bd9171e026c17602f75adbf17808e98c79f40cca7429058ff3945659db92c1",
+        "original_bytes": 8640,
+        "original_sha256": "f0e463fa7416ce0cb7d50c8029077b26dae5bb1e8e55ab718d45e0df640f6c58",
+        "candidate_state": "LOCAL_PENDING_NOT_REMOTE_HEAD"
+      },
+      {
+        "path": "protocols/permission-matrix.md",
+        "original_blob_sha": "5cec101e146f830b0eebd41e49a2e66c7bc70b22",
+        "candidate_blob_sha": "8be8a6ef7350b9d3e571d1c148eaf0d9193b4f89",
+        "candidate_bytes": 8162,
+        "candidate_sha256": "a44177b74d4206c54bc42cdcc5d522a85d667e17fe89cc9ac4661862b27dc060",
+        "original_bytes": 7582,
+        "original_sha256": "44dd2bd884b1d5255f7902334aed3e2557879714b8190873127445cd3f683e0a",
+        "candidate_state": "LOCAL_PENDING_NOT_REMOTE_HEAD"
+      },
+      {
+        "path": "protocols/communication.md",
+        "original_blob_sha": "a042e7fe61354b5984ce56f090ce537ea8eb7e09",
+        "candidate_blob_sha": "fb8ae7f5fb1e94ed2844933d8cb8cde01a966f59",
+        "candidate_bytes": 16810,
+        "candidate_sha256": "772fe393fad8e81cfab58615c692fa9a6dc0f2adb9c11165708a2af580c3d389",
+        "original_bytes": 16002,
+        "original_sha256": "03a405e8ae55f35d07a0862a1a7b4f883133b08b1e6b00bb1b1081f53ed45b1e",
+        "candidate_state": "LOCAL_PENDING_NOT_REMOTE_HEAD"
+      }
+    ],
+    "privacy_check": {
+      "scope": "Only changed lines in zero-context patch; not all PCS history or full-document security review",
+      "private_detail_pattern_hits": [],
+      "unchanged_personal_family_account_schedule_text_included": false
+    },
+    "baseline_sources": [
+      {
+        "kind": "prior_archive_pr",
+        "url": "https://github.com/xk2022/personal-chief-of-staff/pull/25",
+        "meaning": "One reviewed archive publication authorization; not a repository-wide external-integration baseline"
+      },
+      {
+        "kind": "prior_archive_pr",
+        "url": "https://github.com/xk2022/personal-chief-of-staff/pull/26",
+        "meaning": "One migration-candidate archive publication; root candidate not applied"
+      },
+      {
+        "kind": "historical_source_index",
+        "path": "reviews/PCS-ARCH-001/evidence/baseline-pr-index.json",
+        "url": "https://github.com/xk2022/personal-chief-of-staff/blob/468d40a3ee0b2b70659d31317d23c3c42edf2fc5/reviews/PCS-ARCH-001/evidence/baseline-pr-index.json"
+      },
+      {
+        "kind": "archive_publication_scope",
+        "path": "reviews/PCS-ARCH-005/publication.json",
+        "url": "https://github.com/xk2022/personal-chief-of-staff/blob/468d40a3ee0b2b70659d31317d23c3c42edf2fc5/reviews/PCS-ARCH-005/publication.json"
+      },
+      {
+        "kind": "candidate_data_storage_plan",
+        "path": "reviews/PCS-ARCH-005/evidence/security-storage-plan.json",
+        "url": "https://github.com/xk2022/personal-chief-of-staff/blob/468d40a3ee0b2b70659d31317d23c3c42edf2fc5/reviews/PCS-ARCH-005/evidence/security-storage-plan.json"
+      },
+      {
+        "kind": "archive_entry_and_retained_limits",
+        "path": "reviews/PCS-ARCH-005/START-HERE.md",
+        "url": "https://github.com/xk2022/personal-chief-of-staff/blob/468d40a3ee0b2b70659d31317d23c3c42edf2fc5/reviews/PCS-ARCH-005/START-HERE.md"
+      }
+    ],
+    "boundary": "Full PCS source/candidate files remain local; only this generic changed-lines patch and manifest may be considered separately for authorized safe preservation. No PCS push or baseline inheritance.",
+    "validation": {
+      "git_apply_check_command": "git apply --check --unidiff-zero /workspace/ai-governance-v2/related/pcs-scope.patch",
+      "git_apply_check_workdir": "/workspace/ai-governance-v2/related/personal-chief-of-staff-base",
+      "git_apply_check_exit": 0,
+      "git_apply_numstat_exit": 0,
+      "changed_files": 4,
+      "added_lines": 25,
+      "removed_lines": 4,
+      "formal_gate": "NOT_FORMAL_GATE",
+      "source_blob_bytes_verified": 4
+    }
+  }
+}

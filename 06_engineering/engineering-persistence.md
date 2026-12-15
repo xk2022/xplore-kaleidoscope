@@ -2,12 +2,12 @@
 id: XK-DOC-0068
 kind: document
 title: INFRA-002 工程持久化與證據保存
-status: confirmed
-version: "1.3"
+status: pending
+publication_status: pending
+version: "1.4"
 source: "XK-DEC-0007 INFRA-002 V9；XK-DEC-0005 工程持久化簡化補充核准；XK-DEC-0006 INFRA-002 V8 強制 GitHub 持久化與 DEV 持續整合核准"
-decision: [XK-DEC-0006, XK-DEC-0007]
-approved_on: "2026-12-08"
-effective_when: "另獲公司合併授權、V9公司文件PR實際合併main並遠端讀回後；以GitHub merged_at換算Asia/Taipei記錄"
+decision: [XK-DEC-0006, XK-DEC-0007, XK-DEC-0016]
+effective_when: "本次v1.4補充依XK-DEC-0016精確Head、獨立覆核、正式核准、過渡授權、Merge Commit及遠端讀回後生效；原v1.3/V9效力保留"
 related:
   - XK-DEC-0005
   - XK-DEC-0006
@@ -21,6 +21,8 @@ related:
 ---
 
 # INFRA-002｜工程持久化與證據保存
+
+> v1.4為[DEC0016](../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)最小引用候選，未正式生效；原v1.3／V9已生效部分保留。新增部分不先用來驗收自身。
 
 V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。既有 GitHub 強制保存、一般 DEV 持續授權、安全、品質、合約與發布限制保留；本案不是產品發布許可或歷史證據補認。
 
@@ -118,3 +120,9 @@ V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為�
 ## 五、生效與治理記錄
 
 原持久化簡化核准記於 [XK-DEC-0005](../10_decisions/2026-12-06.md#補充核准工程持久化與證據保存簡化)；V8 核准、精確取代範圍與合併生效條件記於 [XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)。[V9核准與精確取代範圍](../10_decisions/2026-12-08-infra-002-v9.md) 另行登記。v0.1／v1.0／v1.1 與原授權紀錄由 Git 歷史保留；原 v1.0「不授權產品程式合併」對一般 DEV 的限制由 V8 符合條件的持續整合授權取代，其餘限制保留。各產品下次工程任務啟動時強制讀取及適用 V8，不額外發起全 Repository 批次修改，也不觸發非必要 CI/CD。本次不授權任何環境的 release 晉升、CI/CD、套件發布、部署、敏感原件複製或既有證據清理。
+
+## 六、AI模式及行為授權補充（2026-12-15候選）
+
+GROK_BOT與DIRECT_AI的適用範圍及五類行為授權，統一依[DOC0046 §1.3](development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)；本規範不另建模式或合併制度。安全工作分支保存、main候選歸檔、正式公司制度生效、工程發布與法律外用分別判定，不因直接使用AI、成功Push或進入main而互相授權。
+
+逐Repository有效外部整合安全基線、資料隔離、實際Required Checks、平台保護或有效補償、必要獨立覆核及證據讀回仍適用。HQ基線不移植PCS／CB；未核實者保持UNKNOWN並記錄最小缺證。候選歸檔仍保留pending／candidate與未跑項目NOT_RUN，工程L0～L4、法定／契約保存及法律審閱不變。v1.4僅補路由與授權界線，不改前述保存期限、額外保全、既有失敗或事件。

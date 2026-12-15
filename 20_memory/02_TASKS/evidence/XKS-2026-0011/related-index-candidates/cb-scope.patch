@@ -1,0 +1,57 @@
+--- a/README.md
++++ b/README.md
+@@ -5,2 +5,17 @@
+-- **主要操作者**：GROK GM（完整 CEO 型 AI 總經理）
+-- **倉庫定位**：本倉庫為「萬拓數位科技（XKSYSTEM）」之**唯一企業法典庫（Corporate OS，預設唯讀）**，規定公司「應該如何運作」。制度修改須透過 Pull Request，經董事長核准後合併。
++- **主要操作者**：GROK GM（`GROK_BOT`模式；董事長直接使用AI之`DIRECT_AI`邊界見下）
++- **倉庫定位**：本倉庫為「萬拓數位科技（XKSYSTEM）」之**Grok Bot角色協作、任務路由與法典操作索引庫（Corporate OS，預設唯讀）**；公司正式規範的權威正文留在`xplore-kaleidoscope`。制度修改須透過 Pull Request，經董事長核准後合併。
++
++## 適用範圍索引增補候選（2026-12-15）
++
++> **本增補：pending／candidate，尚未宣稱總部治理修訂正式生效。** 依據董事長2026-12-15「AI治理適用範圍與分級合併制度改善」長期裁示起草。總部候選決議路徑為 `10_decisions/2026-12-15-ai-governance-modes-and-authorization.md`；本庫只維護適用範圍及路由索引，不建立平行公司規範。生效須核對總部精確版本、正式核准、適用過渡程序及遠端讀回，並完成本庫獨立安全保存與文件程序；不得以本頁已在main或索引已更新推定制度生效。
++
++| 模式 | 本庫適用範圍 |
++| --- | --- |
++| `GROK_BOT` | 透過Grok Bot運作時，適用本庫完整角色協作、派工路由、角色工具限制及GATE流程，PCS依其邊界協作。 |
++| `DIRECT_AI` | 董事長直接使用ChatGPT、Codex或其他AI工具時，依任務授權及公司正式規範執行；本庫的角色派工、Grok限定Reviewer、專屬工具禁令、專屬GATE及無關跨角色交接不作固定前置。此模式不將直接AI代理冒稱為GROK GM或其他CB角色。 |
++
++本README以下鐵律、`01_EXECUTIVE/`、`02_ORGANIZATION/`、`03_SKILLS/`及`05_DELIVERY_AND_QUALITY/`內涉及角色／工具／路由／GATE之語句，依上述模式及[適用範圍索引](00_CHARTER/DOCUMENT_GOVERNANCE.md#0-ai運作模式與公司權威路由索引候選)解讀。`TASK_INTAKE_GATE`的 `source.channel: direct` 是董事長直接交辦Grok GM的入口，屬`GROK_BOT`，不能將其混同為`DIRECT_AI`後要求所有直接AI工作再走GM收件。
++
++兩模式均須遵守公司正式資安、工程、法律、客戶契約與資料管理規範，以及實際平台權限；不得偽造驗收、冒充律師、隱藏風險或跳過必要安全檢查。GATE與公司L0～L4不是同一制度，獨立覆核、工程發布及法律文件外用之適用要求，以總部正式規範與實際風險為準。本索引不解除既有事件、發布阻擋或停止指示，不新增共享權限。
++
++公司權威正文：[AGENTS](https://github.com/xk2022/xplore-kaleidoscope/blob/main/AGENTS.md)、[DOC0046](https://github.com/xk2022/xplore-kaleidoscope/blob/main/06_engineering/development-workflow.md)、[DOC0070](https://github.com/xk2022/xplore-kaleidoscope/blob/main/00_governance/repository-authority-split.md)。引用時核對正式生效狀態及精確SHA，不因位於main或單一metadata欄位而視為生效；本次治理候選不得用自己的新條文自我解鎖。
+@@ -12 +27 @@
+-依正式決議 **XK-DOC-0070 v1.1（公司文件存放分工：兩庫＋獨立專案倉）**，全系統採「**兩庫（`company-brain-docs` 法典庫 ＋ `xplore-kaleidoscope` 總規範與動態記憶庫）＋ 各案獨立專案 Repo ＋ 外部私人管家（`personal-chief-of-staff`）**」，各庫權責與讀寫邊界如下：
++依公司權威來源 **XK-DOC-0070（公司文件存放分工；版本與正式生效狀態以總部核准來源為準）**，全系統採「**兩庫（`company-brain-docs` 法典庫 ＋ `xplore-kaleidoscope` 總規範與動態記憶庫）＋ 各案獨立專案 Repo ＋ 外部私人管家（`personal-chief-of-staff`）**」，各庫權責與讀寫邊界如下：
+--- a/00_CHARTER/DOCUMENT_GOVERNANCE.md
++++ b/00_CHARTER/DOCUMENT_GOVERNANCE.md
+@@ -5 +5,13 @@
+-- **依據決議**：`XK-DOC-0070 v1.1`（公司文件存放分工：兩庫＋各案獨立專案倉）、`XK-DOC-0046 v1.12`（任務、分支與合併，含 `XK-DEC-0009` 三級寫入矩陣）、`XK-DOC-0020`（命名與編號）、`XK-DOC-0021`（文件欄位）。
++- **依據決議**：`XK-DOC-0070`（公司文件存放分工；版本與效力以總部現行有效內容為準）、`XK-DOC-0046 v1.12`（任務、分支與合併，含 `XK-DEC-0009` 三級寫入矩陣）、`XK-DOC-0020`（命名與編號）、`XK-DOC-0021`（文件欄位）。
++
++## 0. AI運作模式與公司權威路由索引（候選）
++
++> **2026-12-15增補候選：pending／candidate。** 來源為董事長同日長期治理裁示；總部決議候選路徑 `10_decisions/2026-12-15-ai-governance-modes-and-authorization.md`。既有未被取代且已正式生效之公司規範繼續適用。本增補的制度生效，依總部精確候選核准及過渡條件，並經本庫適用程序與遠端讀回後確認；不得以候選自行生效。當次董事長直接任務授權依其實際範圍與公司正式規範判定，不因PCS／CB專屬協作規則擅自否定。
++
++1. **`GROK_BOT`**：透過Grok Bot執行任務，本庫角色、任務路由、模型／工具限制、任務狀態及GATE流程完整適用。下文及其他角色骨架中「全體AI」、「唯一GM」、「只有GROK GM」等協作語句，限其Grok Bot協作脈絡。
++2. **`DIRECT_AI`**：董事長直接使用ChatGPT、Codex或其他AI工具；不強制PCS角色、CB派工、CB專屬工具禁令、Grok限定Reviewer或CB專屬GATE流程，也不強制無關跨角色交接。本庫不以角色改名或虛構GM任用承認其權限，執行者依董事長任務授權及公司正式規範辦理。
++3. **共通控制**：公司正式資安、資料與憑證保護、工程、客戶保密／契約、法律義務、實際Required Checks、適用平台保護或有效補償、必要測試／獨立覆核／發布／回滾及法律外用審閱均不因模式改變解除；未執行的結果不得寫PASS。本庫GATE協作路由不能取代總部L0～L4或實際安全驗收。
++4. **單一權威與授權分開**：公司權威為[總部AGENTS](https://github.com/xk2022/xplore-kaleidoscope/blob/main/AGENTS.md)、[DOC0046](https://github.com/xk2022/xplore-kaleidoscope/blob/main/06_engineering/development-workflow.md)及[DOC0070](https://github.com/xk2022/xplore-kaleidoscope/blob/main/00_governance/repository-authority-split.md)之現行有效內容。工作分支保存、main候選歸檔、正式制度生效、工程發布、法律文件對外使用各依其適用授權與門檻，不由本索引授予。總部候選歸檔／工具中立覆核修訂未完成生效程序前，不默默套用以合併自身或其他PR。
++5. **版本與安全保存**：先查文件核准來源、效力、候選／已合併pending／正式生效及未合併狀態；main位置不是生效證據。本庫的外部整合安全基線須獨立確認，不能借用總部或PCS基線；若UNKNOWN則保留待核實、不可推送，不擴共享、不重探已知不可用載體。永久工作分支與標準雙親Merge Commit要求保留，禁止Squash、Rebase、Force Push、改寫歷史及刪除永久工作分支。
++
++本節只改適用範圍與權威路由；未將總部規範全文複製到本庫，未改寫歷史角色紀錄。`source.channel: direct`（董事長→Grok GM）仍是`GROK_BOT`收件欄位，不是`DIRECT_AI`模式標記。
+@@ -11 +23 @@
+-當不同文件或倉庫之間出現規則差異時，全體 AI 角色必須嚴格依以下順位判定有效性：
++當不同文件或倉庫之間出現規則差異時，`GROK_BOT`模式之AI角色依以下順位判定有效性；`DIRECT_AI`先依第0節及公司權威來源核對，不把本庫專屬路由當成公司通用規範：
+@@ -46 +58 @@
+-1. **兩庫與專案倉分工 (`XK-DOC-0070 v1.1`)**：AI 部門派工與日常文件以 `company-brain-docs` 為準；開發準則與公司規範以 `xplore-kaleidoscope`（`status: confirmed`）為準；各案程式碼與客戶資料留在各自獨立專案 Repo。兩庫衝突時以 `xplore-kaleidoscope` 之 `confirmed` 文件為準，無法判定時標註「待確認」並請示董事長。
++1. **兩庫與專案倉分工 (`XK-DOC-0070`)**：AI 部門派工與日常文件以 `company-brain-docs` 為準；開發準則與公司規範以 `xplore-kaleidoscope` 之現行有效內容為準，版本與效力依其核准來源確認；各案程式碼與客戶資料留在各自獨立專案 Repo。兩庫衝突時以總部現行有效規範為準，不單憑metadata或main位置推定生效，無法判定時標註「待確認」並請示董事長。
+--- a/06_SYSTEM_AND_GOV/AI_SYSTEM_OPS.md
++++ b/06_SYSTEM_AND_GOV/AI_SYSTEM_OPS.md
+@@ -4,0 +5,6 @@
++
++## 適用範圍路由增補（候選，2026-12-15）
++
++本頁的Grok主力中樞、單一GM寫入者、Grok跨對話恢復及Codex角色專屬授權，屬`GROK_BOT`協作／工具規則。董事長直接使用AI的`DIRECT_AI`模式不以這些專屬流程或工具禁令作固定前置，執行者仍依實際任務授權、公司正式資安／工程／法律／客戶資料規範及平台權限辦理；不得藉此擴權、冒稱角色或虛造驗收。
++
++適用範圍、候選狀態及生效／過渡條件統一見[DOCUMENT_GOVERNANCE §0](../00_CHARTER/DOCUMENT_GOVERNANCE.md#0-ai運作模式與公司權威路由索引候選)。本增補pending／candidate，總部新治理條文未正式生效前，不用本頁候選自我解鎖；原有資料保護與實際必要安全控制持續適用。
