@@ -69,3 +69,7 @@
 ### BC 實際獨立覆核與修正凍結
 
 新fork-none QA／Security只讀GitHub完整SHA並各自出具原7bebfab7 FAIL，角色為 `/root/bc_qa_independent`、`/root/bc_security_independent`，原證據在PR104。QA104-001為DOC0066 source缺欄；SEC104-001為索引既有受限欄位。本候選補來源、移除該欄位，待兩位原角色對新Head各自重測；歷史main／Base殘留與必要事件處置未完成，Security整體OPEN／發布BLOCKED，不改寫Git歷史、不預填PASS。長期B另存PR105四文件候選待覆核，C不適用105，不用新規自解鎖。最新完整SHA／Tree與正式結果由PR104及Issue99同步，不合main、不關103、不推腦庫、不啟工程，NT$0。
+
+## 2026-12-15 合約體系階段交付補充
+
+新增通用文件工單[XKS-2026-0010／Issue107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)：[合約與法律合規Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.0，狀態「待董事長拍板／正式覆核及台灣執業律師審閱」。原看板的舊統計僅為其歷史快照，本次不推算全公司現況。八項政策已核准，未決責任、法院、客製權利及服務能力仍待選；不外用、不追溯舊案、不解除SEC104-001、不推腦庫、不合main、不部署、不採購，新增現金支出NT$0。本檔原無公司ID及版本，沿用legacy索引，不假配正式文件號。

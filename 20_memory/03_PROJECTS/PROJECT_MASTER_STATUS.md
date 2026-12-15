@@ -2,8 +2,8 @@
 id: XK-DOC-BOARD-001
 kind: document
 title: XK SYSTEM 專案主狀態表
-status: draft
-version: "1.0"
+status: pending
+version: "1.2"
 source: "XK SYSTEM 總經理派工（董事長透過 Grok Bot 交辦之專案管理優化第 1 項）；XK 維運商務部（OPS_AGENT）2026-12-13 彙整"
 related:
   - XK-DOC-0017
@@ -80,3 +80,13 @@ related:
 | :--- | :--- | :--- | :--- |
 | v1.0 草稿 | 2026-12-13 21:35 | XK 維運商務部（OPS_AGENT） | 初版建立：進行中 5 案、規劃中／暫停 7 項、統一狀態標籤與強制更新規範 |
 | v1.1 草稿 | 2026-12-13 22:15 | XK 維運商務部（OPS_AGENT） | 新增 §四之一：專案歷程記錄規範（方案 A）銜接與過渡狀態；各專案分支／版本事實未變動 |
+
+| v1.2 候選 | 2026-12-15（UTC+8） | 本次文件起草代理 | 以最新Base補合約體系0010及Issue107，保留104既有變更，待正式覆核與核准 |
+
+## 合約與法律合規體系 V1.0（2026-12-15補充）
+
+| 事項 | 階段與版本 | 主責與待辦 | 狀態 |
+| --- | --- | --- | --- |
+| [XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) | [完整Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.0；LEG責任候選非正式配號 | GM待協調商務、架構、QA／Security正式覆核；安排台灣執業律師、董事長選定未決條款 | 待董事長拍板；正式覆核待完成；不對外生效 |
+
+本補充不更新其他專案之既有契約、事件或工程狀態。SEC104-001維持Medium／OPEN；106原正式QA PASS／Security FAIL，例外不恢復。候選PR不得自動合main。
