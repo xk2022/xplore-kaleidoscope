@@ -2,8 +2,8 @@
 id: XK-DOC-0013
 kind: document
 title: 工作範本
-status: confirmed
-version: "1.3"
+status: pending
+version: "1.5"
 source: "doc/06_templates/README.md"
 related:
   - XK-DOC-0055
@@ -35,3 +35,9 @@ related:
 | **3. 範圍可估價與簽約**     | [提案與報價單](proposal-and-quotation.md)（`XK-DOC-0057`）                        | 提案人                 | 客戶確認對外費用、雙方分工、修改輪數、付款節點與驗收條件（對接 `XK-DOC-0031`）。                             |
 | **4. 準備開發實作**         | [Codex 任務單](codex-task.md)（`XK-DOC-0056`）                                    | 專案負責人             | Codex 或工程師依約定的修改範圍、驗收情境與 Git 操作授權執行（**未填授權項一律視為略過**）。                  |
 | **5. 交付與結案**           | [驗收與交接單](acceptance-and-handoff.md)（`XK-DOC-0055`）                        | 工程師記錄，驗收人確認 | 接手人取得受測 `commit SHA`、正式頁尾去展示化核對、CI 檢查與維運交接紀錄。                                   |
+
+## 合約與法律合規體系候選（XKS-2026-0010）
+
+[合約與法律合規體系 V1.0 Master](stage2-ops-mandatory-contract-template.md)（沿用 XK-TPL-OPS-STAGE2-CONTRACT 特殊歷史ID，v1.1／pending）整編既有公版，含完整MSA及18項責任章節、法源與法律／個案待確認。LEG為責任候選，不是正式配號。待符合現行規範的正式獨立覆核、台灣律師審閱及董事長核准；不可對外使用。實際客戶文件／敏感Owner確認書改存既有授權受控空間，不在Git填實值。報價、工程交接與契約UAT各有責任，依Master組裝指引引用。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

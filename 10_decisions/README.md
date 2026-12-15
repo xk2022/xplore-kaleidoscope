@@ -4,7 +4,7 @@ kind: document
 title: 決議紀錄
 status: pending
 publication_status: pending
-version: "1.8"
+version: "1.10"
 source: "XK-DEC-0009; XK-DEC-0007 候選; doc/98_decisions/README.md; XK-DEC-0015 長期 B 候選（未生效）"
 related:
   - XK-DEC-0001
@@ -88,3 +88,9 @@ DEC0007 配號已核對正式索引、全庫及 Git 歷史，未與既有1～6�
 V8／V9、DEC0009／0011／0012 等實際合併與本索引舊candidate敘述的差異，依 [本輪真實merge與生效查核](../06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) 判讀；保留歷史文字，不將缺少覆核證據補認PASS。
 
 > **本輪發布前驗收狀態（2026-12-14）**：戰略Q1～Q4 A/A/A/A已核准，非最終Head合併令；PR104為主庫整合入口，吸收103有效規範／實證，能力資料唯一[DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，原103／brain32分支不改不關不合。正式QA／Security待適用隔離角色，publication仍candidate；brain純引用更新外部基線UNKNOWN為獨立待辦，不繞過正式角色或實際必要依賴。
+
+## 2026-12-15 合約體系八項管理政策（候選落文索引）
+
+董事長本次明確核准 MSA＋附件、開發50／40／10、90日保固、共用資產權利保留、AI分級去識別核准、確認通知條件後72小時初報、終止30日必要資料移轉、使用前台灣執業律師審閱。完整核准範圍與既約／法定優先邊界見[Master管理決策章](../11_templates/stage2-ops-mandatory-contract-template.md#decisions)（XK-TPL-OPS-STAGE2-CONTRACT／v1.1／pending）。本次不自行配新DEC號，不把完整細節或候選PR視為已核准生效；D01～D16商務已核；法律與個案事項仍依本輪核准整合矩陣。工單[XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

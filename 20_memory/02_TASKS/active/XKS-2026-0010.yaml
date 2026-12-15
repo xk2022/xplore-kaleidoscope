@@ -1,0 +1,38 @@
+task_id: XKS-2026-0010
+project_id: null
+created_at: "2026-12-15"
+updated_at: "2026-12-15"
+source: "董事長本次完整合約體系起草及候選PR授權；Issue107"
+task:
+  title: "合約與法律合規體系 V1.0 Master"
+  type: "公司通用文件候選；非客戶專案"
+  status: "進行中"
+  issue_url: "https://github.com/xk2022/xplore-kaleidoscope/issues/107"
+assignment:
+  coordinator: "GM 待依現行路由協調"
+  author: "本次文件起草代理；非正式覆核角色或律師"
+  formal_qa: "待符合現行規範之獨立角色覆核"
+  formal_security: "待符合現行規範之獨立角色覆核"
+  legal: "待台灣執業律師審閱"
+budget_and_cost:
+  authorized_new_cash_twd: 0
+governance:
+  branch: "doc/XKS-2026-0010-contract-legal-system"
+  base_sha: "7753f87504edbc6d2144185f21f23e4fb83d10b5"
+  base_tree: "d15127f9729d3463f77bcb52e59e7772760135e9"
+  master: "11_templates/stage2-ops-mandatory-contract-template.md"
+  candidate_version: "1.1"
+  publication_status: "candidate"
+  decisions: "2026-12-15 Q1 B、Q2 B、Q3 B、Q4 A、Q5 B、Q6 B、Q7 B、Q8 A"
+  external_baseline: "沿PR42/43公司純文件同庫有效人工基線，限安全doc保存"
+  brain_external_baseline: "UNKNOWN；不推送"
+  formal_review: "NOT_RUN；Codex子代理技術評閱僅NOT_FORMAL_GATE"
+  legal_review: "NOT_RUN"
+  main_merge: "NOT_AUTHORIZED"
+  ci_deployment_purchase: "NOT_AUTHORIZED"
+  sec104_001: "Medium／OPEN；不解除；不修改104/105/106"
+working_memory_summary: "完整候選遠端保存與呈核後停止，D01～D16商務已核，等待正式覆核及法律審閱／個案確認；簽署客戶文件及敏感填寫表只存既有授權受控空間。"
+
+commercial_policy_status: "八政策及D01～D16已核准；非法律效力確認"
+lawyer_handoff: "Master v1.1 lawyer-handoff章及固定Head獨立匯出版；未委任／寄送／付費"
+previous_candidate_head: "888729aa36b24f6748ffab8209793801bdd42975"

@@ -45,3 +45,13 @@
 ## 共用模組V2治理子任務（2026-12-14）
 
 [XKS-2026-0009](active/XKS-2026-0009.yaml)（XK-SM-V2-MASTER）：關聯既有L1 Issue #99，前輪首輪Phase0／0A治理及Phase1～6未執行是原歷史快照，後續1／1A／1B唯讀來源已留證，不能當本輪工程實績。本輪由PR104整合發布前驗收，戰略Q1～Q4 A/A/A/A已核准，正式QA／Security、最終Head核准與實際發布條件待辦；工程2～6仍NOT_RUN，未另編專案號。RMP既有XKS0008保留，不重用。
+
+## 合約體系候選工單（2026-12-15補充）
+
+| 工單 | 範圍 | 狀態／來源 |
+| --- | --- | --- |
+| [XKS-2026-0010](active/XKS-2026-0010.yaml) | 通用合約與法律合規體系V1.0完整候選；非客戶案 | 商務政策已核准／正式覆核及台灣律師審閱待完成；[Issue107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) |
+
+本補充沿用工單索引；檔案原無metadata／版本，記為legacy，不新配公司文件ID。0010已依實際main、候選工單及Issue／分支防撞登記，非推估客戶專案號。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。
