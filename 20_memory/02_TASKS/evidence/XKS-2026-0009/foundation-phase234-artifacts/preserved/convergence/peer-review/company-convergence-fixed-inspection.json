@@ -1,0 +1,27 @@
+{
+  "kind": "Fixed company six-blob D05–D08 candidate narrow technical readback; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:52:46.478345+00:00",
+  "repository": "xk2022/xplore-kaleidoscope",
+  "base": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+  "head": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+  "tree": "566132ae6e15ec85a8fdb1cf9dbba850a6fccac1",
+  "ordinarySingleParentCommit": true,
+  "workingTreeClean": true,
+  "changedFilesExactlySixPreviouslyReviewed": true,
+  "allSixGitBlobsSizesAndSha256EqualReviewedCandidateManifest": true,
+  "workingFilesEqualFixedBlobs": true,
+  "diffCheckExit": 0,
+  "priorScopeEvidence": "company-convergence-candidate-inspection.json",
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "Readback only; no SUT re-execution, source mutation or formalGate2 decision.",
+    "Author bounded source-secret screen is not converted to formal SecurityPASS.",
+    "Not added to existing engineeringpeerIndex to avoid document/evidence hashcycles."
+  ]
+}

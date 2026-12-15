@@ -1,0 +1,16 @@
+{
+  "kind": "Author correction of proposed placement metadata only, not engineering evidence mutation",
+  "observedUtc": "2026-12-15T08:46:51.339091+00:00",
+  "originalPlanSha256": "7d8217604fb2744396c5395ee4d9459b9226db495fb52bef3aa380e8eb4ed10e",
+  "finalPlanSha256": "133911a49cf8e837c3dd4379a4027734763b14b232d9240f60b19851962fc619",
+  "renamedField": "testedCandidateHead -> preservationCandidateHead",
+  "rowsCorrected": 795,
+  "reason": "An owner current candidate is not the tested source for prior historical batches, e.g. phase234 Core f7d8316 test evidence versus later preservation candidate4aa822d. Test source remains exclusively bound to the original payload.",
+  "routingScopeExplicit": true,
+  "generatorAligned": true,
+  "coverageAndSummaryPlanHashDependencies": [],
+  "originalPayloadsModified": false,
+  "targetReposModified": false,
+  "sutExecuted": false,
+  "remoteWrites": false
+}

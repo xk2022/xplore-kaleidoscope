@@ -3,8 +3,8 @@ id: XK-DOC-0069
 kind: document
 title: 共用模組 SM 任務卡
 status: confirmed
-version: "1.6"
-source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併；2026-12-15 董事長直接交辦D01～D04（本輪執行範圍，非最終Head合併核准）；2026-12-15 董事長D05～D08收斂與持久化授權（非設定PASS／最終Head核准）"
+version: "1.7"
+source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併；2026-12-15 董事長直接交辦D01～D04（本輪執行範圍，非最終Head合併核准）；2026-12-15 董事長D05～D08收斂與持久化授權（非設定PASS／最終Head核准）；2026-12-15 四庫必要工程保存交辦（非基線補認）"
 decision:
   - XK-DEC-0008
 related:
@@ -181,3 +181,9 @@ Stage 是公司資產成熟度；Phase 是 Master 工作包，SM 是既有任務
 Identity最新`13bd1d7f97910fcb658c7a64bf357a373b4573d4`只加兩既有Controller的UUID id host Adapter，保留Base fallback／缺省退讓／host Clock；原POM、V1、84 nested庫與62既有production class bytes不變。中間44f49完整184通過；最終13bd受影響23通過，185為證據聯集而非最新全套重跑；封裝18、原auth3及1實際ADM Consumer（2路由＋CurrentUser權限GET）通過。Core4aa與ADM528無源變，不重跑未受影響142／125／default8。
 
 Base12項全OPEN、host暴露只作限定緩解；83＋2原證據不改。淘汰舊依賴須先核合法來源／版本、真目標85與Consumer等價、無重名／transitive殘留及全部適用安全／覆核出口，才普通提交移除；暫共存不自動展為永久雙軌。正式QA／Security NOT_RUN、四庫事件基線UNKNOWN；Save與DEV／Release分判，D07不是設定事實或一般Push重審。公司B級不自合main，原Issue99同步候選已更新但遠端未寫。SEC104 OPEN、303 UNRECOVERED、SCRAM HIGH及平台／法律／RLS缺證不解除；不啟D04命名／Golden Path或發布。
+
+### 同Master 四庫完整必要工程保存（2026-12-15）
+
+沿原四個固定工程候選，以文件型普通提交補齊Git外必要工程證據，原source／tests／build／Workflow不改；逐筆原bytes／SHA讀回與lossless容器說明、其他歷史工作樹分類、四庫保存與DEV／公司main分判見[唯一整合報告§15](shared-module-inventory.md#foundation-v2-persistence-20261215)。不另立Master／工單或新補件清單。
+
+D07繼續按逐庫實際Push／PR事件安全基線判定，條件成立即保存，不能以功能阻擋或QA未完成通用拒存，也不能以管理授權補認UNKNOWN。公司舊基線有效部分保留，僅追新Render受影響範圍；三工程庫缺實際管理facts。DEV仍須全部適用門檻，Library main仍純文件，正式QA／Security未完成及全部安全／來源／遷移阻擋保留。只準備／保存本輪授權候選，不啟動命名、Golden Path或發布。

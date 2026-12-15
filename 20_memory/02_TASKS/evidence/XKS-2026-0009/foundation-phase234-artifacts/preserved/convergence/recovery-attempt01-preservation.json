@@ -1,0 +1,21 @@
+{
+  "finding": "PEER-CONV-PKG-001",
+  "severity": "Low",
+  "observedUtc": "2026-12-15T04:59:19.623160+00:00",
+  "phase": "Package selection, not source/runtime test",
+  "originalArchivePath": "/workspace/foundation-phase234-convergence-recovery.zip",
+  "preservedArchivePath": "/workspace/foundation-phase234-convergence-recovery-attempt01.zip",
+  "bytes": 1933325,
+  "sha256": "a2f1a51d395cf97a34b4a9fbe9ea82c610244b23d4f227c7ad63315b49565c0c",
+  "preservedManifest": "/workspace/phase234-convergence-delivery-attempt01/recovery-manifest.json",
+  "preservedOriginalValidation": "recovery-validation-attempt01.json",
+  "issue": "One Vitest cache JSON was selected via recursive JSON enumeration; authoritative actual Consumer results independently included. No evidence of secret was identified by this finding.",
+  "affectedEntry": "evidence/admin/invalid-uuid-consumer/node_modules/.vite/vitest/da39a3ee5e6b4b0d3255bfef95601890afd80709/results.json",
+  "authorCorrection": "Reject any path with node_modules, .vite, .cache or __pycache__ before selection, plus independent build-time assertion. Rebuild only the delivery package.",
+  "oldArchiveImmutableBytesPreserved": true,
+  "sourceChanges": false,
+  "sutRerun": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "retest": "PENDING_PEER_ON_NEW_ARCHIVE"
+}

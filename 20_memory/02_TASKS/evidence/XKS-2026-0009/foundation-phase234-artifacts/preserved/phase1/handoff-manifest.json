@@ -1,0 +1,145 @@
+{
+  "kind": "Local Phase1 evidence index, no new Master and no remote publication",
+  "linksChecked": 21,
+  "files": [
+    {
+      "path": "phase1-baseline-report.md",
+      "bytes": 20091,
+      "sha256": "21182a1355c63b8a1c51b76f2e205d7b7da0a785ae7e5cd97040681ac340ea04"
+    },
+    {
+      "path": "phase1-baseline-summary.json",
+      "bytes": 12835,
+      "sha256": "a5bc5135e631b8d81ec6ac7305bc4850d646fb23199226d37fb0387eb2c279d2"
+    },
+    {
+      "path": "capability-coverage.csv",
+      "bytes": 178622,
+      "sha256": "f78c631c695c0b4696694c13fd97d9df1be3298f619dce0e1601a8de30c79c56"
+    },
+    {
+      "path": "capability-coverage.json",
+      "bytes": 253524,
+      "sha256": "f88c9ace8b7d70aa2df4c0ff18aebc075286e7fe4f7669f2feb4faf2659984c6"
+    },
+    {
+      "path": "coverage-notes.md",
+      "bytes": 8607,
+      "sha256": "5470fea812edfc2bda32078af02803314220e00e19f9cbaec6ec7a32b556b808"
+    },
+    {
+      "path": "authority-evidence.md",
+      "bytes": 15449,
+      "sha256": "5b2a9387ea074c5510129f07f85d0eb5f12657e43cfa573fcdf480016017dcc7"
+    },
+    {
+      "path": "authority-evidence.json",
+      "bytes": 8856,
+      "sha256": "70fd7a04b0009207be1f5f40628b2c5a38a6b623f484c799d6a826fdd487c68f"
+    },
+    {
+      "path": "authority-end-baseline.json",
+      "bytes": 3496,
+      "sha256": "4abff722b3dedf4acf14d78132a157d5eba165888beedc5799637ffd4e0675b4"
+    },
+    {
+      "path": "base-evidence.md",
+      "bytes": 11688,
+      "sha256": "084f5029d086c22ef210e74dea8e79952bf59e79623dab2264358b3f38420288"
+    },
+    {
+      "path": "base-evidence.json",
+      "bytes": 17818,
+      "sha256": "e76c2a22dd262b4ab0a0374dfd8b6b9db134cf181217fae7ed57339d4ee657e4"
+    },
+    {
+      "path": "upms-evidence.md",
+      "bytes": 17708,
+      "sha256": "24c55507aaf02210aaa4b805d75c787b564b6b69d0e3e6c61aeb114acd6bd1ed"
+    },
+    {
+      "path": "upms-evidence.json",
+      "bytes": 29188,
+      "sha256": "ca00354d109185d0361ea76c082bb4292cbe651510838c3fa96bf294a2770a34"
+    },
+    {
+      "path": "adm-evidence.md",
+      "bytes": 13231,
+      "sha256": "d5f64fd15298cb19ba7f59776f1e1352f9af49a14cb4127292790abce5e46f2d"
+    },
+    {
+      "path": "adm-evidence.json",
+      "bytes": 16656,
+      "sha256": "458731a678ca0c4eefee0aa1ded7e1bd222859125802ad9ac0b37181c457109b"
+    },
+    {
+      "path": "security-applicability.md",
+      "bytes": 8596,
+      "sha256": "a0416bbe9ecf9b6aa2c4b68b71d946ad82e19238c455772ef57e099a74ae6aad"
+    },
+    {
+      "path": "security-applicability.json",
+      "bytes": 4908,
+      "sha256": "18bc788bf2f1956537645e0b6d65b96f2b0f46846ad720602217fdea0b3ad447"
+    },
+    {
+      "path": "company-final-readback.json",
+      "bytes": 9592,
+      "sha256": "b048de5622d3e4f9dad3905f61381d05356df1c739a12b54e6859e1c5b979b3d"
+    },
+    {
+      "path": "remote-ref-readback.json",
+      "bytes": 4782,
+      "sha256": "f035e3bbb444a7a7123e3eb565822e6d90cae0840747dcb1db2b3107f41d682e"
+    },
+    {
+      "path": "issue99-pending-update.md",
+      "bytes": 2751,
+      "sha256": "1b7abd77291a0c256346cb6825706c8160b673c69933b3d93628bf4163cd07fe"
+    },
+    {
+      "path": "results/final-integrity.json",
+      "bytes": 688,
+      "sha256": "3b22fcec524af23c8b1dc2cac5cc42a9ed98ab1adcb86c89dbefdd579583fe7c"
+    },
+    {
+      "path": "results/source-safety-check.json",
+      "bytes": 1244,
+      "sha256": "67ff80f28de941c4ee5699b2631a303340929dda502f33f4431aea71b4919f14"
+    },
+    {
+      "path": "results/pgjdbc-physical-identity.json",
+      "bytes": 693,
+      "sha256": "26f4e3c5c1aced0f6e213ff4ae8257491839b80c9bb0bde463f43ef38cb22f1d"
+    },
+    {
+      "path": "results/base-junit-summary.json",
+      "bytes": 3206,
+      "sha256": "6eaa5b387cd42582b5497d43441302c799c108a12a30891f08145871b0a60c02"
+    },
+    {
+      "path": "results/upms-junit-summary.json",
+      "bytes": 1580,
+      "sha256": "f39304cb2423a4b3c65076b618ec6c7630655499a9bf31582a7d8ec19a0c041f"
+    },
+    {
+      "path": "results/legacy-base-junit-summary.json",
+      "bytes": 1206,
+      "sha256": "d850c14f4975f751e259d56a094ad60f355d6aef4df57aa27f7596d7983f19db"
+    },
+    {
+      "path": "results/legacy-base-artifact-binding.json",
+      "bytes": 465,
+      "sha256": "2eb2e1e249da07fb1eba123ed5cf9701e4248404417c5f1c3e508da3b36b6556"
+    }
+  ],
+  "excludes": [
+    "raw source clones",
+    "original compressed historical archives",
+    "package caches",
+    "JAR/build outputs",
+    "proxy settings",
+    "private fixture files"
+  ],
+  "boundedSensitivePatternScreen": "No matched private-key/GitHub-token/AWS-key patterns; not universal proof or formal Security PASS"
+}

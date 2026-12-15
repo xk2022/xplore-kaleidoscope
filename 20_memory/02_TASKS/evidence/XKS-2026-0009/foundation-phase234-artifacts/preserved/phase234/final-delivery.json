@@ -1,0 +1,236 @@
+{
+  "task": "XKS-2026-0009",
+  "issue": "https://github.com/xk2022/xplore-kaleidoscope/issues/99",
+  "observedUtc": "2026-12-15T02:26:20.721181+00:00",
+  "companyBase": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "companyBranch": "doc/XKS-2026-0009-foundation-phase234",
+  "repositories": [
+    {
+      "role": "Core",
+      "repository": "xk2022/xk-base",
+      "sourceBase": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "devBase": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "branch": "feat/XKS-2026-0009-core-incremental",
+      "head": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "tree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+      "candidateMergeTree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+      "localWorkingTreeTrackedClean": true,
+      "remotePush": "NOT_RUN_BASELINE_UNKNOWN",
+      "prUrl": null,
+      "devMerged": false
+    },
+    {
+      "role": "Identity",
+      "repository": "xk2022/xk-upms",
+      "sourceBase": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "devBase": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+      "branch": "fix/XKS-2026-0009-identity-verification",
+      "head": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "tree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+      "candidateMergeTree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+      "localWorkingTreeTrackedClean": true,
+      "remotePush": "NOT_RUN_BASELINE_UNKNOWN",
+      "prUrl": null,
+      "devMerged": false
+    },
+    {
+      "role": "Admin",
+      "repository": "xk2022/xk-adm",
+      "sourceBase": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "devBase": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "candidateMergeTree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "localWorkingTreeTrackedClean": true,
+      "remotePush": "NOT_RUN_BASELINE_UNKNOWN",
+      "prUrl": null,
+      "devMerged": false
+    }
+  ],
+  "managementDecisions": [
+    "D01 Phase1 inventory management-close; individual verification blockers retained",
+    "D02 303 UNRECOVERED; proceed from verified source",
+    "D03 Core primary / Identity fixture and verification / limited Admin parallel",
+    "D04 Rename separately after stable three baselines and before Golden Path"
+  ],
+  "testResults": {
+    "coreJUnit": {
+      "tests": 142,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "coreLegacyWireConsumer": {
+      "checks": 7,
+      "scope": "actual old JAR producer to current packaged JAR consumer; not binary replacement"
+    },
+    "corePgTlsConsumer": {
+      "startedUtc": "2026-12-15T02:10:31.100085+00:00",
+      "coreCommit": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "policyJarSha256": "17d5879cba0257e58d70dcfcd4445183aef5dcbeea4ca6e36c4650bd454efad5",
+      "driverJarSha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+      "consumerSourceSha256": "989421e752ede29c6879a3cae098139b541fa222d18d2ae44e4f1403f61ebd2c",
+      "target": "Dedicated synthetic loopback PostgreSQL17 database, read-only observations only",
+      "credentialsEmitted": false,
+      "formalSecurity": "NOT_RUN",
+      "finishedUtc": "2026-12-15T02:10:33.682784+00:00",
+      "exitCode": 0,
+      "limits": [
+        "No independent negotiated-SCRAM-mechanism attestation.",
+        "Certificate policy reads the fixture leaf; driver tests separately validate trust and hostname.",
+        "No PG18 or Ed25519-server handshake performed. Existing HIGH and release holds remain."
+      ],
+      "result": {
+        "scope": "Core consumer against isolated PostgreSQL17 fixture only; not formal Security or release",
+        "pass": 7,
+        "fail": 0,
+        "cases": [
+          {
+            "name": "strict-url-policy",
+            "kind": "POLICY",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "rsa3072-server-certificate-policy",
+            "kind": "CERTIFICATE_POLICY",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "real-pg17-tls13-runtime-role",
+            "kind": "REAL_JDBC",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "untrusted-ca-rejected-by-driver",
+            "kind": "REAL_JDBC_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "wrong-hostname-rejected-by-driver",
+            "kind": "REAL_JDBC_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "plaintext-rejected-by-server",
+            "kind": "REAL_JDBC_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          },
+          {
+            "name": "weak-url-policy-fails-closed",
+            "kind": "POLICY_NEGATIVE",
+            "passed": true,
+            "observation": "EXPECTED_BEHAVIOR"
+          }
+        ]
+      }
+    },
+    "identity": {
+      "testedCommit": "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+      "latestDocsMergeOnly": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "tests": 176,
+      "retainedHistorical": 165,
+      "added": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sourceJarChecks": 18,
+      "pythonFixtureChecks": 5,
+      "liveAdmDistinctCases": 5,
+      "liveAdmInvocations": 15,
+      "componentTests": 3,
+      "strictTypecheckExit": 0,
+      "productionJarSha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70"
+    },
+    "admin": {
+      "unit": 125,
+      "retained": 98,
+      "added": 27,
+      "browserDefault": 8,
+      "browserAuth": 3,
+      "typecheckExit": 0,
+      "lintExit": 0,
+      "buildExit": 0
+    }
+  },
+  "compatibility": {
+    "latestCoreDirectUpmsReplacement": "INCOMPATIBLE_OBSERVED",
+    "actualError": "NoSuchMethodError ApiResponse.success(Object,Clock); production source compile with new Core failed",
+    "legacyCoreUpmsAdmin": "PASS_LOCAL_LIMITED_VERIFIED_SCOPE",
+    "goldenPath": "NOT_STARTED"
+  },
+  "catalog": {
+    "count": 139,
+    "uniqueIds": 139,
+    "blob": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+    "changed": false
+  },
+  "security": {
+    "sec104": "Medium/OPEN",
+    "sec106Platform": "OPEN / UNKNOWN",
+    "publicDatasetLocalMatch": {
+      "packageIdentities": 147,
+      "findings": [
+        {
+          "package": "com.ongres.scram:scram-client",
+          "version": "3.2",
+          "advisoryId": "GHSA-p9jg-fcr6-3mhf",
+          "aliases": [
+            "CVE-2026-53712"
+          ],
+          "modified": "2026-07-01T22:11:32.861485Z",
+          "severity": "HIGH",
+          "sources": [
+            "UPMS_ACTUAL_PACKAGED_IDENTITY"
+          ]
+        },
+        {
+          "package": "com.ongres.scram:scram-common",
+          "version": "3.2",
+          "advisoryId": "GHSA-p9jg-fcr6-3mhf",
+          "aliases": [
+            "CVE-2026-53712"
+          ],
+          "modified": "2026-07-01T22:11:32.861485Z",
+          "severity": "HIGH",
+          "sources": [
+            "UPMS_ACTUAL_PACKAGED_IDENTITY"
+          ]
+        }
+      ],
+      "unsupportedRanges": 0,
+      "datasetSha256": "03dfb26472eaf15ece51bbc74ea6180b5c4b6b89771aacbbf64f581f737cc5d9",
+      "privateCoordinateRequestsToOsv": 0
+    },
+    "legalApproval": "NOT_GRANTED",
+    "formalQA": "NOT_RUN",
+    "formalSecurity": "NOT_RUN",
+    "temporaryExceptionRestored": false
+  },
+  "persistence": {
+    "remoteWritesThisRound": false,
+    "reason": "DOC0046 3.1 effective per-repository external safety baseline remains UNKNOWN",
+    "localRecovery": "foundation-phase234-recovery.zip",
+    "companyMainMerged": false
+  },
+  "additionalCashNTD": 0,
+  "renamePerformed": false,
+  "releaseOrDeploy": false,
+  "singleReportPath": "06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215",
+  "companyCandidate": {
+    "branch": "doc/XKS-2026-0009-foundation-phase234",
+    "base": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "head": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+    "tree": "c6e4cecb8ad6598b92284c4438b520908f48613f",
+    "prUrl": null,
+    "remotePush": false,
+    "mainMerged": false
+  },
+  "finalObservationUtc": "2026-12-15T02:40:46.356410+00:00"
+}

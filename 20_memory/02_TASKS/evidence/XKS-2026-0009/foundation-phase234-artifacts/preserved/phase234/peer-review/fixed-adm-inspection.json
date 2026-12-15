@@ -1,0 +1,46 @@
+{
+  "kind": "Engineering peer source inspection only; no formal role or Gate2 result",
+  "reviewer": "/root/p234_peer_review",
+  "author": "/root/p234_admin",
+  "sourceCommit": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+  "sourceTree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+  "baseCommit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+  "observedUtc": "2026-12-15T02:09:34.248310+00:00",
+  "sourceManifest": [
+    {
+      "path": "frontend/src/__tests__/auth-session.test.tsx",
+      "sha256": "9497face2d8213169345149a102c52ce74ba9a2429774b43acd64f33c026154f"
+    },
+    {
+      "path": "frontend/src/__tests__/http-client.test.ts",
+      "sha256": "49a16c5c636367f6a0894e407c3d05b531da2364b969ce1f51e80a198ffbbf9b"
+    },
+    {
+      "path": "frontend/src/features/auth/auth-session.ts",
+      "sha256": "a428996bafe1ffef03db999b501b1239da3b93788eb8d33586fad82cb4c13bc9"
+    },
+    {
+      "path": "frontend/src/lib/http-client.ts",
+      "sha256": "a3352f7e88606423ae5854d299fc93f64814977f99adc4411586f64d7330cf02"
+    },
+    {
+      "path": "frontend/src/types/api.ts",
+      "sha256": "deb4ce4561e5461046d0e0b25d19316fd871203a4093dc9aca0808f46ce01347"
+    }
+  ],
+  "scope": [
+    "joinApiUrl raw/once-decoded C0/DEL rejection against WHATWG control removal risk",
+    "isPageResult exact safe-integer/range/count/flags parity against fixed legacy PageResult constructor",
+    "isUserPage reuse without changing current wire or role semantics"
+  ],
+  "assessment": "No additional concrete defect identified in this inspected fixed delta",
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "testExecution": "No additional full suite run by this reviewer; author/root results remain separately attributed",
+  "candidateModified": false,
+  "remoteWrites": false,
+  "limits": [
+    "Not a complete HTTP URL threat model or universal page validator for other contracts",
+    "No claims about new Core wire, true auth fixture, platform safeguards, legal compliance or release eligibility"
+  ]
+}

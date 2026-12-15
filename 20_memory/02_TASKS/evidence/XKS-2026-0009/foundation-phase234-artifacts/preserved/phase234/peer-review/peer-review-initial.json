@@ -1,0 +1,260 @@
+{
+  "kind": "Engineering peer technical inspection only; not formal QA_AGENT, SECURITY_AGENT or ARCHITECT review, not a DEV merge gate",
+  "reviewer": "/root/p234_peer_review",
+  "authors": [
+    "/root/p234_core",
+    "/root/p234_admin",
+    "/root/p234_identity"
+  ],
+  "observedUtc": "2026-12-15T02:00:50.870045+00:00",
+  "candidateSourcesReadOnly": true,
+  "candidateFilesModified": false,
+  "remoteWrites": false,
+  "runtimeProductTests": "NOT_RUN",
+  "pureJavaSyntheticCounterexamples": "EXECUTED in copied source under peer-review, no service or database",
+  "scope": [
+    "Core new guard/SPI/legacy-adapter code",
+    "ADM URL controls and seven-field pagination parity",
+    "UPMS fixture URL preservation and private PG17 creator"
+  ],
+  "snapshots": [
+    {
+      "repository": "xk-base",
+      "head": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+      "workingDiffSha256": "0052010ea75b63128c1859882ceadf2bff0e66aeeb1d2d06981fc90607b84944",
+      "workingFiles": [
+        {
+          "path": "README.md",
+          "sha256": "d82105a226905245321b4f37fb7c903969042bde4cfc3bfc66f3257c77051f27"
+        },
+        {
+          "path": "backend/pom.xml",
+          "sha256": "93d5edda02070758f54397dbf93b71097abcf4bde21f4f2e19025d63d66d0aed"
+        },
+        {
+          "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+          "sha256": "f481e6c5ee40fc9b4a7b4f76d37bc5fe5ff09d34cfc56b1728c84302a42b354d"
+        },
+        {
+          "path": "backend/xk-base-web/pom.xml",
+          "sha256": "da130037f8426bab9f3b383f4f5ef83462e916e70bc4091f53e935342bf283a6"
+        },
+        {
+          "path": "backend/xk-bom/pom.xml",
+          "sha256": "1cd1690928fdc2eb33108b4f7ae4887804e38949ae12f308041dc08f4c7ef9e1"
+        },
+        {
+          "path": "backend/xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java",
+          "sha256": "408064aa06e4437794023ecaf344c617de7028a844f00f20d974b652f7dc388e"
+        },
+        {
+          "path": "docs/CHANGELOG.md",
+          "sha256": "8ec9f9252ef645cfbd2a4ad8cea26f1be8a609be949121e8e1485004eb8b7688"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "62fa08358302c9f270dc6f31708007b0b01380986db370882f3e81e76a60cb15"
+        },
+        {
+          "path": "backend/xk-base-audit/src/main/java/com/xk/base/audit/AppendOnlyAuditSink.java",
+          "sha256": "da5ecd9e02404124990b84c133dc4ce913c65a4bbfca695c72c396e96b8fa1dc"
+        },
+        {
+          "path": "backend/xk-base-audit/src/main/java/com/xk/base/audit/AuditEvent.java",
+          "sha256": "f0e9f2f700a0f2dc9efbeea23b0e927cc1881ccaf2ff59481f09c41349c86e3f"
+        },
+        {
+          "path": "backend/xk-base-audit/src/main/java/com/xk/base/audit/TransactionalAuditWriter.java",
+          "sha256": "091cb89db32b45eee9e22315616073d6b0cbb6c8f70688bcf6be07089b049d55"
+        },
+        {
+          "path": "backend/xk-base-audit/src/test/java/com/xk/base/audit/TransactionalAuditWriterTest.java",
+          "sha256": "98b8b7366ee63e5a17cb6da9b901f0c21f49eda517a0d7742f486b29416841b0"
+        },
+        {
+          "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyEnvelope.java",
+          "sha256": "c933e9eff0fc28a6b54957eae60259d67ccd810031d4b28847e84365820b08ee"
+        },
+        {
+          "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyPage.java",
+          "sha256": "428eed677a4a12ec485ba115d34609852ecc330e4fabbe44632a089525bb02e4"
+        },
+        {
+          "path": "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/PostgresTlsPolicy.java",
+          "sha256": "8492cb74b4fc8514e529d4dddcc9376b8b7dfed7ee885a8b3859f25f66d9718d"
+        },
+        {
+          "path": "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/PostgresTlsPolicyTest.java",
+          "sha256": "569161e7e58f504da9c01a01735917a37942aa304903f295c0b64ff841ffbe74"
+        },
+        {
+          "path": "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/AuditFields.java",
+          "sha256": "7242a4fe25653af2e411e09a3cac99841071cd83421e1634f039c3f310f33673"
+        },
+        {
+          "path": "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/TransactionRequirement.java",
+          "sha256": "6b6b0c79de101ebf1f085d0c91c12e420bbb2096dd2b0a515db77001c83cb8c5"
+        },
+        {
+          "path": "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/AuditFieldsTest.java",
+          "sha256": "37381ea93983d55d391dec696498170e32be7bb2e0f453ef4a9aa9672cb6c56e"
+        },
+        {
+          "path": "backend/xk-base-pii/src/main/java/com/xk/base/pii/LogRedactor.java",
+          "sha256": "2596efaf980d2d2ccbc929c90081a98e114b34f3a1ddb09ea15ab407f1897a98"
+        },
+        {
+          "path": "backend/xk-base-pii/src/main/java/com/xk/base/pii/SensitiveValue.java",
+          "sha256": "b944096487a2325200ffc04660e5222c7f9638d595b3e711db7f30282f9e5aeb"
+        },
+        {
+          "path": "backend/xk-base-pii/src/test/java/com/xk/base/pii/LogRedactorTest.java",
+          "sha256": "bbc29b741f32910554894fe704b4d617b4ed13e4c215832831977071e20bc6c7"
+        },
+        {
+          "path": "backend/xk-base-security/src/main/java/com/xk/base/security/ClientIpResolver.java",
+          "sha256": "e7e15f68bbbcbab664eda75e953f15be1ecadab14b1223d4ad98c637e3ded797"
+        },
+        {
+          "path": "backend/xk-base-security/src/main/java/com/xk/base/security/IpLiteral.java",
+          "sha256": "3f7940a4c083945ab7b2d083ba59d24e0ab017d9cb2a8a648faea00d2efec6f4"
+        },
+        {
+          "path": "backend/xk-base-security/src/test/java/com/xk/base/security/ClientIpResolverTest.java",
+          "sha256": "1b823517b7795a59dc519b6630071d8ddc9a2a61b9d9414bff1a9ef8b7ddece1"
+        },
+        {
+          "path": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyResponseAdapter.java",
+          "sha256": "3768efa02dd02a0d909bd082e1ce6299d3f6f655acb090a4acf119cc1356a7b1"
+        },
+        {
+          "path": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyWireAdapter.java",
+          "sha256": "30892d3f76d71e2bc59872296b1db2da459484fcba7f2f230589f897a8364b91"
+        },
+        {
+          "path": "backend/xk-base-web/src/main/java/com/xk/base/web/autoconfigure/LegacyWebAutoConfiguration.java",
+          "sha256": "0600051261e9a3c42ffeb260d899c6db24bba6184a23d499cdc521808c97a8ce"
+        },
+        {
+          "path": "backend/xk-base-web/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+          "sha256": "25567d32cd36485ecaf47f1a013941af97f614050ee120d8655978a190c00b05"
+        },
+        {
+          "path": "backend/xk-base-web/src/test/java/com/xk/base/web/LegacyAutoConfigurationTest.java",
+          "sha256": "039a01869fab686246e717d71e35f263a95f895cf98aaab555792d9db8f6ebdd"
+        },
+        {
+          "path": "backend/xk-base-web/src/test/java/com/xk/base/web/LegacyWireAdapterTest.java",
+          "sha256": "edaf005f2624c5346026851bdabc0f64f87ddf9094a9c7d04a579de3c62adca2"
+        },
+        {
+          "path": "docs/incremental-usage.md",
+          "sha256": "d36e9e27cd997c112c9221bf3db04ee1dac0f80632e7bbeb493229431d7a318d"
+        },
+        {
+          "path": "scripts/check-legacy-consumer.py",
+          "sha256": "90189696e3240d6226920d8266801584cde87f5a7f22728c886348f29db9e11f"
+        },
+        {
+          "path": "tests/consumer/CoreConsumer.java",
+          "sha256": "2b762a501a44c9c0c51dfc7db60ed5510096769a03d0008d47115a62933a67ef"
+        },
+        {
+          "path": "tests/consumer/LegacyProducer.java",
+          "sha256": "638575fb0e7d2c8a3bcd16333aec68504acfa06333749d436532d53a694c4264"
+        }
+      ],
+      "mutableWorkInProgress": true
+    },
+    {
+      "repository": "xk-adm",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "workingDiffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workingFiles": [],
+      "mutableWorkInProgress": false
+    },
+    {
+      "repository": "xk-upms",
+      "head": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "tree": "30e9398474281a0a14d9e00d64d2fc62edc7a795",
+      "workingDiffSha256": "5ea1d1efa329a4e5f440f6f62b8a86117a4304349252da1c50d1f4bbbf783b61",
+      "workingFiles": [
+        {
+          "path": "backend/src/test/java/com/xk/upms/UpmsApiLifecycleIntegrationTest.java",
+          "sha256": "f811b76ab7df769df0bd924be9c0767c00c74097a6ad52fb4ac4b0bb88fdd998"
+        },
+        {
+          "path": "backend/src/test/java/com/xk/upms/domain/identity/service/AuthTestSupport.java",
+          "sha256": "b16a210266100c3d6a1b2d7f620e6aaf7de6d8109f15f1fca5118266370f72e5"
+        },
+        {
+          "path": "infrastructure/postgresql/apply-schema.py",
+          "sha256": "6ec9645bbecdd35f81be116efe9476a03991ac2937e8533fef0efb00ac7ee18a"
+        },
+        {
+          "path": "backend/src/test/java/com/xk/upms/support/LocalPostgresFixture.java",
+          "sha256": "4a9fa31d75db251214b4e7731f33f37e6dbf4c091fd8a24941375a706d28028f"
+        },
+        {
+          "path": "backend/src/test/java/com/xk/upms/support/LocalPostgresFixtureTest.java",
+          "sha256": "5d601731e185fa94a9ef1c550a92a19c0698a2c3f30fe76c61178be2449cdbf6"
+        },
+        {
+          "path": "infrastructure/postgresql/create-test-fixture.py",
+          "sha256": "1acd23ad55a4e1ff70f09f2a2fec11fe6141c39f624ca17bd1f389b92a3498d1"
+        },
+        {
+          "path": "infrastructure/postgresql/test_fixture_url.py",
+          "sha256": "f8351570c6637c9e767313012b42ab55dc7e6d8d216f025283e2303d860194fa"
+        }
+      ],
+      "mutableWorkInProgress": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "PEER-CORE-001",
+      "severity": "Medium",
+      "file": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyWireAdapter.java",
+      "issue": "Negative long page/pageSize below Integer.MIN_VALUE can wrap to positive int during legacy parsing",
+      "counterexample": "page=-4294967295L or pageSize=-4294967295L accepted as 1",
+      "impact": "Malformed wire input accepted and normalized despite fail-closed/no-coercion promise",
+      "fix": "Reject full page and size ranges before narrowing cast",
+      "initialEvidence": "early-core-counterexamples.json",
+      "status": "AUTHOR_ACCEPTED_FIX_SEEN_PENDING_FIXED_HEAD_RECHECK"
+    },
+    {
+      "id": "PEER-CORE-002",
+      "severity": "Medium",
+      "file": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyEnvelope.java",
+      "issue": "Valid Java array payload rejected by legacy success adapter",
+      "counterexample": "LegacyWireAdapter.success(ApiResponse.success(\"ok\", new int[]{1,2})) rejected with LEGACY_DATA",
+      "impact": "New legacy boundary refuses payload category accepted by original ApiResponse and current Core contract",
+      "fix": "Support legitimate array profile with regression and serialization verification",
+      "initialEvidence": "early-core-counterexamples.json",
+      "status": "AUTHOR_ACCEPTED_FIX_SEEN_PENDING_FIXED_HEAD_RECHECK"
+    },
+    {
+      "id": "PEER-CORE-003",
+      "severity": "Medium",
+      "file": "backend/xk-base-pii/src/main/java/com/xk/base/pii/LogRedactor.java",
+      "issue": "Canonical credential field api_key/private_key can be explicitly allowlisted and values emitted",
+      "counterexample": "Set.of(\"api_key\") or Set.of(\"private_key\") plus synthetic alphanumeric value returns original value",
+      "impact": "Known credential-field prohibition bypass, not a demand for universal DLP",
+      "fix": "Normalize canonical key spelling or extend forbidden-field pattern; retain safe technical field positives",
+      "initialEvidence": "early-log-counterexamples.json",
+      "status": "SENT_TO_AUTHOR_PENDING_RECHECK"
+    }
+  ],
+  "otherScopeNotes": [
+    "ADM fixed Head 528782c0c4c55668865c969ea2d9d4a543dec1ec read; no additional concrete defect identified in inspected delta. This is not a formal PASS.",
+    "UPMS changes preserve raw TLS query and use private external fixture state; live PG17 execution remains author/root responsibility. No additional concrete defect identified in this static delta at this observation."
+  ],
+  "limitations": [
+    "Core/UPMS work trees still mutable at early inspection; fixed commit recheck required.",
+    "No full SCA, legal compliance, platform baseline or formal role authorization is established.",
+    "Existing HIGH, SEC104-001 OPEN and platform UNKNOWN remain."
+  ]
+}

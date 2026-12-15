@@ -1,0 +1,75 @@
+{
+  "kind": "Independent technical preservation content and path preflight; not formalQA/SECURITY_AGENT review or legal approval",
+  "reviewer": "/root/persist_content_review",
+  "pathReviewer": "/root/persist_content_review/paths",
+  "observedUtc": "2026-12-15T08:49:07.645574+00:00",
+  "reviewedPlanSha256": "133911a49cf8e837c3dd4379a4027734763b14b232d9240f60b19851962fc619",
+  "currentPlanSha256AtReport": "133911a49cf8e837c3dd4379a4027734763b14b232d9240f60b19851962fc619",
+  "scope": {
+    "sourceMappings": 795,
+    "uniqueContentHashes": 679,
+    "bytesReadIncludingDuplicateMappings": 12794898,
+    "contentBounds": "Exact known private runtime/event values in memory; selected key/token/JWT/credential URL/Authorization/Cookie shapes; no raw values or reversible hashes emitted",
+    "sourceIntegrity": "795 original source/member byte lengths and SHA256 verified; public advisory ZIP member read instead of opaque wrapper",
+    "pathBounds": "All proposed/canonical targets, own failed-source patch scope, inert reproduction names, current actual build/test root applicability"
+  },
+  "outcome": "NO_BLOCKING_TECHNICAL_CONTENT_OR_PATH_FINDING_IN_REVIEWED_PLAN",
+  "findings": [],
+  "nonblockingAdvisories": [
+    {
+      "source": "/workspace/phase234-convergence-delivery/evidence/admin/invalid-uuid-consumer/tsconfig.json",
+      "target": "docs/evidence/XKS-2026-0009/convergence/admin/invalid-uuid-consumer/tsconfig.json",
+      "classification": "NONBLOCKING_INERT_LOCATION_CONSISTENCY",
+      "suggestion": "Optionally preserve as tsconfig.json.source.txt to match the all-reproduction-config naming convention; no demonstrated current build/test behavior change."
+    }
+  ],
+  "thirdPartyScope": {
+    "conditionalJavapDisassemblyNotSelected": true,
+    "publicAdvisoryJson": "Readable cited advisory metadata rather than executable vendor code; authorization for all other assets is not inferred.",
+    "threePatchScopes": "Only own UPMS host adapter/imports/test changes; no old BASE implementation copied in these patches.",
+    "standaloneHistoricalBaseFullImplementationFound": false,
+    "legalApprovalClaimed": false
+  },
+  "futureLosslessWrapperProposal": {
+    "state": "PROPOSAL_NOT_YET_COPIED_OR_REVIEWED_AS_STORED",
+    "scope": "25 originally CRLF/trailing-whitespace raw payloads identified separately by author; do not trim or rewrite raw historical evidence",
+    "minimumConditions": [
+      "Store under explicit inert .evidence.json suffix; preserve original path, codec and byte length/hash plus actual envelope byte length/hash in retrieval map.",
+      "Use UTF8 lines with original line endings and trailing spaces retained; join(lines).encode(UTF8) must be byte-identical to original payload and original SHA256.",
+      "Screen decoded original bytes under existing exclusion rules; an encoded envelope is not authorization to preserve a forbidden value.",
+      "Record storage representation explicitly; do not label envelope bytes equal original bytes, or claim SUT/test execution from packaging verification.",
+      "Reread copied/staged envelopes and decode to prove retrieval rather than only author source-to-envelope conversion."
+    ]
+  },
+  "evidence": [
+    {
+      "path": "/workspace/phase234-persistence/content-review/initial-content-screen.json",
+      "bytes": 1288,
+      "sha256": "24a150843367df53feaabb5fa364ba3a0938d3add7934faf0cbecd7c79de0332"
+    },
+    {
+      "path": "/workspace/phase234-persistence/content-review/path-inspection.json",
+      "bytes": 3335,
+      "sha256": "2d09fa9589c793673224db60f1c4f6e30f90e54c4a70cbb1ab16661d704c2b91"
+    }
+  ],
+  "sourceModified": false,
+  "targetRepositoriesModified": false,
+  "remoteWrites": false,
+  "sutOrScaRun": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "restrictionsRetained": [
+    "SEC104-001 OPEN and original SecurityFAIL",
+    "SCRAMHIGH",
+    "303UNRECOVERED",
+    "Legacy12",
+    "Platform/event UNKNOWN where unproven",
+    "No expired C/106 role/tool exception restored"
+  ],
+  "limits": [
+    "Bounded preflight is not universal sensitive-data absence or independent product SecurityPASS.",
+    "Existing upstream asset rights/redistribution and Manager/platform settings facts are not inferred from byte integrity.",
+    "Any changed plan/stored representation requires affected storage/path readback before preservation; exact historical test applicability remains original batch evidence."
+  ]
+}

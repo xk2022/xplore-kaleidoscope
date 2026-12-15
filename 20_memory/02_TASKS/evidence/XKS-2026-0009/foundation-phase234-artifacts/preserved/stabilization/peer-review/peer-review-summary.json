@@ -1,0 +1,88 @@
+{
+  "kind": "Stabilization technical peer evidence index, not a parallel Master/report or formal reviewer record",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:07:43.928191+00:00",
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "sourceModified": false,
+  "remoteWrites": false,
+  "entries": [
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/fixed-input-recovery-integrity.json",
+      "sha256": "1a52269147ee6a3f15ca1a3dd0e0070078f3fb7fa066f06d3eb2eecdc7b048e4"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/web83-mapping-inspection.json",
+      "sha256": "1b9cb9c97d4834d492c1883b1e4711a4a3975868b6c7a22af59c1546fd64fb96"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/dependency-edge-prefixed-inspection.json",
+      "sha256": "2e86485b3d25b914c1f58cdbc8613a205ad8b70ec39179ea7aec63d2a0041383"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/fixture-source-initial-review.json",
+      "sha256": "caed79c7954bfda53ee55839032c327ff614572124481a33b674cc796985dd03"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/fixture-source-fixed-recheck.json",
+      "sha256": "33b12d74db7be15b15511a43cd091fee13602c669d66ecd3fe3da800a50d1569"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/core-fixed-stabilization-inspection.json",
+      "sha256": "481b41230263fd2f7c4e995d55fda8db83d1d325e0a6655032cca1dfdacdaeac"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/fixture-source-map-receipt-recheck.json",
+      "sha256": "9a445fdd4f4b6058d8328677a68736028d80e1384a997c3024596d512cfa5ebb"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/web83-controlled-results-inspection.json",
+      "sha256": "6571572bcef5ea6a2c12e8fea8c2a7cf2a1f933d0085f4be99aed7171278946c"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/core-final-author-index-readback.json",
+      "sha256": "51679d3159306c4f0618bb6df5f909c4315fe059570035762eb5533bdec90940"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/peer-review/lifecycle-source-inspection.json",
+      "sha256": "10e1be2893e1acfb1488b2d656a265911beac8b154b90b20f3aefc2ec79ec80d"
+    }
+  ],
+  "technicalFindings": [
+    {
+      "id": "PEER-STAB-FIXTURE-001",
+      "originalEvidence": "fixture-source-initial-review.json",
+      "technicalStatus": "CORRECTED_FIXED_SOURCE_PREFLIGHT",
+      "recheckEvidence": [
+        "fixture-source-fixed-recheck.json",
+        "fixture-source-map-receipt-recheck.json"
+      ]
+    },
+    {
+      "id": "PEER-STAB-FIXTURE-002",
+      "originalEvidence": "fixture-source-initial-review.json",
+      "technicalStatus": "CORRECTED_FIXED_SOURCE_PREFLIGHT",
+      "recheckEvidence": [
+        "fixture-source-fixed-recheck.json",
+        "fixture-source-map-receipt-recheck.json"
+      ]
+    },
+    {
+      "id": "PEER-STAB-FIXTURE-003",
+      "originalEvidence": "fixture-source-initial-review.json",
+      "technicalStatus": "CORRECTED_FIXED_SOURCE_PREFLIGHT",
+      "recheckEvidence": [
+        "fixture-source-fixed-recheck.json",
+        "fixture-source-map-receipt-recheck.json"
+      ]
+    }
+  ],
+  "remainingBoundaries": [
+    "Actual new runtime auth regression is root/ADM execution, not reviewer execution.",
+    "Original recovery ZIP verifies pre-stabilization heads only; no new-stabilization recovery package has been certified by this reviewer.",
+    "No formal Gate2, DEV merge authorization, legal approval or event closure is supplied by any technical peer result.",
+    "Original83+Cookie2 actual594 comparison retains12 existing failures; native newWeb equivalence remains BLOCKED/0 executed."
+  ],
+  "updatedUtc": "2026-12-15T03:13:33.589472+00:00"
+}

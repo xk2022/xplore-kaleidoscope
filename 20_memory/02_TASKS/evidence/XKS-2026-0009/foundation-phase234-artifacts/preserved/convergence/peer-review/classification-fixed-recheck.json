@@ -1,0 +1,20 @@
+{
+  "kind": "Narrow technical recheck of two corrected fixed-source evidence locators",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:18:52.699664+00:00",
+  "sourceSha256": "ad878202ffaf96b0bbb60890d4c799e49d80bd8ad424fb2f6f66fa827ebf0156",
+  "handoffSha256": "c241b8218493cab5ecd8b16b6383060a3e07c5df4dc85891da0d7e1ae80cc7b7",
+  "originalFinding": "PEER-CONV-DOC-001",
+  "technicalStatus": "CORRECTED",
+  "onlyTwoCitedLineArraysChanged": true,
+  "allSourceBlobsHashesAndLineRangesVerified": true,
+  "all12FindingsRemainOpen": true,
+  "hostScopedMitigationVersusNativeContractResponsibilityRetained": true,
+  "originalInvalidCitationsPreserved": "/workspace/phase234-convergence/core/metadata-citation-correction.json",
+  "sourceModified": false,
+  "testsRun": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false
+}

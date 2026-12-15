@@ -1,0 +1,29 @@
+{
+  "kind": "Independent source delta and fixed real-JAR receipt technical inspection, not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:05:20.395510+00:00",
+  "fixedSourceSha256": "4cbe8ae7e791157511a64257ac47928ac87f45788438544f6f0a13512a03195c",
+  "fixedEntrypointSha256": "033df07de7449995edc85af072fc023c097343f9ff67eeb8f2ca417bd0324953",
+  "harnessJarSha256": "f57398da2bb7da8d85e18f7e1fcec7076440cf4e1be42794201c8690775942c6",
+  "previousFailedSourceMatchesPriorPeerHashes": true,
+  "sourceDeltaOnly": [
+    "Scalar provenance payload changed to synthetic Map compatible with legacy object/array/null contract",
+    "Provenance-only option returns after 9-class checks and legacy success check before UpmsApplication main",
+    "Assigned fresh database02 changes to03"
+  ],
+  "threeEarlierTechnicalFixesUnchanged": true,
+  "independentlyVerifiedNineReceiptClassDigestsAgainstActualFiveCoreJarsNestedLegacyAndBootApp": true,
+  "authorSetupAttempt01": "FAIL_SETUP retained before application delegation; not a product defect",
+  "authorRealJarPreflightReceipt": "9 unique classes/expected SHA and legacy code0000; exact invocation metadata requested separately",
+  "runtimeOrDatabaseStartedByReviewer": false,
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "No unchanged negative preflight case was rerun after this narrow source delta.",
+    "This is receipt/source/hash verification, not a new actual auth runtime test or newContract/Web equivalence."
+  ]
+}

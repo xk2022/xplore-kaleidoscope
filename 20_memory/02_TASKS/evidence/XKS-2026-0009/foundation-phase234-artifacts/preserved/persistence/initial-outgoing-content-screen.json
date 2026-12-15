@@ -1,0 +1,30 @@
+{
+  "observedUtc": "2026-12-15T08:44:07.408647+00:00",
+  "scope": "All initially outgoing incremental Git blobs, not all repository history or product Security certification",
+  "runtimeExactValuesAndKeyTokenJwtShapesChecked": true,
+  "controlledSec104SourceDocumentsReadInMemory": 4,
+  "controlledValuesOrReversibleHashesEmitted": false,
+  "rows": [
+    {
+      "repository": "xk2022/xk-base",
+      "newBlobsChecked": 42,
+      "findings": []
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "newBlobsChecked": 18,
+      "findings": []
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "newBlobsChecked": 5,
+      "findings": []
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "newBlobsChecked": 17,
+      "findings": []
+    }
+  ],
+  "formalSecurity": "NOT_RUN"
+}

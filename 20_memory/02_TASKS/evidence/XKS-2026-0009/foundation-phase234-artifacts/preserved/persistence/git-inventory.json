@@ -1,0 +1,80 @@
+{
+  "observedUtc": "2026-12-15T08:41:52.873069+00:00",
+  "task": "XKS-2026-0009",
+  "scope": "Read-only local Git/file metadata plus stored successful exact GitHub ls-remote observation; initial sandbox-network-denied snapshots retained; no source/build/security execution or ref mutation",
+  "rows": [
+    {
+      "repository": "xk2022/xk-base",
+      "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+      "branch": "feat/XKS-2026-0009-core-incremental",
+      "fixedCandidateMatchesFinalDelivery": true,
+      "normalWorktreeClean": true,
+      "ignoredFilesCount": 161,
+      "trackedFileCount": 100,
+      "allRefReachableCommitCount": 47,
+      "reflogCommitCount": 5,
+      "lsRemoteExit": 0,
+      "candidateRemoteSameRefMatches": false,
+      "localBranchCount": 2,
+      "unreachableCommitCount": 0,
+      "unsavedComparedWithAvailableRemoteRoots": 2,
+      "remoteMissingLocalCommitObjects": 0
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "branch": "fix/XKS-2026-0009-identity-verification",
+      "fixedCandidateMatchesFinalDelivery": true,
+      "normalWorktreeClean": true,
+      "ignoredFilesCount": 120,
+      "trackedFileCount": 186,
+      "allRefReachableCommitCount": 19,
+      "reflogCommitCount": 6,
+      "lsRemoteExit": 0,
+      "candidateRemoteSameRefMatches": false,
+      "localBranchCount": 2,
+      "unreachableCommitCount": 0,
+      "unsavedComparedWithAvailableRemoteRoots": 4,
+      "remoteMissingLocalCommitObjects": 0
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+      "fixedCandidateMatchesFinalDelivery": true,
+      "normalWorktreeClean": true,
+      "ignoredFilesCount": 14103,
+      "trackedFileCount": 175,
+      "allRefReachableCommitCount": 13,
+      "reflogCommitCount": 3,
+      "lsRemoteExit": 0,
+      "candidateRemoteSameRefMatches": false,
+      "localBranchCount": 2,
+      "unreachableCommitCount": 0,
+      "unsavedComparedWithAvailableRemoteRoots": 1,
+      "remoteMissingLocalCommitObjects": 0
+    }
+  ],
+  "newChecklistCreated": false,
+  "remoteWrites": false,
+  "files": [
+    {
+      "path": "/workspace/phase234-persistence/inventory/xk-adm-inventory.json",
+      "bytes": 57923,
+      "sha256": "2ea3b5db99428b7411d631832b06e7320c0726d8f7dc514ef3e881428c202079"
+    },
+    {
+      "path": "/workspace/phase234-persistence/inventory/xk-base-inventory.json",
+      "bytes": 52522,
+      "sha256": "468fb33f949557401c261aa67327093e33be5b49fb38cbb4fbf3b4995af2cda7"
+    },
+    {
+      "path": "/workspace/phase234-persistence/inventory/xk-upms-inventory.json",
+      "bytes": 66578,
+      "sha256": "8abd41d2873bdcb87a4aca0a571cf61b30d3ac8fba4065804a505e5e827dbe4f"
+    }
+  ]
+}

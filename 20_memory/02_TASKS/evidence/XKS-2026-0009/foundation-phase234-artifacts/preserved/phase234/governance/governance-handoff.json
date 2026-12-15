@@ -1,0 +1,64 @@
+{
+  "task": "XKS-2026-0009",
+  "kind": "Local author governance support, not independent QA/Security or a new formal engineering report",
+  "created_utc": "2026-12-15T01:54:00.357992+00:00",
+  "source_company_commit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "source_company_tree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+  "candidate_branch": "doc/XKS-2026-0009-foundation-phase234",
+  "files": [
+    {
+      "path": "06_engineering/shared-module-roadmap.md",
+      "base_blob": "e5e9898b6da6468ea9011e04c32703842f42f1bd",
+      "sha256": "1cd0e01f813fb35eb7a41c34fcba2910eab63c01ca8f674e882f893f8b9e94c8"
+    },
+    {
+      "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "base_blob": "273c6afcec1dddd8fb06fb985749decb187267ed",
+      "sha256": "d72c72b45fe3f9bc93eab13e5ff07447d237176e1a3ff94f52c34efbcddcd0a1"
+    }
+  ],
+  "single_integrated_engineering_report_target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-incremental-report.md",
+  "ready_payload": "company-candidate-payload.json",
+  "local_patch": "company-candidate.diff",
+  "validation": "candidate-validation.json",
+  "external_baseline_audit": "external-baseline-audit.json",
+  "authority": {
+    "D01": "Phase1 inventory management-close approved, scoped verification blockers remain",
+    "D02": "303 UNRECOVERED retained; known source increment authorized",
+    "D03": "Core primary; Identity fixture/verification and limited Admin parallel",
+    "D04": "Rename after three baselines stable and before Golden Path requires separate authorization"
+  },
+  "constraints": {
+    "noRemoteWritesExecuted": true,
+    "companyMainMerge": false,
+    "catalogChanged": false,
+    "newMasterOrADR": false,
+    "newGateOrStateMachine": false,
+    "reviewerPassCreated": false,
+    "COr106ExceptionRestored": false
+  },
+  "role_evidence": {
+    "brain_commit": "3aaa89181347a59e90df83c40074af53b1327930",
+    "QA_AGENT_blob": "07840efc008d0324acc73c5323cef787a9975c6a",
+    "QA_AGENT_section": "5",
+    "SECURITY_AGENT_blob": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+    "SECURITY_AGENT_section": "8",
+    "ARCHITECT_AGENT_blob": "48caa49e2a50396a354afdcfca5c2b08a7227dc2",
+    "ARCHITECT_AGENT_section": "8",
+    "QUALITY_GATES_blob": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+    "conclusion": "Formal QA/SECURITY/ARCHITECT roles retain Codex prohibition; engineering technical peer checks cannot impersonate those results. No new permanent tool exception granted by D01-D04."
+  },
+  "dev_merge_prerequisites": [
+    "DOC0046 2.1 applicable local L0-L2 and safety evidence",
+    "actual isolated applicable independent review, fixed complete Base/Head/candidate Merge Tree",
+    "no applicable integration hold; effective source/IP/contract prerequisites",
+    "actual Required Checks/protection or effective scoped compensation and external safety baseline",
+    "standard two-parent Merge Commit and remote dev Commit/Tree readback"
+  ],
+  "preservation_prerequisites": [
+    "DOC0046 3.1 actual repository/ref/event manager baseline or unchanged effective evidence",
+    "Actions/Workflow + external Webhooks/Apps/Agent/Autofix/deployment/DB Preview/Migration + billing/overage scope",
+    "sensitive-data screen + scoped private repository + branch lease + readback",
+    "UNKNOWN is not PASS or proof of an existing danger; identify exact remaining evidence, continue unrelated safe local engineering"
+  ]
+}

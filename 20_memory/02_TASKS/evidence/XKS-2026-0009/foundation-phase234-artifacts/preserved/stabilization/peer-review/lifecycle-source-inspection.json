@@ -1,0 +1,32 @@
+{
+  "kind": "External fixture lifecycle narrow technical source inspection; no formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:13:33.589001+00:00",
+  "previousFixedSourceSha256": "4cbe8ae7e791157511a64257ac47928ac87f45788438544f6f0a13512a03195c",
+  "currentSourceSha256": "0dc20f1484914525751e27afdbb6a40b212615e13dbc9a9071d4e1ad544c8a55",
+  "retainedFailureRecord": "/workspace/phase234-stabilization/auth-fixture/carrier-failure-02.json",
+  "narrowDelta": [
+    "Preserve previous evidence path in private state before continuing the same manifest",
+    "Restart only recorded zombie/missing PID, without sending a signal, after unchanged composition/state binding",
+    "Probe assigned local ports before fresh launch; launch starts a new OS session",
+    "Record lifetime history; no DB reset or bootstrap-policy changes"
+  ],
+  "currentRuntimeReadOnlyProcessFact": {
+    "pid": 35004,
+    "state": "Z",
+    "sessionIdEqualsPid": true
+  },
+  "assessment": "The current runtime03 process has its own session and alive sleeping state at observation; original carrier failure remains UNKNOWN actor and is not attributed to a product defect.",
+  "sourceBoundaryNotes": [
+    "The generic live-PID reuse guard currently proves jar path and PropertiesLauncher presence only, rather than the full expected composition/starttime. This reviewer does not generalize the current process observation into universal ownership proof.",
+    "backendOwnProcessSession is true for the observed newly launched35004; generic reuse of an older live process would need a measured session proof."
+  ],
+  "sourceModified": false,
+  "productRuntimeInvokedByReviewer": false,
+  "privateStateRead": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": []
+}

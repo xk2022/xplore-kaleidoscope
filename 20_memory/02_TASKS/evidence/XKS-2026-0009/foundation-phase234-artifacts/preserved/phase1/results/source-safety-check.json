@@ -1,0 +1,45 @@
+{
+  "observedUtc": "2026-12-15T01:24:40.632981+00:00",
+  "scope": "Bounded current tracked text secret-pattern screen, not universal secret proof, SAST, legal review, or formal Security PASS. No raw matched values are emitted.",
+  "repositories": [
+    {
+      "repository": "xk-base",
+      "head": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "trackedFiles": 70,
+      "textFilesScreened": 70,
+      "patterns": [
+        "private_key_material",
+        "github_token",
+        "aws_access_key"
+      ],
+      "findings": [],
+      "trackedSourcesUnchanged": true
+    },
+    {
+      "repository": "xk-upms",
+      "head": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "trackedFiles": 177,
+      "textFilesScreened": 176,
+      "patterns": [
+        "private_key_material",
+        "github_token",
+        "aws_access_key"
+      ],
+      "findings": [],
+      "trackedSourcesUnchanged": true
+    },
+    {
+      "repository": "xk-adm",
+      "head": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "trackedFiles": 175,
+      "textFilesScreened": 118,
+      "patterns": [
+        "private_key_material",
+        "github_token",
+        "aws_access_key"
+      ],
+      "findings": [],
+      "trackedSourcesUnchanged": true
+    }
+  ]
+}

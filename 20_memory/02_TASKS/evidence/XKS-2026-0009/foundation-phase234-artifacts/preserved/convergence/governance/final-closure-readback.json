@@ -1,0 +1,104 @@
+{
+  "task": "XKS-2026-0009",
+  "kind": "Final closure narrow remote readback; read-only",
+  "observedUtc": "2026-12-15 04:56:14 UTC",
+  "comparisonSource": "/workspace/phase234-convergence/governance/final-remote-readback.json",
+  "comparisonSourceSha256": "86feb6f0284027d49134e6aaf25ff7335077dbc71b7a7fef9cabb7b5556148c0",
+  "observations": [
+    {
+      "key": "company",
+      "ref": "main",
+      "repo": "xplore-kaleidoscope",
+      "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/branches/main",
+      "sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+    },
+    {
+      "key": "core",
+      "ref": "dev",
+      "repo": "xk-base",
+      "url": "https://api.github.com/repos/xk2022/xk-base/branches/dev",
+      "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6"
+    },
+    {
+      "key": "core",
+      "ref": "main",
+      "repo": "xk-base",
+      "url": "https://api.github.com/repos/xk2022/xk-base/branches/main",
+      "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "tree": "066d731d51b3da66b23a3a080d71c50103090cc1"
+    },
+    {
+      "key": "identity",
+      "ref": "dev",
+      "repo": "xk-upms",
+      "url": "https://api.github.com/repos/xk2022/xk-upms/branches/dev",
+      "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+      "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222"
+    },
+    {
+      "key": "identity",
+      "ref": "main",
+      "repo": "xk-upms",
+      "url": "https://api.github.com/repos/xk2022/xk-upms/branches/main",
+      "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+      "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88"
+    },
+    {
+      "key": "admin",
+      "ref": "dev",
+      "repo": "xk-adm",
+      "url": "https://api.github.com/repos/xk2022/xk-adm/branches/dev",
+      "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "tree": "45239c22f47b72acd2e58743f83047f75ada7689"
+    },
+    {
+      "key": "admin",
+      "ref": "main",
+      "repo": "xk-adm",
+      "url": "https://api.github.com/repos/xk2022/xk-adm/branches/main",
+      "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529"
+    },
+    {
+      "key": "issue99",
+      "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/issues/99",
+      "updatedAt": "2026-12-15T01:23:10Z",
+      "commentCount": 11,
+      "state": "open",
+      "labels": [
+        "卡關",
+        "專案主追蹤"
+      ]
+    }
+  ],
+  "expectedRefCount": 7,
+  "refScope": "Company main and the three engineering repositories' dev/main. No company dev is assumed or probed.",
+  "issue99EvidenceMethod": "Issue metadata read freshly. Comment count and updated_at equal the previous final readback; latest previously read comment 7719851985 remains historical research-preservation evidence. No repeated whole-comment/PR scan was performed.",
+  "remoteRefsChangedFromPreviousReadback": false,
+  "issue99CountOrUpdatedAtChangedFromPreviousReadback": false,
+  "newEffectiveManagerPushOnlyBaselineFound": false,
+  "newEffectiveManagerPrEventBaselineFound": false,
+  "perRepositoryExternalEventFacts": {
+    "xk2022/xplore-kaleidoscope": "UNKNOWN",
+    "xk2022/xk-base": "UNKNOWN",
+    "xk2022/xk-upms": "UNKNOWN",
+    "xk2022/xk-adm": "UNKNOWN"
+  },
+  "safePreservationConclusion": "D07 authorizes preservation once actual applicable Push/create-event safety and content conditions are established. This readback adds no administrator settings/event facts. HIGH findings or missing formal QA/Security are not treated as automatic isolated-save prohibitions. PR-event conditions are evaluated separately.",
+  "devIntegrationConclusion": "Separate DEV candidate, compatibility, qualified-independent-review, actual protection/check and applicable integration-finding conditions remain; this readback grants no DEV PASS or merge.",
+  "companyMainConstraint": "Corporate B-level documentation is not ordinary DEV standing authority. No AI self-merge company main; the current main prohibition and formal procedure with chairman exact-Head approval remain.",
+  "fixedLocalCandidates": "Parent reports Core 4aa, Identity 13bd, Admin 528, company 711eb51/tree566132 fixed locally. This remote closure readback does not assert these are pushed and does not change the parent's fixed 25-file company summary.",
+  "priorAssessment": {
+    "path": "/workspace/phase234-convergence/governance/d07-baseline-assessment.json",
+    "sha256": "a91b8539fd30d0f649b0e4067ee9a38bf39cabf296137752de93ba2694edd73d",
+    "modified": false
+  },
+  "priorArtifactsOverwritten": false,
+  "remoteWrites": 0,
+  "companyDocumentsModified": 0,
+  "settingsDeniedApiReprobes": 0,
+  "wholeRepositoryOrPrScan": false,
+  "limitations": "No new access to denied settings; prior one-off Settings UI 404/global Sign in is not absence evidence. No unknown-to-PASS conversion, no C-exception renewal, no formal-review impersonation."
+}

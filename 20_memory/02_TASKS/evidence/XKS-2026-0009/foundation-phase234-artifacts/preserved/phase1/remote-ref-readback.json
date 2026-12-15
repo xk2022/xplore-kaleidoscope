@@ -1,0 +1,160 @@
+{
+  "observedUtc": "2026-12-15 01:28:08 UTC",
+  "repositories": [
+    {
+      "repo": "xk-base",
+      "branches": [
+        {
+          "name": "chore/remove-legacy-dev-tree",
+          "sha": "64bf2dcbd4c85f0f66f590be062d1c400084534a"
+        },
+        {
+          "name": "dev",
+          "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa"
+        },
+        {
+          "name": "doc/SM-INFRA-002-base-branch-version",
+          "sha": "51eef23a151680a0633e7749f2d470f7fe13943e"
+        },
+        {
+          "name": "doc/SM-INFRA-002-dev-initialization",
+          "sha": "00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231"
+        },
+        {
+          "name": "doc/xk-base-readme-v2",
+          "sha": "0b8d7897be21133c377322e121095802c6df3f17"
+        },
+        {
+          "name": "feat/SM-003-BASE-source-preservation",
+          "sha": "d390d233474c438bd20d1d919adc2f6dcc1e8074"
+        },
+        {
+          "name": "feat/SM-005A-base-dev-integration",
+          "sha": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb"
+        },
+        {
+          "name": "feat/XK-BASE-OPT-002-boundary-validation",
+          "sha": "0758bcc7059609cc8731522a317459d99fa46793"
+        },
+        {
+          "name": "feat/XK-BASE-OPT-003-contract-compatibility",
+          "sha": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9"
+        },
+        {
+          "name": "feat/XK-BASE-OPT-004-engineering-quality",
+          "sha": "3ba2923b561361a4458b13a086977b658f679746"
+        },
+        {
+          "name": "feat/xk-base-g0-adr-skeleton",
+          "sha": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba"
+        },
+        {
+          "name": "feat/xk-base-w1-a-bom-contract",
+          "sha": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b"
+        },
+        {
+          "name": "fix/SM-004A-base-validation",
+          "sha": "b5681ba51c5afe1694bb27fbd273256af89311c8"
+        },
+        {
+          "name": "fix/SM-005C-base-binary-sca",
+          "sha": "5908901616b39f9e41bb5c8085d147a1a776ade1"
+        },
+        {
+          "name": "main",
+          "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092"
+        },
+        {
+          "name": "release/dev",
+          "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092"
+        }
+      ]
+    },
+    {
+      "repo": "xk-upms",
+      "branches": [
+        {
+          "name": "ci/SM-005E-upms-workflow-validation",
+          "sha": "3777a09afcfc3256813506c8b8aaa09b006eef86"
+        },
+        {
+          "name": "dev",
+          "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+        },
+        {
+          "name": "doc/SM-005E-upms-official-check",
+          "sha": "b90701649fe022bdf73e9a4e9098e5b994a112e9"
+        },
+        {
+          "name": "doc/SM-INFRA-002-dev-initialization",
+          "sha": "2b5120c71610afb7a5dde55cb111d20c32eaf316"
+        },
+        {
+          "name": "doc/SM-INFRA-002-upms-branch-version",
+          "sha": "5210eae80a56a71b53ff2094ea3dc51cb9947f75"
+        },
+        {
+          "name": "feat/SM-003-UPMS-scram-poc-preservation",
+          "sha": "e8e3d30c24e85296fff146192670d27eab9831ea"
+        },
+        {
+          "name": "feat/SM-003-UPMS-source-preservation",
+          "sha": "e02ff197c28cfc0c674e345f8b36ede862114750"
+        },
+        {
+          "name": "fix/SM-004C-upms-security",
+          "sha": "91dcb1a8a94c92a36320443705f6ab337af3a128"
+        },
+        {
+          "name": "main",
+          "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244"
+        },
+        {
+          "name": "release/dev",
+          "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244"
+        }
+      ]
+    },
+    {
+      "repo": "xk-adm",
+      "branches": [
+        {
+          "name": "dev",
+          "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+        },
+        {
+          "name": "doc/SM-INFRA-002-adm-branch-version",
+          "sha": "505b3fcd6d97825d70b35bc917c97eb795ab08f1"
+        },
+        {
+          "name": "doc/SM-INFRA-002-dev-initialization",
+          "sha": "efd345893b58c228e7d4f2902d50ed4f72f4ba51"
+        },
+        {
+          "name": "feat/SM-003-ADM-source-preservation",
+          "sha": "92b92c8319f886b38b4b169f863b7139910bc4d9"
+        },
+        {
+          "name": "feat/SM-004B-adm-integration",
+          "sha": "d4dc4d06e4922621331d846cbab0d244cb43a0cc"
+        },
+        {
+          "name": "feat/SM-005B-adm-dev-integration",
+          "sha": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593"
+        },
+        {
+          "name": "feat/SM-005D-adm-auth-dictionary",
+          "sha": "a50cf5de963149e2dea90ef3d46baaffd532b1b3"
+        },
+        {
+          "name": "main",
+          "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a"
+        },
+        {
+          "name": "release/dev",
+          "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a"
+        }
+      ]
+    }
+  ]
+}

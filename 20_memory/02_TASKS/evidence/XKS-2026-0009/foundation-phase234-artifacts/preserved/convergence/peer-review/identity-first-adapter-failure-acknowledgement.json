@@ -1,0 +1,24 @@
+{
+  "kind": "Identity author-discovered first-adapter full-context failure acknowledgement, not a formal reviewer result",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:15:45.273742+00:00",
+  "authorFailureEvidence": "/workspace/phase234-convergence/identity/green-01/result.json",
+  "authorFailureEvidenceSha256": "6da45afe6534a5c4ec92c5c22b9a26a0b16d38db9c7f878a7aef5426b82addd2",
+  "totals": {
+    "tests": 184,
+    "failures": 2,
+    "errors": 1,
+    "skipped": 0
+  },
+  "origin": "Identity author actual fullclean PG17 execution; not discovered by this reviewer",
+  "cause": "Nonstatic @RestControllerAdvice inside @AutoConfiguration can be processed as a member configuration despite isIndependent=false for ordinary component scanning. It registered twice and remained on a BASE-excluded context.",
+  "peerPriorStaticAssessmentLimit": "Earlier source inspection considered ordinary component scanner independence only; it did not establish actual Spring ConfigurationClassParser isolation and must not be reported as PASS.",
+  "requiredCorrection": "Move nonstatic annotated advice into a plain non-bean, non-Component, non-Configuration holder; instantiate only through the ordered conditional bean factory, then verify actual full scan, BASE-excluded and host override contexts.",
+  "priorSourceHashEvidence": "Requested author to retain source hashes/safe patch of first failed candidate before editing.",
+  "sourceModified": false,
+  "testsRun": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false
+}

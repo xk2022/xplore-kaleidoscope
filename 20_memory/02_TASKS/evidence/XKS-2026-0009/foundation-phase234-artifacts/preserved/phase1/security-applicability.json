@@ -1,0 +1,151 @@
+{
+  "scope": "Read-only advisory applicability, not formal Security and not full SCA",
+  "companyBaseline": "064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227",
+  "advisoryDatabase": {
+    "repository": "github/advisory-database",
+    "commit": "009376ccbbb53cce79f7029355c8d02f4760930c",
+    "advisories": [
+      {
+        "id": "GHSA-p9jg-fcr6-3mhf",
+        "blob": "1870c47e3c513ef157c750e9cd465458d641eb9a",
+        "path": "advisories/github-reviewed/2026/07/GHSA-p9jg-fcr6-3mhf/GHSA-p9jg-fcr6-3mhf.json",
+        "modified": "2026-07-01T21:51:17Z",
+        "published": "2026-07-01T21:51:17Z",
+        "aliases": [
+          "CVE-2026-53712"
+        ],
+        "affected": [
+          {
+            "package": {
+              "ecosystem": "Maven",
+              "name": "com.ongres.scram:scram-client"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "3.3"
+                  }
+                ]
+              }
+            ],
+            "database_specific": {
+              "last_known_affected_version_range": "<= 3.2"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "Maven",
+              "name": "com.ongres.scram:scram-common"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "3.3"
+                  }
+                ]
+              }
+            ],
+            "database_specific": {
+              "last_known_affected_version_range": "<= 3.2"
+            }
+          }
+        ],
+        "severity": "HIGH"
+      },
+      {
+        "id": "GHSA-j92g-9f8w-j867",
+        "blob": "91773976cc2bbbfa89e70c978763052d479c2d28",
+        "path": "advisories/github-reviewed/2026/07/GHSA-j92g-9f8w-j867/GHSA-j92g-9f8w-j867.json",
+        "modified": "2026-07-21T17:47:39Z",
+        "published": "2026-07-21T17:47:39Z",
+        "aliases": [
+          "CVE-2026-54291"
+        ],
+        "affected": [
+          {
+            "package": {
+              "ecosystem": "Maven",
+              "name": "org.postgresql:postgresql"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "42.7.4"
+                  },
+                  {
+                    "fixed": "42.7.12"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "severity": "HIGH"
+      }
+    ]
+  },
+  "officialPgJDBC": {
+    "v42_7_10": {
+      "commit": "27571c8e18712e7fc6a007bd38ab8e3d6c309c0c",
+      "buildGradleBlob": "6f08b2424b082a3c2491bac3ac858ef3a0b688ad",
+      "scramAuthenticatorBlob": "2e8d7b45e4d1b482b6c3185a9ba0fe00c60471a2",
+      "shadedDependency": "com.ongres.scram:scram-client:3.2",
+      "strictCallerGuards": "not present in inspected source"
+    },
+    "v42_7_15": {
+      "commit": "5873f9abf7f4ebabf818d8c1beb20ec8f8fc4a9d",
+      "tree": "827af71cc34f432c6e1d22ecd0e55db45feba207",
+      "gradlePropertiesBlob": "710af3b14e28d2cacd033df9724cb61735cbce36",
+      "buildGradleBlob": "82de1d459d94d5490459dc26d911f5491ef875fe",
+      "scramAuthenticatorBlob": "227c5382cc233b314b0a42ca1c9cab4e03b524bc",
+      "shadedDependency": "com.ongres.scram:scram-client:3.2",
+      "strictCallerGuards": [
+        "channelBinding REQUIRE rejects empty derived binding data",
+        "channelBinding REQUIRE rejects negotiated non-PLUS mechanism"
+      ],
+      "publishedBinaryReadbackThisRound": "UNKNOWN_NETWORK_OPERATION_NOT_PERMITTED"
+    }
+  },
+  "conclusions": [
+    {
+      "subject": "BASE BOM declared pgJDBC42.7.10",
+      "driverAdvisoryRangeMatch": true,
+      "actualRuntimeExploitability": "NOT_TESTED; BASE TLS implementation absent",
+      "formalSecurityPass": false
+    },
+    {
+      "subject": "UPMS fixed pgJDBC42.7.15",
+      "driverAdvisoryRangeMatch": false,
+      "callerGuardSource": "PRESENT_OFFICIAL_FIXED_TAG",
+      "shadedScramComponentFix": "NOT_FIXED_BY_DRIVER_CALLER_GUARD; official fixed-tag build still requests3.2",
+      "runtimeJarBindingThisAgent": "NOT_VERIFIED"
+    }
+  ],
+  "upmsEvidence": {
+    "repository": "xk2022/xk-upms",
+    "commit": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+    "path": "backend/pom.xml",
+    "blob": "a90e983a0c8eda1a05f1463d4702d0bbde874e7c",
+    "postgresqlVersion": "42.7.15",
+    "scope": "runtime"
+  },
+  "mavenEvidenceFile": "security-maven-evidence.json",
+  "fullSca": "NOT_RUN",
+  "runtimeSecurity": "NOT_RUN",
+  "holdsReleased": false,
+  "remoteWrites": false,
+  "dependenciesChanged": false,
+  "observedUtc": "2026-12-15T01:28:52.694511+00:00"
+}

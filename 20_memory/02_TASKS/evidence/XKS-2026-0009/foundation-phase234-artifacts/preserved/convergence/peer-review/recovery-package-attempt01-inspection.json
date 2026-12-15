@@ -1,0 +1,91 @@
+{
+  "kind": "Original preserved recovery attempt01 technical readback, not finalpackage acceptance or formalQA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T05:03:14.133718+00:00",
+  "preservedArchive": "/workspace/foundation-phase234-convergence-recovery-attempt01.zip",
+  "bytes": 1933325,
+  "sha256": "a2f1a51d395cf97a34b4a9fbe9ea82c610244b23d4f227c7ad63315b49565c0c",
+  "manifestRows": 165,
+  "entries": 166,
+  "readOnlyChecksCompleted": [
+    "CRC/uniquepath/symlink/165manifestdiskzipbytesizehash",
+    "unchangedprevious1440529archive",
+    "2bundlehash/listheads/exactprereq/sourceandbareverify/readback/refsnotchanged",
+    "2exactbinarypatches/6filesperdelta/14newsourceblobsboundedpatterns0",
+    "27freshXMLhashesandtallyincludingallFAIL/ERRORbatches",
+    "6fixedcompanyblobs/unchangedCoreAdmTrees"
+  ],
+  "bundles": [
+    {
+      "role": "Identity",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "prerequisite": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "sourceAndExistingBareVerifyExit": 0,
+      "bareRefsUnchangedByReviewer": true
+    },
+    {
+      "role": "Company",
+      "head": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+      "tree": "566132ae6e15ec85a8fdb1cf9dbba850a6fccac1",
+      "prerequisite": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+      "sourceAndExistingBareVerifyExit": 0,
+      "bareRefsUnchangedByReviewer": true
+    }
+  ],
+  "freshXmlBatchTotals": {
+    "red-01": {
+      "tests": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0
+    },
+    "green-01": {
+      "tests": 184,
+      "failures": 2,
+      "errors": 1,
+      "skipped": 0
+    },
+    "green-02": {
+      "tests": 184,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "green-03": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0
+    },
+    "green-04": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "otherForbiddenStandaloneMaterialsFound": 0,
+  "boundedPrivateKeyTokenJwtPatternMatches": 0,
+  "findings": [
+    {
+      "id": "PEER-CONV-PKG-001",
+      "severity": "Low",
+      "kind": "Packagingminimality;notSUTorconfirmedsecretleak",
+      "path": "evidence/admin/invalid-uuid-consumer/node_modules/.vite/vitest/da39a3ee5e6b4b0d3255bfef95601890afd80709/results.json",
+      "bytes": 114,
+      "sha256": "6e172873f2c5222350f1f0b78f1f645f5fdbec9b0f93c36bfb9dc47573ed46a8",
+      "scopeDefect": "Unnecessarynode_modules/.viteVitestcacheincludeddespitecacheexclusion;canonicalactualresultsseparate",
+      "status": "OPEN_AT_ATTEMPT01;correctedpackagewillbereviewedseparately"
+    }
+  ],
+  "restoreImportRefUpdateSourceMutationRemoteWriteOrSutRerun": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "limits": [
+    "PreviouschecksapplytothispreservedSHAonly.",
+    "Source/bareobjectsreadwithoutunbundle;authorhadpreviouslyimporteddisposablebareobjects.",
+    "0patternsisnotformalSecurityPASS;knownprivatevaluesnotreadbyreviewer."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "kind": "Bounded original auth fixture source recovery and newly authorized runtime reconstruction",
+  "observedUtc": "2026-12-15T02:07:44.971809+00:00",
+  "originalHelperRecovery": "NOT_FOUND_IN_REVIEWED_TRACKED_HISTORY_OR_ARCHIVE",
+  "originalPrivateFixture": "NOT_RECOVERED; no attempt to reuse old credentials",
+  "reviewedSources": [
+    {
+      "repository": "xk-adm",
+      "path": "frontend/e2e/auth.spec.ts",
+      "sha256": "6b7d3beb53ae8d9c4326421f044a787cddd5403893174349b7ef21f7a2096acb"
+    },
+    {
+      "repository": "xk-adm",
+      "path": "frontend/vite.config.ts",
+      "sha256": "473ff3b16a423e91eaf67c6478b436131290bdcbc565483e0f2c9a1e5c2aaf37"
+    },
+    {
+      "repository": "xk-adm",
+      "path": "frontend/playwright.config.ts",
+      "sha256": "290a5c09bcb1a9c688e6584eb4a0de40f0d7d788515788362913dbb5f998f2ea"
+    },
+    {
+      "repository": "xk-adm",
+      "path": "docs/evidence/sm005d/commands.json",
+      "sha256": "9ba0f8d3f76b59c00e470c1d1ef4373895c76b544418709d21abe7c3bdecb93f"
+    },
+    {
+      "repository": "xk-adm",
+      "path": "docs/evidence/sm005d/failed-observations.json",
+      "sha256": "600eab169ea156ed4b1774230555010875e63d4376366cd0c00e1381839c4152"
+    },
+    {
+      "repository": "xk-upms",
+      "path": "backend/src/main/java/com/xk/upms/BootstrapCommand.java",
+      "sha256": "c349f5976c995ed5cc7f98c75f5bb71081ec331b64053700a3bac07eddfa8839"
+    },
+    {
+      "repository": "xk-upms",
+      "path": "backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java",
+      "sha256": "da99930700e08b1ac878f25decd4e5e112de6f2ca93de095c9585b289508b4b6"
+    },
+    {
+      "repository": "xk-upms",
+      "path": "backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+      "sha256": "bc89e866e4d0ef95876fd0a7c7650124de5f0cb24b7e037eefbb161d53b1462a"
+    },
+    {
+      "repository": "xk-upms",
+      "path": "backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java",
+      "sha256": "15725038ec5767acc7a5f0b4aabfca273f764588de98e18e10be2a3ec53d6377"
+    },
+    {
+      "repository": "xk-upms",
+      "path": "backend/src/main/java/com/xk/upms/domain/identity/service/PermissionCatalog.java",
+      "sha256": "175af53d58de087a5d42985e4b4ae14af280488ec8bf07110b59600216c9fb02"
+    }
+  ],
+  "archive": {
+    "sha256": "bb1fc28a194193bf73835d245f77bb89f8f14cc8c3d6d0d698f99dc3df602c1f",
+    "fileMembers": 1527,
+    "matchingHelperNames": []
+  },
+  "existingPrimitives": {
+    "offline": "com.xk.upms.BootstrapCommand initialize / provision-tenant; existing explicit non-production operator, no public route",
+    "authenticatedApi": [
+      "POST /api/v1/authentications",
+      "POST /api/v1/users",
+      "POST /api/v1/roles",
+      "PUT /api/v1/users/{id}/roles",
+      "PUT /api/v1/roles/{id}/permissions",
+      "POST /api/v1/users/{id}/session-revocations",
+      "POST /api/v1/authentications/step-up-grants"
+    ],
+    "controlCommands": {
+      "restore-member-permissions": "owner + role-permissions step-up, permissionCodes four existing user CRUD permissions",
+      "revoke-member-permissions": "owner + role-permissions step-up, permissionCodes empty",
+      "revoke-member-sessions": "owner authenticated existing session-revocations endpoint"
+    }
+  },
+  "newRuntimeFixture": {
+    "authorization": "Parent explicitly authorized new runtime-only fixture restoration, not product redevelopment or historical helper recovery",
+    "privateSource": "/workspace/phase234-private/auth-gui-03/auth-runtime.py",
+    "status": "EXECUTED_EXISTING_AUTH_THREE_LOCAL_PASS",
+    "sourceSha256": "ac02bfa797b82be7984989f1d51766f80b8b08b68f5099057e44fbfeab83e081",
+    "database": "upms_api_run_02, assigned fresh Identity fixture03 database",
+    "ports": {
+      "backend": 19443,
+      "frontend": 19444,
+      "negativeTls": 19445
+    },
+    "frontendConfiguredBuild": "VITE_UPMS_AUTH_ENABLED=true, original Vite config and fixed ADM source",
+    "requiresPrivateEnvKeys": [
+      "ADM_AUTH_E2E",
+      "ADM_AUTH_FIXTURE",
+      "ADM_AUTH_CONTROL",
+      "ADM_TLS_CERT",
+      "ADM_TLS_KEY",
+      "ADM_UPMS_CA",
+      "ADM_UPMS_TARGET",
+      "ADM_TLS_SPKI",
+      "ADM_UNTRUSTED_CERT",
+      "ADM_UNTRUSTED_KEY"
+    ],
+    "scope": "Original three existing auth browser cases only; not Phase5 Golden Path, product Security PASS, QA, or release",
+    "finalHelperSourceSha256": "2265d6c9a5cee5fb24ec05a6c981dddbd12ee559f7568166aa5b8eabce86c03a",
+    "completion": {
+      "kind": "New local runtime auth fixture completion, not historical helper recovered",
+      "ownedBackendPid": 23668,
+      "inactiveObservedUtc": "2026-12-15T02:13:04.067658+00:00",
+      "backendRunning": false,
+      "observedProcessState": "Z",
+      "stopActionPerformedByThisFinalCleanup": false,
+      "stopActor": "UNKNOWN; process already zombie/absent before scoped cleanup",
+      "cleanupGuard": "No signal sent because own live-command assertion failed; subsequent inspection confirmed inactive zombie",
+      "postgresFixtureStopped": false,
+      "originalAuthTests": "3 PASS, 0 skip/unexpected per ADM execution artifact",
+      "testEvidence": "/workspace/phase234-evidence/admin/auth-browser-execution-01",
+      "runtimeReadyEvidence": "/workspace/phase234-evidence/admin/auth-browser-01/runtime-fixture-ready.json",
+      "businessMutationMode": "Existing BootstrapCommand plus ordinary authenticated HTTPS APIs only; no direct business SQL",
+      "jarSha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70",
+      "helperSha256": "2265d6c9a5cee5fb24ec05a6c981dddbd12ee559f7568166aa5b8eabce86c03a",
+      "credentialValuesWrittenToEvidence": false,
+      "privateRuntimeFilesRetained": "0700 directory / 0600 files; no raw private state/certificates/keys/credentials included in Git or shared metadata"
+    }
+  },
+  "constraints": {
+    "noRepositorySourceChanged": true,
+    "noRemoteWrite": true,
+    "noBusinessSqlMutation": true,
+    "noNewPrivilegedHttpRoute": true,
+    "noCredentialValuesInThisRecord": true,
+    "originalResultsNotReusedAsCurrentPass": true
+  }
+}

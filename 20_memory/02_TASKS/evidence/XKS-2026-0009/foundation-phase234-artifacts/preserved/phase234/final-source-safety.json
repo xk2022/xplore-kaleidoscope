@@ -1,0 +1,39 @@
+{
+  "observedUtc": "2026-12-15T02:43:23.726133+00:00",
+  "scope": "Current tracked candidates and all incremental bundle blobs, bounded exact-runtime-value and secret-shape checks only; not formal Security or universal secret proof.",
+  "repositories": [
+    {
+      "repository": "core",
+      "head": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "trackedFilesChecked": 98,
+      "incrementalBlobsChecked": 35,
+      "knownRuntimeCredentialMatches": 0,
+      "shapeMatches": 0
+    },
+    {
+      "repository": "identity",
+      "head": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "trackedFilesChecked": 182,
+      "incrementalBlobsChecked": 10,
+      "knownRuntimeCredentialMatches": 0,
+      "shapeMatches": 0
+    },
+    {
+      "repository": "admin",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "trackedFilesChecked": 175,
+      "incrementalBlobsChecked": 5,
+      "knownRuntimeCredentialMatches": 0,
+      "shapeMatches": 0
+    },
+    {
+      "repository": "company",
+      "head": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+      "trackedFilesChecked": 405,
+      "incrementalBlobsChecked": 5,
+      "knownRuntimeCredentialMatches": 0,
+      "shapeMatches": 0
+    }
+  ],
+  "valuesIncluded": false
+}

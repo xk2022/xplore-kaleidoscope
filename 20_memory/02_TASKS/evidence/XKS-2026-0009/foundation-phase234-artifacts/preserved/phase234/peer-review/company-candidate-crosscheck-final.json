@@ -1,0 +1,20 @@
+{
+  "kind": "Nonformal factual wording correction recheck, not formal QA/Security/Gate2",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T02:40:42.601883+00:00",
+  "previousCompanyCommit": "9e1740778c817c5573b3529c3dcff6bb35af10c1",
+  "finalCompanyCommit": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+  "finalCompanyTree": "c6e4cecb8ad6598b92284c4438b520908f48613f",
+  "onlyOneReportLineChanged": true,
+  "changedFile": "06_engineering/shared-module-inventory.md",
+  "changedFileSha256": "a33cff7ec8140d142870c1fa01501ade677c03ee446c48318e71a9fb83710a17",
+  "correctedWording": "歷史106的原XML已恢復：受測Commit `d2fcc83938590ca5ccd1331952781a8dbee4c1c8`、Tree `659fbb61445ab4142b0290603f3f06e83e4e86d1`，來源是保存分支3ba2923b之phase3封存。phase4同9 suite為108，保留原106 IDs，再加兩個required non-auth cookie正／負向案例（有cookie成功、缺cookie安全400）；不是任意把106更正成108。",
+  "finding": "PEER-DOC-001",
+  "disposition": "RESOLVED_IN_FIXED_DOCUMENT_RECHECK",
+  "priorEvidenceApplicability": "Prior9e candidate numerical/source/history crosscheck applies to byte-identical rest; this recheck covers the sole wording delta",
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "candidateModifiedByReviewer": false,
+  "remoteWrites": false,
+  "sutTestsRerun": false
+}

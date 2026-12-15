@@ -1,0 +1,33 @@
+{
+  "kind": "Fresh-only external runtime harness narrow technical source/preflight check; not formal QA/Security or product runtime execution",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:34:17.811286+00:00",
+  "helperSourceSha256": "ad58d027598a4fd53835a04538e218bd9b1fd0178f3ca7ae8fe32d0f2bf8901f",
+  "entrypointSourceSha256": "5d895042f5435600917d3b71669839a92ce38e90dc80a6e47f949036f9f916ab",
+  "harnessJarSha256": "26063a4cd591e1d731faf1b4db66e17e7d53bc1e56133f78c9428f756d4d8ae5",
+  "compositionSha256": "5acc54e9657b26d9b745610223e3928a577632892c18fe349081fdee20e2025d",
+  "syntheticPureGuardFreshStateAccepted": true,
+  "recordedPidKeyValuesRejected": [
+    "int:0",
+    "NoneType:None",
+    "bool:False",
+    "int:-1",
+    "int:12345"
+  ],
+  "noGenericExistingPidManager": true,
+  "earlyGuardBeforeExistingStateValidationOrMutation": true,
+  "ambientOverrideStateHashAndFixedPropertiesControlsRetained": true,
+  "sessionClaimMeasuredRatherThanAssumed": true,
+  "actualAuthorProvenanceOnlyPreflightExit": 0,
+  "all12ReceiptNamesAndHashesIndependentlyMatchedToActualFiveCoreAndBootNestedLegacyPlusUpms": true,
+  "newAdapter3ClassesAndRootAutoImportsBelongToFixed13bdBoot": true,
+  "runtimeMainDelegatedByReviewer": false,
+  "actualAdviceActivationEvidence": "Await parent actual client invalidUUID routes; class presence/provenance-only is not bean activation proof.",
+  "noPrivateEnvStateOrKeysRead": true,
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": []
+}

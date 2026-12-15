@@ -1,0 +1,142 @@
+{
+  "kind": "Stabilization read-only package/fixed-source integrity check; not formal QA/Security or restore execution",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T02:52:44.402485+00:00",
+  "archive": "/workspace/foundation-phase234-recovery.zip",
+  "archiveSha256": "4b1c0caa4b6d5d0bf317c1ceb0c051766cb922514516fb5ec1beff4474f53e04",
+  "archiveBytes": 679506,
+  "archiveEntries": 165,
+  "manifestRowsVerified": 164,
+  "zipCrcReadOnly": "no corrupt member",
+  "manifestAndDiskAndZipBytesMatch": true,
+  "pathsUniqueRelativeAndNoSymlinks": true,
+  "repositories": [
+    {
+      "repository": "core",
+      "head": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "tree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+      "preservedOriginalWorkBranch": "feat/XKS-2026-0009-core-incremental",
+      "workBranchHeadMatches": true,
+      "observedCurrentCheckoutHead": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "bundleSha256": "d7701d63c2cbf0a100b604f368f1490efdee05c5dd4ce9b68a16e7df1b0b32ee",
+      "bundleVerifyExit": 0,
+      "bundleAdvertisedRefMatches": true,
+      "existingPrerequisitesPresent": [
+        "fae0903732a39b7275b1ad4b39cea6380ac732aa"
+      ],
+      "patchSha256": "7ca01fc362ca09596536f369961baeb09f3763d69315c36d131b4640b9bdad26",
+      "patchEqualsExactBinaryGitDiff": true,
+      "patchApplied": false,
+      "bundleImportedOrFetched": false
+    },
+    {
+      "repository": "identity",
+      "head": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "tree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+      "preservedOriginalWorkBranch": "fix/XKS-2026-0009-identity-verification",
+      "workBranchHeadMatches": true,
+      "observedCurrentCheckoutHead": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "bundleSha256": "dac519c9ad2f06b93420f9a27a4dfa377a6dc8cd3380cddc4b71a6757f96fc75",
+      "bundleVerifyExit": 0,
+      "bundleAdvertisedRefMatches": true,
+      "existingPrerequisitesPresent": [
+        "3777a09afcfc3256813506c8b8aaa09b006eef86",
+        "87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+      ],
+      "patchSha256": "1aa1890ab6abbd54c06e24f0c59169d1846a884bbd5cfacfd7caf8fdcb5b1467",
+      "patchEqualsExactBinaryGitDiff": true,
+      "patchApplied": false,
+      "bundleImportedOrFetched": false
+    },
+    {
+      "repository": "admin",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "preservedOriginalWorkBranch": "fix/XKS-2026-0009-admin-contract-hardening",
+      "workBranchHeadMatches": true,
+      "observedCurrentCheckoutHead": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "bundleSha256": "36392bc0e9e0bd4732dd272d33feff84b61da6ed080461e9c36ad940918189ed",
+      "bundleVerifyExit": 0,
+      "bundleAdvertisedRefMatches": true,
+      "existingPrerequisitesPresent": [
+        "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+      ],
+      "patchSha256": "ebf10076da0da595215df445ea38a7813422c315ed404022caebda7f8a5fc633",
+      "patchEqualsExactBinaryGitDiff": true,
+      "patchApplied": false,
+      "bundleImportedOrFetched": false
+    },
+    {
+      "repository": "company",
+      "head": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+      "tree": "c6e4cecb8ad6598b92284c4438b520908f48613f",
+      "preservedOriginalWorkBranch": "doc/XKS-2026-0009-foundation-phase234",
+      "workBranchHeadMatches": true,
+      "observedCurrentCheckoutHead": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+      "bundleSha256": "d66a4f7b7c58bb9fb479215c38f26a0bd5f3655f8b043e13ed74a4454c62216c",
+      "bundleVerifyExit": 0,
+      "bundleAdvertisedRefMatches": true,
+      "existingPrerequisitesPresent": [
+        "7753f87504edbc6d2144185f21f23e4fb83d10b5"
+      ],
+      "patchSha256": "adaa61e6b695ae25ba468f2c39460d63b964f969d3302c0be2e07e88097bd8ee",
+      "patchEqualsExactBinaryGitDiff": true,
+      "patchApplied": false,
+      "bundleImportedOrFetched": false
+    }
+  ],
+  "existingTestEvidenceReadback": {
+    "core": {
+      "tests": 142,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "identity": {
+      "tests": 176,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "identityBoundary": {
+      "PASS": 18,
+      "FAIL": 0
+    },
+    "adminUnit": {
+      "total": 125,
+      "passed": 125,
+      "failed": 0,
+      "skipped": 0,
+      "evidence": "verify-contract-final.json"
+    },
+    "adminBrowser": {
+      "startTime": "2026-12-15T01:55:12.615Z",
+      "duration": 42260.663,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "adminAuth": {
+      "startTime": "2026-12-15T02:10:24.757Z",
+      "duration": 11977.399,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "restorationPerformed": false,
+  "existingCandidateTreesOverwritten": false,
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "limits": [
+    "Incremental bundles require the listed existing base commits; this is not a standalone full backup.",
+    "Only integrity and fixed-source/evidence binding checked; no full unchanged SUT suite rerun, no live product test, no formal Gate2.",
+    "Current checkout may advance for stabilization; preserved original branches and fixed Git objects remain as manifest records.",
+    "No attempt made to inspect private runtime secrets or certify universal secret absence."
+  ]
+}

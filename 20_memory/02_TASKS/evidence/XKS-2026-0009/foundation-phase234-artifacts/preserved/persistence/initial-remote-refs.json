@@ -1,0 +1,200 @@
+{
+  "observedUtc": "2026-12-15T08:41:19.815115+00:00",
+  "kind": "Read-only exact GitHub ref observation after initial sandbox-network-denied attempts; no settings calls or source/ref mutation",
+  "initialAttempts": {
+    "allThreeExit": 128,
+    "boundedClass": "network_denied",
+    "countedAsRemoteAbsence": false
+  },
+  "rows": [
+    {
+      "repository": "xk2022/xk-base",
+      "exit": 0,
+      "refs": [
+        {
+          "object": "64bf2dcbd4c85f0f66f590be062d1c400084534a",
+          "ref": "refs/heads/chore/remove-legacy-dev-tree"
+        },
+        {
+          "object": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+          "ref": "refs/heads/dev"
+        },
+        {
+          "object": "51eef23a151680a0633e7749f2d470f7fe13943e",
+          "ref": "refs/heads/doc/SM-INFRA-002-base-branch-version"
+        },
+        {
+          "object": "00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231",
+          "ref": "refs/heads/doc/SM-INFRA-002-dev-initialization"
+        },
+        {
+          "object": "0b8d7897be21133c377322e121095802c6df3f17",
+          "ref": "refs/heads/doc/xk-base-readme-v2"
+        },
+        {
+          "object": "d390d233474c438bd20d1d919adc2f6dcc1e8074",
+          "ref": "refs/heads/feat/SM-003-BASE-source-preservation"
+        },
+        {
+          "object": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+          "ref": "refs/heads/feat/SM-005A-base-dev-integration"
+        },
+        {
+          "object": "0758bcc7059609cc8731522a317459d99fa46793",
+          "ref": "refs/heads/feat/XK-BASE-OPT-002-boundary-validation"
+        },
+        {
+          "object": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+          "ref": "refs/heads/feat/XK-BASE-OPT-003-contract-compatibility"
+        },
+        {
+          "object": "3ba2923b561361a4458b13a086977b658f679746",
+          "ref": "refs/heads/feat/XK-BASE-OPT-004-engineering-quality"
+        },
+        {
+          "object": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+          "ref": "refs/heads/feat/xk-base-g0-adr-skeleton"
+        },
+        {
+          "object": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+          "ref": "refs/heads/feat/xk-base-w1-a-bom-contract"
+        },
+        {
+          "object": "b5681ba51c5afe1694bb27fbd273256af89311c8",
+          "ref": "refs/heads/fix/SM-004A-base-validation"
+        },
+        {
+          "object": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+          "ref": "refs/heads/fix/SM-005C-base-binary-sca"
+        },
+        {
+          "object": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+          "ref": "refs/heads/main"
+        },
+        {
+          "object": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+          "ref": "refs/heads/release/dev"
+        },
+        {
+          "object": "fec7b69014f64c1cc020ec04bf0e4907c0d37511",
+          "ref": "refs/tags/archive/legacy-dev-2026-12-13"
+        },
+        {
+          "object": "a4942a25de418eab2689efae58026302089deac2",
+          "ref": "refs/tags/archive/legacy-dev-2026-12-13^{}"
+        }
+      ],
+      "errorClasses": [],
+      "rawErrorOrRemoteUrlEmitted": false
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "exit": 0,
+      "refs": [
+        {
+          "object": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+          "ref": "refs/heads/ci/SM-005E-upms-workflow-validation"
+        },
+        {
+          "object": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+          "ref": "refs/heads/dev"
+        },
+        {
+          "object": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+          "ref": "refs/heads/doc/SM-005E-upms-official-check"
+        },
+        {
+          "object": "2b5120c71610afb7a5dde55cb111d20c32eaf316",
+          "ref": "refs/heads/doc/SM-INFRA-002-dev-initialization"
+        },
+        {
+          "object": "5210eae80a56a71b53ff2094ea3dc51cb9947f75",
+          "ref": "refs/heads/doc/SM-INFRA-002-upms-branch-version"
+        },
+        {
+          "object": "e8e3d30c24e85296fff146192670d27eab9831ea",
+          "ref": "refs/heads/feat/SM-003-UPMS-scram-poc-preservation"
+        },
+        {
+          "object": "e02ff197c28cfc0c674e345f8b36ede862114750",
+          "ref": "refs/heads/feat/SM-003-UPMS-source-preservation"
+        },
+        {
+          "object": "91dcb1a8a94c92a36320443705f6ab337af3a128",
+          "ref": "refs/heads/fix/SM-004C-upms-security"
+        },
+        {
+          "object": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+          "ref": "refs/heads/main"
+        },
+        {
+          "object": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+          "ref": "refs/heads/release/dev"
+        },
+        {
+          "object": "78442b593fecdf9b0c087afb7f5bdf82b6c5e12c",
+          "ref": "refs/tags/archive/legacy-dev-2026-12-13"
+        },
+        {
+          "object": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+          "ref": "refs/tags/archive/legacy-dev-2026-12-13^{}"
+        }
+      ],
+      "errorClasses": [],
+      "rawErrorOrRemoteUrlEmitted": false
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "exit": 0,
+      "refs": [
+        {
+          "object": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+          "ref": "refs/heads/dev"
+        },
+        {
+          "object": "505b3fcd6d97825d70b35bc917c97eb795ab08f1",
+          "ref": "refs/heads/doc/SM-INFRA-002-adm-branch-version"
+        },
+        {
+          "object": "efd345893b58c228e7d4f2902d50ed4f72f4ba51",
+          "ref": "refs/heads/doc/SM-INFRA-002-dev-initialization"
+        },
+        {
+          "object": "92b92c8319f886b38b4b169f863b7139910bc4d9",
+          "ref": "refs/heads/feat/SM-003-ADM-source-preservation"
+        },
+        {
+          "object": "d4dc4d06e4922621331d846cbab0d244cb43a0cc",
+          "ref": "refs/heads/feat/SM-004B-adm-integration"
+        },
+        {
+          "object": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+          "ref": "refs/heads/feat/SM-005B-adm-dev-integration"
+        },
+        {
+          "object": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+          "ref": "refs/heads/feat/SM-005D-adm-auth-dictionary"
+        },
+        {
+          "object": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+          "ref": "refs/heads/main"
+        },
+        {
+          "object": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+          "ref": "refs/heads/release/dev"
+        },
+        {
+          "object": "96df9ae01e318d32e0553c4ebb11110e5d62342f",
+          "ref": "refs/tags/archive/legacy-dev-2026-12-13"
+        },
+        {
+          "object": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+          "ref": "refs/tags/archive/legacy-dev-2026-12-13^{}"
+        }
+      ],
+      "errorClasses": [],
+      "rawErrorOrRemoteUrlEmitted": false
+    }
+  ],
+  "remoteWrites": false
+}

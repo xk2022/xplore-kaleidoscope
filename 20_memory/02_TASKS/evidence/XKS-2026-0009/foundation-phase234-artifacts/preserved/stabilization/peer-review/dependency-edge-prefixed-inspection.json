@@ -1,0 +1,49 @@
+{
+  "kind": "Pre-fix static dependency edge inspection, not candidate completion or formal review",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T02:56:33.984038+00:00",
+  "fixedSourceHead": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+  "fixedSourceTree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+  "threeModules": [
+    {
+      "module": "xk-base-security",
+      "inspectedSourceFiles": 5,
+      "sourceContractReferences": [],
+      "jdepsOutputSha256": "e666aa27fcf0e68e589f2634ab14947626405004009b28cac9d04bc12519275d",
+      "jdepsOutputOnlyJavaBase": true
+    },
+    {
+      "module": "xk-base-persistence",
+      "inspectedSourceFiles": 5,
+      "sourceContractReferences": [],
+      "jdepsOutputSha256": "a6facd3be7cb96a79d93b17198b3391037baf0d3f505a11c01371dd9dfc611e0",
+      "jdepsOutputOnlyJavaBase": true
+    },
+    {
+      "module": "xk-base-pii",
+      "inspectedSourceFiles": 5,
+      "sourceContractReferences": [],
+      "jdepsOutputSha256": "3fc08e322fa29efe2ceac147d584e904798fc2059bcfe1426f7fbe5b192ebbc9",
+      "jdepsOutputOnlyJavaBase": true
+    }
+  ],
+  "r9Assessment": "r9RepositoryEdges asserts each declared company dependency belongs to an allowed set. It does not assert that all allowed dependencies must be declared. Removing unused contract edges does not require relaxing this rule.",
+  "sourceRuleSha256": "fab09059984d04da7c8fc11ca469b978b82ce558a96a12e562a1a4c82652f94a",
+  "historicalAdrStatus": "ADR-G0-02 is explicitly Proposed; its dependency diagram is preserved rather than silently treated as final mandatory physical edges.",
+  "blockedBaselineConsumerResolution": {
+    "path": "/workspace/phase234-stabilization/core/red-02/consumer-command.json",
+    "exitCode": 1,
+    "reason": "Offline cached legacy descriptor parent org.springframework.boot:spring-boot-starter-parent:4.2.0 absent; no actual original-POM Maven co-existence graph has yet passed."
+  },
+  "directReplacement": "BLOCKED (known compiled consumer NoSuchMethodError and 27 production source compile failures retained)",
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "needsAuthorEvidence": [
+    "Fixed stabilization Commit/Tree and exact three POM-only source diff",
+    "Resolved co-existence graph/classpath excluding new Contract/Web with legacy production module source and binary proof",
+    "Duplicate FQCN across all co-existence JARs checked; artifact source hash bound; original pinned UPMS dependency unchanged"
+  ]
+}

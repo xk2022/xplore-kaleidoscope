@@ -1,0 +1,55 @@
+{
+  "kind": "D05–D08 classification/source scope technical inspection before author correction; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:11:59.099871+00:00",
+  "sourcePath": "/workspace/phase234-convergence/core/legacy-web-impact-and-minimum-options.json",
+  "sourceSha256": "38e484b69370d20715f48fcad158e95a7576be8c597f377caf4764cca54d88aa",
+  "exact12ExistingFindingIdsPreservedOpen": true,
+  "noFiveModuleRegressionAttribution": true,
+  "actualFixedUuidIdSites": {
+    "ManagementController": 10,
+    "AuthenticationController": 1
+  },
+  "sourceReferenceBlobAndHashBindingsVerified": true,
+  "scopeAssessment": "Fresh host-scoped UUID field-error adapter using fixed legacy factory is a distinct mitigation; original generic query-binding BASE finding remains OPEN. Current full host containment does not waive optional-classpath behavior. D05 does not permit newWeb/newContract classpath collision or legacy implementation copy.",
+  "findings": [
+    {
+      "id": "PEER-CONV-DOC-001",
+      "severity": "Low",
+      "kind": "Evidence locator correction, not production code defect",
+      "path": "/workspace/phase234-convergence/core/legacy-web-impact-and-minimum-options.json",
+      "field": "sourceReferences.coreSourceRestriction.lines / coreCoexistenceBoundary.lines",
+      "evidence": [
+        {
+          "reference": "coreSourceRestriction",
+          "path": "AGENTS.md",
+          "fixedCommit": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+          "fileLines": 15,
+          "invalidLines": [
+            18,
+            20
+          ]
+        },
+        {
+          "reference": "coreCoexistenceBoundary",
+          "path": "README.md",
+          "fixedCommit": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+          "fileLines": 45,
+          "invalidLines": [
+            61,
+            73
+          ]
+        }
+      ],
+      "minimumCorrection": "Cite actual fixed AGENTS line14 and README35–45, then update attachment manifest hashes.",
+      "releaseEffect": "Blocks claiming these source line citations verified; does not independently block drafting the scoped host mitigation.",
+      "status": "OPEN_TECHNICAL"
+    }
+  ],
+  "sourceModified": false,
+  "testsRun": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false
+}

@@ -1,0 +1,7 @@
+{
+  "action": "POST internal resolved coordinates to OSV querybatch",
+  "executed": false,
+  "autoReview": "REJECTED",
+  "reason": "Private dependency metadata export was not specifically authorized.",
+  "saferAlternative": "Download public Maven advisory dataset via fixed URL and match locally; no private coordinates sent."
+}

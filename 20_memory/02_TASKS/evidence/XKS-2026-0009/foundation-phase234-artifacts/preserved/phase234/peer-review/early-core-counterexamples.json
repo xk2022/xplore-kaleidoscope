@@ -1,0 +1,77 @@
+{
+  "kind": "Nonformal pure-Java technical counterexample, no product service/runtime or candidate modification",
+  "sourceHead": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+  "inputs": [
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java",
+      "sha256": "8dce2fb290638171bc57001156d706e4087aabe5f338c0740c721e38b2deeba8"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java",
+      "sha256": "22aa2d0896b3315195d76f3c8393ecfecdfbb528d0751bd7ecd31dd855f47a61"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCode.java",
+      "sha256": "d5c60dc38c55478e299642294955e6b65592c90606d07ff58b64850675959bc9"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+      "sha256": "ac915b5e83e5c02a279d41006856112bbe8086f3aa163db8f2ac96e0f8de06e9"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+      "sha256": "c92a0a04a1fb2746fbdad34404297b16460da4f2396d638748cfce7fe90ba3ea"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+      "sha256": "df4846512f57f9a86a0a8294a9ec9e987d621edbec07a24afc7234915ef0daf9"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+      "sha256": "7654c91f3457ee1ea30eeac9e5d02ff1b66f91d89a28fdf4cead278714eae377"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+      "sha256": "f659abacb5a3529a86a5d6d9fdeeb600a71a37bf40b4f256d159ce6dfb3fbae7"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+      "sha256": "c7fbc7ebc8254d9a5b3677cb8b562800b20897bf16c8eda64a6b58514c9afa12"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java",
+      "sha256": "a37f1d3fbd7b18906c01e3a9cc589c80316d55f9004029d699557fa46f1c892f"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/FieldError.java",
+      "sha256": "f5c3e5b0b9489b26af43a6889126b51c771dab02d1ba67bc535387ec37a97536"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java",
+      "sha256": "b4754e147272d238797218e5672b5f6545833d5799b6a07340d5f0c97800e701"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+      "sha256": "6ee2c280785a065ca40929f955e5a49b2e81e62c3379889dfc98f95fecb2c227"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyEnvelope.java",
+      "sha256": "fb8d836f5574fa24a775bf556d0b95aa76c7d5af79198d90553cad9d58573483"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyPage.java",
+      "sha256": "5cddead062883ec72428cd90f8ab66bf4454baa1940fbd1fa3011a98982c1c5d"
+    },
+    {
+      "path": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyWireAdapter.java",
+      "sha256": "21f871267309b65d59a6e1c677f8049abc261e5f57cd5379461c2fad371854d5"
+    }
+  ],
+  "command": [
+    "java",
+    "PeerReproducer"
+  ],
+  "exit": 0,
+  "stdout": "negative_out_of_int_range_page_accepted_as=1\nnegative_out_of_int_range_size_accepted_as=1\nvalid_array_rejected=LEGACY_DATA\n",
+  "stderr": ""
+}

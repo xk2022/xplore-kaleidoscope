@@ -1,0 +1,252 @@
+{
+  "kind": "Exact raw-payload coverage of original summaries, not only local hash references",
+  "fixedSource": "Company711eb51 integrated historical metadata",
+  "checks": [
+    {
+      "round": "phase234-stabilization",
+      "necessaryIndexEntries": 21,
+      "allCovered": true,
+      "entries": [
+        {
+          "path": "core/core-result.json",
+          "sha256": "e6b8c823c8e3ecfea0031061cc4cd9a93084538db720d95df6c021a90ccd2a05",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/green-01/candidate.json",
+          "sha256": "59e50bf7448d906d87ffc3ab2f6fea712c11c088d318b4349b92f382ca17ac16",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/web83/manifest.json",
+          "sha256": "16ad7c49d2937a5e23d4b3587120daa5033a9b55dc92dc877770042451604543",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/web83/web83-matrix.json",
+          "sha256": "1e09c7ecb0932a7dbf0eab8d4f5a83d1adc88aac158b5a334bfdee408e9bcba0",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/web83/current-legacy-findings.json",
+          "sha256": "4dacd177f7bcdf65a77a0018401944b020724e90c501da9c729b76fdbfefbbdb",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/identity-stabilization-result.json",
+          "sha256": "2eabf1b318a0eb3c6535801f346b3bd252874a4fa4c5b68c18f1386eab4f2db5",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/official-driver-path-assessment.json",
+          "sha256": "5d9286c7a2ad8d007634a558dc0d9d9ce7ff1c00f31d6fc53f20ba922ab55400",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/artifact-manifest.json",
+          "sha256": "ffe29f8f4f1a467a267edb853b9269d3d205d6fcac32430544608ed5d889ffe3",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/fixture-closeout.json",
+          "sha256": "b241e994d85c6fcd9495128e33b4d8afef297825ab380f9f703da69fd99076f0",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/handoff.json",
+          "sha256": "f00b115782f2d2837cc519fd54bceff06c178e63bdb9dd7b70df5b3582f30878",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/auth-browser-02/verification-manifest.json",
+          "sha256": "56e4ae4f4ab32f28084e0748a824853268f2b3f937e59214c0b49faf8f6c47f1",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/auth-browser-01/failure-summary.json",
+          "sha256": "7acae700da55093e53962b8ae4127cd90d679f91a6fcc22a5c63c578cc4b127b",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "auth-fixture/setup-attempt-01.json",
+          "sha256": "1b8001c29a0311133adf34329b6fb70bd0d895f0b6a2dbead96e37125da02718",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "auth-fixture/carrier-failure-02.json",
+          "sha256": "2bec7b7be56c268953345ff4f731c62a578f8f0205e675da71880321d75b54cb",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "auth-fixture/backend-closeout.json",
+          "sha256": "8c36c32673e9231b074b330f61b449faa956d1fbcefe5d501f297390fdf9a8bf",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "fixture-sources/manifest.json",
+          "sha256": "37cd663f4b8b3c4b9ad70cb1b80ae74bfc2c6bc9f1cef41f29f313b3c9a1e4b5",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "fixture-sources/real-jar-preflight-command.json",
+          "sha256": "20de215e67bde1fbac9b1d41ab136746c6a9ee2077d0093231f0e816e7497935",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "governance/governance-readback.json",
+          "sha256": "dac5e5d50d6f1acf41cb1ed0667f0f73106f39a2d23fb428b3b6bd9a53b65a32",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "governance/preservation-dev-matrix.csv",
+          "sha256": "bd72a157c48b0693fcaa38724ad553a05bfedbf9e838b2af28221ac6229f29c4",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "security/local-advisory-match.json",
+          "sha256": "812202fd250dbd098614e7294e1873531f3f977d3640baa9b81d25fd78bb6b1b",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "peer-review/peer-review-summary.json",
+          "sha256": "edd60a8ee58d48cd33a03334584badf156ec7c5788951e7381ff88953c0c4ea1",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        }
+      ]
+    },
+    {
+      "round": "phase234-convergence",
+      "necessaryIndexEntries": 25,
+      "allCovered": true,
+      "entries": [
+        {
+          "path": "execution-authorization.json",
+          "sha256": "0f815ef4d6b5b1e5b1caa35fcbe658ffbcfc0ae2d798050403335dafad09730b",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "governance/d07-baseline-assessment.json",
+          "sha256": "a91b8539fd30d0f649b0e4067ee9a38bf39cabf296137752de93ba2694edd73d",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "governance/manual-evidence-checklist.json",
+          "sha256": "aa531caacae8673dd517d0666f63c40dd50302b90fb31c7a966a1977fdf4cdbc",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "governance/final-remote-readback.json",
+          "sha256": "86feb6f0284027d49134e6aaf25ff7335077dbc71b7a7fef9cabb7b5556148c0",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "governance/ui-settings-access-observation.json",
+          "sha256": "0bdc2ad5b27a2af5105f14b45e7ef88d9d1c6251a8762d6d084facc03e69b462",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/handoff.json",
+          "sha256": "c241b8218493cab5ecd8b16b6383060a3e07c5df4dc85891da0d7e1ae80cc7b7",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/legacy-web-impact-and-minimum-options.json",
+          "sha256": "ad878202ffaf96b0bbb60890d4c799e49d80bd8ad424fb2f6f66fa827ebf0156",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/coexistence-retirement-plan.json",
+          "sha256": "23acf044683a53f4ccc5721536ce4f2a492d5a9c6bd161377cac082e304158bc",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "core/metadata-citation-correction.json",
+          "sha256": "e1116eec934fcaa4a5db18ae13714002777bd0ec1e89d0c595ec29784cf256ed",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/identity-convergence-result.json",
+          "sha256": "03cf5b5e98deac8f16b6372b2d5132672fcd9e283c7b15cd7dfcbcc5ee1f55de",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/case-coverage.json",
+          "sha256": "26c1181f0e46a2b66f2a503580d87c1a1e651dcb68db5726cf066044d5ad0a41",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/artifact-manifest.json",
+          "sha256": "70aeeaf66240f5ea5e3c08d96bb00b430ccd6b588d17e89fff731956746bb344",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/fixture-closeout.json",
+          "sha256": "70caff5e4181d5d7cb6a510f883ac65866ee1829d85f7816ddd975317e056804",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "identity/green-02/source-binding/reconstruction-verification.json",
+          "sha256": "1958d37f1fb46c0e521e0a4ab326aedb99a96f48197b5a4eb588ca60f6cf45fb",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/handoff.json",
+          "sha256": "88a0e8d7084b12b9ec39b3570e0cac1bc66fedc0dd1f15a335c4693618206d87",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/auth-browser-01/verification-manifest.json",
+          "sha256": "220f49066111be3ffb7632e67b103ce2e0950e49d0947f68743f1bbc46e0f91a",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/invalid-uuid-live-02/command.json",
+          "sha256": "bc3391c57d5fe0385b073ca192041f965d318eeaadc88ec40835ec525c8f8928",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/invalid-uuid-live-02/results.json",
+          "sha256": "62aa9fe5758ae2e3ff5e1f06e65b7ffc2eb50ebcb841b3b0fff45dc34d19cc8c",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "admin/consumer-setup-01.json",
+          "sha256": "84da236753999baa327ef5b837a35157a6ebe11d930afac45c26e2769e505d35",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "auth-fixture/runtime-01/fixed-producer-proof.json",
+          "sha256": "c1d6c299300dcb274089354cbcb8ddef5455f02375a8b66b5157be16150c0f5a",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "auth-fixture/consumer-owner-relay-02.json",
+          "sha256": "014464cba7694f4673f2a0e3bf5d05e42e2e768b1914988440967f2c098b0168",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "auth-fixture/backend-closeout.json",
+          "sha256": "da8d6b7d82869f6a27015101392e22947ea5e2ba91beb3145471b33fec70ef57",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "fixture-sources/preflight.json",
+          "sha256": "de25def3271651fc2446436155c0d81a6683e02833ee45abb14094534e5a3725",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "fixture-sources/real-jar-preflight-command.json",
+          "sha256": "85c94acc04c0b67e504ca9e8e6c34e87545660077079662d25d85960301f42b6",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        },
+        {
+          "path": "peer-review/peer-review-summary.json",
+          "sha256": "6e4db68898f9824a441e23b695de1dc18ad11be6d0403eb4f5b3b195924faad4",
+          "hasActualReadablePlannedPayloadOrExistingGitBlob": true
+        }
+      ]
+    }
+  ],
+  "unmatched": 0,
+  "copyExecuted": false
+}

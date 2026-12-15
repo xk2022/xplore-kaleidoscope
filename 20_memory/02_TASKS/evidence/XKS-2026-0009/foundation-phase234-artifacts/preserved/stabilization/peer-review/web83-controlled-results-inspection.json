@@ -1,0 +1,53 @@
+{
+  "kind": "Independent raw-source/result mapping and controlled legacy comparison technical inspection; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:09:42.893922+00:00",
+  "matrixSha256": "1e09c7ecb0932a7dbf0eab8d4f5a83d1adc88aac158b5a334bfdee408e9bcba0",
+  "coreHead": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+  "coreTree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+  "original83IdsAndSeparateCookie2ExactlyMatchAllThreeRuns": true,
+  "phase3Original83UniqueMethods": 56,
+  "all56HistoricalMethodBodiesExactlyPresentInPhase4": true,
+  "allExternalHistoricalTestJavaFilesExactOriginalPhase4Blobs": 10,
+  "authorRunRawXmlVerified": {
+    "historical-phase4-plus-five-attempt03": {
+      "tests": 85,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "actual-upms-legacy594-plus-five-attempt03": {
+      "tests": 85,
+      "failures": 12,
+      "errors": 0,
+      "skipped": 0
+    },
+    "actual-upms-legacy594-plus-five-control-no-core-five": {
+      "tests": 85,
+      "failures": 12,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "actual594WithAndWithoutFiveCoreAll85CaseOutcomesExactlyEqual": true,
+  "legacyGaps": {
+    "original83": 11,
+    "cookieExtension": 1,
+    "allFailIdsExactlyMatch12SanitizedFindings": true,
+    "remediation": "Source/version Owner decision and compatible, authorized implementation strategy required; no historical source/JAR modified or risk acceptance supplied."
+  },
+  "nativeNewWebEquivalence": "BLOCKED_COMPILE_PREREQUISITE; zero executed; not PASS",
+  "technicalAssessment": "Comparative evidence supports that these12 failing later-test expectations already occur in the fixed legacy594 source; it does not support claiming complete current consumer83 retention or newWeb replacement. Historical phase4 implementation+five PASS is a separate reference behavior preservation run.",
+  "sourceModified": false,
+  "testsRunByReviewer": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "No unchanged suite rerun; checks inspect fixed source bytes and actual author rawXML.",
+    "Case summaries distinguish safe400 object/null, incorrect500 missing bindings, return validation400 versus500, and physically missing optional-dependency startup failures; these are not security exception grants.",
+    "Proposed Medium severity in author technical case findings is not a formal Security decision."
+  ]
+}

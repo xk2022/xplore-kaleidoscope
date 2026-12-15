@@ -1,0 +1,38 @@
+[
+  {
+    "name": "pg17-configure-tools",
+    "command": [
+      "./configure",
+      "--prefix=/workspace/phase234-tools/pg17",
+      "--without-readline",
+      "--without-icu",
+      "--with-ssl=openssl"
+    ],
+    "cwd": "/workspace/phase234-tools/postgresql-17.12",
+    "startedUtc": "2026-12-15T01:52:13.766790+00:00",
+    "finishedUtc": "2026-12-15T01:52:40.648695+00:00",
+    "exit": 0
+  },
+  {
+    "name": "pg17-make",
+    "command": [
+      "make",
+      "-j4"
+    ],
+    "cwd": "/workspace/phase234-tools/postgresql-17.12",
+    "startedUtc": "2026-12-15T01:52:40.649315+00:00",
+    "finishedUtc": "2026-12-15T01:56:00.645166+00:00",
+    "exit": 0
+  },
+  {
+    "name": "pg17-install",
+    "command": [
+      "make",
+      "install"
+    ],
+    "cwd": "/workspace/phase234-tools/postgresql-17.12",
+    "startedUtc": "2026-12-15T01:56:00.648588+00:00",
+    "finishedUtc": "2026-12-15T01:56:03.538031+00:00",
+    "exit": 0
+  }
+]

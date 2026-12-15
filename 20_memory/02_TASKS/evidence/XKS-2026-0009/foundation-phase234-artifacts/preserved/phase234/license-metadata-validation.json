@@ -1,0 +1,56 @@
+{
+  "kind": "Local metadata inventory consistency check, not formal QA/Security or legal approval",
+  "json": {
+    "path": "/workspace/phase234-evidence/license-metadata.json",
+    "bytes": 1301053,
+    "sha256": "5e05ab63d7e8e3c6fd59e2cbad1793b23ad5bba62516760267aab220d5575e96"
+  },
+  "csv": {
+    "path": "/workspace/phase234-evidence/license-metadata.csv",
+    "bytes": 480017,
+    "sha256": "343bcdf2d76c3184680d914de5f80ca739d81141d9e378d5f1e5c5530f4982f7"
+  },
+  "rows": {
+    "maven": 155,
+    "npmThirdPartyLock": 366,
+    "npmFirstPartyRoot": 1,
+    "csvTotal": 522
+  },
+  "fixedCommitsAndMetadataInputsVerified": true,
+  "interveningHeadsRetained": [
+    {
+      "repository": "xk-upms",
+      "commit": "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+      "observedHeadAtInventory": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "interveningChangedPaths": [
+        "AGENTS.md",
+        "README.md",
+        "\"doc/XK-UPMS Architecture Planning \\342\\200\\224 Phase 1.md\""
+      ]
+    }
+  ],
+  "privateMetadataNetworkRequests": 0,
+  "legalApproval": "NOT_GRANTED",
+  "publicationApproval": "NOT_GRANTED",
+  "counts": {
+    "mavenPublicAdvisoryIdentitySet": 147,
+    "mavenWithGraphRootsAndPhysicalIdentities": 155,
+    "mavenResolvedGraphRoots": 10,
+    "mavenTechnicalStates": {
+      "INHERITED_POM_DECLARATION": 24,
+      "DIRECT_POM_DECLARATION": 111,
+      "POM_NOT_AVAILABLE": 3,
+      "PHYSICAL_LICENSE_METADATA_WITHOUT_RESOLVED_POM_LICENSE": 5,
+      "FIRST_PARTY_LICENSE_METADATA_MISSING": 9,
+      "FIRST_PARTY_INTERNAL_REFERENCE_ONLY": 2,
+      "NONSTANDARD_DECLARED_LICENSE_NAME_WITH_SEPARATE_PHYSICAL_TEXT_EVIDENCE": 1
+    },
+    "mavenPomInheritedLicenseRows": 24,
+    "mavenPhysicalArchiveInspectedRows": 150,
+    "npmLockEntriesExcludingRoot": 369,
+    "npmUniqueNameVersionRows": 366,
+    "npmInstalledRowsInspected": 295,
+    "npmLicenseMetadataUnknownRows": 0,
+    "firstPartyNpmRootRows": 1
+  }
+}

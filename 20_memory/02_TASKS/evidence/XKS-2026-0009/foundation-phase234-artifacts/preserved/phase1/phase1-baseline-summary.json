@@ -1,0 +1,349 @@
+{
+  "task": "XKS-2026-0009 / Issue #99",
+  "observedUtc": "2026-12-15T01:33:36.893924+00:00",
+  "scope": "Phase1 technical baseline attachment; not formal QA/Security, CI or release",
+  "latestObservedCompany": {
+    "commit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+  },
+  "commands": [
+    {
+      "name": "base-clean-verify",
+      "cwd": "/workspace/phase1-baseline/repos/xk-base",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-base",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:18:27.154370+00:00",
+      "finished_utc": "2026-12-15T01:18:56.898683+00:00",
+      "exit_code": 1,
+      "log": "/workspace/phase1-baseline/results/base-clean-verify.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "base-clean-verify-proxy",
+      "cwd": "/workspace/phase1-baseline/repos/xk-base",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-U",
+        "-s",
+        "/workspace/phase1-baseline/tools/maven-settings.xml",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-base",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:19:45.340811+00:00",
+      "finished_utc": "2026-12-15T01:20:00.343509+00:00",
+      "exit_code": 1,
+      "log": "/workspace/phase1-baseline/results/base-clean-verify-proxy.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "base-clean-verify-jdk",
+      "cwd": "/workspace/phase1-baseline/repos/xk-base",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-s",
+        "/workspace/phase1-baseline/tools/maven-settings.xml",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-base",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:23:05.157091+00:00",
+      "finished_utc": "2026-12-15T01:23:10.145268+00:00",
+      "exit_code": 1,
+      "log": "/workspace/phase1-baseline/results/base-clean-verify-jdk.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "base-clean-verify-trust",
+      "cwd": "/workspace/phase1-baseline/repos/xk-base",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-U",
+        "-Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts",
+        "-s",
+        "/workspace/phase1-baseline/tools/maven-settings.xml",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-base",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:23:50.209379+00:00",
+      "finished_utc": "2026-12-15T01:24:20.629356+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/base-clean-verify-trust.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "legacy-base-clean-verify",
+      "cwd": "/workspace/phase1-baseline/repos/xk-base-upms-dependency",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-s",
+        "/workspace/phase1-baseline/tools/maven-settings.xml",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-upms",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:23:06.875605+00:00",
+      "finished_utc": "2026-12-15T01:23:10.365932+00:00",
+      "exit_code": 1,
+      "log": "/workspace/phase1-baseline/results/legacy-base-clean-verify.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "legacy-base-clean-verify-trust",
+      "cwd": "/workspace/phase1-baseline/repos/xk-base-upms-dependency",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-U",
+        "-Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts",
+        "-s",
+        "/workspace/phase1-baseline/tools/maven-settings.xml",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-upms",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:23:51.421226+00:00",
+      "finished_utc": "2026-12-15T01:24:49.238705+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/legacy-base-clean-verify-trust.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "adm-typecheck",
+      "cwd": "/workspace/phase1-baseline/repos/xk-adm/frontend",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "started_utc": "2026-12-15T01:19:18.402633+00:00",
+      "finished_utc": "2026-12-15T01:19:32.168574+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/adm-typecheck.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "adm-lint",
+      "cwd": "/workspace/phase1-baseline/repos/xk-adm/frontend",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "started_utc": "2026-12-15T01:19:18.417826+00:00",
+      "finished_utc": "2026-12-15T01:19:32.300634+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/adm-lint.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "adm-unit",
+      "cwd": "/workspace/phase1-baseline/repos/xk-adm/frontend",
+      "command": [
+        "npm",
+        "run",
+        "test"
+      ],
+      "started_utc": "2026-12-15T01:19:18.380309+00:00",
+      "finished_utc": "2026-12-15T01:19:31.692264+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/adm-unit.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "adm-build",
+      "cwd": "/workspace/phase1-baseline/repos/xk-adm/frontend",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "started_utc": "2026-12-15T01:19:18.382850+00:00",
+      "finished_utc": "2026-12-15T01:19:24.566629+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/adm-build.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "adm-browser",
+      "cwd": "/workspace/phase1-baseline/repos/xk-adm/frontend",
+      "command": [
+        "npm",
+        "run",
+        "test:e2e"
+      ],
+      "started_utc": "2026-12-15T01:20:21.021065+00:00",
+      "finished_utc": "2026-12-15T01:20:23.852070+00:00",
+      "exit_code": 1,
+      "log": "/workspace/phase1-baseline/results/adm-browser.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "adm-browser-network",
+      "cwd": "/workspace/phase1-baseline/repos/xk-adm/frontend",
+      "command": [
+        "npm",
+        "run",
+        "test:e2e"
+      ],
+      "started_utc": "2026-12-15T01:21:26.624870+00:00",
+      "finished_utc": "2026-12-15T01:21:52.247297+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/adm-browser-network.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "upms-clean-verify",
+      "cwd": "/workspace/phase1-baseline/repos/xk-upms",
+      "command": [
+        "/workspace/phase1-baseline/tools/apache-maven-3.9.9/bin/mvn",
+        "-B",
+        "-ntp",
+        "-Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts",
+        "-s",
+        "/workspace/phase1-baseline/tools/maven-settings.xml",
+        "-f",
+        "backend/pom.xml",
+        "-Dmaven.repo.local=/workspace/phase1-baseline/m2-upms",
+        "clean",
+        "verify"
+      ],
+      "started_utc": "2026-12-15T01:26:13.247378+00:00",
+      "finished_utc": "2026-12-15T01:26:37.138422+00:00",
+      "exit_code": 1,
+      "log": "/workspace/phase1-baseline/results/upms-clean-verify.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "upms-adm-typecheck",
+      "cwd": "/workspace/phase1-baseline/repos/xk-upms",
+      "command": [
+        "node",
+        "tests/contract/typecheck-contract.mjs"
+      ],
+      "started_utc": "2026-12-15T01:25:45.698730+00:00",
+      "finished_utc": "2026-12-15T01:25:49.141820+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/upms-adm-typecheck.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "upms-adm-component",
+      "cwd": "/workspace/phase1-baseline/repos/xk-upms",
+      "command": [
+        "node",
+        "tests/contract/run-contract.mjs"
+      ],
+      "started_utc": "2026-12-15T01:25:45.747952+00:00",
+      "finished_utc": "2026-12-15T01:25:49.176742+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/upms-adm-component.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "upms-openapi-static",
+      "cwd": "/workspace/phase1-baseline/repos/xk-upms",
+      "command": [
+        "python3",
+        "tests/contract/check-openapi.py"
+      ],
+      "started_utc": "2026-12-15T01:22:24.033360+00:00",
+      "finished_utc": "2026-12-15T01:22:24.088033+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/upms-openapi-static.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    },
+    {
+      "name": "upms-scanner-regression",
+      "cwd": "/workspace/phase1-baseline/repos/xk-upms",
+      "command": [
+        "python3",
+        "scripts/test-scan-dependencies.py",
+        "--output",
+        "/workspace/phase1-baseline/results/upms-scanner-regression-cases"
+      ],
+      "started_utc": "2026-12-15T01:23:08.394098+00:00",
+      "finished_utc": "2026-12-15T01:23:09.886716+00:00",
+      "exit_code": 0,
+      "log": "/workspace/phase1-baseline/results/upms-scanner-regression.log",
+      "scope": "Local validation only; not formal QA, Security, CI, or release approval."
+    }
+  ],
+  "finalLocalResults": {
+    "baseDevTests": 65,
+    "legacyBaseDependencyTests": 89,
+    "admUnitTests": 98,
+    "admDefaultBrowserTests": 8,
+    "admRealAuthBrowser": "NOT_RUN",
+    "upmsFullVerify": "FAIL_BLOCKED_MISSING_POSTGRES_FIXTURE",
+    "upmsJUnitObserved": 134,
+    "upmsPassed": 84,
+    "upmsErrors": 50,
+    "upmsSkipped": 0,
+    "upmsHistorical165": "VERIFIED_SOURCE_ONLY_NOT_CURRENT_FULL_PASS",
+    "upmsClaim303": "ORIGINAL_RUN_NOT_RECOVERED",
+    "upmsBoundary18": "HISTORICAL_SOURCE_VERIFIED_CURRENT_NOT_RUN",
+    "upmsOpenApiStaticChecks": 89,
+    "upmsScannerHelperSyntheticCases": 61,
+    "upmsAdmComponentCases": 3,
+    "upmsAdmStrictTypecheckExit": 0
+  },
+  "toolDistributions": {
+    "jdk": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksumUrl": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz.sha256.txt",
+      "version": "21.0.13.1+2",
+      "sha256": "bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e",
+      "checksumMatch": true,
+      "jdk_home": "/workspace/phase1-baseline/tools/jdk-21.0.13.1+2"
+    },
+    "maven": {
+      "version": "3.9.9",
+      "source": "https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.9/apache-maven-3.9.9-bin.tar.gz",
+      "sha512": "a555254d6b53d267965a3404ecb14e53c3827c09c3b94b5678835887ab404556bfaf78dcfe03ba76fa2508649dca8531c74bca4d5846513522404d48e8c4ac8b",
+      "checksumMatch": true
+    }
+  },
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "sec104": "Medium/OPEN",
+  "platformEvidence": "UNKNOWN / existing finding OPEN",
+  "capabilities": {
+    "count": 139,
+    "unique": 139,
+    "catalogBlob": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+    "modified": false
+  },
+  "remoteWrites": false,
+  "sourceModified": false,
+  "phase2to4Started": false,
+  "additionalCashNTD": 0
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "Exclusion/classification metadata only; originals retained, no deletion",
+  "explicitSourceExclusions": [
+    {
+      "source": "/workspace/phase234-delivery/evidence/public-advisories/relevant-advisories.zip",
+      "reason": "OPAQUE_WRAPPER_NOT_NEEDED: two public advisory JSON members planned as readable payload; original ZIP hash remains source metadata"
+    },
+    {
+      "source": "/workspace/phase234-convergence-delivery/evidence/identity/current-driver-ScramAuthenticator-bytecode.txt",
+      "reason": "CONDITIONAL_THIRD_PARTY_DISASSEMBLY: confirm actual PostgreSQL/SCRAM license and existing NOTICE attribution before redistribution; structured current-driver-guard-binding.json retained. Not classified as intrinsically forbidden and not silently accepted."
+    },
+    {
+      "source": "/workspace/phase1-baseline/catalog-source.md",
+      "sha256": "f05032f6a9d5cca38d1f2f26dc9511eba78e770557ac51267097ac2b0c12c460",
+      "reason": "Optional duplicate full normative source snapshot or unposted duplicate issue draft. Preserve original controlled file; authority is versioned company Git source and historical readback/report. Do not auto-copy a full historical normative body into a second authority."
+    },
+    {
+      "source": "/workspace/phase1-baseline/authority-source.json",
+      "sha256": "69f8114526c4e25df1451663af047b1ea2f68c43efd0b2717a3489779825d298",
+      "reason": "Optional duplicate full normative source snapshot or unposted duplicate issue draft. Preserve original controlled file; authority is versioned company Git source and historical readback/report. Do not auto-copy a full historical normative body into a second authority."
+    },
+    {
+      "source": "/workspace/phase1-baseline/issue99-pending-update.md",
+      "sha256": "1b7abd77291a0c256346cb6825706c8160b673c69933b3d93628bf4163cd07fe",
+      "reason": "Optional duplicate full normative source snapshot or unposted duplicate issue draft. Preserve original controlled file; authority is versioned company Git source and historical readback/report. Do not auto-copy a full historical normative body into a second authority."
+    }
+  ],
+  "alwaysExcludedClasses": [
+    "Credentials, private runtime env/state/password/token/keys/database and raw private logs",
+    "node_modules/.vite/.cache/__pycache__/Maven caches/downloaded toolchains/build outputs/screenshots",
+    "Whole recovery ZIPs and Git bundles once exact source refs and necessary readable payload are remotely persisted; retain old archive hash/manifest and recovery result metadata",
+    "Compiled/executable JAR/classes, synthetic scanner JAR fixtures, unapproved third-party full implementation",
+    "Duplicate canonical report exports and full Catalog/normative bodies already available at fixed company Git refs"
+  ],
+  "scope": "This audit does not delete original files, accept remaining security risk, classify hidden customer values or certify global absence."
+}

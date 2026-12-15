@@ -1,0 +1,70 @@
+{
+  "kind": "Nonformal engineering peer source inspection only; no formal QA/Security/DEV gate",
+  "reviewer": "/root/p234_peer_review",
+  "author": "/root/p234_identity",
+  "sourceCommit": "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+  "sourceTree": "8fe36fd6e1ce328c90c90cde5bf83e7ef6709705",
+  "baseCommit": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+  "observedUtc": "2026-12-15T02:11:27.666405+00:00",
+  "sourceManifest": [
+    {
+      "path": "backend/src/test/java/com/xk/upms/UpmsApiLifecycleIntegrationTest.java",
+      "sha256": "f811b76ab7df769df0bd924be9c0767c00c74097a6ad52fb4ac4b0bb88fdd998"
+    },
+    {
+      "path": "backend/src/test/java/com/xk/upms/domain/identity/service/AuthTestSupport.java",
+      "sha256": "b16a210266100c3d6a1b2d7f620e6aaf7de6d8109f15f1fca5118266370f72e5"
+    },
+    {
+      "path": "backend/src/test/java/com/xk/upms/support/LocalPostgresFixture.java",
+      "sha256": "e887ec448b6ecf59f47ed163d0f2f65874d7fe2867cb8835dd4a8bf5ebc24384"
+    },
+    {
+      "path": "backend/src/test/java/com/xk/upms/support/LocalPostgresFixtureTest.java",
+      "sha256": "804d163aa2a3cc8dbc2d2af3b1f9b02eaf4082e8d64ff19f309c2df5eb741021"
+    },
+    {
+      "path": "infrastructure/postgresql/README.md",
+      "sha256": "83cce7d346f825a5d005c26347abcc9d164d1098877eedb58a6c8cb16ee00f05"
+    },
+    {
+      "path": "infrastructure/postgresql/apply-schema.py",
+      "sha256": "6ec9645bbecdd35f81be116efe9476a03991ac2937e8533fef0efb00ac7ee18a"
+    },
+    {
+      "path": "infrastructure/postgresql/create-test-fixture.py",
+      "sha256": "1acd23ad55a4e1ff70f09f2a2fec11fe6141c39f624ca17bd1f389b92a3498d1"
+    },
+    {
+      "path": "infrastructure/postgresql/test_fixture_url.py",
+      "sha256": "f8351570c6637c9e767313012b42ab55dc7e6d8d216f025283e2303d860194fa"
+    }
+  ],
+  "protectedProductionInputsUnchanged": [
+    "backend/src/main",
+    "backend/pom.xml",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "assessment": "No additional concrete defect identified in inspected fixed delta",
+  "inspectedBoundaries": [
+    "JDBC raw TLS query preserved when selecting context databases",
+    "Explicit API retry restricted to local host/port and API fixture names with same raw TLS query",
+    "Migration helper validates known SSL properties and existing absolute CA before constructing JDBC URL",
+    "Inherited PG variables filtered in helper, creator child commands and final connection observation",
+    "Private runtime outside repository, disjoint from publishable evidence; mode0600 secret files and mode0700 private directory",
+    "Only loopback port15432; hostssl SCRAM with TLS1.3, hostnossl rejection; controlled roles/Flyway path unchanged",
+    "Stop requires matching ownership marker, uid, exact pgBin and private directory",
+    "No known secret/private-key patterns matched in changed tracked text"
+  ],
+  "runtimeVerification": "NOT_EXECUTED_BY_THIS_REVIEWER; author/root own PG17/full JUnit and binary evidence",
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "candidateModified": false,
+  "remoteWrites": false,
+  "limits": [
+    "Static and fixed source review, not live secret audit, full SAST/SCA, legal compliance, RLS acceptance, or product release review",
+    "Bounded secret-pattern screen is not proof of all secrets absent",
+    "Existing HIGH, SEC104 OPEN and platform UNKNOWN remain"
+  ]
+}

@@ -3,10 +3,10 @@ id: XK-DOC-0072
 kind: document
 title: 共用模組 Repository 盤點
 status: confirmed
-version: "1.7"
+version: "1.8"
 publication_status: candidate_update
 publication_approval_status: awaiting_final_head_approval
-source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）；2026-12-15 XKS-2026-0009 D01～D04增量及穩定化固定工程證據，候選非最終Head合併核准；2026-12-15 董事長D05～D08收斂與持久化授權（非設定PASS／最終Head核准）"
+source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）；2026-12-15 XKS-2026-0009 D01～D04增量及穩定化固定工程證據，候選非最終Head合併核准；2026-12-15 董事長D05～D08收斂與持久化授權（非設定PASS／最終Head核准）；2026-12-15 四庫完整必要工程保存交辦（非安全基線補認／DEV或main核准）"
 decision:
   - XK-DEC-0008
 related:
@@ -1997,7 +1997,7 @@ Security引用 brain固定main `03_SKILLS/qa_security/owasp_security_audit.md` �
 
 ## Foundation V2.0｜Phase 2～4 整合增量工程報告
 
-> **最新輪次**：D05～D08收斂與工程持久化見§14；§1～13為各前輪固定紀錄，保留原文與其當時判定。
+> **最新輪次**：四庫完整必要工程保存見§15；§1～14保留各前輪固定紀錄、原文及其當時判定。
 
 > **輪次範圍**：§1～12是前輪增量固定交付，原文保留；最新穩定化與DEV準備見本報告§13，未新建平行報告。
 
@@ -2382,3 +2382,44 @@ D05不接受永久雙軌。舊依賴淘汰里程碑放回同Master：來源／�
 本輪僅於同工單候選記錄Issue99同步內容，遠端未寫、不冒稱已同步。取得安全事件證據可按D07立即保存；目前仍缺管理事實與合規覆核，SCRAM僅待官方新證據或另核替代，不再重複同樣工程。必要本機增量恢復包以原包為前置，只增Identity／公司候選bundle／patch及必要證據，不含runtime env／state／key／DB／Token或舊Base完整實作。
 
 **SEC104-001 Medium／OPEN、原Security FAIL、303 UNRECOVERED、RLS／法律／平台缺證均保留。** 未啟動命名、Golden Path、release、Tag、Registry、未授權CI/CD、套件發布、部署、採購或公司main合併；新增現金NT$0。完成可安全執行事項後停止，等待管理補件／適用覆核／官方修補或必要另案決策。
+
+
+<a id="foundation-v2-persistence-20261215"></a>
+
+### 15. 四庫完整必要工程保存候選（2026-12-15）
+
+本輪只執行董事長交辦的工程持久化，沿用D01～D08、Issue99、XKS-2026-0009、同Master與本份唯一整合報告，不啟動功能、修復、全量測試、SCA、命名或Golden Path。原§1～14及各次失敗／重測、303 UNRECOVERED、SEC104-001 OPEN／原Security FAIL、SCRAM HIGH、12項Legacy缺口與Contract／Web淘汰條件保留。
+
+#### 15.1 固定工程來源與新增保存Commit
+
+| 庫 | 原固定source Head／Tree | 新增本機證據保存Head／Tree |
+| --- | --- | --- |
+| xk-base | `4aa822d70f64b8a047015981ec00ad03ddb71f1c`／`94e7cc6836cc799b45cbb24948be393bd8a8a848` | `789ad58bf6b2090e5fd13ea3a5b06060540a405e`／`f0cdbcef7a3aeb9753dfd3e82bd26c7bd3c293ef` |
+| xk-upms | `13bd1d7f97910fcb658c7a64bf357a373b4573d4`／`8b701bc445afb804a4963af9dcf5c3965c82af3d` | `0fc58865201b1c6284db835edb447307444c16cd`／`7efea51e3de26873a80d2a7ace9eea78799737e5` |
+| xk-adm | `528782c0c4c55668865c969ea2d9d4a543dec1ec`／`bbec815005b9baa32699cfe505fe92106fcd7fb4` | `058526157075a18e0f4e2b4b0422b8af49d83d55`／`7eb6ee1f7c9fece352eba4d398190952f76ead71` |
+
+公司庫以原711eb51c1bd6ec7f2c3006fe81d535de0e872f4c／Tree566132ae6e15ec85a8fdb1cf9dbba850a6fccac1為普通提交父節點，沿doc/XKS-2026-0009-foundation-phase234保存。其最終Head／Tree於外部交付與遠端讀回記錄固定，避免自指hash。三程式庫原tracked source、tests、POM、lock、Workflow均未改，新增僅必要證據附件；原受測來源不改掛到新文件Commit。
+
+#### 15.2 必要證據完整性與責任歸屬
+
+只Push四個原Head不足以保存Git外實證。本輪將原三輪已核驗最小恢復鏈的可讀evidence、Phase1獨特來源／測試證據與必要收尾索引按實際owner入庫：原795筆映射，加15筆恢復清冊／查核收據／公開授權附件，共810筆；同值或既有同owner Git檔案共用，不重複維護。新增691份payload及各庫manifest／README，Core／Identity／Admin保管各自技術實證，公司庫保管治理／跨庫索引與原恢復清冊；不將整個opaque ZIP／Bundle、JAR、快取或舊BASE完整實作搬入公司。
+
+810筆已由隔離技術peer從staged Git blob逐筆讀回，原bytes／SHA與原source或ZIP member一致。30份原有CRLF／行末空白／空白EOF的資料採utf8-lines-v1 JSON容器：解碼join(lines).encode(UTF8)後逐byte／SHA驗原件，並分列stored與original hash；其餘直接保留原bytes。沒有修剪原失敗證據、關閉diffcheck或改寫結果。程式／測試／設定收據以.source.txt保存，避免自動發現執行，不恢復舊治理工具或建立平行文件權威。公開GHSA資料保留原來源與CC-BY-4.0完整授權，獨立讀回官方license blob一致；不代表相依或產品法律驗收完成。
+
+三庫staged新增172／328／78檔，公司初始附件121檔，均限定evidence責任範圍、原tracked輸入不變且git diff --cached --check為0。公司本節／Master／工單／跨庫索引及收尾資料另作最後驗收。真正來源路徑、去重映射、各自manifest與本輪附錄見[跨庫保存索引](../20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/remote-preservation-index.json)；既有[唯一補件清單](../20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/d07-manual-evidence.json)繼續沿用，不新建同義清單。
+
+#### 15.3 全部工作樹與排除項
+
+三程式庫原始工作樹staged／unstaged／untracked均0；對實際GitHub refs，初始未保存Core2、Identity4、Admin1個Commit，所有遠端ancestry roots本機可讀。除四個canonical庫，唯讀BASE dependency594adfc／90c4a9已存在遠端歷史且clean。另11個無origin或bare／aggregate／scope外roots均有逐項歸屬，不將整個workspace或全部refs盲推。
+
+五個歷史公司validation snapshot的78個跨目錄status項（非78份唯一文件）經115個版本memory-only比對：77項safe bytes可對等已公布Git blobs，其中58項全部版本等於current main同路徑、19項涉及已公布歷史；0 unmatched safe、0獨有待保存Foundation source。另1項命中既有事件受限欄位，只留受控位置／類型／狀態，不保存內容hash、值或可逆遮罩，不複製或新Git化；原快照不動。這不是新事件結案、歷史風險接受或刪除授權。
+
+Secrets、runtime env／state／key／DB、私有原始日誌、快取／node_modules、執行JAR、未核實第三方disassembly等均排除。Git內容預檢與技術peer不是正式Security PASS。完整未保存／排除位置與版本歸屬索引仍在原工單evidence責任範圍。
+
+#### 15.4 遠端保存、DEV與main分判
+
+重新讀最新公司main7753f875／brain3aaa891，正式DOC0046v1.12與DOC0068v1.3仍要求安全工作分支保存，不以完整功能綠燈或正式QA雙PASS作通用保存前置。Library目前沒有main保存程式碼的正式例外：DOC0046 §1與§1.2C明定main純文件；候選Library文字亦未放寬，不藉main或其他API繞過保存條件。
+
+公司PR42／43的舊管理者實際無外部副作用確認確實存在，可沿用有效未變部分；Cursor queued/null原基線已存在。新觀測Render metadata只要求確認其受影響事件scope，不推定已部署／付費，也不將全庫舊證據推翻。Render連線尚需指定既有workspace才能查其服務／Preview／Workflow綁定。三工程庫則仍缺實際Webhook、Apps／Agent、外部部署／DB及費用事件facts；403、來源README、0runs或Push授權不補認PASS。沿用原補件清單，按逐庫／Push與PR事件分判，條件成立即保存，不強制四庫同步。
+
+本候選編寫時四庫未Push／PR，遠端URL不存在，未冒稱已保存；實際結果須以固定最終Head／Tree的遠端讀回為準。正式QA／Security仍NOT_RUN，未恢復C／106例外；三程式庫DEV未合併，公司B級文件不自行合併main。Issue99只更新同工單候選，不冒稱遠端已同步。所有Release／Tag／Registry／套件／部署／採購／歷史改寫均未執行，新增現金NT$0。

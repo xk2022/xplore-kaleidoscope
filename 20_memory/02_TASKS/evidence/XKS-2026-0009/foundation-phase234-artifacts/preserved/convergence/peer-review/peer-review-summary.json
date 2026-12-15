@@ -1,0 +1,62 @@
+{
+  "kind": "D05–D08 technical peer evidence index, not formalGate2 or a parallel report/Master",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:40:11.918944+00:00",
+  "sourceScope": {
+    "core": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+    "identity": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+    "admin": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+    "companyEntryBaseline": "39b9c27f3d3976596d946bbcf5871c5ac9413788"
+  },
+  "entries": [
+    {
+      "path": "/workspace/phase234-convergence/peer-review/fixed-entry-baseline.json",
+      "sha256": "3834a4e811b8fb348595fc861ede2c85b9e88353a83437699b66ecb0b6e48bcb"
+    },
+    {
+      "path": "/workspace/phase234-convergence/peer-review/classification-initial-inspection.json",
+      "sha256": "9ec0e7853ac867b07dde3b64d6e78155d6ebab4aa4a37b58ea303810e9511aa9"
+    },
+    {
+      "path": "/workspace/phase234-convergence/peer-review/classification-fixed-recheck.json",
+      "sha256": "c6c464843c316b4d0e6bea40c154b3d972a5c4a2ecf6271ee4ede287f1b8cbf9"
+    },
+    {
+      "path": "/workspace/phase234-convergence/peer-review/identity-first-adapter-failure-acknowledgement.json",
+      "sha256": "4e4e341e87ee1cb75a3f2a023febe6fe35c669b058ccb82668e394768f3eef2e"
+    },
+    {
+      "path": "/workspace/phase234-convergence/peer-review/identity-fixed-adapter-inspection.json",
+      "sha256": "abc99c629001fa8c3b44ba9874a8cf720e14369f96ac8014819124b98427dc00"
+    },
+    {
+      "path": "/workspace/phase234-convergence/peer-review/fresh-runtime-harness-inspection.json",
+      "sha256": "4e7cfd13b63fe2bee6c8c10a6b2853f5eeae0a15ac6bcbf74c9dcec4533f6b32"
+    },
+    {
+      "path": "/workspace/phase234-convergence/peer-review/packaged-runtime-consumer-inspection.json",
+      "sha256": "9189b5e6b9147d0fadde6546b5513a554addb3929f3a3933d0bdd0561e6065e2"
+    }
+  ],
+  "technicalFindingStatus": {
+    "PEER-CONV-DOC-001": "CORRECTED: two invalid fixed-source line arrays; original evidence kept"
+  },
+  "authorDiscoveredFailuresRetained": [
+    "red01firstUUIDnull-data assertion",
+    "green01Springmemberparser2FAIL/1ERROR",
+    "green03newtestClockconfiginitializationERROR",
+    "Rootconsumer01NodePATHlookup0execution"
+  ],
+  "scopeOutcome": "No remaining concrete code/source defect identified in reviewed final scoped adapter; full185wasnotrun, nativeBASE12remainOPEN, noformalGate2claim.",
+  "latestTestEvidence": "Intermediatefull184 + finalaffected23 with22overlap/reused162;185uniqueIDs are a union, not a finalfull185run. PackagedRootactualADM1case/2UUIDroutes +auth3 separatelybound.",
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "sourceModified": false,
+  "remoteWrites": false,
+  "limitations": [
+    "Partial/current-host UUID mitigation only; no oldSM implementation copied, newContract/Web adopted or ABI collision cleared.",
+    "Historicalpackage validation stays scoped to previousfixedsource, not a forthcoming convergencebackup.",
+    "No companynewcandidate or recoverypackage hashes are included here, avoiding futuremutual-hashcycles."
+  ]
+}

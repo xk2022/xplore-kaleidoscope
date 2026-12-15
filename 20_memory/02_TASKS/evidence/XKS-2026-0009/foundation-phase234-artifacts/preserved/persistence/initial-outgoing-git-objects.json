@@ -1,0 +1,458 @@
+{
+  "observedUtc": "2026-12-15T08:42:28.530792+00:00",
+  "task": "XKS-2026-0009",
+  "remoteSource": "remote-ref-readback.json",
+  "rows": [
+    {
+      "repository": "xk2022/xk-base",
+      "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+      "newCommitsComparedWithAllObservedRemoteRefs": [
+        "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+        "f7d8316708397466e1ae82ec2c4b4de19cd51904"
+      ],
+      "newBlobs": [
+        {
+          "object": "f4ceea785605464ac9d15c666398242c43283fa0",
+          "objectBytes": 11,
+          "gitObjectPathHint": ".gitignore",
+          "preScreenFlags": []
+        },
+        {
+          "object": "cee119473721b496c66aa1494c99bef531975e44",
+          "objectBytes": 3153,
+          "gitObjectPathHint": "README.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "f9d9108e9ca92bc41f8e8e1e73b823d1e1003409",
+          "objectBytes": 1460,
+          "gitObjectPathHint": "backend/pom.xml",
+          "preScreenFlags": []
+        },
+        {
+          "object": "1837b01797619577081d57a1f3dc74911dde62a1",
+          "objectBytes": 327,
+          "gitObjectPathHint": "backend/xk-base-audit/src/main/java/com/xk/base/audit/AppendOnlyAuditSink.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "f1a77e78e3e257df60980c0b30779c0dde135f4e",
+          "objectBytes": 2155,
+          "gitObjectPathHint": "backend/xk-base-audit/src/main/java/com/xk/base/audit/AuditEvent.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "6832b09288f198999e2e0d5ef48ff3313c9cf0ae",
+          "objectBytes": 759,
+          "gitObjectPathHint": "backend/xk-base-audit/src/main/java/com/xk/base/audit/TransactionalAuditWriter.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "a9c26cd5ba250bc8bf1590c2f30d5dd163593026",
+          "objectBytes": 3245,
+          "gitObjectPathHint": "backend/xk-base-audit/src/test/java/com/xk/base/audit/TransactionalAuditWriterTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "d8a6a189cb8fbe7ee9dae8b48618f43deafb03ea",
+          "objectBytes": 962,
+          "gitObjectPathHint": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "a3e3f0d9f4e80ab4fa42f844cd9edf6ec90b3f5e",
+          "objectBytes": 1508,
+          "gitObjectPathHint": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyEnvelope.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "e2ce6c17c33097888056126d7ddb5f7cccacfe25",
+          "objectBytes": 1298,
+          "gitObjectPathHint": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyPage.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "55fe4f37f3a1fe09f4e95a24faf8e322a2673efa",
+          "objectBytes": 10318,
+          "gitObjectPathHint": "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/PostgresTlsPolicy.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "d56be888106d8c840e26c15b6d09e76e06981acc",
+          "objectBytes": 19813,
+          "gitObjectPathHint": "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/PostgresTlsPolicyTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "7889eb319053624093cbf84b216dc1b488e6096d",
+          "objectBytes": 498,
+          "gitObjectPathHint": "backend/xk-base-persistence/pom.xml",
+          "preScreenFlags": []
+        },
+        {
+          "object": "5c8b3bd963256c39292208ac0b7ab4a5121f8378",
+          "objectBytes": 1686,
+          "gitObjectPathHint": "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/AuditFields.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "33388b472ef0a08f14f4763ef950c874dd8d7b02",
+          "objectBytes": 464,
+          "gitObjectPathHint": "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/TransactionRequirement.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "11dc40ba54ac2668a25c13276612261400523102",
+          "objectBytes": 1796,
+          "gitObjectPathHint": "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/AuditFieldsTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "cdb4565f844d9e430173b1b01b495b68139593d2",
+          "objectBytes": 490,
+          "gitObjectPathHint": "backend/xk-base-pii/pom.xml",
+          "preScreenFlags": []
+        },
+        {
+          "object": "4667ae1a566dddcb56a68f6f8cbe5711768a521a",
+          "objectBytes": 2911,
+          "gitObjectPathHint": "backend/xk-base-pii/src/main/java/com/xk/base/pii/LogRedactor.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "d1a7c7e144beeefa9ead9ac9af70c4df903aac9e",
+          "objectBytes": 778,
+          "gitObjectPathHint": "backend/xk-base-pii/src/main/java/com/xk/base/pii/SensitiveValue.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "fa85b3a0f5e57f64c38095db3c59e458f2cf819a",
+          "objectBytes": 3373,
+          "gitObjectPathHint": "backend/xk-base-pii/src/test/java/com/xk/base/pii/LogRedactorTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "47b9518eaf63a8c424de1a8e58c0bc82267e1873",
+          "objectBytes": 495,
+          "gitObjectPathHint": "backend/xk-base-security/pom.xml",
+          "preScreenFlags": []
+        },
+        {
+          "object": "30daca6475d78682563827ecdc8fef3b61784d72",
+          "objectBytes": 2910,
+          "gitObjectPathHint": "backend/xk-base-security/src/main/java/com/xk/base/security/ClientIpResolver.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "84b1a5113308e5c9a59097036992ff66a9b4e573",
+          "objectBytes": 2519,
+          "gitObjectPathHint": "backend/xk-base-security/src/main/java/com/xk/base/security/IpLiteral.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "7bfdf2a851c54fb27ef34d5347e7b6ee5faab4bb",
+          "objectBytes": 2469,
+          "gitObjectPathHint": "backend/xk-base-security/src/test/java/com/xk/base/security/ClientIpResolverTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "b8f9d38c3e6c40e4331a5c816ffee21f5d45499c",
+          "objectBytes": 1409,
+          "gitObjectPathHint": "backend/xk-base-web/pom.xml",
+          "preScreenFlags": []
+        },
+        {
+          "object": "84279f6a1738fb19663f66f14e18dc2d639967ef",
+          "objectBytes": 577,
+          "gitObjectPathHint": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyResponseAdapter.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "95a37eadf029d1874b0bd56f75883aabc98cd283",
+          "objectBytes": 3726,
+          "gitObjectPathHint": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyWireAdapter.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "eb4d3a32abd1892a090ea265cbf09912793fac31",
+          "objectBytes": 1015,
+          "gitObjectPathHint": "backend/xk-base-web/src/main/java/com/xk/base/web/autoconfigure/LegacyWebAutoConfiguration.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "263ba7050d7ec60307a8f1fd85fcacd715cca4d6",
+          "objectBytes": 57,
+          "gitObjectPathHint": "backend/xk-base-web/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+          "preScreenFlags": []
+        },
+        {
+          "object": "c1fccb38dd4e6bed4962b040440f20040e309e4f",
+          "objectBytes": 2075,
+          "gitObjectPathHint": "backend/xk-base-web/src/test/java/com/xk/base/web/LegacyAutoConfigurationTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "2d692a0f4e3dd2060d0c89774daf0c41cabaa4ed",
+          "objectBytes": 5902,
+          "gitObjectPathHint": "backend/xk-base-web/src/test/java/com/xk/base/web/LegacyWireAdapterTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "57a9f1945897e74865a01098332ac9d88120f0f2",
+          "objectBytes": 4922,
+          "gitObjectPathHint": "backend/xk-bom/pom.xml",
+          "preScreenFlags": []
+        },
+        {
+          "object": "6445483a173278f7f9c5b56dd3359221fb0193eb",
+          "objectBytes": 4768,
+          "gitObjectPathHint": "backend/xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "972aa821f078c82bf1db8dfefe7dc0ec8404284f",
+          "objectBytes": 1120,
+          "gitObjectPathHint": "docs/CHANGELOG.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "0c9820552388e28e9ea4dfe2b9597990bb90a347",
+          "objectBytes": 3734,
+          "gitObjectPathHint": "docs/incremental-usage.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "32164d26005eb9dc62d38187df13ed684d282c0b",
+          "objectBytes": 3704,
+          "gitObjectPathHint": "scripts/check-legacy-consumer.py",
+          "preScreenFlags": []
+        },
+        {
+          "object": "950e1333cd9a594a48a993fda280c0922e75b849",
+          "objectBytes": 2801,
+          "gitObjectPathHint": "tests/consumer/CoreConsumer.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "f09cef9270889d9b4339228012efd14ca639c4b3",
+          "objectBytes": 936,
+          "gitObjectPathHint": "tests/consumer/LegacyProducer.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "4358366cda4e16903caf8f1da765e7c939198dad",
+          "objectBytes": 4121,
+          "gitObjectPathHint": "tests/contract/LegacyCoexistenceConsumer.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "3a4b79c81fb4060be63d109a769469ca24b50fd3",
+          "objectBytes": 1184,
+          "gitObjectPathHint": "tests/contract/README.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "47dddd915b7cd09afb331900c66de555bc0e23a4",
+          "objectBytes": 4288,
+          "gitObjectPathHint": "tests/contract/verify-legacy-coexistence.py",
+          "preScreenFlags": []
+        },
+        {
+          "object": "4a2755e1e821583dbe62a4e5372d37522dfa6fe0",
+          "objectBytes": 2284,
+          "gitObjectPathHint": "README.md",
+          "preScreenFlags": []
+        }
+      ],
+      "newBlobCount": 42,
+      "flags": [],
+      "localMainCurrentPaths": [
+        "AGENTS.md",
+        "README.md"
+      ],
+      "localMainContainsBackendOrFrontendSource": false,
+      "scopeLimit": "Only Git metadata and path/type/size; blob contents not read or judged. Actual content/rights/event baseline screening is separate."
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "newCommitsComparedWithAllObservedRemoteRefs": [
+        "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+        "44f49c04155aeca1f777d41e5952ce7635f41a33",
+        "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+        "0ae6fbc29d80908742dd5429481ed4b4e23522d3"
+      ],
+      "newBlobs": [
+        {
+          "object": "66960850daa530427f96d2bb32859953f333cb20",
+          "objectBytes": 8167,
+          "gitObjectPathHint": "AGENTS.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "6db28c4cf3304ed04ba7f10ba762535a7c6bff4a",
+          "objectBytes": 9837,
+          "gitObjectPathHint": "README.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "d5732b578c28cd1087ea1f4eed960e9ccab81f7f",
+          "objectBytes": 2757,
+          "gitObjectPathHint": "backend/src/main/java/com/xk/upms/config/IdentityPathBindingAdvice.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "74b0f2a1dfd99f0e8316d58c1004c8fde54d3d4a",
+          "objectBytes": 1057,
+          "gitObjectPathHint": "backend/src/main/java/com/xk/upms/config/IdentityPathBindingAutoConfiguration.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "8d291d10a485051fa1fca6ecc73aa0e88dfb67dc",
+          "objectBytes": 56,
+          "gitObjectPathHint": "backend/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+          "preScreenFlags": []
+        },
+        {
+          "object": "4d316962edc1211ba10689dbce8d70d4ea97ddc0",
+          "objectBytes": 75755,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/UpmsApiLifecycleIntegrationTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "a1689349beb56c1c237c51cc167ee00a0594d3c2",
+          "objectBytes": 4866,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/config/IdentityPathBindingAdviceTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "1e033816a783aa6bd863ea7516b9118a94150b7c",
+          "objectBytes": 8948,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/domain/identity/service/AuthTestSupport.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "d984b3a9bcd0fc48b71f4650a3a4ed77568674d1",
+          "objectBytes": 2284,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/support/LocalPostgresFixture.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "0b91cd2f5cd39a3f142fae73332bbd247b3b9872",
+          "objectBytes": 3803,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/support/LocalPostgresFixtureTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "9f78406c39866eef86967c434020b0b0080dbad6",
+          "objectBytes": 4940,
+          "gitObjectPathHint": "docs/api-and-consumers.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "2cbfe4ffa9269c36e7265f499edc6740ba3ce209",
+          "objectBytes": 5452,
+          "gitObjectPathHint": "infrastructure/postgresql/README.md",
+          "preScreenFlags": []
+        },
+        {
+          "object": "f2482952aebca92b52673aec97edef0a01c3193e",
+          "objectBytes": 9574,
+          "gitObjectPathHint": "infrastructure/postgresql/apply-schema.py",
+          "preScreenFlags": []
+        },
+        {
+          "object": "c1e0078c9557129636b60d20ea520868e12bf4a8",
+          "objectBytes": 10396,
+          "gitObjectPathHint": "infrastructure/postgresql/create-test-fixture.py",
+          "preScreenFlags": []
+        },
+        {
+          "object": "9a8d879662f8c7ebe2ade7f0d373de840fe37d6c",
+          "objectBytes": 3207,
+          "gitObjectPathHint": "infrastructure/postgresql/test_fixture_url.py",
+          "preScreenFlags": []
+        },
+        {
+          "object": "c5445fb76e94df22236079b26d7c86d0f71bc363",
+          "objectBytes": 1146,
+          "gitObjectPathHint": "backend/src/main/java/com/xk/upms/config/IdentityPathBindingAutoConfiguration.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "6eab13b7f6be1f1cc5fc5c8769813c23d39eca77",
+          "objectBytes": 73172,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/UpmsApiLifecycleIntegrationTest.java",
+          "preScreenFlags": []
+        },
+        {
+          "object": "c1725b7ffac6d80e32a1ba1da67ede49145ae39d",
+          "objectBytes": 62797,
+          "gitObjectPathHint": "backend/src/test/java/com/xk/upms/UpmsApiLifecycleIntegrationTest.java",
+          "preScreenFlags": []
+        }
+      ],
+      "newBlobCount": 18,
+      "flags": [],
+      "localMainCurrentPaths": [
+        "AGENTS.md",
+        "README.md"
+      ],
+      "localMainContainsBackendOrFrontendSource": false,
+      "scopeLimit": "Only Git metadata and path/type/size; blob contents not read or judged. Actual content/rights/event baseline screening is separate."
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "newCommitsComparedWithAllObservedRemoteRefs": [
+        "528782c0c4c55668865c969ea2d9d4a543dec1ec"
+      ],
+      "newBlobs": [
+        {
+          "object": "6c8b57a46fcbb2c2cf9fad2770f4e8661e73669d",
+          "objectBytes": 15715,
+          "gitObjectPathHint": "frontend/src/__tests__/auth-session.test.tsx",
+          "preScreenFlags": []
+        },
+        {
+          "object": "e0faa48a7d599cfdd90aa3770b3e684e9a2643aa",
+          "objectBytes": 12700,
+          "gitObjectPathHint": "frontend/src/__tests__/http-client.test.ts",
+          "preScreenFlags": []
+        },
+        {
+          "object": "ca09b66632a4e06fc5576130933ee571ce4252ff",
+          "objectBytes": 17453,
+          "gitObjectPathHint": "frontend/src/features/auth/auth-session.ts",
+          "preScreenFlags": []
+        },
+        {
+          "object": "54fd6aa7f902535757ea740c847fae0bd0cecda3",
+          "objectBytes": 7651,
+          "gitObjectPathHint": "frontend/src/lib/http-client.ts",
+          "preScreenFlags": []
+        },
+        {
+          "object": "3b11810e6c28099a4c3ca8bc9703de4b62162c03",
+          "objectBytes": 2661,
+          "gitObjectPathHint": "frontend/src/types/api.ts",
+          "preScreenFlags": []
+        }
+      ],
+      "newBlobCount": 5,
+      "flags": [],
+      "localMainCurrentPaths": [
+        "AGENTS.md",
+        "README.md"
+      ],
+      "localMainContainsBackendOrFrontendSource": false,
+      "scopeLimit": "Only Git metadata and path/type/size; blob contents not read or judged. Actual content/rights/event baseline screening is separate."
+    }
+  ],
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN"
+}

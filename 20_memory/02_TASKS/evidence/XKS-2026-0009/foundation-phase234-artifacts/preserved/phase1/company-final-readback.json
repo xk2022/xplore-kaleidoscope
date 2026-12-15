@@ -1,0 +1,236 @@
+{
+  "initialCompanyCommit": "064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227",
+  "finalObservedCompanyCommit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "finalObservedCompanyTree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+  "aheadBy": 2,
+  "changedFiles": 45,
+  "allChangesAreHistoricalEvidenceAdditions": true,
+  "changedFilesIndex": [
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/README.md",
+      "status": "added",
+      "sha": "91347a82a6fa78beaf5797735e2baf7d998697b6"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/adm-baseline.json",
+      "status": "added",
+      "sha": "7045766a9c1dfa570ac9dee52915ba40ef3cfe78"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/adm-baseline.md",
+      "status": "added",
+      "sha": "b79effd4547a43abe0f4457f49f8bf789da48ac2"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/adm-remote-evidence.json",
+      "status": "added",
+      "sha": "a8d876ef727a38fe00ae54717b32f3638eb800c9"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/base-baseline-api.json",
+      "status": "added",
+      "sha": "0800a4b99335f60071296a2030b7883c6c270b57"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/base-baseline.json",
+      "status": "added",
+      "sha": "2fb78498165dbfe46fdf904ec43a222b4fd989ea"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/base-baseline.md",
+      "status": "added",
+      "sha": "6b958844081c35744a6c197d2e2a95c466b5fab2"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/baseline-audit.md",
+      "status": "added",
+      "sha": "c5daf441e4f90273c70ad5b05706b59e298dd05b"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/catalog-candidate.json",
+      "status": "added",
+      "sha": "f10885a56a6a39fb03890f7b331eb3321d36f07a"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/catalog-coverage-crosscheck.json",
+      "status": "added",
+      "sha": "adea957bee7ec0832942ef91111df24a9ce25e72"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/catalog-fully-resolved.json",
+      "status": "added",
+      "sha": "f0932fe81d2a65a6eca5443e56d3ec44a2f3cd65"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/catalog-integrated.json",
+      "status": "added",
+      "sha": "e7db9ec67f5283265c0aac6dc7597adbf533ff4d"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/catalog-summary.md",
+      "status": "added",
+      "sha": "841ba1338ae34eb701b8485320e8629d30025e20"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/catalog-validation.json",
+      "status": "added",
+      "sha": "a15338b4680808c3089799b117c03dc670bdb235"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-assessment.json",
+      "status": "added",
+      "sha": "e4f384ab5cdf8de475ce4275912c1736cfdfd507"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-assessment.md",
+      "status": "added",
+      "sha": "fffdf68d6654e271aea24a8b2e2fcfab8e079cd7"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-bom-aligned-probes.json",
+      "status": "added",
+      "sha": "69a52dbbac774b19953f4d122a04fa5c2a0cdf6a"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-npm-metadata.json",
+      "status": "added",
+      "sha": "274d8e99360266f736968de74698341508b86a63"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-official-docs.json",
+      "status": "added",
+      "sha": "4dcc21fd2d5b7742f808bdab4650907b807729ea"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-official-metadata.json",
+      "status": "added",
+      "sha": "f5b3ba9bd1a887ef7d913999ec37204c273ba8ad"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/dependency-source-poms.json",
+      "status": "added",
+      "sha": "f0bb4f33d3387b751020532a0e5e3fd11ae69880"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-qa-catalog-validation.json",
+      "status": "added",
+      "sha": "0d51530cfdadf5f8a8c0d21af3dd4ec2a0cffb28"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-qa-comment-brain.md",
+      "status": "added",
+      "sha": "02ccfa5e67e97373e41f02e2c2abad3774fdca73"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-qa-comment-ssot.md",
+      "status": "added",
+      "sha": "8abc30c7c069cffed8a344ae3cb2237aa23ac41b"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-qa-final-validation.json",
+      "status": "added",
+      "sha": "8513cfe3043f35f94b1e7a80c9184cb0241a304e"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-qa-inputs.json",
+      "status": "added",
+      "sha": "2f114d0d0a4dfe3bd62e2c7abf9b5db30ad92dd0"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-qa-review.md",
+      "status": "added",
+      "sha": "a3d0f7feca3c4b97a10ad93c3da6a496c51dd42b"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-security-catalog-check.json",
+      "status": "added",
+      "sha": "d64971b56cbc11ff0c7e0bc60ac36718071ebc77"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-security-comment-brain.md",
+      "status": "added",
+      "sha": "439efe903d0c073d3cd0eacfcad86e859c46819b"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-security-comment-ssot.md",
+      "status": "added",
+      "sha": "590dce064bda822d4405a5706709d043d3951e14"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-security-final-scan.json",
+      "status": "added",
+      "sha": "72caba52f78348156b7f291f5c2a2e4dbcc6390c"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/extension-security-review.md",
+      "status": "added",
+      "sha": "1d480eda0f4bfb378e6f6d2ff419a8f78133e0f8"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/priority-evidence.json",
+      "status": "added",
+      "sha": "3ce308ba6b343ed588b4e3a8b0548e75fbf00e92"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/priority-evidence.md",
+      "status": "added",
+      "sha": "9b9c59e0987eb82f33ad87eb83bd9a340d1bfd0d"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/publication-audit.md",
+      "status": "added",
+      "sha": "7be75183990a6f9e3dda6ec24feb253e59fbc396"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/qa-comment-brain.md",
+      "status": "added",
+      "sha": "c04b37b684b38bf95841a3d87ba182021aa68c49"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/qa-comment-ssot.md",
+      "status": "added",
+      "sha": "6fa8615e7fc24f57825655f47cc4d3ce829f8fcb"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/qa-final-validation.json",
+      "status": "added",
+      "sha": "876f72e1bdac7fa8fb18d9b974e0a592eb7f47c6"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/qa-review.md",
+      "status": "added",
+      "sha": "96f50d4b350a7792513a9682e4fe8ba8677f55ed"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/security-fixed-scan.json",
+      "status": "added",
+      "sha": "8f88b5e81c7435be97ae4fb08caaf5bdc389a43d"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/security-review.md",
+      "status": "added",
+      "sha": "48445ef45f8a30edef618235c5d5ce217cf7eb10"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/shared-foundation-v2-complete.diff",
+      "status": "added",
+      "sha": "28d3ca08a2630a2449c36dad0fcfecfaeb4c43c1"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/upms-baseline.json",
+      "status": "added",
+      "sha": "b7e6e8867fdabfefec1dac4eb29cbf6ceeb510e6"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/files/upms-baseline.md",
+      "status": "added",
+      "sha": "51207b7ff9d550838523c7584ce3846217ffcee5"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/manifest.json",
+      "status": "added",
+      "sha": "3200a418e5c9cd5bffb1cb017f9cd9b3f27b6e95"
+    }
+  ],
+  "thisRoundRemoteWrites": false
+}

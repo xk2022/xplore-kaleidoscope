@@ -1,0 +1,87 @@
+{
+  "kind": "Support evidence for the single parent integrated engineering report, not a separate Master or formal review",
+  "reviewer": "/root/p234_peer_review",
+  "authors": [
+    "/root/p234_core",
+    "/root/p234_admin",
+    "/root/p234_identity"
+  ],
+  "completedUtc": "2026-12-15T02:40:42.601883+00:00",
+  "fixedSources": {
+    "core": {
+      "commit": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "tree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b"
+    },
+    "admin": {
+      "commit": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4"
+    },
+    "identity": {
+      "commit": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "tree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+      "previousExecutableInputCommit": "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+      "previousExecutableInputTree": "8fe36fd6e1ce328c90c90cde5bf83e7ef6709705",
+      "documentOnlyMergeParents": [
+        "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+        "87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "PEER-CORE-001",
+      "severity": "Medium",
+      "initialIssue": "Negative long page/pageSize below Integer.MIN_VALUE can wrap to positive int during legacy parsing",
+      "initialEvidence": "early-core-counterexamples.json",
+      "retestEvidence": "fixed-core-recheck.json",
+      "disposition": "RESOLVED_IN_FIXED_CORE_TECHNICAL_RECHECK"
+    },
+    {
+      "id": "PEER-CORE-002",
+      "severity": "Medium",
+      "initialIssue": "Valid Java array payload rejected by legacy success adapter",
+      "initialEvidence": "early-core-counterexamples.json",
+      "retestEvidence": "fixed-core-recheck.json",
+      "disposition": "RESOLVED_IN_FIXED_CORE_TECHNICAL_RECHECK"
+    },
+    {
+      "id": "PEER-CORE-003",
+      "severity": "Medium",
+      "initialIssue": "Canonical credential field api_key/private_key can be explicitly allowlisted and values emitted",
+      "initialEvidence": "early-log-counterexamples.json",
+      "retestEvidence": "fixed-core-recheck.json",
+      "disposition": "RESOLVED_IN_FIXED_CORE_TECHNICAL_RECHECK"
+    }
+  ],
+  "scopeResult": "Three concrete Core defects were corrected by the original author then independently rechecked at fixed source. No additional concrete defect identified in the inspected Admin/Identity deltas. Identity normal dev-document merge was separately inspected at a7583c0; only three documentation files changed, so unchanged-executable-source findings remain narrowly applicable.",
+  "boundedCoreCounterexampleChecks": 13,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "devMergeEligibility": "NOT_ASSERTED",
+  "gateOrReviewCommentPosted": false,
+  "candidateModifiedByReviewer": false,
+  "remoteWrites": false,
+  "evidenceFiles": [
+    "peer-review-initial.json",
+    "early-core-counterexamples.json",
+    "early-log-counterexamples.json",
+    "fixed-core-recheck.json",
+    "fixed-adm-inspection.json",
+    "fixed-identity-inspection.json",
+    "fixed-identity-doc-merge-inspection.json",
+    "company-candidate-crosscheck-initial.json",
+    "company-candidate-crosscheck-final.json"
+  ],
+  "limits": [
+    "This agent did not modify candidate files or supply formal QA/Security/ARCHITECT results.",
+    "Original failures are retained; technical finding closure is narrower than a whole-product security conclusion.",
+    "This evidence cannot satisfy company Gate2, remove existing holds, or authorize merge/release."
+  ],
+  "companyCandidateCrosscheck": {
+    "commit": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+    "tree": "c6e4cecb8ad6598b92284c4438b520908f48613f",
+    "initialEvidence": "company-candidate-crosscheck-initial.json",
+    "correctionEvidence": "company-candidate-crosscheck-final.json",
+    "minorWordingCorrection": "PEER-DOC-001_RESOLVED"
+  }
+}

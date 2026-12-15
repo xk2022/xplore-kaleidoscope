@@ -1,0 +1,23 @@
+{
+  "observedUtc": "2026-12-15T04:12:32.507832+00:00",
+  "method": "One read-only Cloud Browser navigation after connector settings evidence remained unavailable",
+  "url": "https://github.com/xk2022/xk-base/settings/hooks",
+  "visibleTitle": "Page not found · GitHub · GitHub",
+  "visibleState": [
+    "GitHub404 content",
+    "Sign in link in global navigation",
+    "No webhook settings content"
+  ],
+  "settingsVerified": false,
+  "existenceOfHooksAppsInferred": false,
+  "repositoryKnownPrivateFromConnector": true,
+  "result": "UNKNOWN_ACCESS_NOT_VERIFIED",
+  "otherRepositorySettingsProbed": false,
+  "loginAttempted": false,
+  "credentialsEntered": false,
+  "settingsChanged": false,
+  "permissionsExpanded": false,
+  "knownDeniedApiRetried": false,
+  "evidence": "Computer-use tool returned live AX observation; no credential or sensitive screenshot exported",
+  "limitation": "This observation cannot establish presence/absence of any integration or manager safety baseline."
+}

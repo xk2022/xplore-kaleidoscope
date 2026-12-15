@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-12-15 01:29:46 UTC",
+  "observed_main": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "tree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+  "pr": 109,
+  "merged_at": "2026-12-15T01:21:13Z",
+  "base": "064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227",
+  "head": "8f0332553c324f137a51e121bc5fb5bc6fe3b1b4",
+  "added_files": 45,
+  "archived_payload_files": 43,
+  "index_files": 2,
+  "all_changes_under": "20_memory/02_TASKS/evidence/XKS-2026-0009/workspace-2026-12-15/",
+  "source_manifest_comparisons": [
+    {
+      "path": "AGENTS.md",
+      "original_sha": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+      "end_sha": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+      "unchanged": true
+    },
+    {
+      "path": "06_engineering/development-workflow.md",
+      "original_sha": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "end_sha": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "unchanged": true
+    },
+    {
+      "path": "06_engineering/engineering-persistence.md",
+      "original_sha": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "end_sha": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "unchanged": true
+    },
+    {
+      "path": "06_engineering/shared-module-roadmap.md",
+      "original_sha": "e5e9898b6da6468ea9011e04c32703842f42f1bd",
+      "end_sha": "e5e9898b6da6468ea9011e04c32703842f42f1bd",
+      "unchanged": true
+    },
+    {
+      "path": "06_engineering/shared-module-development-standard.md",
+      "original_sha": "b34c46580817538f9a349b40a2a930b771b3139a",
+      "end_sha": "b34c46580817538f9a349b40a2a930b771b3139a",
+      "unchanged": true
+    },
+    {
+      "path": "06_engineering/shared-module-inventory.md",
+      "original_sha": "116253e76c57bcc7b28b0b536e4a7a9ce0168f28",
+      "end_sha": "116253e76c57bcc7b28b0b536e4a7a9ce0168f28",
+      "unchanged": true
+    },
+    {
+      "path": "06_engineering/shared-modules-product-plan.md",
+      "original_sha": "e0e34def1e729b13750c633b7f4cfe24f5bf5e84",
+      "end_sha": "e0e34def1e729b13750c633b7f4cfe24f5bf5e84",
+      "unchanged": true
+    },
+    {
+      "path": "10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md",
+      "original_sha": "1e85fe285e6d63f9ef8d0c8dec555c171674386e",
+      "end_sha": "1e85fe285e6d63f9ef8d0c8dec555c171674386e",
+      "unchanged": true
+    },
+    {
+      "path": "10_decisions/XK-DEC-0013-shared-modules-v2.md",
+      "original_sha": "312e8e344187d4d723bb5bcaf68594efddfce457",
+      "end_sha": "312e8e344187d4d723bb5bcaf68594efddfce457",
+      "unchanged": true
+    },
+    {
+      "path": "10_decisions/XK-DEC-0014-three-stage-product-strategy.md",
+      "original_sha": "318f4b867ad7cb4957370aa296a7867fe40afd0c",
+      "end_sha": "318f4b867ad7cb4957370aa296a7867fe40afd0c",
+      "unchanged": true
+    },
+    {
+      "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "original_sha": "273c6afcec1dddd8fb06fb985749decb187267ed",
+      "end_sha": "273c6afcec1dddd8fb06fb985749decb187267ed",
+      "unchanged": true
+    }
+  ],
+  "catalog": {
+    "path": "06_engineering/shared-capability-catalog.md",
+    "sha": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+    "card_count": 139,
+    "unique_ids": 139,
+    "unchanged": true
+  },
+  "readme_blob": "91347a82a6fa78beaf5797735e2baf7d998697b6",
+  "manifest_blob": "3200a418e5c9cd5bffb1cb017f9cd9b3f27b6e95",
+  "authority_impact": "No normative/catalog/ADR or authorization change; historical evidence only; no new formal review",
+  "this_role_remote_writes": false
+}

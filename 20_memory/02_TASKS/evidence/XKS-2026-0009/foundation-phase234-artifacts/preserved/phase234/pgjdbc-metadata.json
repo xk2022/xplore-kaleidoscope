@@ -1,0 +1,19 @@
+{
+  "observedUtc": "2026-12-15T01:53:04.765805+00:00",
+  "url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/maven-metadata.xml",
+  "latest": "42.7.15",
+  "release": "42.7.15",
+  "lastUpdated": "20261214131317",
+  "versions": [
+    "42.7.6",
+    "42.7.7",
+    "42.7.8",
+    "42.7.9",
+    "42.7.10",
+    "42.7.11",
+    "42.7.12",
+    "42.7.13",
+    "42.7.14",
+    "42.7.15"
+  ]
+}

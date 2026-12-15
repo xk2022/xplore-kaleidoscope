@@ -1,0 +1,36 @@
+from pathlib import Path
+ROOT=Path('/workspace/phase234-convergence')
+def selection():
+    selected=set(ROOT.glob('*.json'))
+    selected.discard(ROOT/'final-delivery.json')
+    selected.discard(ROOT/'recovery-validation.json')
+    for folder in ['core','identity','admin','governance','peer-review','auth-fixture','fixture-sources']:
+        selected.update((ROOT/folder).rglob('*.json'))
+    selected.add(ROOT/'identity/red-01/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml')
+    for batch in ['green-01','green-02','green-03','green-04']:
+        selected.update((ROOT/'identity'/batch/'junit').glob('TEST-*.xml'))
+    for rel in ['core/legacy-web-impact.csv','governance/d07-save-dev-release-matrix.csv',
+        'identity/green-01/failed-source.patch','identity/green-03/failed-source.patch',
+        'identity/final-di-source.patch','identity/current-driver-ScramAuthenticator-bytecode.txt',
+        'identity/pgjdbc-current-42.7-release.json','identity/pgjdbc-current-42.7.jar.sha1',
+        'identity/pgjdbc-metadata.xml','identity/scram-client-metadata.xml',
+        'fixture-sources/auth-runtime.py.template','fixture-sources/CoreCoexistenceEntrypoint.java',
+        'fixture-sources/fixed-classes.properties','admin/auth-browser-runner.py',
+        'admin/run-invalid-uuid-consumer.py','admin/invalid-uuid-consumer/invalid-uuid-consumer.test.ts',
+        'admin/invalid-uuid-consumer/vitest.config.mjs','validate-company.py',
+        'bounded-secret-check.py','recovery-selection.py']:
+        selected.add(ROOT/rel)
+    for rel in ['identity/run-red-01.py','identity/run-green-01.py','identity/run-green-02.py','identity/run-green-03.py','identity/run-green-04.py']:
+        selected.add(ROOT/rel)
+    forbidden={'node_modules','.vite','.cache','__pycache__'}
+    return sorted(path for path in selected if not forbidden.intersection(path.relative_to(ROOT).parts))
+if __name__=='__main__':
+    import importlib.util,json
+    spec=importlib.util.spec_from_file_location('bounded',ROOT/'bounded-secret-check.py')
+    mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+    selected=selection(); findings=[]
+    for p in selected:
+        assert p.is_file(),str(p)
+        found=mod.findings(p.read_bytes())
+        if found:findings.append({'source':str(p.relative_to(ROOT)),'types':found})
+    print(json.dumps({'selected':len(selected),'findings':findings},ensure_ascii=False))

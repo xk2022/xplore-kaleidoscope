@@ -1,0 +1,37 @@
+{
+  "task": "XKS-2026-0009",
+  "issue": "https://github.com/xk2022/xplore-kaleidoscope/issues/99",
+  "source": "Current direct chairman instruction in this conversation",
+  "recordedUtc": "2026-12-15T04:03:12.239281+00:00",
+  "timestampBasis": "Observation time, not exact message timestamp",
+  "decisions": {
+    "D05": "Contract／Web 暫時共存，逐步完成相容性遷移。",
+    "D06": "SCRAM HIGH 保留安全阻擋，等待官方修補並評估安全替代方案。",
+    "D07": "優先補齊四庫外部整合安全基線，符合條件即保存工作分支。",
+    "D08": "暫停新功能開發，僅處理既有阻擋及必要回歸。"
+  },
+  "continuedDecisions": [
+    "D01",
+    "D02",
+    "D03",
+    "D04"
+  ],
+  "allowed": "Actual existing blocker classification and necessary nonbreaking fixes/adapters/regressions; safe per-repository branch persistence only when event-side-effect evidence is effective; conditional DEV under all existing gates",
+  "notAuthorized": [
+    "Final company-main merge",
+    "Platform setting changes / new credentials or permissions",
+    "Breaking contract or major dependency architecture substitution without separate decision",
+    "New capabilities/modules/repos or rename/GoldenPath/release/tag/registry/deploy/procure",
+    "Restoring old review tool exceptions or fabricating formal role PASS",
+    "SEC104 closure / historical303 attestation / risk acceptance"
+  ],
+  "notEvidenceOfExternalSettings": true,
+  "notFinalHeadApproval": true,
+  "formalRolePolicyUnchanged": true,
+  "engineeringBaselines": {
+    "core": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+    "identity": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+    "admin": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+    "company": "39b9c27f3d3976596d946bbcf5871c5ac9413788"
+  }
+}

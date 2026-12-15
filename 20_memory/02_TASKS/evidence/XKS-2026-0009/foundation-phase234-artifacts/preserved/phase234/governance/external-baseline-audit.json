@@ -1,0 +1,588 @@
+{
+  "task": "XKS-2026-0009 / Foundation V2 Phase2-4",
+  "kind": "Read-only technical governance evidence, not a formal QA/Security report or platform compensation PASS",
+  "observedUtc": "2026-12-15 01:51:04 UTC",
+  "companyCommit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "authority": {
+    "id": "XK-DOC-0046",
+    "blob": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+    "section": "3.1",
+    "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#31-逐-repository-一次性遠端安全管理基線",
+    "essentialRule": "Reuse confirmed, unchanged and valid per-repository evidence; 403 is not proof of no integrations. Unverified categories remain UNKNOWN/INTEGRATION_NOT_VERIFIED. Identify concrete event-specific persistence blockers and authorized minimal alternatives; do not stop unrelated safe local engineering."
+  },
+  "repositories": [
+    {
+      "repository": "xk2022/xk-base",
+      "repositoryId": 1478104529,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "reportedUserPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "permissionsLimit": "Repository-level reported permissions do not establish this connector's administration API scopes; observed protection APIs return 403.",
+      "deleteBranchOnMerge": false,
+      "fixedEngineeringRef": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "workflowSource": {
+        "path": ".github/workflows/.gitkeep",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/.github/workflows/.gitkeep",
+        "nativeSourceConclusion": "The fixed engineering tree contains only .github/workflows/.gitkeep and no executable workflow.",
+        "limits": "Source inspection is not proof that Webhooks/Apps/external Agent/DB/preview/billing side effects are disabled; no actual CI was triggered."
+      },
+      "branchFlags": [
+        {
+          "name": "dev",
+          "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+          "protected": false
+        },
+        {
+          "name": "release/dev",
+          "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+          "protected": false
+        }
+      ],
+      "liveReadOnlyEvidence": [
+        {
+          "repo": "xk-base",
+          "path": "branches",
+          "url": "https://api.github.com/repos/xk2022/xk-base/branches",
+          "isError": false,
+          "count": 16
+        },
+        {
+          "repo": "xk-base",
+          "path": "actions/workflows",
+          "url": "https://api.github.com/repos/xk2022/xk-base/actions/workflows",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xk-base",
+          "path": "actions/runs?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xk-base/actions/runs?per_page=1",
+          "isError": false,
+          "total_count": 0,
+          "runs": []
+        },
+        {
+          "repo": "xk-base",
+          "path": "rulesets",
+          "url": "https://api.github.com/repos/xk2022/xk-base/rulesets",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-base",
+          "path": "branches/main/protection",
+          "url": "https://api.github.com/repos/xk2022/xk-base/branches/main/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-base",
+          "path": "branches/dev/protection",
+          "url": "https://api.github.com/repos/xk2022/xk-base/branches/dev/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-base",
+          "path": "hooks",
+          "url": "https://api.github.com/repos/xk2022/xk-base/hooks",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xk-base",
+          "path": "deployments?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xk-base/deployments?per_page=1",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        }
+      ],
+      "baselineAssessment": {
+        "registeredCompleteDoc0046Section31Baseline": "NOT_ESTABLISHED_FROM_REVIEWED_EVIDENCE",
+        "reusableFacts": "Fixed source workflow facts and historical limited source-preservation records may be reused only for their proven scope while unchanged.",
+        "historicalRecord": "README/AGENTS INFRA-002 ALIGN COMPLETED is limited source/branch alignment; it does not attest all section3.1 external settings.",
+        "historicalZeroRunsReusableAsCurrent": "Current latest run collection still reports zero, but that is not absence-of-integrations proof.",
+        "unknowns": [
+          "Webhooks events/filters/active state",
+          "Installed GitHub Apps and external PR Agent/Autofix",
+          "External deployment/ref trigger filters",
+          "Automatic DB branch/Migration/Preview",
+          "Billing/overage safeguards",
+          "Native main/dev protection details and required status checks"
+        ],
+        "expiryAndScope": "No complete administrator registration with applicable refs/events, validity/expiry and all required external categories was found in the reviewed sources; no expiry is invented."
+      },
+      "managementEvidenceNeeded": [
+        "A repository administrator's non-secret record of applicable feat/fix/doc push and PR-to-dev events, settings, manager/source/time, validity and change conditions across section3.1 categories.",
+        "Native Branch Protection/Rulesets/required-checks export or redacted screenshots, including applicable branch patterns and check contexts/App/strict/bypass where present.",
+        "Record whether any App/Agent/preview/database/deployment or billing action watches the relevant events; redact credential values, hook URLs with secrets, and customer data."
+      ],
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xk-base/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-base/settings/rules",
+        "actions": "https://github.com/xk2022/xk-base/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-base/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-base/settings/installations"
+      }
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "repositoryId": 1478104996,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "reportedUserPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "permissionsLimit": "Repository-level reported permissions do not establish this connector's administration API scopes; observed protection APIs return 403.",
+      "deleteBranchOnMerge": false,
+      "fixedEngineeringRef": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "workflowSource": {
+        "path": ".github/workflows/ci.yml",
+        "blob": "ea66f952f8734a5ae22ad8a33578a868c3ace1a3",
+        "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/.github/workflows/ci.yml",
+        "nativeSourceConclusion": "The fixed YAML only declares pull_request against release/dev and release/prod; no push/schedule/workflow_dispatch/pull_request_target/workflow_run trigger. A PR into dev or an ordinary branch push does not satisfy these YAML triggers.",
+        "limits": "Source inspection is not proof that Webhooks/Apps/external Agent/DB/preview/billing side effects are disabled; no actual CI was triggered."
+      },
+      "branchFlags": [
+        {
+          "name": "dev",
+          "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+          "protected": false
+        },
+        {
+          "name": "release/dev",
+          "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+          "protected": false
+        }
+      ],
+      "liveReadOnlyEvidence": [
+        {
+          "repo": "xk-upms",
+          "path": "branches",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/branches",
+          "isError": false,
+          "count": 10
+        },
+        {
+          "repo": "xk-upms",
+          "path": "actions/workflows",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/actions/workflows",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xk-upms",
+          "path": "actions/runs?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/actions/runs?per_page=1",
+          "isError": false,
+          "total_count": 1,
+          "runs": [
+            {
+              "id": 47729959663,
+              "event": "push",
+              "head_sha": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+              "status": "completed",
+              "conclusion": "failure"
+            }
+          ]
+        },
+        {
+          "repo": "xk-upms",
+          "path": "rulesets",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/rulesets",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-upms",
+          "path": "branches/main/protection",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/branches/main/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-upms",
+          "path": "branches/dev/protection",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/branches/dev/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-upms",
+          "path": "hooks",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/hooks",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xk-upms",
+          "path": "deployments?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xk-upms/deployments?per_page=1",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        }
+      ],
+      "baselineAssessment": {
+        "registeredCompleteDoc0046Section31Baseline": "NOT_ESTABLISHED_FROM_REVIEWED_EVIDENCE",
+        "reusableFacts": "Fixed source workflow facts and historical limited source-preservation records may be reused only for their proven scope while unchanged.",
+        "historicalRecord": "docs/preservation/README.md and trigger-and-binding-read.json record 2026-12-05 sources; hooks/deployments were 403 UNVERIFIED, not a complete safety baseline.",
+        "historicalZeroRunsReusableAsCurrent": "NO: current native run count is one historical failure on push. Never reuse historical zero as current or CI PASS.",
+        "unknowns": [
+          "Webhooks events/filters/active state",
+          "Installed GitHub Apps and external PR Agent/Autofix",
+          "External deployment/ref trigger filters",
+          "Automatic DB branch/Migration/Preview",
+          "Billing/overage safeguards",
+          "Native main/dev protection details and required status checks"
+        ],
+        "expiryAndScope": "No complete administrator registration with applicable refs/events, validity/expiry and all required external categories was found in the reviewed sources; no expiry is invented."
+      },
+      "managementEvidenceNeeded": [
+        "A repository administrator's non-secret record of applicable feat/fix/doc push and PR-to-dev events, settings, manager/source/time, validity and change conditions across section3.1 categories.",
+        "Native Branch Protection/Rulesets/required-checks export or redacted screenshots, including applicable branch patterns and check contexts/App/strict/bypass where present.",
+        "Record whether any App/Agent/preview/database/deployment or billing action watches the relevant events; redact credential values, hook URLs with secrets, and customer data."
+      ],
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xk-upms/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-upms/settings/rules",
+        "actions": "https://github.com/xk2022/xk-upms/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-upms/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-upms/settings/installations"
+      }
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "repositoryId": 1478105432,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "reportedUserPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "permissionsLimit": "Repository-level reported permissions do not establish this connector's administration API scopes; observed protection APIs return 403.",
+      "deleteBranchOnMerge": false,
+      "fixedEngineeringRef": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "workflowSource": {
+        "path": ".github/workflows/ci.yml",
+        "blob": "64b168ede7d72e42191ad15d200f05b2daec5ad6",
+        "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/.github/workflows/ci.yml",
+        "nativeSourceConclusion": "The fixed YAML only declares pull_request against release/dev and release/prod; no push/schedule/workflow_dispatch/pull_request_target/workflow_run trigger. A PR into dev or an ordinary branch push does not satisfy these YAML triggers.",
+        "limits": "Source inspection is not proof that Webhooks/Apps/external Agent/DB/preview/billing side effects are disabled; no actual CI was triggered."
+      },
+      "branchFlags": [
+        {
+          "name": "dev",
+          "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+          "protected": false
+        },
+        {
+          "name": "release/dev",
+          "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+          "protected": false
+        }
+      ],
+      "liveReadOnlyEvidence": [
+        {
+          "repo": "xk-adm",
+          "path": "branches",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/branches",
+          "isError": false,
+          "count": 9
+        },
+        {
+          "repo": "xk-adm",
+          "path": "actions/workflows",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/actions/workflows",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xk-adm",
+          "path": "actions/runs?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/actions/runs?per_page=1",
+          "isError": false,
+          "total_count": 0,
+          "runs": []
+        },
+        {
+          "repo": "xk-adm",
+          "path": "rulesets",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/rulesets",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-adm",
+          "path": "branches/main/protection",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/branches/main/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-adm",
+          "path": "branches/dev/protection",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/branches/dev/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xk-adm",
+          "path": "hooks",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/hooks",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xk-adm",
+          "path": "deployments?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xk-adm/deployments?per_page=1",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        }
+      ],
+      "baselineAssessment": {
+        "registeredCompleteDoc0046Section31Baseline": "NOT_ESTABLISHED_FROM_REVIEWED_EVIDENCE",
+        "reusableFacts": "Fixed source workflow facts and historical limited source-preservation records may be reused only for their proven scope while unchanged.",
+        "historicalRecord": "docs/preservation/README.md and trigger-and-binding-read.json record 2026-12-05 sources; hooks/deployments were 403 UNVERIFIED, not a complete safety baseline.",
+        "historicalZeroRunsReusableAsCurrent": "Current latest run collection still reports zero, but that is not absence-of-integrations proof.",
+        "unknowns": [
+          "Webhooks events/filters/active state",
+          "Installed GitHub Apps and external PR Agent/Autofix",
+          "External deployment/ref trigger filters",
+          "Automatic DB branch/Migration/Preview",
+          "Billing/overage safeguards",
+          "Native main/dev protection details and required status checks"
+        ],
+        "expiryAndScope": "No complete administrator registration with applicable refs/events, validity/expiry and all required external categories was found in the reviewed sources; no expiry is invented."
+      },
+      "managementEvidenceNeeded": [
+        "A repository administrator's non-secret record of applicable feat/fix/doc push and PR-to-dev events, settings, manager/source/time, validity and change conditions across section3.1 categories.",
+        "Native Branch Protection/Rulesets/required-checks export or redacted screenshots, including applicable branch patterns and check contexts/App/strict/bypass where present.",
+        "Record whether any App/Agent/preview/database/deployment or billing action watches the relevant events; redact credential values, hook URLs with secrets, and customer data."
+      ],
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xk-adm/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-adm/settings/rules",
+        "actions": "https://github.com/xk2022/xk-adm/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-adm/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-adm/settings/installations"
+      }
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "repositoryId": 1431260636,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "reportedUserPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "permissionsLimit": "Repository metadata admin/push is not proof that the integration can read administrative settings; actual protection APIs return 403.",
+      "deleteBranchOnMerge": false,
+      "fixedDocumentRef": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "fixedDocumentTree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+      "workflowSource": {
+        "path": ".github/workflows/**",
+        "blob": null,
+        "tree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+        "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/git/trees/7753f87504edbc6d2144185f21f23e4fb83d10b5?recursive=1",
+        "recursiveTreeTruncated": false,
+        "nativeSourceConclusion": "The entire fixed main tree has no .github path or executable workflow, so no source workflow is declared at that ref.",
+        "limits": "This does not prove Actions is disabled or that external Apps/Agents/deployments/database previews cannot respond to doc branch pushes or PRs."
+      },
+      "applicableEvents": [
+        "Push to doc/XKS-2026-0009-foundation-phase234",
+        "PR from that doc branch to main",
+        "No main merge authorized this round"
+      ],
+      "liveReadOnlyEvidence": [
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "branches/main/protection",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/branches/main/protection",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "rulesets",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/rulesets",
+          "isError": true,
+          "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "actions/runs?head_sha=7753f87504edbc6d2144185f21f23e4fb83d10b5&per_page=100",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/actions/runs?head_sha=7753f87504edbc6d2144185f21f23e4fb83d10b5&per_page=100",
+          "isError": false,
+          "total_count": 0,
+          "runs": []
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-suites",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-suites",
+          "isError": false,
+          "total_count": 2,
+          "suites": [
+            {
+              "id": 133640942868,
+              "app": "render",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+              "created_at": "2026-12-15T01:21:15Z",
+              "updated_at": "2026-12-15T01:21:15Z",
+              "latest_check_runs_count": 0
+            },
+            {
+              "id": 133640943290,
+              "app": "cursor",
+              "status": "queued",
+              "conclusion": null,
+              "head_sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+              "created_at": "2026-12-15T01:21:15Z",
+              "updated_at": "2026-12-15T01:21:15Z",
+              "latest_check_runs_count": 0
+            }
+          ]
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-runs",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-runs",
+          "isError": false,
+          "total_count": 0,
+          "check_runs": []
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/status",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/status",
+          "isError": false,
+          "total_count": 0,
+          "combinedStatus": {
+            "state": "pending",
+            "total_count": 0,
+            "statuses": []
+          }
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "hooks",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/hooks",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        },
+        {
+          "repo": "xplore-kaleidoscope",
+          "path": "deployments?per_page=1",
+          "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/deployments?per_page=1",
+          "isError": true,
+          "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+        }
+      ],
+      "historicalManagementCommentEvidence": [
+        {
+          "id": 7718411073,
+          "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718411073",
+          "createdAt": "2026-12-15T00:13:38Z",
+          "updatedAt": "2026-12-15T00:13:38Z"
+        },
+        {
+          "id": 7718614184,
+          "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718614184",
+          "createdAt": "2026-12-15T00:23:07Z",
+          "updatedAt": "2026-12-15T00:23:07Z"
+        },
+        {
+          "id": 7718826557,
+          "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718826557",
+          "createdAt": "2026-12-15T00:33:19Z",
+          "updatedAt": "2026-12-15T00:33:19Z"
+        }
+      ],
+      "historicalManualEvidenceAssessment": {
+        "comment7718411073": "Administrator's 2026-12-15 08:04 screenshot/settings statements were transcribed; original image attachments/source mapping and full applicable Required Checks were not independently verified. Actions enabled/all actions allowed and no workflow tree do not establish all external integrations disabled.",
+        "comment7718614184": "Registered a PR106-only application of existing section1.1 thirteen platform-protection controls and separate seven-day narrowly scoped reviewer exception. Repository main/PR106/four-file repair, Head609a0ab9a041900c0b0baad5f3d607bf0973f69c, window2026-12-15T00:21:01Z to 2026-12-22T00:21:01Z with earlier termination on completion/revocation/scope or version change. It explicitly did not register COMPENSATING_CONTROL_PASS or final merge approval.",
+        "comment7718826557": "Formal QA PASS and Security FAIL belonged only to exact PR106 Head609a0ab9a041900c0b0baad5f3d607bf0973f69c. Required Checks/platform original evidence remained UNKNOWN; SEC106-PLATFORM-001 OPEN. Actual reviewer exception use ended no later than2026-12-15T00:30:18Z. The separately scoped platform record did not become a completed compensating-control PASS.",
+        "reuseBoundary": "Underlying dated factual statements may be referenced with their evidence limits if still applicable, but no original screenshots or change attestation were supplied in this read-only audit. PR106's section1.1 finite compensation is not a repository-wide section3.1 external-side-effect baseline and does not authorize new doc branch push/PR or revive reviewer exceptions."
+      },
+      "baselineAssessment": {
+        "registeredCompleteDoc0046Section31Baseline": "NOT_ESTABLISHED_FROM_REVIEWED_EVIDENCE",
+        "reusableFacts": "Fixed current tree contains no workflow; dated PR106 statements and direct 403 responses remain historical evidence only in their proven scope.",
+        "nativeProtectionAndRequiredChecks": "UNKNOWN; integration403 and private-plan Rulesets403 do not prove no check is required.",
+        "externalSideEffects": "UNKNOWN. Current main exposes two queued/null check-suite metadata entries for Render and Cursor; zero check-runs/statuses/Actions runs do not prove no external integrations or side effects.",
+        "expiryAndScope": "No new expiration or scope extension is created. PR106 platform compensation is limited to its registered version/scope and remains unverified; its seven-day date cannot be borrowed by the new document candidate."
+      },
+      "managementEvidenceNeeded": [
+        "The existing valid per-repository section3.1 evidence chain requested by the coordinating root, if one exists: manager/source/time, exact doc push/PR-to-main events, settings, validity/change conditions, and no unauthorized CI/CD/Agent/database/paid side effects.",
+        "Non-sensitive original screenshot/export index and current administrator attestation for relevant Actions/Webhook/App/Agent/Preview/deployment/database/billing event filters; do not upload secrets, private hook URLs, payment data or customer fields.",
+        "Complete native protection/Rulesets/Required Checks applicability evidence for main, including actual contexts/App/strict/bypass where present; if none, establish that by the complete applicable settings rather than zero observed checks."
+      ],
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xplore-kaleidoscope/settings/branches",
+        "rulesets": "https://github.com/xk2022/xplore-kaleidoscope/settings/rules",
+        "actions": "https://github.com/xk2022/xplore-kaleidoscope/settings/actions",
+        "webhooks": "https://github.com/xk2022/xplore-kaleidoscope/settings/hooks",
+        "apps": "https://github.com/xk2022/xplore-kaleidoscope/settings/installations"
+      },
+      "evidenceMeaning": "UNKNOWN is missing evidence, not a finding that paid activity, deployment or a harmful integration occurred. No new user question or remote write was sent by this audit."
+    }
+  ],
+  "upmsHistoricalPushRun": {
+    "id": 47729959663,
+    "url": "https://github.com/xk2022/xk-upms/actions/runs/47729959663",
+    "event": "push",
+    "headBranch": "doc/SM-005E-upms-official-check",
+    "headSha": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+    "path": ".github/workflows/ci.yml",
+    "createdAt": "2026-12-07T01:35:02Z",
+    "conclusion": "failure",
+    "currentRunOrCIPass": false
+  },
+  "actionAssessment": {
+    "localEngineering": "Can continue under D01-D04 without waiting for unrelated external publication evidence.",
+    "currentWorkflowOnly": "Current fixed YAML does not request CI for the planned ordinary pushes/PRs to dev. Retain exact blob and verify unchanged at candidate head.",
+    "remotePersistence": "Do not mark the whole per-repository safety baseline PASS from these partial facts. Before a dependent push/PR, the coordinating GM must establish the missing applicable event-side-effect controls or identify an already authorized safe alternative. Unknown is not a finding that an integration exists, and is not proof that it is disabled.",
+    "devMerge": "Requires its separate exact Base/Head/candidate-tree local gates, conforming independent review and no applicable integration/security blocker; this audit does not authorize merge.",
+    "prohibited": "No settings changes, force push, branch deletion, CI triggering/retry, native Checks/Statuses or false formal reviewer results.",
+    "noRemoteWrites": true,
+    "noCredentialsOrWebhookValuesSaved": true,
+    "formalReviewPerformed": false
+  },
+  "supplementObservedUtc": "2026-12-15 01:54:17 UTC",
+  "scopeSupplement": "Includes corporate documentation repository safety baseline and PR106 finite-compensation applicability; no new permission request or remote write."
+}

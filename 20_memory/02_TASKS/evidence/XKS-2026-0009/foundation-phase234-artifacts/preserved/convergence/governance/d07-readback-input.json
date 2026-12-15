@@ -1,0 +1,394 @@
+{
+  "observedUtc": "2026-12-15 04:04:15 UTC",
+  "companyMain": {
+    "sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+  },
+  "brainMain": {
+    "sha": "3aaa89181347a59e90df83c40074af53b1327930",
+    "tree": "d687fac9b3dd083fdce524ab958453b0819f9028"
+  },
+  "remoteRefs": {
+    "xk-base": {
+      "dev": {
+        "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6"
+      },
+      "main": {
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "tree": "066d731d51b3da66b23a3a080d71c50103090cc1"
+      }
+    },
+    "xk-upms": {
+      "dev": {
+        "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+        "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222"
+      },
+      "main": {
+        "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+        "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88"
+      }
+    },
+    "xk-adm": {
+      "dev": {
+        "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+        "tree": "45239c22f47b72acd2e58743f83047f75ada7689"
+      },
+      "main": {
+        "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+        "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529"
+      }
+    }
+  },
+  "repositoryMetadata": {
+    "xplore-kaleidoscope": {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "id": 1431260636,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "ownerLogin": "xk2022",
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "xk-base": {
+      "repository": "xk2022/xk-base",
+      "id": 1478104529,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "ownerLogin": "xk2022",
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "xk-upms": {
+      "repository": "xk2022/xk-upms",
+      "id": 1478104996,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "ownerLogin": "xk2022",
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    "xk-adm": {
+      "repository": "xk2022/xk-adm",
+      "id": 1478105432,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "ownerLogin": "xk2022",
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    }
+  },
+  "policyIndex": [
+    {
+      "path": "AGENTS.md",
+      "blob": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/AGENTS.md"
+    },
+    {
+      "path": "06_engineering/development-workflow.md",
+      "blob": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md"
+    },
+    {
+      "path": "06_engineering/engineering-persistence.md",
+      "blob": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/QA_AGENT.md",
+      "blob": "07840efc008d0324acc73c5323cef787a9975c6a",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/QA_AGENT.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+      "blob": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/SECURITY_AGENT.md"
+    },
+    {
+      "path": "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "blob": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md"
+    },
+    {
+      "path": "brain-README.md",
+      "blob": "00567ff0f31ce7811e378841f4d292e7040e5e41",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/README.md"
+    }
+  ],
+  "issue99": {
+    "number": 99,
+    "state": "open",
+    "updatedAt": "2026-12-15T01:23:10Z",
+    "commentCount": 11,
+    "labels": [
+      "卡關",
+      "專案主追蹤"
+    ],
+    "commentIndex": [
+      {
+        "id": 7703702533,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7703702533",
+        "createdAt": "2026-12-14T15:12:32Z",
+        "updatedAt": "2026-12-14T15:12:32Z",
+        "bodyCharacters": 866
+      },
+      {
+        "id": 7705085894,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705085894",
+        "createdAt": "2026-12-14T15:57:38Z",
+        "updatedAt": "2026-12-14T15:57:38Z",
+        "bodyCharacters": 1127
+      },
+      {
+        "id": 7705884973,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705884973",
+        "createdAt": "2026-12-14T16:21:27Z",
+        "updatedAt": "2026-12-14T16:21:27Z",
+        "bodyCharacters": 960
+      },
+      {
+        "id": 7707000851,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7707000851",
+        "createdAt": "2026-12-14T16:58:57Z",
+        "updatedAt": "2026-12-14T16:58:57Z",
+        "bodyCharacters": 1578
+      },
+      {
+        "id": 7716411255,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7716411255",
+        "createdAt": "2026-12-14T22:44:34Z",
+        "updatedAt": "2026-12-14T22:44:34Z",
+        "bodyCharacters": 1395
+      },
+      {
+        "id": 7717645869,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7717645869",
+        "createdAt": "2026-12-14T23:38:32Z",
+        "updatedAt": "2026-12-14T23:38:32Z",
+        "bodyCharacters": 1612
+      },
+      {
+        "id": 7718117791,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718117791",
+        "createdAt": "2026-12-15T00:00:22Z",
+        "updatedAt": "2026-12-15T00:00:22Z",
+        "bodyCharacters": 1531
+      },
+      {
+        "id": 7718428132,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718428132",
+        "createdAt": "2026-12-15T00:14:25Z",
+        "updatedAt": "2026-12-15T00:14:25Z",
+        "bodyCharacters": 2032
+      },
+      {
+        "id": 7718844960,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718844960",
+        "createdAt": "2026-12-15T00:34:12Z",
+        "updatedAt": "2026-12-15T00:34:12Z",
+        "bodyCharacters": 2687
+      },
+      {
+        "id": 7719533803,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719533803",
+        "createdAt": "2026-12-15T01:07:29Z",
+        "updatedAt": "2026-12-15T01:07:29Z",
+        "bodyCharacters": 3066
+      },
+      {
+        "id": 7719851985,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719851985",
+        "createdAt": "2026-12-15T01:23:10Z",
+        "updatedAt": "2026-12-15T01:23:10Z",
+        "bodyCharacters": 1173
+      }
+    ]
+  },
+  "recentApplicablePrs": {
+    "xplore-kaleidoscope": [
+      {
+        "number": 109,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/109",
+        "head": "8f0332553c324f137a51e121bc5fb5bc6fe3b1b4",
+        "headRef": "doc/XKS-2026-0009-workspace-preservation-20261215",
+        "base": "064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227",
+        "state": "closed",
+        "updatedAt": "2026-12-15T01:21:14Z"
+      },
+      {
+        "number": 104,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/104",
+        "head": "3575d42dd19a546dff08a8d34d5c4021df358bdc",
+        "headRef": "doc/XKS-2026-0009-three-stage-product-strategy",
+        "base": "1c4bebf487f8009740693c71a5ac8d3dd2e9bf4a",
+        "state": "closed",
+        "updatedAt": "2026-12-15T01:08:29Z"
+      },
+      {
+        "number": 105,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/105",
+        "head": "5ddbad416c532513c452b44611a8c1538b537746",
+        "headRef": "doc/XKS-2026-0009-document-review-governance",
+        "base": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+        "state": "closed",
+        "updatedAt": "2026-12-15T01:08:06Z"
+      },
+      {
+        "number": 106,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106",
+        "head": "609a0ab9a041900c0b0baad5f3d607bf0973f69c",
+        "headRef": "doc/XKS-2026-0009-sec104-001-redaction",
+        "base": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+        "state": "closed",
+        "updatedAt": "2026-12-15T01:07:50Z"
+      },
+      {
+        "number": 103,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/103",
+        "head": "70b580090ef21a49b9b569c19afd51f67e3cc9a0",
+        "headRef": "doc/XKS-2026-0009-shared-modules-v2",
+        "base": "63c8584a6e0133a313a72ffe245a948fad693b01",
+        "state": "closed",
+        "updatedAt": "2026-12-15T01:05:14Z"
+      }
+    ],
+    "xk-base": [
+      {
+        "number": 8,
+        "url": "https://github.com/xk2022/xk-base/pull/8",
+        "head": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+        "headRef": "feat/xk-base-w1-a-bom-contract",
+        "base": "3452e51c884e6d75eaf39c21080736a4181ae110",
+        "state": "closed",
+        "updatedAt": "2026-12-13T14:35:46Z"
+      },
+      {
+        "number": 7,
+        "url": "https://github.com/xk2022/xk-base/pull/7",
+        "head": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+        "headRef": "feat/xk-base-g0-adr-skeleton",
+        "base": "fb0245e197182f3fa04fa5f45493649b7081ae06",
+        "state": "closed",
+        "updatedAt": "2026-12-13T14:22:30Z"
+      },
+      {
+        "number": 6,
+        "url": "https://github.com/xk2022/xk-base/pull/6",
+        "head": "64bf2dcbd4c85f0f66f590be062d1c400084534a",
+        "headRef": "chore/remove-legacy-dev-tree",
+        "base": "a4942a25de418eab2689efae58026302089deac2",
+        "state": "closed",
+        "updatedAt": "2026-12-13T14:17:52Z"
+      },
+      {
+        "number": 5,
+        "url": "https://github.com/xk2022/xk-base/pull/5",
+        "head": "3ba2923b561361a4458b13a086977b658f679746",
+        "headRef": "feat/XK-BASE-OPT-004-engineering-quality",
+        "base": "b011f0f7217e8c28b3de62b376befa04c839f4f6",
+        "state": "closed",
+        "updatedAt": "2026-12-08T02:33:15Z"
+      },
+      {
+        "number": 4,
+        "url": "https://github.com/xk2022/xk-base/pull/4",
+        "head": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+        "headRef": "feat/XK-BASE-OPT-003-contract-compatibility",
+        "base": "7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02",
+        "state": "closed",
+        "updatedAt": "2026-12-08T00:24:17Z"
+      },
+      {
+        "number": 3,
+        "url": "https://github.com/xk2022/xk-base/pull/3",
+        "head": "0758bcc7059609cc8731522a317459d99fa46793",
+        "headRef": "feat/XK-BASE-OPT-002-boundary-validation",
+        "base": "0b8d7897be21133c377322e121095802c6df3f17",
+        "state": "closed",
+        "updatedAt": "2026-12-07T17:31:35Z"
+      },
+      {
+        "number": 2,
+        "url": "https://github.com/xk2022/xk-base/pull/2",
+        "head": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+        "headRef": "fix/SM-005C-base-binary-sca",
+        "base": "de8d3245025c27db480e5a9462a9a7383879bcf5",
+        "state": "closed",
+        "updatedAt": "2026-12-07T06:09:07Z"
+      },
+      {
+        "number": 1,
+        "url": "https://github.com/xk2022/xk-base/pull/1",
+        "head": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+        "headRef": "feat/SM-005A-base-dev-integration",
+        "base": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "state": "closed",
+        "updatedAt": "2026-12-07T01:37:41Z"
+      }
+    ],
+    "xk-upms": [],
+    "xk-adm": [
+      {
+        "number": 2,
+        "url": "https://github.com/xk2022/xk-adm/pull/2",
+        "head": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+        "headRef": "feat/SM-005D-adm-auth-dictionary",
+        "base": "cb64824ada05e182a7c61060745cf337fd1d1b68",
+        "state": "closed",
+        "updatedAt": "2026-12-07T06:12:26Z"
+      },
+      {
+        "number": 1,
+        "url": "https://github.com/xk2022/xk-adm/pull/1",
+        "head": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+        "headRef": "feat/SM-005B-adm-dev-integration",
+        "base": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+        "state": "closed",
+        "updatedAt": "2026-12-07T01:42:31Z"
+      }
+    ]
+  },
+  "recentPrWindow": {
+    "requestedPerRepository": 20,
+    "ordering": "updated descending, state all",
+    "scope": "Only applicable Foundation PR metadata was retained; no unrelated body was inspected or copied. No full repository scan."
+  },
+  "directTaskDecisions": {
+    "source": "Coordinating root NEW_TASK summary; not a fabricated GitHub chairman SHA approval",
+    "D05": "共存",
+    "D06": "HIGH保留",
+    "D07": "符合安全條件即Push；authorization is not a factual attestation of external settings",
+    "D08": "不新功能"
+  },
+  "deniedApiReprobes": 0,
+  "remoteWrites": false,
+  "companyDocumentsModified": false
+}

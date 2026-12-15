@@ -1,0 +1,89 @@
+from pathlib import Path
+import csv
+import datetime
+import hashlib
+import json
+import re
+import subprocess
+import yaml
+
+repo = Path('/workspace/phase234-company')
+root = Path('/workspace/phase234-stabilization')
+base = 'cd89d92ca1fd4f61b348fd07acd9c3cc963935a7'
+paths = [
+    '06_engineering/shared-module-inventory.md',
+    '06_engineering/shared-module-roadmap.md',
+    '20_memory/02_TASKS/active/XKS-2026-0009.yaml',
+    '20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json',
+    '20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web83.csv',
+    '20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web-findings.json',
+]
+
+def old(path):
+    return subprocess.check_output(['git', 'show', base + ':' + path], cwd=repo, text=True)
+
+for path in paths[:2]:
+    metadata = yaml.safe_load((repo / path).read_text().split('---', 2)[1])
+    assert metadata['kind'] == 'document' and metadata['status'] == 'confirmed'
+    assert isinstance(metadata['version'], str)
+    assert metadata['publication_status'] in ['candidate', 'candidate_update']
+
+previous = yaml.safe_load(old(paths[2]))
+current = yaml.safe_load((repo / paths[2]).read_text())
+assert all(current[key] == value for key, value in previous.items() if key != 'working_memory_summary')
+assert current['stabilization_round_2026_12_15']['working_memory_before_stabilization'] == previous['working_memory_summary']
+catalog = '06_engineering/shared-capability-catalog.md'
+assert subprocess.check_output(['git', 'rev-parse', base + ':' + catalog], cwd=repo, text=True).strip() == subprocess.check_output(['git', 'hash-object', catalog], cwd=repo, text=True).strip() == '95c9d557c18b6fa3620aec5d33204b7b7be73519'
+
+document = (repo / paths[0]).read_text()
+heading = '## Foundation V2.0｜Phase 2～4 整合增量工程報告'
+note = '\n\n> **輪次範圍**：§1～12是前輪增量固定交付，原文保留；最新穩定化與DEV準備見本報告§13，未新建平行報告。'
+assert document.count(heading) == 1 and document.count('id="foundation-v2-stabilization-20261215"') == 1
+previous_body = old(paths[0]).split('---', 2)[2].replace(heading, heading + note, 1)
+assert document.split('---', 2)[2].startswith(previous_body.rstrip())
+
+with (repo / paths[4]).open(newline='') as handle:
+    rows = list(csv.DictReader(handle))
+assert len(rows) == 83 and len({row['caseId'] for row in rows}) == 83
+source_matrix = json.loads((root / 'core/web83/web83-matrix.json').read_text())
+additional_ids = [row['caseId'] for row in source_matrix['phase4AdditionalCookieCases']]
+assert len(additional_ids) == 2 and not set(additional_ids) & {row['caseId'] for row in rows}
+findings = json.loads((repo / paths[5]).read_text())
+assert len(findings['findings']) == 12 and findings['controlSameAll85Outcomes']
+summary = json.loads((repo / paths[3]).read_text())['stabilization']
+assert summary == json.loads((root / 'stabilization-summary.json').read_text())
+assert summary['web83']['additionalCookieCaseIds'] == additional_ids
+for evidence in summary['evidenceFiles']:
+    data = (root / evidence['path']).read_bytes()
+    assert len(data) == evidence['bytes'] and hashlib.sha256(data).hexdigest() == evidence['sha256'], evidence['path']
+
+links = []
+diff = subprocess.check_output(['git', 'diff', base, '--', *paths[:2]], cwd=repo, text=True)
+for line in diff.splitlines():
+    if not line.startswith('+') or line.startswith('+++'):
+        continue
+    for label, target in re.findall(r'\[([^\]]+)\]\(([^)]+)\)', line):
+        if '://' in target:
+            continue
+        file, separator, anchor = target.partition('#')
+        destination = repo / '06_engineering' / file
+        assert destination.is_file(), target
+        if separator:
+            assert 'id="' + anchor + '"' in destination.read_text(), target
+        links.append(target)
+
+subprocess.run(['git', 'add', '--', *paths], cwd=repo, check=True)
+check = subprocess.run(['git', 'diff', '--cached', '--check'], cwd=repo, capture_output=True, text=True)
+assert check.returncode == 0, check.stdout
+result = {
+    'observedUtc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    'sourceBase': base, 'changedFiles': paths, 'formalIdsRetained': ['XK-DOC-0069', 'XK-DOC-0072'],
+    'newFormalIds': 0, 'metadataCandidateStatusRetained': True, 'singleIntegratedReport': True,
+    'previousReportBodyPreserved': True, 'historicalTaskSectionsPreserved': True,
+    'catalog139Unchanged': True, 'webCsvCaseIds': 83, 'extraCookieIdsInFixedMatrixAndSummary': 2,
+    'technicalLegacyFindings': 12, 'sourceCsvCrlfNormalizedToLf': True, 'evidenceIndexHashesChecked': len(summary['evidenceFiles']),
+    'addedLocalMarkdownLinksChecked': links, 'gitDiffCachedCheckExit': 0,
+    'formalQA': 'NOT_RUN', 'formalSecurity': 'NOT_RUN',
+}
+(root / 'company-validation.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+print(json.dumps(result, ensure_ascii=False, indent=2))

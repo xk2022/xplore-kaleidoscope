@@ -1,0 +1,51 @@
+{
+  "observedUtc": "2026-12-15T09:00:36.559097+00:00",
+  "rows": [
+    {
+      "owner": "Core",
+      "repositoryDirectory": "/workspace/phase1-baseline/repos/xk-base",
+      "sourceAnchor": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "head": "789ad58bf6b2090e5fd13ea3a5b06060540a405e",
+      "tree": "f0cdbcef7a3aeb9753dfd3e82bd26c7bd3c293ef",
+      "parent": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "branch": "feat/XKS-2026-0009-core-incremental",
+      "addedEvidenceFiles": 172,
+      "originalSourceAndTestInputsChanged": false,
+      "worktreeClean": true,
+      "remotePush": false,
+      "prUrl": null,
+      "commitSummary": "[feat/XKS-2026-0009-core-incremental 789ad58] docs(XKS-2026-0009): preserve fixed engineering evidence"
+    },
+    {
+      "owner": "Identity",
+      "repositoryDirectory": "/workspace/phase1-baseline/repos/xk-upms",
+      "sourceAnchor": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "head": "0fc58865201b1c6284db835edb447307444c16cd",
+      "tree": "7efea51e3de26873a80d2a7ace9eea78799737e5",
+      "parent": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "branch": "fix/XKS-2026-0009-identity-verification",
+      "addedEvidenceFiles": 328,
+      "originalSourceAndTestInputsChanged": false,
+      "worktreeClean": true,
+      "remotePush": false,
+      "prUrl": null,
+      "commitSummary": "[fix/XKS-2026-0009-identity-verification 0fc5886] docs(XKS-2026-0009): preserve fixed engineering evidence"
+    },
+    {
+      "owner": "Admin",
+      "repositoryDirectory": "/workspace/phase1-baseline/repos/xk-adm",
+      "sourceAnchor": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "head": "058526157075a18e0f4e2b4b0422b8af49d83d55",
+      "tree": "7eb6ee1f7c9fece352eba4d398190952f76ead71",
+      "parent": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+      "addedEvidenceFiles": 78,
+      "originalSourceAndTestInputsChanged": false,
+      "worktreeClean": true,
+      "remotePush": false,
+      "prUrl": null,
+      "commitSummary": "[fix/XKS-2026-0009-admin-contract-hardening 0585261] docs(XKS-2026-0009): preserve fixed engineering evidence"
+    }
+  ],
+  "remoteWrites": false
+}

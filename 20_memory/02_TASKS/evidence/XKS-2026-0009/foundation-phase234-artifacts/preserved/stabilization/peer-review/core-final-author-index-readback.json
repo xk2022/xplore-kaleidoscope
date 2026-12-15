@@ -1,0 +1,45 @@
+{
+  "kind": "Fixed author summary and dual-incompatible-Contract order evidence technical readback",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:10:56.321905+00:00",
+  "summarySha256": "e6b8c823c8e3ecfea0031061cc4cd9a93084538db720d95df6c021a90ccd2a05",
+  "allSummaryEvidenceHashesVerified": 19,
+  "dualOrderResults": [
+    {
+      "order": "legacy-first",
+      "consumer": "NativeContractConsumer",
+      "exitCode": 1,
+      "stdout": "",
+      "linkageError": true
+    },
+    {
+      "order": "legacy-first",
+      "consumer": "CoreBinaryProbe",
+      "exitCode": 0,
+      "stdout": "STATUS_METHOD_LINKED code=0000\n",
+      "linkageError": false
+    },
+    {
+      "order": "native-first",
+      "consumer": "NativeContractConsumer",
+      "exitCode": 0,
+      "stdout": "NATIVE_LINKED code=SUCCESS\n",
+      "linkageError": false
+    },
+    {
+      "order": "native-first",
+      "consumer": "CoreBinaryProbe",
+      "exitCode": 1,
+      "stdout": "",
+      "linkageError": true
+    }
+  ],
+  "assessment": "Two classpath orders each satisfy only the matching consumer and cause linkage failure for the other. This is an explicit negative compatibility probe, not a supported profile integration.",
+  "sourceModified": false,
+  "testsRerun": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": []
+}

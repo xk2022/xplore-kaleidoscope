@@ -1,0 +1,339 @@
+{
+  "observedUtc": "2026-12-15 02:53:04 UTC",
+  "company": {
+    "commit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+  },
+  "brain": {
+    "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+    "tree": "d687fac9b3dd083fdce524ab958453b0819f9028"
+  },
+  "issue99": {
+    "number": 99,
+    "state": "open",
+    "updated": "2026-12-15T01:23:10Z",
+    "comments": 11,
+    "labels": [
+      "卡關",
+      "專案主追蹤"
+    ]
+  },
+  "remoteRefs": {
+    "xk-base": {
+      "dev": {
+        "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+        "protectedSummary": false,
+        "scope": "Branch protected flag is summary only; not full protection/check rules."
+      },
+      "main": {
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "tree": "066d731d51b3da66b23a3a080d71c50103090cc1",
+        "protectedSummary": false,
+        "scope": "Branch protected flag is summary only; not full protection/check rules."
+      }
+    },
+    "xk-upms": {
+      "dev": {
+        "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+        "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222",
+        "protectedSummary": false,
+        "scope": "Branch protected flag is summary only; not full protection/check rules."
+      },
+      "main": {
+        "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+        "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88",
+        "protectedSummary": false,
+        "scope": "Branch protected flag is summary only; not full protection/check rules."
+      }
+    },
+    "xk-adm": {
+      "dev": {
+        "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+        "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+        "protectedSummary": false,
+        "scope": "Branch protected flag is summary only; not full protection/check rules."
+      },
+      "main": {
+        "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+        "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529",
+        "protectedSummary": false,
+        "scope": "Branch protected flag is summary only; not full protection/check rules."
+      }
+    }
+  },
+  "repositoryMetadata": {
+    "xplore-kaleidoscope": {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "id": 1431260636,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "updatedAt": "2026-12-04T04:49:28Z",
+      "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+    },
+    "xk-base": {
+      "repository": "xk2022/xk-base",
+      "id": 1478104529,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "updatedAt": "2026-11-30T16:13:12Z",
+      "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+    },
+    "xk-upms": {
+      "repository": "xk2022/xk-upms",
+      "id": 1478104996,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "updatedAt": "2026-11-30T16:13:33Z",
+      "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+    },
+    "xk-adm": {
+      "repository": "xk2022/xk-adm",
+      "id": 1478105432,
+      "private": true,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "deleteBranchOnMerge": false,
+      "reportedPermissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "updatedAt": "2026-11-30T16:13:52Z",
+      "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+    }
+  },
+  "policyIndex": [
+    {
+      "path": "AGENTS.md",
+      "blob": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/AGENTS.md"
+    },
+    {
+      "path": "06_engineering/development-workflow.md",
+      "blob": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md"
+    },
+    {
+      "path": "06_engineering/engineering-persistence.md",
+      "blob": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/QA_AGENT.md",
+      "blob": "07840efc008d0324acc73c5323cef787a9975c6a",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/QA_AGENT.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+      "blob": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/SECURITY_AGENT.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/ARCHITECT_AGENT.md",
+      "blob": "48caa49e2a50396a354afdcfca5c2b08a7227dc2",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/ARCHITECT_AGENT.md"
+    },
+    {
+      "path": "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "blob": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md"
+    }
+  ],
+  "applicableClauses": {
+    "dev": {
+      "document": "XK-DOC-0046",
+      "section": "2.1",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#21-一般-dev-持續整合預先授權",
+      "quote": "### 2.1 一般 DEV 持續整合預先授權\n\n本決議持續授權一般 DEV 工程，不再逐案請示工作分支 Push、dev PR 或 Merge Commit；本授權不涵蓋公司 main、sit／uat、release 或產品發布。執行條件與順序：\n\n1. 明確任務、Repository、修改範圍及工作分支；完成全部適用本機 L0～L2及必要安全檢查，保存實際命令、環境、結果與原失敗／有效重測。\n2. 完成獨立覆核（單帳號格式見 §1.3），固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。\n3. 自動 Commit、受控 Push 獨立工作分支並讀回；建立 PR 至 dev，以本決議作持續合併授權來源，核對必要 checks 後自動 Merge Commit。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。\n4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Merge Commit、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。\n\n未通過適用驗收的成果仍依 §3 安全保存於工作分支，標 WIP／FAIL／BLOCKED，不稱 DEV 整合通過。產品安全、法律、合約及發布阻擋與 DEV 整合分別判定：發布 hold 不自動等於 DEV 整合禁令，也不因 DEV 合併自動解除；若 finding 實際影響本次整合安全或存在明確整合禁令，禁止自動合併，保留原因與最小補救。不得以標籤重新分類掩蓋安全問題。\n\n"
+    },
+    "preservation": {
+      "document": "XK-DOC-0046",
+      "section": "3.1",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#31-逐-repository-一次性遠端安全管理基線",
+      "quote": "### 3.1 逐 Repository 一次性遠端安全管理基線\n\n在該庫既有 README／任務／PR 或授權治理紀錄登記一次性基線，列 Repository ID／可見性、管理者、確認來源／時間、適用 ref／事件、實際設定與結論、有效範圍及變更／失效條件。涵蓋 Actions／Workflow、Webhooks、GitHub Apps、外部部署平台、自動 PR Review／Agent／Autofix、自動 DB 分支／Migration／Preview、計費及超額控制；不得把 Secrets 值寫入基線。\n\n已確認、未變更且有效的證據直接沿用，不每輪重新查整合。只在設定變更、權限變更、證據失效或出現異常觸發時，重新驗證受影響項目；有效期限依既有核准或來源要求，不自訂一律重新查核週期。403 不等於無整合，App 能力／訂閱亦不等於本庫已啟用或停用。未核實項目保留 UNKNOWN／INTEGRATION_NOT_VERIFIED，不能用 V8 授權補認安全 PASS。\n\n若仍有具體安全保存阻擋，明列未保存成果、缺少的管理證據、受影響事件及最小補救；必要時採已授權的最小替代保存，避免工作區回收造成成果遺失。不擴大停住其他安全獨立工程，不以未知副作用為由擅改設定或增加費用。\n\n"
+    },
+    "commentFormat": {
+      "document": "XK-DOC-0046",
+      "section": "1.3 current items1-4",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3",
+      "quote": "### 1.3 單帳號 PR 覆核格式（XK-DEC-0009 R3）\n\n所有 AI 角色共用單一 GitHub 帳號 `xk2022`，平台不允許作者自按 Approved，且免費私有庫無法強制分支保護；因此「獨立覆核」以 PR COMMENT 為依據，不以 GitHub Approved 綠勾為依據：\n\n1. **覆核留言固定首行**：`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`。ROLE 為覆核角色（如 QA、SECURITY、ARCHITECT）；Head SHA 為被覆核的 PR Head 完整 SHA；結論僅 PASS 或 FAIL；「GATE2 隔離」表示覆核角色與撰寫角色隔離、非自審。其後各行列硬證據（指令、結果、檢查項）。\n2. **Head SHA 變動即失效**：PR Head 變更後，舊覆核留言不再適用，須就新 Head 重新留言。\n3. **董事長核准**：董事長核准以 PR COMMENT `CHAIRMAN-APPROVED <SHA>` 記錄，`<SHA>` 須等於合併時的 PR Head SHA。\n4. **合併條件**：B 級 PR 須有對應該 Head SHA 的 PASS 覆核與 `CHAIRMAN-APPROVED <SHA>`，並以 `--merge` 合併；AI 代理不得自行合併。\n\n"
+    },
+    "necessaryPersistence": {
+      "document": "XK-DOC-0068",
+      "section": "二.1",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md#1-github-為日常工程主要持久化平台",
+      "quote": "### 1. GitHub 為日常工程主要持久化平台\n\n1. 工程任務以 GitHub 已保存來源作為開發依據，在 Codex 工作區開發及本機驗證。原始碼、必要設定、文件及驗收摘要必須保存於適當可見性的 GitHub Repository；每次任務結束、暫停、交接與重要里程碑前，完成安全 Commit／受控 Push、遠端 SHA／Tree 讀回並提供工作分支及 Commit URL，不再逐案要求一般工程保存的管理核准。Codex 虛擬硬碟不得為唯一保存位置；Tag 用於版本里程碑，不要求每次修改或測試建立 Tag。\n2. 日常工程已完成安全檢查、受控 Push 與遠端 SHA／必要 Tree 讀回，即滿足相應 Git 成果的持久化要求；不再以另有 Git Mirror、Bundle、Patch ZIP 或 Google Drive 副本作為通用完成條件。備份工具仍可按需要使用，但不是一般開發前置依賴。\n3. 公司規範、產品程式與客戶交付內容繼續分庫、依授權保存；分支不構成讀取權限隔離。憑證不得提交至任何 Git 庫，客戶資料不得因以 GitHub 保存而被轉入公司庫或公開庫。\n4. 未完成、測試失敗或發布受阻的成果，安全條件成立後仍須以 WIP／FAIL／BLOCKED 等真實狀態保存於遠端獨立工作分支，並分別記錄 NOT RUN 項目；不得冒稱測試或發布通過。保存不代表 DEV 整合或發布驗收通過：一般 DEV 整合依 V8 預先授權及適用驗收執行；其他 Merge、CI/CD、套件發布與部署仍依各自授權，不因保存自動取得。\n5. 遠端保存失敗時，先記錄未保存的具體成果與風險；僅在存在不可重建內容或工作區即將失效等必要情況，採最小範圍、已授權的替代保存。不預設全庫 Mirror／Bundle／ZIP／Drive，也不得為完成保存而複製 Secrets、擴大分享或採購。\n\n保存前依逐 Repository 的一次性遠端安全管理基線，確認 Workflow、Webhooks、GitHub Apps、外部部署平台、自動 Review／Agent／Autofix、資料庫分支／Migration／Preview，以及計費與超額控制。已確認、有效且未變更的證據可沿用；僅於設定或權限變更、證據失效或異常觸發時重新驗證。403 或無法讀取不得視為不存在整合；具體保存阻擋須記錄缺少證據及最小補救方式，不以重複全查或暫存工作區作為替代。\n\n"
+    }
+  },
+  "roleEvidence": {
+    "02_ORGANIZATION/prompts/QA_AGENT.md": {
+      "blob": "07840efc008d0324acc73c5323cef787a9975c6a",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/QA_AGENT.md",
+      "quotes": [
+        "1. **絕對獨立性（唯讀程式碼）**：**嚴禁直接修改開發者的程式碼**，亦不得覆核自己撰寫的 PR；發現問題一律產出《缺陷清單》退回 `REWORK`。",
+        "4. **固定首行覆核（`XK-DEC-0009` R3）**：每張 PR 之 PR COMMENT 首行固定為 `Reviewer: QA｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據，Head SHA 變動須重新留言；僅依凍結版 PRD、實際產出與編譯測試日誌審查，不採信開發者辯解。",
+        "5. **Git 與版本查核**：查核 PR 為標準雙父節點 `--merge`（無 Squash／Rebase、分支保留）、分支自 `dev` 切出進 `dev`、`XK-DOC-0048` 目錄適用、Spring Boot 4.2.x；本角色禁用 Codex（`DEC-2026-1211-04`），亦不得合併 PR。"
+      ]
+    },
+    "02_ORGANIZATION/prompts/SECURITY_AGENT.md": {
+      "blob": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+      "quotes": [
+        "3. **獨立客觀原則**：不得審查自己參與設計之系統模組。",
+        "5. **固定首行覆核（`XK-DEC-0009` R3）**：PR COMMENT 首行固定為 `Reviewer: SECURITY｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據，Head SHA 變動須重新留言。",
+        "8. **工具與合併**：本角色禁用 Codex（`DEC-2026-1211-04`），不得自行合併 PR；合併須標準 `--merge` 並取得董事長 `CHAIRMAN-APPROVED <SHA>`。"
+      ]
+    },
+    "02_ORGANIZATION/prompts/ARCHITECT_AGENT.md": {
+      "blob": "48caa49e2a50396a354afdcfca5c2b08a7227dc2",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/ARCHITECT_AGENT.md",
+      "quotes": [
+        "7. **覆核與 Git**：覆核留言首行 `Reviewer: ARCHITECT｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不得覆核自己撰寫之文件；入庫經工作分支 → PR、標準 `--merge`、不自行合併。",
+        "8. **禁用 Codex**：依 `DEC-2026-1211-04` 不得使用 Codex；資料遵守 `XK-DOC-0023` 方案 B（零憑證、零個資、零華威／遠雄資料）。"
+      ]
+    },
+    "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md": {
+      "blob": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "quotes": [
+        "| **GATE 2：獨立技術與資安審查**<br>_(Independent Review)_ | `QA_AGENT` ＋<br>`SECURITY_AGENT`    | 功能逐條對照 PRD、邊界異常條件測試、RWD 跨裝置相容性、OWASP 資安與敏感資料掃描、PR 經手紀錄格式。   | 1. 獨立撰寫之 **《QA 與資安覆核報告》**（含具體測試案例與異常測試結果）。<br>2. 驗證過之 Build Log Hash 與 `375px/768px/1440px` 截圖路徑。<br>3. 明確簽署 `PASS` 結論。 | 退回 `REWORK` 狀態，附帶《缺陷清單》強制原執行者修正（`rework_count + 1`）。 |",
+        "- **只傳遞三樣資料**：`凍結版 PRD 規格` ＋ `實際產出之程式碼/部署預覽` ＋ `編譯測試日誌`。"
+      ]
+    }
+  },
+  "recentIssueEvidence": [
+    {
+      "id": 7703702533,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7703702533",
+      "created": "2026-12-14T15:12:32Z",
+      "updated": "2026-12-14T15:12:32Z",
+      "bodyCharacters": 866
+    },
+    {
+      "id": 7705085894,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705085894",
+      "created": "2026-12-14T15:57:38Z",
+      "updated": "2026-12-14T15:57:38Z",
+      "bodyCharacters": 1127
+    },
+    {
+      "id": 7705884973,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705884973",
+      "created": "2026-12-14T16:21:27Z",
+      "updated": "2026-12-14T16:21:27Z",
+      "bodyCharacters": 960
+    },
+    {
+      "id": 7707000851,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7707000851",
+      "created": "2026-12-14T16:58:57Z",
+      "updated": "2026-12-14T16:58:57Z",
+      "bodyCharacters": 1578
+    },
+    {
+      "id": 7716411255,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7716411255",
+      "created": "2026-12-14T22:44:34Z",
+      "updated": "2026-12-14T22:44:34Z",
+      "bodyCharacters": 1395
+    },
+    {
+      "id": 7717645869,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7717645869",
+      "created": "2026-12-14T23:38:32Z",
+      "updated": "2026-12-14T23:38:32Z",
+      "bodyCharacters": 1612
+    },
+    {
+      "id": 7718117791,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718117791",
+      "created": "2026-12-15T00:00:22Z",
+      "updated": "2026-12-15T00:00:22Z",
+      "bodyCharacters": 1531
+    },
+    {
+      "id": 7718428132,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718428132",
+      "created": "2026-12-15T00:14:25Z",
+      "updated": "2026-12-15T00:14:25Z",
+      "bodyCharacters": 2032
+    },
+    {
+      "id": 7718844960,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718844960",
+      "created": "2026-12-15T00:34:12Z",
+      "updated": "2026-12-15T00:34:12Z",
+      "bodyCharacters": 2687
+    },
+    {
+      "id": 7719533803,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719533803",
+      "created": "2026-12-15T01:07:29Z",
+      "updated": "2026-12-15T01:07:29Z",
+      "bodyCharacters": 3066
+    },
+    {
+      "id": 7719851985,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719851985",
+      "created": "2026-12-15T01:23:10Z",
+      "updated": "2026-12-15T01:23:10Z",
+      "bodyCharacters": 1173
+    }
+  ],
+  "compensationSources": [
+    {
+      "id": 7718411073,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718411073",
+      "created": "2026-12-15T00:13:38Z",
+      "updated": "2026-12-15T00:13:38Z",
+      "bodyCharacters": 6798
+    },
+    {
+      "id": 7718614184,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718614184",
+      "created": "2026-12-15T00:23:07Z",
+      "updated": "2026-12-15T00:23:07Z",
+      "bodyCharacters": 2381
+    },
+    {
+      "id": 7718826557,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718826557",
+      "created": "2026-12-15T00:33:19Z",
+      "updated": "2026-12-15T00:33:19Z",
+      "bodyCharacters": 7062
+    }
+  ],
+  "commentSourcesNote": "Only dated indices are persisted; no raw issue/comment bodies or restricted field values were copied.",
+  "freshDeniedAdministrationApiProbes": 0,
+  "remoteWrites": false
+}

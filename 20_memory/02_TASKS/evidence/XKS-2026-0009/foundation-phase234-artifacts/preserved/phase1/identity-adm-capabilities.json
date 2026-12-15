@@ -1,0 +1,846 @@
+{
+  "assessment": {
+    "sourceScope": "唯讀固定source能力盤點；不構成正式QA/Security審查。not-found只限已讀source，不是全球不存在。",
+    "sourceRefs": {
+      "xk-upms": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "xk-adm": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+    },
+    "tests": "NOT_RUN",
+    "catalogChanged": false,
+    "sourceChanged": false,
+    "remoteWrites": false,
+    "statusMeaning": {
+      "IMPLEMENTED_EXISTING": "既有範圍可由production行為路徑看出；非獨立封裝/正式驗收/全Catalog延伸完成",
+      "EXISTING_LIMITED": "有實際相鄰或部分行為，但Catalog責任仍有具體缺口",
+      "NOT_FOUND_IN_TESTED_THREE": "本子任務讀UPMS/ADM的production source未見該能力；名稱沿用父schema，tested不表示本輪跑測試；BASE由父任務另核對"
+    }
+  },
+  "capabilities": {
+    "SFC-0069": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/config/SecurityConfig.java"
+      ],
+      "gaps": [
+        "授權判斷內嵌於服務，未見可注入Policy SPI、結構化可解釋allow/deny decision contract或產品data-scope policy adapter。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/PermissionProvider.tsx"
+      ],
+      "scope": "每個請求由live session重建Principal，require/requireTenant預設拒絕；Management寫入重取live actor，檢查權限子集、版本並記錄稽核。",
+      "reuse": "ADM只消費current-user的permissions投影；未見可跨庫消費的Policy SPI。不是三案重用證明。"
+    },
+    "SFC-0070": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見代理主體、授權範圍/期限/轉授深度、代理撤銷及本人與代理雙身分稽核模型/API；role assignment不是Delegation。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "role grant與Step-up屬既有直接授權及重驗。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0071": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見邀請憑證、期限/一次接受/撤銷流程或邀請API；直接建帳不等於Invitation。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "createUser直接建立帳號與membership。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0072": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/StepUpService.java"
+      ],
+      "gaps": [
+        "未見獨立第二因素註冊、挑戰、復原碼、因素替換或Provider SPI。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "StepUpService明示Current-password re-verification, not MFA；使用原密碼發行操作限定grant。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0073": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "未見裝置識別/登記/授權/Session裝置關聯或裝置級撤銷；不可將session id視為Device能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "Session只有user/tenant/membership與時間/撤銷欄位。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0074": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見用途/版本化同意、授予/撤回事件、保留策略或Consent查詢SPI/API。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "已讀identity DDL與全部production controller/service。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0075": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java"
+      ],
+      "gaps": [
+        "未見人機主體區分、service-account credential/scopes/expiry/rotation/revocation model或API。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "登入使用users的username/password與既有membership。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0076": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java"
+      ],
+      "gaps": [
+        "未見固定權限快照/差異、reviewer separation、複核結論/核准/撤權證據契約；目錄查詢及audit list不能當完整Access Review。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "可列有限permission catalog及security audit events。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0077": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/config/JwtService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java"
+      ],
+      "gaps": [
+        "未見OIDC/SAML登入、外部issuer信任註冊、外部subject映射或Federation SPI；依賴名稱不成立聯邦身份實作。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "本機外部檔案RSA key簽發/驗證自有JWT，再查live local session；oauth2-jose只供JWT。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0078": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見明示受控代登入、理由/期限、操作者與被代理者雙身分或代登入API。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "目前Principal只有單一user/session，沒有originalActor/impersonator。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0079": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/LoginThrottleService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "users只定義ACTIVE/DISABLED；未見通用account lifecycle transition SPI、帳號重新啟用/硬刪除/解除鎖定HTTP契約。membership restore不等於user activation；限流block不等於完整account lifecycle。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts"
+      ],
+      "scope": "ACTIVE/DISABLED；user停用增加auth_version並撤銷sessions；membership停用/還原更新authorization_version；帳號/來源登入限流，改密碼撤銷session/grant。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0080": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/config/BearerAuthenticationFilter.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/config/JwtService.java"
+      ],
+      "gaps": [
+        "人員身份存取上下文已實作，但未見非人員subject type、一般Identity SPI/獨立core artifact；不能稱人機通用身份契約全覆蓋。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-upms/tests/contract/current-user-adapter.ts"
+      ],
+      "scope": "已驗證JWT指向live Session/User/Membership/Tenant，Principal包含roles、permissions、organization及版本，非獨立Identity entity。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0081": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/entity/UserEntity.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java"
+      ],
+      "gaps": [
+        "範圍為既有帳號基本資料；未見獨立xk-upms-core artifact。無硬刪除、啟用或export API，不能由CRUD按鈕推定存在。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx",
+        "xk-upms/tests/contract/current-user-adapter.ts"
+      ],
+      "scope": "User持久欄位及安全DTO、租戶範圍查詢、建立、displayName更新、soft disable及last-owner保護實作；前端有真實Users adapter。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0082": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "既有內部identity角色能力；ADM只消費roles投影/權限碼，沒有完整Role management UI；未見獨立core artifact。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts"
+      ],
+      "scope": "Tenant-scoped role定義、查詢/新增/更新/停用、role-permission與membership-role關聯；protected TENANT_OWNER、last-owner、禁止自改及assignable subset實作。",
+      "reuse": "ADM CurrentUser只讀roles陣列，未見Role管理功能或Role API consumer；非完整Role能力跨庫重用證明。"
+    },
+    "SFC-0083": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/PermissionCatalog.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "有限identity permission catalog，不是產品商業政策或動態Permission creation；前端Guard只呈現，無獨立Permission artifact。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/PermissionCatalog.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/PermissionProvider.tsx",
+        "xk-upms/tests/contract/adm-component.test.tsx",
+        "xk-upms/tests/contract/adm-live.test.tsx"
+      ],
+      "scope": "23個allowlisted p_action_resource碼、查詢、live角色權限解算、role-permission關聯及授予子集限制。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0084": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "既有Session契約可讀；裝置/SSO/MFA不在此實作，無獨立Session artifact；本輪未重跑行為驗證。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts"
+      ],
+      "scope": "Login建session；refresh hash持久化與輪替/重放撤銷、7日idle refresh及30日absolute、logout/force logout/改密碼/停用撤銷。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0085": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/config/RuntimeConfig.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/StepUpService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "既有embedded password/refresh/grant credential已實作；無獨立Credential domain/SPI、service key lifecycle/輪替API或通用credential-type管理。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java"
+      ],
+      "consumerReusePaths": [],
+      "scope": "Argon2id password hash、改密碼驗證；SecureRandom產生opaque refresh/grant，僅hash入DB；外部RSA key供JWT。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0086": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見Group table/entity/membership關聯/HTTP API；Role與Organization不可改稱Group。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "現有DDL只有users、memberships、roles及organizations等。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0087": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見Department table/entity/層級/成員HTTP API；不能將Organization靜默重新命名Department。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "Organization有parent hierarchy，但無Department實體。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0088": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "既有Organization，不代表Department/法律法人產品模型；ADM僅消費organizationId，無完整Organization UI。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx"
+      ],
+      "scope": "Tenant-scoped organization識別、parent hierarchy、循環檢查、會員關聯；複合FK阻止跨Tenant parent/member grafting，停用檢查active child/member。",
+      "reuse": "ADM CurrentUser與Dictionary identity key使用organizationId，未見Organization管理UI；非完整Organization能力跨庫重用證明。"
+    },
+    "SFC-0089": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+      ],
+      "gaps": [
+        "現行app固定依賴tenant；未見選配tenant SPI/xk-upms-tenant artifact、ENABLE/FORCE ROW LEVEL SECURITY、RLS policy或SET LOCAL context，不能算FORCE RLS契約完成。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-upms/tests/contract/current-user-adapter.ts"
+      ],
+      "scope": "Tenant與membership由live session決定、每個資源查詢綁tenant；複合FK隔離，租戶清單只回目前tenant。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0090": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/tsconfig.json",
+        "xk-adm/frontend/package.json"
+      ],
+      "gaps": [
+        "實際是private app設定；不存在frontend/packages/tsconfig、可消費exports/extends preset或host peer版本契約，設定包含app/test路徑。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/tsconfig.json"
+      ],
+      "consumerReusePaths": [],
+      "scope": "應用tsconfig有strict/noUnused、bundler解析、DOM及Vite/Vitest/Node型別設定。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0091": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/eslint.config.js",
+        "xk-adm/frontend/package.json"
+      ],
+      "gaps": [
+        "未封裝可重用eslint-config package，無peerDependencies/公開exports與跨host消費證據。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/eslint.config.js"
+      ],
+      "consumerReusePaths": [],
+      "scope": "app flat ESLint設定組合TypeScript/React hooks/refresh與no-explicit-any。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0092": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/styles/index.css",
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx"
+      ],
+      "gaps": [
+        "Token固定XK品牌palette，Layout/App含XK字樣；未見無品牌Token/asset注入契約或獨立package/server-safe入口。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/styles/index.css"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx",
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx"
+      ],
+      "scope": "theme集中顏色/字體、btn/field/card CSS類。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0093": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/lib/http-client.ts",
+        "xk-adm/frontend/src/types/api.ts"
+      ],
+      "gaps": [
+        "未見內建timeout設定/計時；validator限0000/E####及+08:00 timestamp；import.meta.env與module-level預設client耦合Vite，未拆server-safe/browser exports或獨立package。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/lib/http-client.ts",
+        "xk-adm/frontend/src/types/api.ts"
+      ],
+      "consumerReusePaths": [
+        "xk-upms/tests/contract/current-user-adapter.ts",
+        "xk-upms/tests/contract/adm-live.test.tsx"
+      ],
+      "scope": "四欄runtime validator、seven-field PageResult型別、GET/POST/PUT/DELETE、fetcher/baseURL注入、AbortSignal與bounded安全錯誤。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0094": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/features/auth/AuthProvider.tsx",
+        "xk-adm/frontend/src/pages/LoginPage.tsx",
+        "xk-adm/frontend/src/app/App.tsx"
+      ],
+      "gaps": [
+        "App需VITE_UPMS_AUTH_ENABLED明確啟用，Secure Web Locks缺失則拒絕；只支援既有UPMS HTTP與Vite/browser環境，未封裝auth-session package；不是SSO/MFA。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx"
+      ],
+      "scope": "frontend login/refresh/current-user/logout生命週期、memory bearer、same-origin HttpOnly cookie refresh/CSRF、401一次retry/403 reload、stale-generation拒絕及跨分頁WebLocks。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0095": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-adm/frontend/src/features/auth/PermissionProvider.tsx",
+        "xk-adm/frontend/src/features/auth/permission-context.ts",
+        "xk-adm/frontend/src/features/auth/PermissionGuard.tsx",
+        "xk-adm/frontend/src/features/auth/use-permission.ts"
+      ],
+      "gaps": [
+        "只控制UI，不能代表後端資料授權；權限型別目前string/regex而非生成有限literal catalog；沒有獨立rbac package。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/features/auth/PermissionProvider.tsx",
+        "xk-adm/frontend/src/features/auth/PermissionGuard.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-upms/tests/contract/adm-component.test.tsx",
+        "xk-upms/tests/contract/adm-live.test.tsx"
+      ],
+      "scope": "hasPermission/Any/All精確碼比對；未載入/缺provider/不合格式預設拒絕，Guard隨權限更新。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0096": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx",
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx",
+        "xk-adm/frontend/src/styles/index.css"
+      ],
+      "gaps": [
+        "UI仍有固定中文與XK品牌、permission/provider依賴；未見無品牌獨立ui package、peer React/公開入口契約。Users adapter只是具體採用，不等於通用CRUD後端。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "scope": "可組合generic CRUD/table UI、Layout與共用CSS存在；queryForm/column render/callbacks可注入。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0097": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx"
+      ],
+      "gaps": [
+        "有XK品牌/固定文案及DOM副作用；未封裝admin-shell；無router adapter、動態menu樹或menu backend，不能據此算Menu全實作。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "scope": "可收合sidebar、responsive mobile drawer、focus trap/Escape/return focus、breadcrumb、userLabel、headerActions與flat navItems注入。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0098": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "gaps": [
+        "未見可注入locale/messages provider、語系切換/fallback、跨前後端資源/format契約；Intl使用不等於共享i18n能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "僅demo Intl.NumberFormat(zh-TW)與localeCompare，UI文案寫死中文。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0099": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx",
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx",
+        "xk-adm/frontend/src/pages/LoginPage.tsx"
+      ],
+      "gaps": [
+        "沒有共用欄位schema/field-error mapping/form-state契約；業務輸入與驗證仍在具體page。尚未形成獨立Forms能力。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "scope": "queryForm slot與HTML form/required/min/max validation；User create/edit/disable原生dialog、safeError呈現。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0100": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx"
+      ],
+      "gaps": [
+        "未見row selection/selection state或選取契約；依賴整個StandardCrudPage與RBAC，未拆獨立Data Table package；export callback不代表export API。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "scope": "generic column render、server PageResult、sort callback、分頁、loading/empty/error/retry與a11y table。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0101": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見Charts component/data adapter、chart library、可存取圖表呈現/主題橋接；lucide圖示與數字卡不能算圖表。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "目前UI只有表格/文字/圖示及demo統計卡。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0102": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見檔案選擇、進度、上傳取消/錯誤與transport橋接；HttpClient的JSON body/AbortSignal不是Upload能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "production frontend無file input或upload transport。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0103": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx",
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "gaps": [
+        "回饋多內嵌page/CRUD，Dialog helper僅DEV；未見可注入通用notification/toast/confirmation exports或集中Feedback契約。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx"
+      ],
+      "scope": "CRUD有role=status/alert loading/empty/error/retry；使用者頁有native dialog與safeError；demo有status notice與modal helper。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0104": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/features/auth/use-permission.ts",
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/features/dictionary/use-dictionaries.ts"
+      ],
+      "gaps": [
+        "只有feature-specific hooks；未見通用React lifecycle/state Hooks模組與獨立公開邊界，不能把所有React useEffect視為通用Hooks能力。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/features/auth/use-permission.ts",
+        "xk-adm/frontend/src/features/dictionary/use-dictionaries.ts"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "scope": "auth/permission/dictionary hooks包裝context與useSyncExternalStore，使用於多個實際元件。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0105": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/lib/http-client.ts",
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/features/dictionary/dictionary-cache.ts",
+        "xk-adm/frontend/src/pages/demo-data.ts"
+      ],
+      "gaps": [
+        "函式依附transport/identity/dictionary或DEV產品資料；未見具有清楚跨元件需求與公開契約的純Utils模組；CSV demo不能推為通用工具包。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/lib/http-client.ts",
+        "xk-adm/frontend/src/features/dictionary/dictionary-cache.ts"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/pages/UserManagementPage.tsx"
+      ],
+      "scope": "joinApiUrl、safeError、dictionary parser及DEV CSV helper等有限可讀函式存在。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0106": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見print media CSS、列印預覽/分頁、文件renderer適配或公開Print契約。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "production CSS只有一般theme/base/components。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0107": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/lib/http-client.ts",
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/app/App.tsx",
+        "xk-upms/backend/src/main/java/com/xk/upms/config/UpmsProperties.java"
+      ],
+      "gaps": [
+        "未見共用validated config schema、frontend runtime host config載入/版本遷移與公開/私密配置模型；少數constructor檢查不等於完整Config能力。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/lib/http-client.ts",
+        "xk-upms/backend/src/main/java/com/xk/upms/config/UpmsProperties.java"
+      ],
+      "consumerReusePaths": [],
+      "scope": "HTTP/session constructor有baseURL/fetcher等typed options，直接讀Vite env；UPMS有@ConfigurationProperties record且toString去敏。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0108": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/features/dictionary/DictionaryProvider.tsx",
+        "xk-adm/frontend/src/features/dictionary/dictionary-cache.ts",
+        "xk-adm/frontend/src/features/dictionary/dictionary-adapter.ts",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-adm/frontend/src/types/api.ts"
+      ],
+      "gaps": [
+        "正式Dictionary provider/service與unknown-type policy未確認；IdentityConsole預設pendingDictionary直接reject CONTRACT_PENDING；legacy POST dictionaries/batch adapter存在不代表route實作。BASE歷史DTO需父任務另核對固定來源，不從catalog引文當本次實讀。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/features/dictionary/dictionary-cache.ts",
+        "xk-adm/frontend/src/types/api.ts"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "scope": "batch dictionary adapter/validator、30min TTL、同type併發合併、invalidation/reload、identity-context cache與UI hook；IdentityConsole用user/tenant/membership/org/permissions組key。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0109": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/app/App.tsx",
+        "xk-adm/frontend/src/lib/http-client.ts"
+      ],
+      "gaps": [
+        "未見可注入typed Feature Flag evaluation/display contract、scope/default/cache/audit模型；兩個build-time布林設定只證明窄用途開關。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "VITE_UPMS_AUTH_ENABLED與VITE_HTTP_METHOD_OVERRIDE等字串env布林切換實際路徑。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0110": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見公告可見性、讀取/已讀狀態、宿主內容注入契約；一般status notice不是Announcement。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "沒有公告頁/公告元件或內容adapter。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0111": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx"
+      ],
+      "gaps": [
+        "未見Preference型別/default/version/user-tenant key或host storage SPI；暫時collapsed state不可稱使用者偏好能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "sidebar收合僅component memory state。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0112": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx"
+      ],
+      "gaps": [
+        "無動態樹、permission-code mapping、unknown/cycle/externalURL policy或正式menu data adapter；無Menu CRUD/服務。"
+      ],
+      "publicContractPaths": [
+        "xk-adm/frontend/src/components/layout/AdminLayout.tsx"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx"
+      ],
+      "scope": "flat navItems(label/href/icon/active)注入與導覽呈現，IdentityConsole只提供單一靜態項目。",
+      "reuse": "可讀到列示consumerReusePaths的三庫內工程採用/契約測試source引用；此輪未執行，非三個獨立專案或三客戶重用證明。"
+    },
+    "SFC-0113": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [],
+      "gaps": [
+        "未見Task/Job狀態清單、Job host API adapter、重跑/取消權限UI；測試runner/CI不是Job runtime能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "既有console只有Users/字典與DEV展示。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0114": {
+      "status": "EXISTING_LIMITED",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/config/StatusController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/config/SecurityConfig.java",
+        "xk-upms/backend/pom.xml"
+      ],
+      "gaps": [
+        "此為靜態business connectivity，無依賴/timeout健康SPI、Actuator health設定或ADM健康管理UI；不能視為完整Health能力。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/config/StatusController.java"
+      ],
+      "consumerReusePaths": [],
+      "scope": "UPMS有authenticated GET /api/v1/status，回固定service/status UP；非公開敏感diagnostics。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0115": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-adm/frontend/src/components/crud/StandardCrudPage.tsx",
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx",
+        "xk-adm/frontend/src/pages/demo-data.ts"
+      ],
+      "gaps": [
+        "未見export job/result state、受控下載API adapter、過期/取消/tenant雙授權；Users頁根本未傳onExportBtnClick，DEV CSV不能當Export Center。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "generic export callback按鈕與DEV in-memory CSV下載。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0116": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-adm/frontend/src/app/App.tsx"
+      ],
+      "gaps": [
+        "未見維護狀態/受控運維操作UI或host maintenance adapter；路徑名稱及CRUD維護版型不能算系統Maintenance能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "名稱含maintenance的route是DEV合成商品CRUD展示。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0117": {
+      "status": "NOT_FOUND_IN_TESTED_THREE",
+      "evidencePaths": [
+        "xk-adm/frontend/src/pages/DevelopmentDemo.tsx"
+      ],
+      "gaps": [
+        "未見可注入metric/widget/layout資料來源契約、dashboard component或refresh/cancel/datascope adapter；固定demo卡片不構成Dashboard能力。"
+      ],
+      "publicContractPaths": [],
+      "consumerReusePaths": [],
+      "scope": "DEV demo硬編碼三張合成資料數字卡。",
+      "reuse": "本輪未找到可成立的跨三庫consumer重用證據；存在production code或相似名稱均不自動成立三案重用。"
+    },
+    "SFC-0138": {
+      "status": "IMPLEMENTED_EXISTING",
+      "evidencePaths": [
+        "xk-upms/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java"
+      ],
+      "gaps": [
+        "是身份成員關係，非會員費/積分/產業Membership；ADM消費membership投影及cache key，無完整Membership管理UI；未見獨立core artifact。"
+      ],
+      "publicContractPaths": [
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/controller/ManagementController.java",
+        "xk-upms/backend/src/main/java/com/xk/upms/domain/identity/dto/ManagementDtos.java"
+      ],
+      "consumerReusePaths": [
+        "xk-adm/frontend/src/features/auth/auth-session.ts",
+        "xk-adm/frontend/src/pages/IdentityConsole.tsx",
+        "xk-upms/tests/contract/current-user-adapter.ts"
+      ],
+      "scope": "User↔Tenant唯一membership、organization與role關聯、authorization_version及live access context；restore只允許本tenant既知disabled關係並清roles，禁止任意跨租戶graft。",
+      "reuse": "ADM CurrentUser/UserRecord與Dictionary identity key讀membershipId/authorizationVersion；UPMS contract adapter讀同一投影，非三案證明。"
+    }
+  }
+}

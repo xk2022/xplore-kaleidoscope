@@ -1,0 +1,319 @@
+{
+  "round": "D05-D08 convergence",
+  "task": "XKS-2026-0009",
+  "issue": 99,
+  "observedUtc": "2026-12-15T04:44:46.697551+00:00",
+  "authority": "execution-authorization.json; direct chairman instruction, not settings facts or finalHead approval",
+  "canonicalReport": "06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215",
+  "latestSection": "foundation-v2-convergence-20261215",
+  "repositories": [
+    {
+      "repository": "xk2022/xk-base",
+      "branch": "feat/XKS-2026-0009-core-incremental",
+      "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+      "devBase": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "candidateMergeTree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+      "sourceChanged": false,
+      "remotePush": false,
+      "prUrl": null,
+      "devMerged": false
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "branch": "fix/XKS-2026-0009-identity-verification",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "previousCandidateHead": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "devBase": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+      "candidateMergeTree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "sourceChanged": true,
+      "remotePush": false,
+      "prUrl": null,
+      "devMerged": false
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "devBase": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "candidateMergeTree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "sourceChanged": false,
+      "remotePush": false,
+      "prUrl": null,
+      "devMerged": false
+    }
+  ],
+  "companyMain": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "previousCompanyLocalHead": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+  "D05": {
+    "temporaryCoexistenceApproved": true,
+    "newCoreNativeContractWebAdopted": false,
+    "baseGlobal12FindingsClosed": false,
+    "hostMitigation": "Only UUID PathVariable id on Management/Auth controllers, 11 existing routes; other errors delegate unchanged fixed BASE",
+    "catalogIdsChanged": 0,
+    "changedResponsibilityIds": [
+      "SFC-0001",
+      "SFC-0002",
+      "SFC-0009",
+      "SFC-0042"
+    ],
+    "retirement": "Existing Master conditions: approved source/version/rights + actual85/global12 target equivalence + Consumer/API/ABI/safety and applicable formal gates, then ordinary dependency removal/rollback evidence; no invented date"
+  },
+  "D06": {
+    "originalReadOnlyAssessment": "original-D06-assessment-only.json",
+    "officialLatestDelta": "official-delta-check.json",
+    "actualDriverGuardBinding": "current-driver-guard-binding.json",
+    "newOfficialCompatibleArtifact": "NONE_OBSERVED",
+    "repeatSCA": false,
+    "dependencyChange": false,
+    "shadedClientAndCommon32High": "OPEN / BLOCKED_SECURITY",
+    "mitigationLimitation": "strictcallerREQUIREguards notuniversalUPMSDBURL enforcement; no VEX/riskacceptance/securityclosure"
+  },
+  "D07": {
+    "saveStateByRepository": {
+      "xk-base": "UNKNOWN",
+      "xk-upms": "UNKNOWN",
+      "xk-adm": "UNKNOWN",
+      "xplore-kaleidoscope": "UNKNOWN"
+    },
+    "pushCanPrecedePrWhenOnlyPushFactsEffective": true,
+    "highOrMissingFormalReviewIsBlanketSaveBan": false,
+    "managerFactsReceived": false,
+    "sameDeniedApiRetried": false,
+    "settingsChanged": false,
+    "oneUiRead": "404 with Sign in; settings not verified; no absence inference",
+    "manualEvidence": "d07-manual-evidence.json",
+    "remoteWrites": false,
+    "issue99RemoteSynchronized": false,
+    "companyMainMerged": false,
+    "saveBlockingReason": "Actual Push/create event-side-effect baseline not established"
+  },
+  "D08": {
+    "newFeaturesOrCapabilities": false,
+    "newModulesRepos": false,
+    "core142AndAdm125Default8": "Retained valid unchanged evidence, not rerun",
+    "dependencySca": "Not rerun without official artifact delta; nestedlibs unchanged",
+    "noRenameGoldenPathReleaseTagRegistryDeployProcure": true
+  },
+  "identityExecution": {
+    "full184": {
+      "tests": 184,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "full184InputHead": "44f49c04155aeca1f777d41e5952ce7635f41a33",
+    "latestAffected23": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "latestInputHead": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+    "latestFull185Run": false,
+    "caseCoverage": {
+      "original176IdsPreserved": 176,
+      "full184Executed": 184,
+      "latestAffectedExecuted": 23,
+      "overlap": 22,
+      "newFinalCase": 1,
+      "reusedUnchangedFull184Cases": 162,
+      "uniqueApplicableEvidenceIds": 185,
+      "latestFull185Run": false,
+      "doNotSum184Plus23": true
+    },
+    "caseIdAnd162ImpactProof": "case-coverage.json",
+    "latestSourceJarBoundary18": {
+      "PASS": 18,
+      "FAIL": 0
+    },
+    "realHttpsLiveChildInvocationsLatest": 15,
+    "realHttpsLiveDistinctCases": 5,
+    "pureFixturePython5": "Notrerunthisrepair; fixturehelperunchangedandexisting11Javacasesretainedinfull184",
+    "SBOM": "Originalpin regeneratedonline exit0, notSCA"
+  },
+  "upmsJarSha256": "a1d02bfb142429ec286d9cb2fbb7ca6cdf5963462a4f85756eb8d0dbdc271e1f",
+  "bytePreservation": {
+    "nestedJarsEqual": true,
+    "nestedJars": 84,
+    "oldProductionClasses": 62,
+    "oldProductionClassChanges": [],
+    "newHostClasses": [
+      "BOOT-INF/classes/com/xk/upms/config/IdentityPathBindingAdvice$UuidPathBindingAdvice.class",
+      "BOOT-INF/classes/com/xk/upms/config/IdentityPathBindingAdvice.class",
+      "BOOT-INF/classes/com/xk/upms/config/IdentityPathBindingAutoConfiguration.class"
+    ],
+    "importsEntry": "META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports"
+  },
+  "adminExecution": {
+    "authBrowser": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0
+    },
+    "externalConsumer": {
+      "framework": "Vitest",
+      "uniqueTests": 1,
+      "passed": 1,
+      "failed": 0,
+      "pending": 0,
+      "httpRequests": {
+        "currentUserAuthority": 1,
+        "invalidUuidRoutes": 2
+      }
+    },
+    "sourceChanged": false,
+    "clientSource": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+    "newTestSourceExternalOnly": true,
+    "initialSetup": "Node missing from narrow child PATH, no client case executed; original failure retained"
+  },
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "formalRolePolicyAndExpiredExceptionsUnchanged": true,
+  "devIntegration": "BLOCKED",
+  "sec104": "Medium/OPEN",
+  "historical303": "UNRECOVERED",
+  "oldLibraryGlobalFindings": {
+    "original83": "Previous fixed evidence retained",
+    "extraCookie2": "Retained separately",
+    "all12": "OPEN; host UUID exposure only mitigated"
+  },
+  "rlsLegalAndPlatformHolds": "RETAINED",
+  "newCashNTD": 0,
+  "ownedRuntimeClosed": true,
+  "evidenceFiles": [
+    {
+      "path": "execution-authorization.json",
+      "bytes": 1805,
+      "sha256": "0f815ef4d6b5b1e5b1caa35fcbe658ffbcfc0ae2d798050403335dafad09730b"
+    },
+    {
+      "path": "governance/d07-baseline-assessment.json",
+      "bytes": 59169,
+      "sha256": "a91b8539fd30d0f649b0e4067ee9a38bf39cabf296137752de93ba2694edd73d"
+    },
+    {
+      "path": "governance/manual-evidence-checklist.json",
+      "bytes": 14279,
+      "sha256": "aa531caacae8673dd517d0666f63c40dd50302b90fb31c7a966a1977fdf4cdbc"
+    },
+    {
+      "path": "governance/final-remote-readback.json",
+      "bytes": 5268,
+      "sha256": "86feb6f0284027d49134e6aaf25ff7335077dbc71b7a7fef9cabb7b5556148c0"
+    },
+    {
+      "path": "governance/ui-settings-access-observation.json",
+      "bytes": 990,
+      "sha256": "0bdc2ad5b27a2af5105f14b45e7ef88d9d1c6251a8762d6d084facc03e69b462"
+    },
+    {
+      "path": "core/handoff.json",
+      "bytes": 1477,
+      "sha256": "c241b8218493cab5ecd8b16b6383060a3e07c5df4dc85891da0d7e1ae80cc7b7"
+    },
+    {
+      "path": "core/legacy-web-impact-and-minimum-options.json",
+      "bytes": 26191,
+      "sha256": "ad878202ffaf96b0bbb60890d4c799e49d80bd8ad424fb2f6f66fa827ebf0156"
+    },
+    {
+      "path": "core/coexistence-retirement-plan.json",
+      "bytes": 12461,
+      "sha256": "23acf044683a53f4ccc5721536ce4f2a492d5a9c6bd161377cac082e304158bc"
+    },
+    {
+      "path": "core/metadata-citation-correction.json",
+      "bytes": 1655,
+      "sha256": "e1116eec934fcaa4a5db18ae13714002777bd0ec1e89d0c595ec29784cf256ed"
+    },
+    {
+      "path": "identity/identity-convergence-result.json",
+      "bytes": 8494,
+      "sha256": "03cf5b5e98deac8f16b6372b2d5132672fcd9e283c7b15cd7dfcbcc5ee1f55de"
+    },
+    {
+      "path": "identity/case-coverage.json",
+      "bytes": 157898,
+      "sha256": "26c1181f0e46a2b66f2a503580d87c1a1e651dcb68db5726cf066044d5ad0a41"
+    },
+    {
+      "path": "identity/artifact-manifest.json",
+      "bytes": 2712,
+      "sha256": "70aeeaf66240f5ea5e3c08d96bb00b430ccd6b588d17e89fff731956746bb344"
+    },
+    {
+      "path": "identity/fixture-closeout.json",
+      "bytes": 893,
+      "sha256": "70caff5e4181d5d7cb6a510f883ac65866ee1829d85f7816ddd975317e056804"
+    },
+    {
+      "path": "identity/green-02/source-binding/reconstruction-verification.json",
+      "bytes": 2944,
+      "sha256": "1958d37f1fb46c0e521e0a4ab326aedb99a96f48197b5a4eb588ca60f6cf45fb"
+    },
+    {
+      "path": "admin/handoff.json",
+      "bytes": 2442,
+      "sha256": "88a0e8d7084b12b9ec39b3570e0cac1bc66fedc0dd1f15a335c4693618206d87"
+    },
+    {
+      "path": "admin/auth-browser-01/verification-manifest.json",
+      "bytes": 8930,
+      "sha256": "220f49066111be3ffb7632e67b103ce2e0950e49d0947f68743f1bbc46e0f91a"
+    },
+    {
+      "path": "admin/invalid-uuid-live-02/command.json",
+      "bytes": 1199,
+      "sha256": "bc3391c57d5fe0385b073ca192041f965d318eeaadc88ec40835ec525c8f8928"
+    },
+    {
+      "path": "admin/invalid-uuid-live-02/results.json",
+      "bytes": 991,
+      "sha256": "62aa9fe5758ae2e3ff5e1f06e65b7ffc2eb50ebcb841b3b0fff45dc34d19cc8c"
+    },
+    {
+      "path": "admin/consumer-setup-01.json",
+      "bytes": 751,
+      "sha256": "84da236753999baa327ef5b837a35157a6ebe11d930afac45c26e2769e505d35"
+    },
+    {
+      "path": "auth-fixture/runtime-01/fixed-producer-proof.json",
+      "bytes": 3607,
+      "sha256": "c1d6c299300dcb274089354cbcb8ddef5455f02375a8b66b5157be16150c0f5a"
+    },
+    {
+      "path": "auth-fixture/consumer-owner-relay-02.json",
+      "bytes": 1212,
+      "sha256": "014464cba7694f4673f2a0e3bf5d05e42e2e768b1914988440967f2c098b0168"
+    },
+    {
+      "path": "auth-fixture/backend-closeout.json",
+      "bytes": 1096,
+      "sha256": "da8d6b7d82869f6a27015101392e22947ea5e2ba91beb3145471b33fec70ef57"
+    },
+    {
+      "path": "fixture-sources/preflight.json",
+      "bytes": 683,
+      "sha256": "de25def3271651fc2446436155c0d81a6683e02833ee45abb14094534e5a3725"
+    },
+    {
+      "path": "fixture-sources/real-jar-preflight-command.json",
+      "bytes": 2113,
+      "sha256": "85c94acc04c0b67e504ca9e8e6c34e87545660077079662d25d85960301f42b6"
+    },
+    {
+      "path": "peer-review/peer-review-summary.json",
+      "bytes": 3093,
+      "sha256": "6e4db68898f9824a441e23b695de1dc18ad11be6d0403eb4f5b3b195924faad4"
+    }
+  ],
+  "previousIndexRouting": {
+    "latestExecutionRound": "stabilization",
+    "priorTopLevelResultScope": "Previous incremental round; preserved, latest fixed sources/results are in stabilization"
+  },
+  "devScope": "Evaluated per repository, no mandatory simultaneous merge"
+}

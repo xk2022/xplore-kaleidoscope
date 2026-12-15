@@ -1,0 +1,16 @@
+{
+  "formalMetadata": "PASS_LOCAL",
+  "existingIdsRetained": [
+    "XK-DOC-0069",
+    "XK-DOC-0072"
+  ],
+  "newFormalIds": 0,
+  "singleReportSectionCount": 1,
+  "newLocalLinksChecked": 1,
+  "taskHistoricalSectionsUnchanged": true,
+  "originalDoc0072BodyPreserved": true,
+  "catalogUnchanged": true,
+  "gitDiffCheckExit": 0,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN"
+}

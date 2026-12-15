@@ -1,0 +1,135 @@
+from pathlib import Path
+import csv, hashlib, json, re
+from collections import Counter
+
+ROOT=Path('/workspace/phase1-baseline')
+REPOS=ROOT/'repos'
+COMPANY='064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227'
+REFS={'xk-base':'fae0903732a39b7275b1ad4b39cea6380ac732aa','xk-upms':'3777a09afcfc3256813506c8b8aaa09b006eef86','xk-adm':'f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded'}
+CATALOG='95c9d557c18b6fa3620aec5d33204b7b7be73519'
+src=(ROOT/'catalog-source.md').read_text()
+raw=(ROOT/'catalog-source.md').read_bytes()
+assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==CATALOG
+cards=list(re.finditer(r'^### (SFC-\d{4})｜([^\n]+)\n(.*?)(?=^### SFC-|\Z)',src,re.M|re.S))
+assert len(cards)==139
+PRIORITY=[42,15,48,28,13,9,12,61,58,64,35,62,57,10,14,31]
+data={}
+def add(n,status,scope,gap,paths=(),reuse='僅所測來源內實碼／測試用途；本輪未取得三個獨立產品採用證據'):
+    data[f'SFC-{n:04d}']={'status':status,'scope':scope,'gap':gap,'paths':list(paths),'reuse':reuse}
+
+B='xk-base/backend/'
+U='xk-upms/backend/src/main/'
+US=U+'java/com/xk/upms/domain/identity/service/'
+UC=U+'java/com/xk/upms/config/'
+UT='xk-upms/backend/src/test/java/com/xk/upms/'
+A='xk-adm/frontend/'
+add(1,'EXISTING_LIMITED','BASE dev純Java ApiResponse/PageResult/ProblemBody/ErrorCode SPI已實作；UPMS/ADM消費legacy四欄位契約','新BASE SUCCESS/Problem/分頁欄位與方法簽章與UPMS/ADM不同；不可直接替換固定legacy artifact',[B+'xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java',B+'xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java','xk-upms/backend/pom.xml',UC+'StatusController.java',A+'src/types/api.ts'],'UPMS POM依com.xk:xk-base:0.0.0-SNAPSHOT並引用公開型別；ADM消費HTTP；僅跨元件證據，非三個客戶產品採用新BASE')
+add(2,'SCAFFOLD_AND_EXISTING_LIMITED','BASE Web為package-info骨架；UPMS有MVC controllers/ApiFaultAdvice/SecurityResponses','BASE通用Spring Web封裝未落實；UPMS既有Web用途不得誤算新BASE模組完成',[B+'xk-base-web/src/main/java/com/xk/base/web/package-info.java',UC+'ApiFaultAdvice.java',UC+'SecurityResponses.java'])
+add(3,'SCAFFOLD_AND_EXISTING_LIMITED','BASE Persistence為骨架；UPMS以JdbcTemplate/JPA/UserRepository存取Identity資料','尚無可重用BASE persistence模組實作；UPMS領域查詢不得直接搬為通用模組',[B+'xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java',US+'ManagementService.java',U+'java/com/xk/upms/domain/identity/repository/UserRepository.java'])
+add(4,'SCAFFOLD_AND_EXISTING_LIMITED','BASE Datasource TLS僅骨架；UPMS有外部DB/TLS配置及PostgreSQL安全回歸來源','未見BASE共用DB TLS驗證器；UPMS外部連線配置不證明verify-full/channelBinding在所有consumer生效',[B+'xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java',U+'resources/application.yml','xk-upms/backend/src/test/java/com/xk/upms/PostgresqlDriverSecurityRegressionTest.java'])
+add(5,'SCAFFOLD_AND_EXISTING_LIMITED','BASE Security僅骨架；UPMS已具default-deny/Spring Security/JWT/live權限判斷','維持UPMS安全實作與既有hold；不可將其當已發布BASE security library',[B+'xk-base-security/src/main/java/com/xk/base/security/package-info.java',UC+'SecurityConfig.java',UC+'JwtService.java'])
+add(6,'SCAFFOLD_AND_EXISTING_LIMITED','BASE PII僅骨架；ContractChecks有防止公開敏感文字的界線，UPMS DTO排除credential carrier','未見可替換PII crypto/masking/audit SPI；文字檢查不等於完整PII保護驗收',[B+'xk-base-pii/src/main/java/com/xk/base/pii/package-info.java',B+'xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java',U+'java/com/xk/upms/domain/identity/dto/ManagementDtos.java'])
+add(7,'SCAFFOLD_AND_EXISTING_LIMITED','BASE Audit僅骨架；UPMS AuditService具業務成功同交易及拒絕獨立交易寫入','尚未抽離BASE Audit SPI；append-only為DB privilege邊界，不是對DBA不可變',[B+'xk-base-audit/src/main/java/com/xk/base/audit/package-info.java',US+'AuditService.java',US+'ManagementService.java'])
+add(8,'EXISTING_LIMITED','BASE xk-bom為真POM/dependencyManagement與BOM規則測試','版本宣告不等於所有依賴乾淨取得或consumer接受；UPMS仍用legacy xk-base而非此BOM',[B+'xk-bom/pom.xml',B+'xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java','xk-upms/backend/pom.xml'])
+add(9,'EXISTING_LIMITED','UPMS Jakarta DTO constraints、AuthService輸入政策及BASE ContractChecks既存','未形成通用Validation SPI／台灣格式選配；領域驗證不得全部抽入Core',[U+'java/com/xk/upms/domain/identity/dto/ManagementDtos.java',US+'AuthService.java',B+'xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java'])
+add(10,'EXISTING_LIMITED','UPMS Clock bean注入並用於session/JWT/audit/throttle；測試有可控Clock','BASE新ApiResponse改為靜態UTC+8 now，與legacy Clock參數不相容；未驗收通用時間API',[UC+'RuntimeConfig.java',US+'AuthService.java',US+'AuditService.java',UT+'domain/identity/service/AuthTestSupport.java',B+'xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java'])
+add(11,'EXISTING_LIMITED','BASE契約JSON斷言與UPMS JsonMapper/Jackson wire實作存在','通用Serialization adapter未封裝；新舊timestamp/Problem wire仍不相容',[B+'xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java',UC+'SecurityResponses.java',UC+'ApiFaultAdvice.java'])
+add(12,'EXISTING_LIMITED','UPMS使用JCA SecureRandom/SHA-256、Spring Argon2/RS256 JWT原語','既有安全用途應保留；未見獨立Crypto SPI／PII加解密能力，不能重複自創演算法',[US+'AuthService.java',US+'LoginThrottleService.java',UC+'JwtService.java',UC+'RuntimeConfig.java'])
+add(13,'EXISTING_LIMITED','ADM DictionaryCache具30分鐘TTL、去重pending與身分context dispose','僅瀏覽器字典用途，非後端通用Cache SPI；未證明3案同型需求，不預設Redis',[A+'src/features/dictionary/dictionary-cache.ts',A+'src/features/dictionary/DictionaryProvider.tsx'])
+add(14,'EXISTING_LIMITED','UPMS PostgreSQL FOR UPDATE與交易保護owner/session/grant；ADM refresh用Web Locks','用途／鎖生命週期不同，不是統一分散式鎖框架；共用Lock adapter仍未驗收',[US+'ManagementService.java',US+'AuthService.java',US+'StepUpService.java',US+'LoginThrottleService.java',A+'src/features/auth/auth-session.ts'])
+add(15,'NOT_FOUND_IN_TESTED_THREE','未見通用request idempotency-key／結果重放／狀態儲存API；UPMS一次性grant/refresh機制另有既有用途','一次性安全憑證及bootstrap不是通用Idempotency實作；缺口待需求成立再評估',[US+'StepUpService.java',US+'BootstrapService.java',US+'AuthService.java'])
+add(16,'EXISTING_LIMITED','BASE PageQuery/PageResult及UPMS allowlisted sort/parameterized分頁查詢','BASE新舊分頁欄位與方法不同；無通用查詢DSL，不將產品查詢搬入Core',[B+'xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java',B+'xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java',US+'ManagementService.java'])
+add(17,'EXISTING_LIMITED','UPMS Spring transactions及REQUIRES_NEW安全消耗交易已實碼化','尚未有獨立交易共用封裝；既有成功audit原子性及grant先消耗語意不得重構破壞',[US+'ManagementService.java',US+'AuditService.java',US+'StepUpService.java',US+'AuthService.java'])
+add(18,'EXISTING_LIMITED','UPMS Flyway V1 schema與app/migration角色分權來源存在','不是共用Migration library；已套用V1不可重寫，後續只能新增migration',[U+'resources/db/migration/V1__create_identity_foundation.sql','xk-upms/infrastructure/postgresql/setup-roles.sql','xk-upms/infrastructure/postgresql/finish-migration.sql'])
+add(19,'EXISTING_LIMITED','UPMS owner/role/membership交易列鎖及ManagementConcurrencyTest來源存在','測試存在不等於本輪執行；通用Concurrency封裝仍未實現',[US+'ManagementService.java',UT+'domain/identity/service/ManagementConcurrencyTest.java'])
+add(20,'EXISTING_LIMITED','UPMS server-derived principal/live membership/tenant-filtered queries及複合FK限制','application tenancy非選配FORCE RLS完成；產品DataScope政策不得假定通用',[US+'IdentityAccessService.java',US+'ManagementService.java',U+'resources/db/migration/V1__create_identity_foundation.sql'])
+add(21,'EXISTING_LIMITED','UPMS User/Role/Organization/Membership disable為狀態式停用，ADM有軟停用UI','僅Identity生命週期，未見通用SoftDelete base entity/filter/restore契約',[US+'ManagementService.java',A+'src/pages/UserManagementPage.tsx'])
+add(22,'NOT_FOUND_IN_TESTED_THREE','未見共用序號配置／生成契約','現有UUID識別不等於Sequence業務序號服務')
+add(23,'EXISTING_LIMITED','UPMS可查append-only audit歷程','audit不是通用entity版本／差異History API；不得混同保存義務',[US+'AuditService.java',US+'ManagementService.java'])
+add(24,'NOT_FOUND_IN_TESTED_THREE','未見一般批次寫入／分塊checkpoint框架','ADM字典批次讀取是字典用途，不能冒認通用Batch完成')
+add(25,'NOT_FOUND_IN_TESTED_THREE','未見通用Archive lifecycle／還原契約','不因Git歷史或證據tar.gz存在推認業務Archive能力')
+add(26,'EXISTING_LIMITED','UPMS單一Hikari datasource及外部app/migration帳號配置','未見共用多資料來源切換／routing SPI；本輪不新增資料來源',[U+'resources/application.yml','xk-upms/backend/pom.xml'])
+add(27,'NOT_FOUND_IN_TESTED_THREE','未見Reconciliation對帳或差異核對領域API','身份核對／schema validation不是商業Reconciliation能力')
+add(28,'EXISTING_LIMITED','ADM fetch client具固定base URL/路徑界線/型別驗證/AbortSignal；UPMS有固定ADM consumer runner','無通用後端外部HTTP adapter與內建逾時；不可把前端HTTP用途抽成所有外部整合',[A+'src/lib/http-client.ts','xk-upms/tests/contract/run-contract.mjs'])
+add(29,'EXISTING_LIMITED','ADM auth transport僅401時一次refresh再重送，字典有受控刷新','未見通用retry/backoff policy；不能對非冪等業務套用無條件重試',[A+'src/features/auth/auth-session.ts',A+'src/features/dictionary/dictionary-cache.ts'])
+add(30,'NOT_FOUND_IN_TESTED_THREE','未見通用circuit-breaker/bulkhead/resilience adapter','AbortSignal/一次refresh不是完整Resilience契約')
+add(31,'NOT_FOUND_IN_TESTED_THREE','未見領域事件type/publish/subscribe SPI及交付語意','前端observer/BroadcastChannel與流程回呼不得算通用Event能力',[A+'src/features/auth/auth-session.ts',A+'src/features/dictionary/dictionary-cache.ts'])
+for n,desc in {32:'Outbox交易發送表／dispatcher',33:'Inbox消費去重契約',34:'Messaging broker adapter',35:'Scheduler時程觸發SPI與失敗控制',36:'Task任務狀態與可取消／可恢復契約',37:'Lease到期續約與fencing',38:'Checkpoint進度續作',39:'State Machine可替換狀態轉移契約',40:'Compensation補償步驟契約',41:'Dead Letter失敗投遞／重處理契約'}.items():
+    add(n,'NOT_FOUND_IN_TESTED_THREE',f'三個固定工程來源未見{desc}',f'未見完整{desc}；本輪不建立Artifact/Repo；產品內部狀態或安全grant不算此通用能力')
+add(42,'EXISTING_LIMITED','UPMS AuthTestSupport、BASE ResponseContract helpers、ADM testing-library setup存在','為庫內測試支援，未成獨立Testing library；不把測試數量當三個獨立專案重用',[UT+'domain/identity/service/AuthTestSupport.java',B+'xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java',A+'src/__tests__/setup.ts'])
+add(43,'EXISTING_LIMITED','UPMS合成測試context與ADM demo/測試資料存在','未有跨產品穩定fixture包；不得包入真實客戶資料',[UT+'domain/identity/service/AuthTestSupport.java',A+'src/pages/demo-data.ts'])
+add(44,'EXISTING_LIMITED','UPMS固定ADM consumer component/live/typecheck及BASE來源Hash gate有原始碼','依賴外部固定fixtures/tools與legacy BASE實體JAR；存在runner不等於本輪真HTTPS整合PASS',['xk-upms/tests/contract/README.md','xk-upms/tests/contract/run-contract.mjs','xk-upms/tests/contract/current-user-adapter.ts',UT+'UpmsApiLifecycleIntegrationTest.java'],'測試runner實際唯讀引用ADM source並檢fixed BASE JAR；是三元件契約用途，不是三個獨立產品採用')
+add(45,'EXISTING_LIMITED','UPMS真PostgreSQL schema與HTTP lifecycle整合測試原碼','必須新隔離PG context及外部合成fixture；未執行不稱PASS、不得用H2/stub替代',[UT+'domain/identity/PostgresSchemaIntegrationTest.java',UT+'UpmsApiLifecycleIntegrationTest.java'])
+add(46,'EXISTING_LIMITED','BASE ArchUnit BoundaryTest與UPMS source/JAR boundaries檢查來源存在','非通用獨立架構測試Artifact；來源檢查不替代行為或SCA',['xk-base/tests/architecture/BoundaryTest.java','xk-upms/scripts/check-source-boundaries.py'])
+add(47,'EXISTING_LIMITED','UPMS auth/grant/driver/proxy/security負向測試存在','保留shaded依賴HIGH與正式安全門檻；測試存在不代表Security放行',[UT+'PostgresqlDriverSecurityRegressionTest.java',UT+'config/TrustedSourceResolverTest.java',UT+'domain/identity/service/StepUpServiceTest.java'])
+add(48,'EXISTING_LIMITED','UPMS authenticated status endpoint、safe traceId/audit與不洩漏錯誤回應存在','未見完整metrics/tracing SPI或外部APM；單一status不等於整體可觀測性驗收',[UC+'StatusController.java',UC+'SecurityResponses.java',US+'AuditService.java'])
+add(49,'EXISTING_LIMITED','ADM dev-only demo/測試mock與fetcher注入存在','只限測試／開發，不能以mock替代真UPMS consumer或production auth',[A+'src/pages/DevelopmentDemo.tsx',A+'src/pages/demo-data.ts',A+'src/lib/http-client.ts'])
+add(50,'EXISTING_LIMITED','UPMS有非production、外部secret保護的一次性Bootstrap命令及合成測試fixture','不是自動seed admin或通用資料Seed框架；不得擴為公開bootstrap',[US+'BootstrapService.java','xk-upms/backend/src/main/java/com/xk/upms/BootstrapCommand.java'])
+add(51,'NOT_FOUND_IN_TESTED_THREE','未見由凍結OpenAPI產生正式client/type的受控Codegen流程','手寫OpenAPI drift check不是Codegen；不能AI猜API補完')
+add(52,'EXISTING_TOOLING_LIMITED','UPMS static OpenAPI/source/JAR環境界線檢查工具存在','工具責任分散且部分需外部fixture；不可藉preflight自動修設定／解除hold',['xk-upms/tests/contract/check-openapi.py','xk-upms/scripts/check-source-boundaries.py'])
+add(53,'EXISTING_TOOLING_LIMITED','UPMS Spotless/GoogleJavaFormat、BASE compiler/ArchUnit及ADM ESLint/TS配置','未封裝獨立eslint/tsconfig npm套件；lint不替代行為測試',['xk-upms/backend/pom.xml','xk-base/backend/pom.xml',A+'eslint.config.js',A+'tsconfig.json'])
+add(54,'EXISTING_TOOLING_LIMITED','UPMS依賴掃描/SBOM-license檢查與歷史manifest存在','原始證據/工具存在不代表漏洞及法律門檻通過；需實體依賴與最新公告重驗',['xk-upms/scripts/scan-dependencies.py','xk-upms/scripts/check-sbom-licenses.py','xk-upms/docs/license-policy.json'])
+add(55,'EXISTING_TOOLING_LIMITED','UPMS可封裝SpringBoot JAR並有原始manifest/hash邊界檢查；BASE/ADM有build定義','本輪無Registry/Tag/release授權；可封裝不等於已授權發布',['xk-upms/backend/pom.xml','xk-upms/scripts/check-source-boundaries.py',A+'package.json','xk-base/backend/pom.xml'])
+add(56,'EXISTING_LIMITED','BASE既有G0八模組reactor骨架及ADM app結構已存在','是既有工程骨架，未見可重用scaffold生成器／獨立Template release；不補建空模組',['xk-base/backend/pom.xml',A+'package.json'])
+for n,desc in {57:'物件/檔案存取OSS SPI',58:'通知Provider／交付SPI',59:'Payment交易支付整合',60:'RAG知識檢索能力',61:'資料匯入pipeline',62:'報表渲染／匯出SPI',63:'Document生成與文件適配',64:'通用流程／簽核Workflow SPI',65:'外部Integration adapter契約',66:'Search索引／檢索adapter',67:'Geo地理資料adapter',68:'Billing計費領域'}.items():
+    add(n,'NOT_FOUND_IN_TESTED_THREE',f'所測三庫未見完整{desc}',f'{desc}仍為規劃候選；不得以DTO/陣列/身份管理狀態推認完成；未檢查產品不得宣稱全公司不存在')
+for n,name in {118:'Excel',119:'PDF',120:'CSV',121:'Template',122:'Barcode',123:'Label',124:'Image',125:'Watermark',126:'Document Validation',127:'Taiwan Calendar / Holiday',128:'Taiwan Address',129:'Currency',130:'Taiwan Invoice',131:'Taiwan Tax',132:'Taiwan Bank',133:'Taiwan Logistics'}.items():
+    add(n,'OUTSIDE_THREE_REPO_SCOPE',f'三庫固定來源未見{name}對應共用文件／在地化實作',f'屬Module／文件格式／在地化候選；本輪不盤所有客戶產品，不因輔助CSV/測試圖片/模板字串存在判定業務能力完成')
+for n,name in {134:'Commerce',135:'Food Ordering',136:'Transport',137:'Membership',139:'CRM'}.items():
+    add(n,'OUTSIDE_THREE_REPO_SCOPE',f'{name}為Module／Product戰略候選，非三庫工程實作範圍',f'未查本輪未授權產品；不得把UPMS User/Membership當產業會員／CRM，不搬產品業務入Core，不新增ID或建庫')
+
+child=ROOT/'identity-adm-capabilities.json'
+if child.exists():
+    incoming=json.loads(child.read_text())
+    mapping=incoming.get('capabilities',incoming)
+    if isinstance(mapping,list): mapping={x.get('id',x.get('capability_id')):x for x in mapping}
+    for key,v in mapping.items():
+        if not re.fullmatch(r'SFC-\d{4}',key): continue
+        data[key]={'status':v['status'],'scope':v.get('scope',v.get('existing_scope','限定實作或缺口見證據與說明')),'gap':v.get('gaps',v.get('gap','')),'paths':v.get('evidencePaths',v.get('paths',[])),'public':v.get('publicContractPaths',[]),'consumers':v.get('consumerReusePaths',[]),'reuse':v.get('reuse','所測三庫內元件用途；未取得三個獨立產品採用證據')}
+
+# Separately retained legacy bytes: read with git show, never imported into dev.
+legacy='https://github.com/xk2022/xk-base/blob/3ba2923b561361a4458b13a086977b658f679746/'
+data['SFC-0002']['scope']+='；另已唯讀確認legacy保留枝有可選Web auto-configuration及預設關閉的MethodOverrideFilter'
+data['SFC-0002']['paths'] += [legacy+'backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java',legacy+'backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java']
+data['SFC-0002']['gap']+='；該legacy原碼未在dev，且G0 AGENTS禁止搬舊SM片段，不在本輪搬入或重建'
+data['SFC-0010']['scope']+='；legacy保留枝Web auto-configuration另有可覆寫Clock bean'
+data['SFC-0010']['paths'] += [legacy+'backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java']
+data['SFC-0108']['scope']+='；legacy BASE另有BatchRequest/BatchResponse/Option純Java型別（本輪git show核實），不是Dictionary Provider'
+data['SFC-0108']['paths'] += [legacy+'backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java',legacy+'backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java',legacy+'backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java']
+
+def sources(paths):
+    out=[]
+    for value in paths:
+        if value.startswith('https://'): out.append(value);continue
+        repo,rel=value.split('/',1)
+        p=REPOS/repo/rel
+        assert p.exists(), f'Missing evidence path {value}'
+        out.append(f'https://github.com/xk2022/{repo}/'+('tree' if p.is_dir() else 'blob')+f'/{REFS[repo]}/{rel}')
+    return ' ; '.join(out)
+
+rows=[]
+for m in cards:
+    ident,name,body=m[1],m[2],m[3]
+    owner=re.search(r'^- 所屬候選：([^\n]+)',body,re.M)
+    strike=re.search(r'^- 三振與缺口：([^\n]+)',body,re.M)
+    if not strike: strike=re.search(r'^- 三振[^：]*：([^\n]+)',body,re.M)
+    responsibility=re.search(r'^- 責任：([^\n]+)',body,re.M)
+    d=data.get(ident,{'status':'UNVERIFIED_PENDING_SUBREVIEW','scope':'尚待此固定來源的語意核對','gap':'不可用字串命中或catalog歷史存在性標籤代替新實碼驗證','paths':[],'reuse':'本輪未重驗產品重用'})
+    line=src[:m.start()].count('\n')+1
+    historical=(strike[1].split('；')[0] if strike else 'Catalog未提供相同欄位；沿原卡片查核')
+    gap=d['gap']; gap='；'.join(gap) if isinstance(gap,list) else gap
+    rows.append({'capability_id':ident,'capability_name':name,'catalog_owner_candidate':owner[1].split('。')[0] if owner else '',
+        'catalog_responsibility':responsibility[1] if responsibility else '',
+        'phase1_status':d['status'].replace('NOT_FOUND_IN_TESTED_THREE','NOT_FOUND_IN_REVIEWED_SOURCES'),'existing_scope_at_fixed_source':d['scope'],'source_evidence':sources(d['paths']),
+        'public_contract_evidence':sources(d.get('public',[])), 'in_repo_consumer_evidence':sources(d.get('consumers',[])),
+        'actual_gap_or_limit':gap,'reuse_evidence':d['reuse'],'catalog_three_strikes_historical':historical,
+        'phase1_three_strikes':'NO_NEW_THREE_INDEPENDENT_PRODUCT_EVIDENCE；Catalog既有判讀保留，三庫/測試數不算三案',
+        'engineering_authorization':'本輪唯讀及必要本機驗證；Catalog不授權新增/抽離/改碼/改名/建庫/發布；正式QA及Security另判',
+        'catalog_source_url':f'https://github.com/xk2022/xplore-kaleidoscope/blob/{COMPANY}/06_engineering/shared-capability-catalog.md#L{line}',
+        'priority16':'yes' if int(ident[4:]) in PRIORITY else 'no'})
+assert len(rows)==139 and len({r['capability_id'] for r in rows})==139
+assert [r['capability_id'] for r in rows]==[f'SFC-{n:04d}' for n in range(1,140)]
+with (ROOT/'capability-coverage.csv').open('w',encoding='utf-8-sig',newline='') as f:
+    w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+(ROOT/'capability-coverage.json').write_text(json.dumps({'companyCommit':COMPANY,'catalogBlob':CATALOG,'refs':REFS,'total':len(rows),'unique':len({r['capability_id'] for r in rows}),'statuses':dict(Counter(r['phase1_status'] for r in rows)),'rows':rows},ensure_ascii=False,indent=2)+'\n')
+print(json.dumps({'rows':len(rows),'uniqueIds':len({r['capability_id'] for r in rows}),'statuses':dict(Counter(r['phase1_status'] for r in rows)),'pendingIds':[r['capability_id'] for r in rows if r['phase1_status']=='UNVERIFIED_PENDING_SUBREVIEW'],'catalogBlob':CATALOG},ensure_ascii=False))

@@ -1,0 +1,550 @@
+[
+  {
+    "role": "company",
+    "repository": "xplore-kaleidoscope",
+    "branches": [
+      {
+        "name": "chore/archive-logo-v1",
+        "sha": "8ca0ce11fb83b3cdee9461da3a5661568cd059d1"
+      },
+      {
+        "name": "chore/xk-brand-logo-assets",
+        "sha": "2d5bee8aaecc565bc636e3ab47ae3c62163e056d"
+      },
+      {
+        "name": "chore/xk-logo-v2-assets",
+        "sha": "96c80376eb42cf4ec663fa0de3e3cec0b914c397"
+      },
+      {
+        "name": "cursor/doc-authority-split",
+        "sha": "6e89b90ba7e56ecd86c582150ddeef5788e6637c"
+      },
+      {
+        "name": "doc/INFRA-002-DOC-SYNC",
+        "sha": "31f23b36f1da589f5897623b1b18c7437aa36bd9"
+      },
+      {
+        "name": "doc/INFRA-002-V9-evidence-based-quality-gate",
+        "sha": "2f37b55a99b8e44ba7fed95023170b76a64cc59d"
+      },
+      {
+        "name": "doc/INFRA-002-merge-commit-policy",
+        "sha": "cddb20ae3ef99961f18c627c7dfda0d08af1e83a"
+      },
+      {
+        "name": "doc/INFRA-002-release-doc-sync",
+        "sha": "7fe3eb4bd060d2239a328d698b24695a9ec270a7"
+      },
+      {
+        "name": "doc/INFRA-002-v8-persistence-dev",
+        "sha": "965314850725023f601c4b6e2949c2b9009952d8"
+      },
+      {
+        "name": "doc/XKS-2026-0009-document-review-governance",
+        "sha": "5ddbad416c532513c452b44611a8c1538b537746"
+      },
+      {
+        "name": "doc/XKS-2026-0009-sec104-001-redaction",
+        "sha": "609a0ab9a041900c0b0baad5f3d607bf0973f69c"
+      },
+      {
+        "name": "doc/XKS-2026-0009-shared-modules-v2",
+        "sha": "70b580090ef21a49b9b569c19afd51f67e3cc9a0"
+      },
+      {
+        "name": "doc/XKS-2026-0009-three-stage-product-strategy",
+        "sha": "3575d42dd19a546dff08a8d34d5c4021df358bdc"
+      },
+      {
+        "name": "doc/XKS-2026-0009-workspace-preservation-20261215",
+        "sha": "8f0332553c324f137a51e121bc5fb5bc6fe3b1b4"
+      },
+      {
+        "name": "doc/XKS-2026-0010-contract-legal-system",
+        "sha": "d3041935eeae91b39fc5fc0752e8568474bede48"
+      },
+      {
+        "name": "doc/XS-18-littleme-contract-sla-hosting",
+        "sha": "4bec5d92ff6f33f6c99e0c3b9ce5291d66ebbbe7"
+      },
+      {
+        "name": "doc/XS-62-git-governance-fixes",
+        "sha": "e8c30bdd0c8042a0970998ffbd616f010698a9a2"
+      },
+      {
+        "name": "doc/XS-68-spring-boot-4-2-standard",
+        "sha": "799091df65c60886d1cbfb616fede80249312988"
+      },
+      {
+        "name": "doc/XS-69-new-client-intake-template",
+        "sha": "80e6ab1db16ba36ab085a72baf8123ff34955e1a"
+      },
+      {
+        "name": "doc/XS-70-qingyun-initiation",
+        "sha": "4f55338ae4835b4ae624e77558d67266d1666e04"
+      },
+      {
+        "name": "doc/XS-71-taiyang-initiation",
+        "sha": "6d9f4ce712138ff06204d5b4cf73b33276e423ff"
+      },
+      {
+        "name": "doc/XS-72-longtong-initiation",
+        "sha": "a9e4be5156191ab7aeb883100a497ef5bbcfbc3b"
+      },
+      {
+        "name": "doc/XS-73-guanghai-initiation",
+        "sha": "2a035ba84f43bfdf2a67c8be2dda879a443f584c"
+      },
+      {
+        "name": "doc/XS-75-gm-intake-mandatory-sop",
+        "sha": "bb92fa21235040519ee11d1e1c4aebfde6e15198"
+      },
+      {
+        "name": "doc/XS-77-stage5-step1-template",
+        "sha": "2a541b6d70d8257966c5c4809a23491e9eea3932"
+      },
+      {
+        "name": "doc/XS-85-per-project-branch-checkbox-table",
+        "sha": "6737bb38b90f8b756526fc63f4d81bdd4837fa21"
+      },
+      {
+        "name": "doc/XS-90-yongsheng-stage1-2-backfill",
+        "sha": "57ddcc85a588364e909dcd4eca82fb9f0ff775bb"
+      },
+      {
+        "name": "doc/XS-91-littleme-stage1-2-backfill",
+        "sha": "ab7c08e9991e4b397e781e4fb82f5c4514134589"
+      },
+      {
+        "name": "doc/XS-92-yupinyuan-stage1-2-backfill",
+        "sha": "d0ffaf1047d12326983ba23c612b9f15e5b0a4a9"
+      },
+      {
+        "name": "doc/XS-94-littleme-9cards-align",
+        "sha": "220091c694224a82179057d222b3058673984b8a"
+      },
+      {
+        "name": "doc/infra-002-engineering-persistence-20261206",
+        "sha": "bd1b83fbb74464293898201a89a0b977802801fe"
+      },
+      {
+        "name": "doc/infra-002-free-protection",
+        "sha": "8923963cab8809d22a1a46fe98d02992d4cb34d8"
+      },
+      {
+        "name": "doc/l1-bootstrap-initiation-pack",
+        "sha": "73c5368e76631d52c643eeffbbd7368103b80b32"
+      },
+      {
+        "name": "doc/lock-postgresql-17-and-db-tls-standard",
+        "sha": "90095b5a73c4f2162ee0ffce13ab6dfdb0fc7f91"
+      },
+      {
+        "name": "doc/process-optimization",
+        "sha": "f9df4ab9e6a3962bda5456f85407a523fe76b2eb"
+      },
+      {
+        "name": "doc/project-lifecycle-record-plan-a",
+        "sha": "30eeedcd81310c523dacf1ef5beec188d6e7cfad"
+      },
+      {
+        "name": "doc/project-master-status-board",
+        "sha": "e1509aaaaa4c1a45e5d56876851dd9e63a80686d"
+      },
+      {
+        "name": "doc/security-policy-allow-names-uat-credentials",
+        "sha": "57846edcc336617e0317c59cda66954f56bbabf0"
+      },
+      {
+        "name": "doc/security-policy-credentials-not-in-repo-plan-b",
+        "sha": "8f3f4b8033e8d54c4bf80a93946552caa03313ff"
+      },
+      {
+        "name": "doc/shared-modules-adr-and-final-plan",
+        "sha": "6df458dc69855a3db5591b641efa6ed65a26a2fe"
+      },
+      {
+        "name": "doc/stage4-blueprint-chairman-timestamp",
+        "sha": "9b40c0999d606193b67e04a3efc19ec02bcbb4d6"
+      },
+      {
+        "name": "doc/xk-l1-foundation-blueprint-spec",
+        "sha": "abe92090e207617fe579db2242c35ad4ab2b5b72"
+      },
+      {
+        "name": "doc/xks-2026-0008-stage3-medium-fixes",
+        "sha": "a005358e6f43be4c9757b797da307505ce8409cb"
+      },
+      {
+        "name": "doc/xks-2026-0008-stage3-uiux-alignment",
+        "sha": "a32d11b5a4200fff5ee6b6588cf3c9b064cecd83"
+      },
+      {
+        "name": "docs/ISSUE-8-executive-reporting-20261113",
+        "sha": "f90177d282eaa8fda5cc3235cbe17de3ff0d4593"
+      },
+      {
+        "name": "docs/allow-amounts-in-repo",
+        "sha": "5473aed986144dcb6a46d15df4fb599c910a094f"
+      },
+      {
+        "name": "docs/app-01-local-prototype-handoff-20261113",
+        "sha": "1551910e6e9ab22eddbf4b72f03b09639477686c"
+      },
+      {
+        "name": "docs/app-01-pages-delivery-20261113",
+        "sha": "34c5de9e65ccad764fa5a752ef986778e00e1cd4"
+      },
+      {
+        "name": "docs/app-engineering-standards",
+        "sha": "18b87bf0a599360a88bce9175e679b88727a6a16"
+      },
+      {
+        "name": "docs/apparel-confirmed-requirements-20261113",
+        "sha": "a705706e2e0d99db8478063472e47b2641436c20"
+      },
+      {
+        "name": "docs/apparel-style-references-20261113",
+        "sha": "8087955391be1954ae0d53f29286dd8c53bccc8d"
+      },
+      {
+        "name": "docs/client-footer-standard",
+        "sha": "a5f8b2214dc16bb895276ad6657d00205998e1a8"
+      },
+      {
+        "name": "docs/cm-003b-commercial-baseline",
+        "sha": "269756a173ce640790263e1ac0e5751442362f60"
+      },
+      {
+        "name": "docs/cm-009a-landflow",
+        "sha": "e74e83d5b09b201462143a60db3ecc2bf6badac3"
+      },
+      {
+        "name": "docs/company-documentation-by-purpose",
+        "sha": "460937a1ed043280beaec0a8e2da31783364a25c"
+      },
+      {
+        "name": "docs/company-positioning",
+        "sha": "0009e75b688df198f8cff7e4b8292f6008b9ebc2"
+      },
+      {
+        "name": "docs/english-filenames",
+        "sha": "ab840735b4c74d367ccd1714cfbad025f8d10c22"
+      },
+      {
+        "name": "docs/free-demo-hosting",
+        "sha": "ae35530b81a692366f1c9bd9b6412f84cb6b4e1a"
+      },
+      {
+        "name": "docs/g1-calendar-portfolio-20261113",
+        "sha": "89fefb242ec455f1eb26fd5e6dba9fd2c08f795d"
+      },
+      {
+        "name": "docs/infra-001-ci-governance",
+        "sha": "3bd01dbe6eece83321ac53e6b1187dd9e6b3ad71"
+      },
+      {
+        "name": "docs/infra-002-cloud-hosting",
+        "sha": "3c464b1c7d85f0d1af53be6c7192b4855858bc64"
+      },
+      {
+        "name": "docs/number-decisions-archive",
+        "sha": "83af014e94972ae5a2c41d84b255b136f265f80c"
+      },
+      {
+        "name": "docs/readme-navigation-20261126",
+        "sha": "027e2ed007f4ac28abb1ba218f0fe8a6c7a199d6"
+      },
+      {
+        "name": "docs/shared-project-root",
+        "sha": "4d9404ee920860e2f88d2a0828ac31270774fa7d"
+      },
+      {
+        "name": "docs/xk-ks-m1-foundation",
+        "sha": "defc065edcfbb9cdaf0ef1921413a987adb38c9a"
+      },
+      {
+        "name": "docs/xk-ks-m2-migration",
+        "sha": "eccefcdba6f4108b73439c42ec64f6aa29aef580"
+      },
+      {
+        "name": "docs/xk-premium-logo-v2",
+        "sha": "d0011b9ea152192ea9d1f5eb380103c114574a53"
+      },
+      {
+        "name": "docs/xks-2026-0002-stop-contract-resign",
+        "sha": "4186d0de69c7385390e6c6790db1d7d9e599a107"
+      },
+      {
+        "name": "docs/xks-2026-0002-uat-change-ticket",
+        "sha": "6a4960bf4a20713f7188a24b71cce6f3de282f91"
+      },
+      {
+        "name": "docs/xks-2026-0003-uat-change-ticket",
+        "sha": "a94c26f2af4b2fa06586deafdfd12f70e0197dc8"
+      },
+      {
+        "name": "docs/xks-2026-0006-arch-backfill-8repos",
+        "sha": "48b2cf2db24024fbc1d79d5e985730e7ebbb564e"
+      },
+      {
+        "name": "docs/xks-2026-0006-ops-backfill-8repos",
+        "sha": "ecb050f186d2186c0973fa398587f48ce7e2fa9d"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage1-arch-v2",
+        "sha": "ef74bbe5b4dd3074aadee51fc8b363bb7bea7e29"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage1-backfill-8repos",
+        "sha": "6db4e4d32119f7b9bc2d01ccfd2cce923d3b1ffe"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage1-discovery-prd",
+        "sha": "3b2d880e324db20e52a29783bcc72ea1cc1052ac"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage1-full-scope-v2",
+        "sha": "7120f008d960817afbbb66414f7a57eae4e070df"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage2-deck-v2",
+        "sha": "8efc56e9b9c9d062ad96be23f25eeb0e0cacd365"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage2-design-proposal",
+        "sha": "18ffeb2433f73b454c74513e0f6752423668244f"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage2-full-requote-v2",
+        "sha": "185db6c54fb1107680aa5bd9c2dabbb3a22769e8"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage2-new-quotation",
+        "sha": "8f48de7272e7d4c085280a83c165a15987c81265"
+      },
+      {
+        "name": "docs/xks-2026-0006-stage2-ops-quote-contract",
+        "sha": "d3086b1b024b412211f3d3e71a087774ed668dbe"
+      },
+      {
+        "name": "docs/xks-2026-0008-rmp-stage1-init",
+        "sha": "688fe136098d55f6c835e39536e9886d1647a4e5"
+      },
+      {
+        "name": "docs/xks-2026-0008-stage1-arch-signoff",
+        "sha": "d38f080d9c47dea334cda223d6fa64f7f2e19f74"
+      },
+      {
+        "name": "docs/xks-2026-0008-stage2-stage3-design-drafts",
+        "sha": "81d20d902c4051f163f562125e90bcb14908283d"
+      },
+      {
+        "name": "docs/xks-2026-0008-stage3-arch-spec-draft",
+        "sha": "305dd093f1c982a5ba3df6e952d0142878c90ea1"
+      },
+      {
+        "name": "docs/01-company-profile-and-model",
+        "sha": "f46d59f1f56364916ee8350b2d5f7a653dc2ac3d"
+      },
+      {
+        "name": "docs/02-services-packages",
+        "sha": "7ebfbd236b9b236143bdf8be03be0e7eb94f5054"
+      },
+      {
+        "name": "docs/03-brand-guidelines",
+        "sha": "91f0c51985b3d7eaffe652ba73dcaf15b486b597"
+      },
+      {
+        "name": "docs/04-engineering-guides",
+        "sha": "8b529a555f42e0c305389e036160d4b9f52b2dc3"
+      },
+      {
+        "name": "docs/05-projects-portfolio",
+        "sha": "4f6b5986ddf0c89137ca695061dc4aced891ab81"
+      },
+      {
+        "name": "docs/06-templates",
+        "sha": "4b7aa4e7a3b71a1d31db53d2d75d43b439fb1e91"
+      },
+      {
+        "name": "feat/xk-ks-m3-quality",
+        "sha": "d2d617d29eadf6beccdaa52c18d1361382d858f3"
+      },
+      {
+        "name": "feat/xk-ks-m4-knowledge",
+        "sha": "2a115614d42f983cc272cb7657896af19c9382df"
+      },
+      {
+        "name": "feat/xk-ks-m5-rag",
+        "sha": "ffcb86bcb3b2ac7512cb17a8cc8c2cb6294dc7a0"
+      },
+      {
+        "name": "feature/doc-markdown",
+        "sha": "21476d4d4f7c33e1d491f94b44f0b53574b4a43d"
+      },
+      {
+        "name": "main",
+        "sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5"
+      }
+    ]
+  },
+  {
+    "role": "base",
+    "repository": "xk-base",
+    "branches": [
+      {
+        "name": "chore/remove-legacy-dev-tree",
+        "sha": "64bf2dcbd4c85f0f66f590be062d1c400084534a"
+      },
+      {
+        "name": "dev",
+        "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa"
+      },
+      {
+        "name": "doc/SM-INFRA-002-base-branch-version",
+        "sha": "51eef23a151680a0633e7749f2d470f7fe13943e"
+      },
+      {
+        "name": "doc/SM-INFRA-002-dev-initialization",
+        "sha": "00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231"
+      },
+      {
+        "name": "doc/xk-base-readme-v2",
+        "sha": "0b8d7897be21133c377322e121095802c6df3f17"
+      },
+      {
+        "name": "feat/SM-003-BASE-source-preservation",
+        "sha": "d390d233474c438bd20d1d919adc2f6dcc1e8074"
+      },
+      {
+        "name": "feat/SM-005A-base-dev-integration",
+        "sha": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb"
+      },
+      {
+        "name": "feat/XK-BASE-OPT-002-boundary-validation",
+        "sha": "0758bcc7059609cc8731522a317459d99fa46793"
+      },
+      {
+        "name": "feat/XK-BASE-OPT-003-contract-compatibility",
+        "sha": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9"
+      },
+      {
+        "name": "feat/XK-BASE-OPT-004-engineering-quality",
+        "sha": "3ba2923b561361a4458b13a086977b658f679746"
+      },
+      {
+        "name": "feat/xk-base-g0-adr-skeleton",
+        "sha": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba"
+      },
+      {
+        "name": "feat/xk-base-w1-a-bom-contract",
+        "sha": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b"
+      },
+      {
+        "name": "fix/SM-004A-base-validation",
+        "sha": "b5681ba51c5afe1694bb27fbd273256af89311c8"
+      },
+      {
+        "name": "fix/SM-005C-base-binary-sca",
+        "sha": "5908901616b39f9e41bb5c8085d147a1a776ade1"
+      },
+      {
+        "name": "main",
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092"
+      },
+      {
+        "name": "release/dev",
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092"
+      }
+    ]
+  },
+  {
+    "role": "identity",
+    "repository": "xk-upms",
+    "branches": [
+      {
+        "name": "ci/SM-005E-upms-workflow-validation",
+        "sha": "3777a09afcfc3256813506c8b8aaa09b006eef86"
+      },
+      {
+        "name": "dev",
+        "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+      },
+      {
+        "name": "doc/SM-005E-upms-official-check",
+        "sha": "b90701649fe022bdf73e9a4e9098e5b994a112e9"
+      },
+      {
+        "name": "doc/SM-INFRA-002-dev-initialization",
+        "sha": "2b5120c71610afb7a5dde55cb111d20c32eaf316"
+      },
+      {
+        "name": "doc/SM-INFRA-002-upms-branch-version",
+        "sha": "5210eae80a56a71b53ff2094ea3dc51cb9947f75"
+      },
+      {
+        "name": "feat/SM-003-UPMS-scram-poc-preservation",
+        "sha": "e8e3d30c24e85296fff146192670d27eab9831ea"
+      },
+      {
+        "name": "feat/SM-003-UPMS-source-preservation",
+        "sha": "e02ff197c28cfc0c674e345f8b36ede862114750"
+      },
+      {
+        "name": "fix/SM-004C-upms-security",
+        "sha": "91dcb1a8a94c92a36320443705f6ab337af3a128"
+      },
+      {
+        "name": "main",
+        "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244"
+      },
+      {
+        "name": "release/dev",
+        "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244"
+      }
+    ]
+  },
+  {
+    "role": "admin",
+    "repository": "xk-adm",
+    "branches": [
+      {
+        "name": "dev",
+        "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+      },
+      {
+        "name": "doc/SM-INFRA-002-adm-branch-version",
+        "sha": "505b3fcd6d97825d70b35bc917c97eb795ab08f1"
+      },
+      {
+        "name": "doc/SM-INFRA-002-dev-initialization",
+        "sha": "efd345893b58c228e7d4f2902d50ed4f72f4ba51"
+      },
+      {
+        "name": "feat/SM-003-ADM-source-preservation",
+        "sha": "92b92c8319f886b38b4b169f863b7139910bc4d9"
+      },
+      {
+        "name": "feat/SM-004B-adm-integration",
+        "sha": "d4dc4d06e4922621331d846cbab0d244cb43a0cc"
+      },
+      {
+        "name": "feat/SM-005B-adm-dev-integration",
+        "sha": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593"
+      },
+      {
+        "name": "feat/SM-005D-adm-auth-dictionary",
+        "sha": "a50cf5de963149e2dea90ef3d46baaffd532b1b3"
+      },
+      {
+        "name": "main",
+        "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a"
+      },
+      {
+        "name": "release/dev",
+        "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a"
+      }
+    ]
+  }
+]

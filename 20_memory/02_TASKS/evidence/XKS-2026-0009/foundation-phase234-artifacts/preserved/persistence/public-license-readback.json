@@ -1,0 +1,9 @@
+{
+  "repository": "github/advisory-database",
+  "blob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+  "method": "GitHub fetch_blob immutable public source; compare returned full UTF8 text to staged attribution license file",
+  "fullPublicLicenseRead": true,
+  "remoteAndLocalTextExactMatch": true,
+  "recognizedAttribution40International": true,
+  "notDependencyLegalClearance": true
+}

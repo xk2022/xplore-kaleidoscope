@@ -1,0 +1,127 @@
+{
+  "kind": "Nonformal fixed-source technical finding recheck only; not QA/Security/DEV approval",
+  "reviewer": "/root/p234_peer_review",
+  "author": "/root/p234_core",
+  "sourceCommit": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+  "sourceTree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+  "startedUtc": "2026-12-15T02:04:56.969482+00:00",
+  "finishedUtc": "2026-12-15T02:04:59.370038+00:00",
+  "inputs": [
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java",
+      "sha256": "a37f1d3fbd7b18906c01e3a9cc589c80316d55f9004029d699557fa46f1c892f"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+      "sha256": "f481e6c5ee40fc9b4a7b4f76d37bc5fe5ff09d34cfc56b1728c84302a42b354d"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+      "sha256": "f659abacb5a3529a86a5d6d9fdeeb600a71a37bf40b4f256d159ce6dfb3fbae7"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java",
+      "sha256": "8dce2fb290638171bc57001156d706e4087aabe5f338c0740c721e38b2deeba8"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java",
+      "sha256": "22aa2d0896b3315195d76f3c8393ecfecdfbb528d0751bd7ecd31dd855f47a61"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCode.java",
+      "sha256": "d5c60dc38c55478e299642294955e6b65592c90606d07ff58b64850675959bc9"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+      "sha256": "c92a0a04a1fb2746fbdad34404297b16460da4f2396d638748cfce7fe90ba3ea"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+      "sha256": "ac915b5e83e5c02a279d41006856112bbe8086f3aa163db8f2ac96e0f8de06e9"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/FieldError.java",
+      "sha256": "f5c3e5b0b9489b26af43a6889126b51c771dab02d1ba67bc535387ec37a97536"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+      "sha256": "df4846512f57f9a86a0a8294a9ec9e987d621edbec07a24afc7234915ef0daf9"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java",
+      "sha256": "b4754e147272d238797218e5672b5f6545833d5799b6a07340d5f0c97800e701"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+      "sha256": "c7fbc7ebc8254d9a5b3677cb8b562800b20897bf16c8eda64a6b58514c9afa12"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyEnvelope.java",
+      "sha256": "c933e9eff0fc28a6b54957eae60259d67ccd810031d4b28847e84365820b08ee"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/compat/LegacyPage.java",
+      "sha256": "428eed677a4a12ec485ba115d34609852ecc330e4fabbe44632a089525bb02e4"
+    },
+    {
+      "path": "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+      "sha256": "6ee2c280785a065ca40929f955e5a49b2e81e62c3379889dfc98f95fecb2c227"
+    },
+    {
+      "path": "backend/xk-base-web/src/main/java/com/xk/base/web/LegacyWireAdapter.java",
+      "sha256": "30892d3f76d71e2bc59872296b1db2da459484fcba7f2f230589f897a8364b91"
+    },
+    {
+      "path": "backend/xk-base-pii/src/main/java/com/xk/base/pii/LogRedactor.java",
+      "sha256": "5ce5de83790af004cc7d4bec6d1eab7bef0a7383c06bc86ab96b1813dec23a9e"
+    },
+    {
+      "path": "backend/xk-base-security/src/main/java/com/xk/base/security/IpLiteral.java",
+      "sha256": "3f7940a4c083945ab7b2d083ba59d24e0ab017d9cb2a8a648faea00d2efec6f4"
+    }
+  ],
+  "compileCommand": [
+    "/workspace/phase1-baseline/tools/jdk-21.0.13.1+2/bin/javac",
+    "-d",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/classes",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ApiException.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ApiResponse.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/BaseErrorCode.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ContractChecks.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/CursorResult.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ErrorCode.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ErrorCodeProvider.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ErrorCodeRegistry.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/FieldError.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/PageQuery.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/PageResult.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/ProblemBody.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/LegacyEnvelope.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/LegacyPage.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/package-info.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/LegacyWireAdapter.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/LogRedactor.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/sources/IpLiteral.java",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/FixedHeadRecheck.java"
+  ],
+  "runCommand": [
+    "/workspace/phase1-baseline/tools/jdk-21.0.13.1+2/bin/java",
+    "-cp",
+    "/workspace/phase234-evidence/peer-review/final-core-recheck-f7d8316/classes",
+    "FixedHeadRecheck"
+  ],
+  "compileExit": 0,
+  "runExit": 0,
+  "stdout": "PEER-CORE-001-negative-page=rejected\nPEER-CORE-001-negative-size=rejected\nlegacy-page-positive=accepted\nPEER-CORE-002-primitive-array=accepted\nPEER-CORE-002-object-array=accepted\nPEER-CORE-003-api_key=rejected\nPEER-CORE-003-private_key=rejected\nPEER-CORE-003-private__key=rejected\nPEER-CORE-003-tax_id=rejected\nPEER-CORE-003-bankAccount=rejected\ntechnical-field-positive=accepted\nparent-ip-ambiguity-negative=rejected\nip-literal-positive=accepted\nchecks=13\n",
+  "findings": {
+    "PEER-CORE-001": "RESOLVED_IN_THIS_FIXED_SOURCE_RECHECK",
+    "PEER-CORE-002": "RESOLVED_IN_THIS_FIXED_SOURCE_RECHECK",
+    "PEER-CORE-003": "RESOLVED_IN_THIS_FIXED_SOURCE_RECHECK"
+  },
+  "candidateModified": false,
+  "remoteWrites": false,
+  "limitations": [
+    "13 bounded pure-Java checks only, not full test suite, runtime Security, legal review or platform gates.",
+    "Parent IP ambiguity check is a carried verification, not an additional finding."
+  ]
+}

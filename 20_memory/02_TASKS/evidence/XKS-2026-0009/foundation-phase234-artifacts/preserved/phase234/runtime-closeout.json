@@ -1,0 +1,54 @@
+{
+  "observedUtc": "2026-12-15T02:23:05.781234+00:00",
+  "scope": "Read-only loopback listener closeout probe; no signals or credential exchange",
+  "ports": [
+    {
+      "host": "127.0.0.1",
+      "port": 15432,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 19443,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 19444,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 19445,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "::1",
+      "port": 15432,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "::1",
+      "port": 19443,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "::1",
+      "port": 19444,
+      "connectExit": 111,
+      "listeningObserved": false
+    },
+    {
+      "host": "::1",
+      "port": 19445,
+      "connectExit": 111,
+      "listeningObserved": false
+    }
+  ]
+}

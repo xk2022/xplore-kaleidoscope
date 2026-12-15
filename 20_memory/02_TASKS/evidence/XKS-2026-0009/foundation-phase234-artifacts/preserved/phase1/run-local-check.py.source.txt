@@ -1,0 +1,25 @@
+import argparse
+import datetime
+import json
+import pathlib
+import subprocess
+import sys
+
+p = argparse.ArgumentParser()
+p.add_argument('--name', required=True)
+p.add_argument('--cwd', required=True)
+p.add_argument('command', nargs=argparse.REMAINDER)
+a = p.parse_args()
+command = a.command[1:] if a.command[:1] == ['--'] else a.command
+root = pathlib.Path('/workspace/phase1-baseline/results')
+root.mkdir(parents=True, exist_ok=True)
+started = datetime.datetime.now(datetime.timezone.utc).isoformat()
+with (root / (a.name + '.log')).open('w') as log:
+    result = subprocess.run(command, cwd=a.cwd, stdout=log, stderr=subprocess.STDOUT)
+record = {'name': a.name, 'cwd': a.cwd, 'command': command, 'started_utc': started,
+          'finished_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+          'exit_code': result.returncode, 'log': str(root / (a.name + '.log')),
+          'scope': 'Local validation only; not formal QA, Security, CI, or release approval.'}
+(root / (a.name + '.json')).write_text(json.dumps(record, indent=2) + '\n')
+print(json.dumps(record))
+sys.exit(result.returncode)

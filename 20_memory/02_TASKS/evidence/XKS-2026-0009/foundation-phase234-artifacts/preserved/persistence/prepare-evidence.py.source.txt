@@ -1,0 +1,231 @@
+from pathlib import Path
+import datetime
+import hashlib
+import importlib.util
+import json
+import re
+import subprocess
+import zipfile
+
+ROOT = Path('/workspace/phase234-persistence')
+PLAN = ROOT / 'evidence-audit/required-evidence-plan.json'
+REPOS = {
+    'Core': Path('/workspace/phase1-baseline/repos/xk-base'),
+    'Identity': Path('/workspace/phase1-baseline/repos/xk-upms'),
+    'Admin': Path('/workspace/phase1-baseline/repos/xk-adm'),
+    'Company': Path('/workspace/phase234-company'),
+}
+PREFIX = {
+    role: ('20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved'
+           if role == 'Company' else 'docs/evidence/XKS-2026-0009')
+    for role in REPOS
+}
+FIXED = {
+    'Core': '4aa822d70f64b8a047015981ec00ad03ddb71f1c',
+    'Identity': '13bd1d7f97910fcb658c7a64bf357a373b4573d4',
+    'Admin': '528782c0c4c55668865c969ea2d9d4a543dec1ec',
+    'Company': '711eb51c1bd6ec7f2c3006fe81d535de0e872f4c',
+}
+spec = importlib.util.spec_from_file_location('outgoing', ROOT / 'scan-outgoing.py')
+screen = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(screen)
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def git(role, *args):
+    return subprocess.check_output(['git', *args], cwd=REPOS[role])
+
+
+def encoded(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode()
+
+
+def source_bytes(row):
+    if row.get('sourceArchiveMember'):
+        archive = Path(row['source'])
+        assert sha(archive.read_bytes()) == row['sourceArchiveSha256']
+        with zipfile.ZipFile(archive) as handle:
+            return handle.read(row['sourceArchiveMember'])
+    return Path(row['source']).read_bytes()
+
+
+def whitespace_requires_container(data):
+    return (b'\r\n' in data or
+            any(line.rstrip(b'\r\n').endswith((b' ', b'\t')) for line in data.splitlines(keepends=True)) or
+            re.search(rb'(?:\r?\n){2,}\Z', data) is not None)
+
+
+def store_format(target, data):
+    if re.fullmatch(r'(?:tsconfig(?:[.-].*)?|jsconfig|package(?:-lock)?)\.json', Path(target).name):
+        target += '.source.txt'
+    if whitespace_requires_container(data):
+        target += '.evidence.json'
+        value = {
+            'evidenceEncoding': 'utf8-lines-v1',
+            'originalSha256': sha(data),
+            'originalBytes': len(data),
+            'recovery': "''.join(lines).encode('utf-8'); verify originalSha256 before use",
+            'lines': data.decode('utf-8').splitlines(keepends=True),
+        }
+        stored = encoded(value)
+        assert ''.join(json.loads(stored)['lines']).encode('utf-8') == data
+        return target, stored, 'utf8-lines-v1'
+    data.decode('utf-8')
+    return target, data, 'raw-utf8'
+
+
+plan = json.loads(PLAN.read_text())
+assert sha(PLAN.read_bytes()) == '133911a49cf8e837c3dd4379a4027734763b14b232d9240f60b19851962fc619'
+assert all('testedCandidateHead' not in row for row in plan['rows'])
+for role in REPOS:
+    assert git(role, 'rev-parse', 'HEAD').decode().strip() == FIXED[role]
+    assert not git(role, 'status', '--porcelain'), role + ': preserve existing changes before preparation'
+    assert not (REPOS[role] / PREFIX[role]).exists(), role + ': never overwrite existing evidence'
+
+payloads = {role: {} for role in REPOS}
+canonical = {}
+all_rows = list(plan['rows'])
+extra_specs = [
+    ('Company', '/workspace/phase234-delivery/recovery-manifest.json', 'recovery-receipts/phase234-manifest.json'),
+    ('Company', '/workspace/phase234-stabilization-delivery/recovery-manifest.json', 'recovery-receipts/stabilization-manifest.json'),
+    ('Company', '/workspace/phase234-convergence-delivery/recovery-manifest.json', 'recovery-receipts/convergence-manifest.json'),
+    ('Company', str(ROOT / 'governance/current-authority-and-scope-audit.json'), 'persistence/authority-and-scope-audit.json'),
+    ('Company', str(ROOT / 'inventory/summary.json'), 'persistence/git-inventory.json'),
+    ('Company', str(ROOT / 'inventory/new-object-scope.json'), 'persistence/initial-outgoing-git-objects.json'),
+    ('Company', str(ROOT / 'inventory/remote-ref-readback.json'), 'persistence/initial-remote-refs.json'),
+    ('Company', str(ROOT / 'initial-outgoing-content-screen.json'), 'persistence/initial-outgoing-content-screen.json'),
+    ('Company', str(ROOT / 'content-review/technical-inspection.json'), 'persistence/content-technical-inspection.json'),
+    ('Company', str(ROOT / 'evidence-audit/recovery-chain-readback.json'), 'persistence/recovery-chain-readback.json'),
+    ('Company', str(ROOT / 'evidence-audit/summary-payload-coverage.json'), 'persistence/historical-summary-payload-coverage.json'),
+    ('Company', str(ROOT / 'evidence-audit/excluded-evidence.json'), 'persistence/excluded-evidence.json'),
+    ('Company', str(ROOT / 'evidence-audit/plan-metadata-correction.json'), 'persistence/plan-metadata-correction.json'),
+    ('Identity', str(ROOT / 'third-party-advisory-license.txt'), 'attribution/github-advisory-database-LICENSE.txt'),
+    ('Identity', str(ROOT / 'third-party-advisory-license-metadata.json'), 'attribution/github-advisory-database-source.json'),
+]
+for role, source, suffix in extra_specs:
+    data = Path(source).read_bytes()
+    all_rows.append({
+        'source': source, 'owner': role, 'round': 'persistence',
+        'bytes': len(data), 'sha256': sha(data),
+        'proposedTarget': PREFIX[role] + '/' + suffix,
+        'canonicalTarget': PREFIX[role] + '/' + suffix,
+        'action': 'COPY_READABLE_BYTES_AFTER_BOUNDED_SCREEN',
+        'preservationCandidateHead': FIXED[role],
+        'extraReceipt': True,
+    })
+
+for row in all_rows:
+    role = row['owner']
+    data = source_bytes(row)
+    assert len(data) == row['bytes'] and sha(data) == row['sha256'], 'Source changed: ' + row['source']
+    assert not screen.findings(data), 'Sensitive content finding: ' + row['source'] + '; values withheld'
+    if row['action'] != 'COPY_READABLE_BYTES_AFTER_BOUNDED_SCREEN':
+        continue
+    original_target = row['canonicalTarget']
+    target, stored, codec = store_format(original_target, data)
+    assert target.startswith(PREFIX[role] + '/')
+    assert not {'.git', 'node_modules', '.vite', '.cache', '__pycache__', 'target', 'surefire-reports'}.intersection(Path(target).parts)
+    assert target not in payloads[role], 'Conflicting payload route: ' + target
+    assert not screen.findings(stored), 'Stored content finding; values withheld'
+    record = {
+        'target': target, 'storage': codec, 'storedBytes': len(stored), 'storedSha256': sha(stored),
+        'originalBytes': len(data), 'originalSha256': sha(data), 'originalGitBlob': row.get('gitBlob'),
+    }
+    payloads[role][target] = {'metadata': record, 'data': stored}
+    canonical[(role, original_target)] = record
+
+origins = {role: [] for role in REPOS}
+for row in all_rows:
+    role = row['owner']
+    if row['action'] == 'REFERENCE_EXISTING_SAME_OWNER_GIT_BLOB':
+        target = row['canonicalTarget']
+        data = git(role, 'show', FIXED[role] + ':' + target)
+        assert sha(data) == row['sha256']
+        record = {'target': target, 'storage': 'existing-git-raw', 'storedSha256': sha(data), 'originalSha256': sha(data)}
+    else:
+        record = canonical[(role, row['canonicalTarget'])]
+        assert record['originalSha256'] == row['sha256']
+    mapped = dict(row)
+    mapped['actualPreservedTarget'] = record['target']
+    mapped['storage'] = record['storage']
+    mapped['storedSha256'] = record['storedSha256']
+    origins[role].append(mapped)
+
+results = []
+timestamp = datetime.datetime.now(datetime.timezone.utc).isoformat()
+for role, repo in REPOS.items():
+    folder = repo / PREFIX[role]
+    folder.mkdir(parents=True)
+    for target, payload in payloads[role].items():
+        destination = repo / target
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(payload['data'])
+        assert sha(destination.read_bytes()) == payload['metadata']['storedSha256']
+    manifest = {
+        'kind': 'Necessary historical evidence payloads and reversible byte-preserving routing; not a new Master, Gate or test run',
+        'task': 'XKS-2026-0009', 'owner': role, 'createdUtc': timestamp,
+        'preservationSourceAnchor': {'head': FIXED[role], 'tree': git(role, 'rev-parse', 'HEAD^{tree}').decode().strip()},
+        'inputPlanSha256': sha(PLAN.read_bytes()),
+        'testScope': 'Each original batch retains its recorded actual tested source/Head/artifact/outcome. Placement at this preservation anchor does not retest or reattribute it.',
+        'sourceMappings': origins[role],
+        'payloads': [x['metadata'] for x in payloads[role].values()],
+        'formalQA': 'NOT_RUN', 'formalSecurity': 'NOT_RUN',
+        'remoteSave': 'NOT_YET_PERFORMED',
+        'retainedHolds': ['SEC104-001 OPEN/original Security FAIL', 'SCRAM HIGH', '303 UNRECOVERED', '12 Legacy findings', 'Contract/Web retirement conditions', 'platform evidence gaps'],
+    }
+    (folder / 'manifest.json').write_bytes(encoded(manifest))
+    readme = '''# XKS-2026-0009 necessary evidence payload index
+
+This is a source-preservation attachment, not a parallel Master or engineering report.
+The single integrated report remains xplore-kaleidoscope/06_engineering/shared-module-inventory.md;
+the existing Master and Issue #99 retain authority. Original batches keep their actual tested
+Head, runtime artifacts, commands, failures and retests. This preservation adds no test execution,
+formal QA/Security approval, DEV integration, release, or acceptance of any remaining risk.
+
+manifest.json maps each historical source and SHA to its current same-owner Git payload. Duplicate
+bytes reuse one payload; existing same-owner Git files are referenced and verified. Historical
+absolute source/fixture paths inside original records are evidence, not a claim those paths exist
+after recovery. Source receipts end in .source.txt to avoid test/config auto-discovery.
+
+Raw UTF-8 payloads are byte-identical. Files with original CRLF/trailing whitespace use the
+utf8-lines-v1 JSON container rather than trimming evidence or weakening git diff --check.
+Decode only as data: ''.join(container['lines']).encode('utf-8'). Verify length and SHA-256 against
+originalBytes/originalSha256 before inspecting or recovering the original XML/CSV/Patch.
+The manifest records stored and original hashes separately; security checks inspect original bytes.
+No automatic execution, network request or extraction path is encoded by this data container.
+
+Secrets, runtime env/state/keys/databases, raw private logs, screenshots, caches/node_modules,
+executable JARs, full legacy BASE implementation and unverified third-party disassembly are excluded.
+Public GitHub Advisory Database records are attributed to github/advisory-database under its
+published CC-BY-4.0 license where copied (Identity attribution/). Original upstream IDs/source links
+remain in the unchanged metadata. This does not clear dependency/product legal or security gates.
+
+The four authorized workbranches preserve source history when safe Push conditions are established.
+Do not substitute a local file/hash or this index for actual remote Commit/Tree/file readback.
+Only after remote readback may the corresponding persistence result be marked saved. Safe save,
+DEV integration and release remain separate decisions; no stopped role/tool exception is restored.
+'''
+    (folder / 'README.md').write_text(readme)
+    assert not screen.findings((folder / 'manifest.json').read_bytes())
+    assert not screen.findings((folder / 'README.md').read_bytes())
+    paths = [*payloads[role], str((folder / 'manifest.json').relative_to(repo)), str((folder / 'README.md').relative_to(repo))]
+    subprocess.run(['git', 'add', '--', *paths], cwd=repo, check=True, capture_output=True)
+    staged = git(role, 'diff', '--cached', '--name-only', '-z').decode().split('\0')
+    assert set(filter(None, staged)) == set(paths)
+    check = subprocess.run(['git', 'diff', '--cached', '--check'], cwd=repo, capture_output=True)
+    assert check.returncode == 0, role + ': git diff --cached --check failed; retain data and investigate'
+    for path in paths:
+        assert git(role, 'show', ':' + path) == (repo / path).read_bytes(), role + ': Git clean filter changed stored evidence bytes'
+    results.append({
+        'owner': role, 'repositoryDirectory': str(repo), 'sourceAnchor': FIXED[role],
+        'manifest': str(folder / 'manifest.json'), 'manifestSha256': sha((folder / 'manifest.json').read_bytes()),
+        'sourceMappings': len(origins[role]), 'newPayloads': len(payloads[role]),
+        'losslessContainers': sum(x['metadata']['storage'] == 'utf8-lines-v1' for x in payloads[role].values()),
+        'stagedFiles': len(paths), 'stagedDiffCheckExit': check.returncode,
+        'stagedGitBlobBytesMatchFiles': True, 'productionAndTestSourcesModified': False,
+    })
+(ROOT / 'prepared-evidence.json').write_bytes(encoded({'createdUtc': timestamp, 'rows': results, 'committed': False, 'remoteWrites': False, 'formalQA': 'NOT_RUN', 'formalSecurity': 'NOT_RUN'}))
+print(json.dumps({'rows': results, 'committed': False, 'remoteWrites': False}, ensure_ascii=False))

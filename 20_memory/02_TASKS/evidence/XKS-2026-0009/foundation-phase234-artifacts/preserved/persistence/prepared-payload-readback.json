@@ -1,0 +1,369 @@
+{
+  "kind": "Fixed staged engineering evidence byte-preservation readback; technical only, not formal QA/Security",
+  "reviewer": "/root/persist_content_review",
+  "observedUtc": "2026-12-15T08:59:26.823166+00:00",
+  "preparedEvidenceSha256": "ce0cec7738fe938399e1a030ee2ab8dd678e7e043f17636d403b760cf99817f7",
+  "rows": [
+    {
+      "owner": "Core",
+      "sourceAnchor": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "manifest": "docs/evidence/XKS-2026-0009/manifest.json",
+      "manifestSha256": "4e99a7f02bc65a464231721e4866bd823077b893bc865f1ad6c87d9ef1ed4349",
+      "sourceMappingsRead": 176,
+      "newPayloads": 170,
+      "expectedStagedEvidenceFiles": 172,
+      "stagedOriginalAndStoredHashesReadBack": true,
+      "allOriginalSourceOrArchiveMembersByteIdenticalAfterDecode": true,
+      "originalTrackedFilesChangedOutsideScope": [],
+      "additionalStagedFilesExplicitlyNotReviewed": [],
+      "losslessContainers": [
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/actual-upms-legacy594-plus-five-attempt02/junit/TEST-com.xk.base.web.EnabledOverrideIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "8f407a513db495a135751ed2919ce88885dac9208baaa98e094cb4a7a2c60cc6",
+          "storedSha256": "13a8d9b457ee8abab1709dcc0e05c224336578f92924dee8e909d8b7d18f426f",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/actual-upms-legacy594-plus-five-attempt02/junit/TEST-com.xk.base.web.OptionalIntegrationConditionsTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "06721eef204a974622b8f50316b1d5cccf73c60ce3d4e3471e5fc69dc279d4a5",
+          "storedSha256": "302e01ba99acc839bf877748ce56a2109cb520117be8ea5a017a27087c125064",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/actual-upms-legacy594-plus-five-attempt02/junit/TEST-com.xk.base.web.SecurityRegressionTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "a152d3e12f523211aa9b01a65e8c3ddc57fb12531e9cbbc148f7a6b7ec787077",
+          "storedSha256": "75faaad1933eaa4afe2586c64ffbf7793d086610dea02b6e13da87ea85ab16ab",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/actual-upms-legacy594-plus-five-attempt02/junit/TEST-com.xk.base.web.WebIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "2abd896a3e1fea6ea077d6d2d94bd8b17c126c0eff59d4d9c1f2f1adc89ce561",
+          "storedSha256": "bac1c5621f3cb4c56add8203eb192c200ffbd64612389c85d77636ec5fdcf011",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/actual-upms-legacy594-plus-five-attempt03/junit/TEST-com.xk.base.web.OptionalIntegrationConditionsTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "19cafcf8d3ea120bf583ec46ca369804fdc6e2c671f7133232c3dbb79a5b8858",
+          "storedSha256": "206cc77c32377fc1d8a67e34f610f2967d4129b6929a29865449c899a4fbabea",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/actual-upms-legacy594-plus-five-control-no-core-five/junit/TEST-com.xk.base.web.OptionalIntegrationConditionsTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "0abd4d9c4b37e9d9b23cbd460cef06776a728bf268b559d90e7b589b8480bdc4",
+          "storedSha256": "f56287af67ce00beae997e076776ca133fcda93ca3f7e9c05e3ceee14b2b6270",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/historical-phase4-plus-five-attempt02/junit/TEST-com.xk.base.web.EnabledOverrideIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "879807ae8500de7ac30ffc5b6ba34437d590ab7778e900fca60cb61d8263ab55",
+          "storedSha256": "78ac1cdf2f404673fe041b09187b7ef6569321f5114c1aa9b3f869c48cfd32e3",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/historical-phase4-plus-five-attempt02/junit/TEST-com.xk.base.web.SecurityRegressionTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "60058dfda958c19bfddde39dc017aa59cbb5f500de38405c1709dbc62bdfc912",
+          "storedSha256": "b6521211d5c2f9dfacfedc2fd3becf10d09867b42e82bbaa25f3b2b80b26e21c",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/historical-phase4-plus-five-attempt02/junit/TEST-com.xk.base.web.WebIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "ee303639198361aa24fe300ae4047519bbed8e3ad4e53109da4fe07e5fd507bc",
+          "storedSha256": "279ff8e5882f1fae485f7362b33317e71e0c7eaa36576ee8d026546200eaf1df",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/core/web83/web83-matrix.csv.evidence.json",
+          "reason": [
+            "CRLF"
+          ],
+          "originalSha256": "48449a979b3399a0669c8117ee6b67af337a25d9977da00bd8ab6f23c811185f",
+          "storedSha256": "93ce604085f68cf66ecffe26ec2ab92d64621e0e43ec5cc5d88648bf70d84493",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/core/legacy-web-impact.csv.evidence.json",
+          "reason": [
+            "CRLF"
+          ],
+          "originalSha256": "f49c5f10bd7845b84178f9ff5dd51867e7a49920709fcb244687f048acb241dd",
+          "storedSha256": "f33d2ffbc2c6323bcdd69b3ca36028495fbbb01bbd1885ea5b4c002e9146e21d",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/phase1/base-evidence.md.source.txt.evidence.json",
+          "reason": [
+            "BLANK_LINE_AT_EOF"
+          ],
+          "originalSha256": "084f5029d086c22ef210e74dea8e79952bf59e79623dab2264358b3f38420288",
+          "storedSha256": "0e944d381abee85330aec06f533d0ef8a97caf00f86fd17ebe0b07c94e61458d",
+          "decodedBytesEqualOriginal": true
+        }
+      ],
+      "diffCheckExit": 0,
+      "stagedModesRegularNonExecutable": true
+    },
+    {
+      "owner": "Identity",
+      "sourceAnchor": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "manifest": "docs/evidence/XKS-2026-0009/manifest.json",
+      "manifestSha256": "db0c200546c940c6c10353ffe9066baa226df41e9a4d5ce58bbd6625ac5c3b8f",
+      "sourceMappingsRead": 433,
+      "newPayloads": 326,
+      "expectedStagedEvidenceFiles": 328,
+      "stagedOriginalAndStoredHashesReadBack": true,
+      "allOriginalSourceOrArchiveMembersByteIdenticalAfterDecode": true,
+      "originalTrackedFilesChangedOutsideScope": [],
+      "additionalStagedFilesExplicitlyNotReviewed": [],
+      "losslessContainers": [
+        {
+          "target": "docs/evidence/XKS-2026-0009/phase234/identity/verify-01/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "bf65888b2510c79e1c2b3a835e1882110bcc9061286a6130b7a865676d22a482",
+          "storedSha256": "6e57bda2b62d382eae18583b9ec11f01ba81c1f0a07c0f106533f02cd36e5504",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/phase234/identity/verify-02/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "6478e784985645ca0ff655db4af26a2b5b0b6ef57690a4f971ff061bf7ecf8bb",
+          "storedSha256": "9d2dd6df7152a082a0f5492215c5e2328e0c4e6c12ca65ff9c1c005a6b118e54",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/stabilization/identity/verify-01/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "58c37c8bbe539af5ad99669b5d05368a5211b0a518319df70ccfb4f40a5d29b9",
+          "storedSha256": "6457a11a4aa2bedf7a6a5c8d594e0785a329f7b1cd268e48ca32ea09d1add87d",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/final-di-source.patch.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "c7ccf287c53b4886efbfb27e70306309e37eb9da25fab1055ecaf17fe272f34c",
+          "storedSha256": "4c8a0f9794ab92652a38345b0a9e0dca293f8e1b00c1aeb2f21d67345ae35866",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/green-01/failed-source.patch.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "161b6a4d84837b37cbf849da3a7b94329a268e8d54fb82553bb9f5c823dc1691",
+          "storedSha256": "672411e18669fef2f938df516f1a7005a6ede3774b1b43f68a24a86029d10189",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/green-01/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "53bf084dd63f7db33ab5d97ba304f9d882dec55c17d02bb55da369c2cba74911",
+          "storedSha256": "aa190e7781039ee9b6003f7859507fd4b19536d80de2b6615c5b074c54f20aa4",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/green-02/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "798cd637f67878bd5b60a4f0f99ac79d22cc3701d59c4e09235b67bdc3983df9",
+          "storedSha256": "896696cd003929cae0649d91452fa01698593dd500d92ba2431b1a5268ebfd27",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/green-03/failed-source.patch.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "4d333dd18ef14126e1488dc588de736d4e7e98a8297dab9ffaa664c3f693286e",
+          "storedSha256": "93aac7f99fab4038ea8ba5f273d1d611d3eaa65cc14537dd0a6d56653f9e1ea5",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/green-03/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "c4ca58421db354ab4e77082ef2a2356907eae31e69d8a5e555c8621eebebd7c2",
+          "storedSha256": "fbd71cc89e1a9281108146ef975514c19b03f4c7cc8785d00b5fa7a5e350009b",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "docs/evidence/XKS-2026-0009/convergence/identity/green-04/junit/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml.evidence.json",
+          "reason": [
+            "TRAILING_WHITESPACE"
+          ],
+          "originalSha256": "a26c1d407412d86428aa7220059c33b9ee0ef50bcf52b7bbf25e59762656d7be",
+          "storedSha256": "9d556f7433d5aa654167fcd55e7e004812825329e268256e3721d3e7a21e5c47",
+          "decodedBytesEqualOriginal": true
+        }
+      ],
+      "diffCheckExit": 0,
+      "stagedModesRegularNonExecutable": true
+    },
+    {
+      "owner": "Admin",
+      "sourceAnchor": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "manifest": "docs/evidence/XKS-2026-0009/manifest.json",
+      "manifestSha256": "d27e2d045852f695a9a804d0040fa3ac2f348192df928929d44fba43438bd3cb",
+      "sourceMappingsRead": 81,
+      "newPayloads": 76,
+      "expectedStagedEvidenceFiles": 78,
+      "stagedOriginalAndStoredHashesReadBack": true,
+      "allOriginalSourceOrArchiveMembersByteIdenticalAfterDecode": true,
+      "originalTrackedFilesChangedOutsideScope": [],
+      "additionalStagedFilesExplicitlyNotReviewed": [],
+      "losslessContainers": [
+        {
+          "target": "docs/evidence/XKS-2026-0009/phase1/adm-evidence.md.source.txt.evidence.json",
+          "reason": [
+            "BLANK_LINE_AT_EOF"
+          ],
+          "originalSha256": "d5f64fd15298cb19ba7f59776f1e1352f9af49a14cb4127292790abce5e46f2d",
+          "storedSha256": "1a74f944c229e023d24db8f506968857a7ef46aa97bcbb4c2f07801c00344d49",
+          "decodedBytesEqualOriginal": true
+        }
+      ],
+      "diffCheckExit": 0,
+      "stagedModesRegularNonExecutable": true
+    },
+    {
+      "owner": "Company",
+      "sourceAnchor": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+      "manifest": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/manifest.json",
+      "manifestSha256": "1b1bb7987d98ac32d037f63323627f10f50f194242fb41daaa542a2f67ce87de",
+      "sourceMappingsRead": 120,
+      "newPayloads": 119,
+      "expectedStagedEvidenceFiles": 121,
+      "stagedOriginalAndStoredHashesReadBack": true,
+      "allOriginalSourceOrArchiveMembersByteIdenticalAfterDecode": true,
+      "originalTrackedFilesChangedOutsideScope": [],
+      "additionalStagedFilesExplicitlyNotReviewed": [],
+      "losslessContainers": [
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/phase234/license-metadata.csv.evidence.json",
+          "reason": [
+            "CRLF"
+          ],
+          "originalSha256": "343bcdf2d76c3184680d914de5f80ca739d81141d9e378d5f1e5c5530f4982f7",
+          "storedSha256": "1f52309bdb634b50709c9419cb4e156c7ac9328a278898a6069b8ed2532fa287",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/stabilization/governance/preservation-dev-matrix.csv.evidence.json",
+          "reason": [
+            "CRLF"
+          ],
+          "originalSha256": "bd72a157c48b0693fcaa38724ad553a05bfedbf9e838b2af28221ac6229f29c4",
+          "storedSha256": "8176b97e30cb605158938300aeb6ab5f953e2755c90848e69749ffa4920ecc66",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/convergence/governance/d07-save-dev-release-matrix.csv.evidence.json",
+          "reason": [
+            "CRLF"
+          ],
+          "originalSha256": "42bda5b55c2aec8bfdffd80ddc2a701bd8785cd85daafa207b9e5032644e4148",
+          "storedSha256": "1e5bd7ac3a75cd26c7627abca6d0a0e8e1f21f01d9779772b635d19342cb2b0d",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/phase1/authority-evidence.md.source.txt.evidence.json",
+          "reason": [
+            "BLANK_LINE_AT_EOF"
+          ],
+          "originalSha256": "5b2a9387ea074c5510129f07f85d0eb5f12657e43cfa573fcdf480016017dcc7",
+          "storedSha256": "6d1b7089e36d2b028f9b74cc829ed6291600d89f5bdf54315e33e81f7a859c95",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/phase1/capability-coverage.csv.evidence.json",
+          "reason": [
+            "CRLF"
+          ],
+          "originalSha256": "f78c631c695c0b4696694c13fd97d9df1be3298f619dce0e1601a8de30c79c56",
+          "storedSha256": "6c7643e8dd29cde2e5859e36a26fa0ccc5c78cc7a775cef0f83f3f9136d03079",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/phase1/phase1-baseline-report.md.source.txt.evidence.json",
+          "reason": [
+            "BLANK_LINE_AT_EOF"
+          ],
+          "originalSha256": "21182a1355c63b8a1c51b76f2e205d7b7da0a785ae7e5cd97040681ac340ea04",
+          "storedSha256": "929bbc18f8d27aa85aa6c3d60a4814e149ebc327cb3056ccb64a37a68810c46f",
+          "decodedBytesEqualOriginal": true
+        },
+        {
+          "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/phase1/security-applicability.md.source.txt.evidence.json",
+          "reason": [
+            "BLANK_LINE_AT_EOF"
+          ],
+          "originalSha256": "a0416bbe9ecf9b6aa2c4b68b71d946ad82e19238c455772ef57e099a74ae6aad",
+          "storedSha256": "86f79ceba130f52e16e4cc89d6779cc07a032c4e99ed2ae3367e1f78ef70189e",
+          "decodedBytesEqualOriginal": true
+        }
+      ],
+      "diffCheckExit": 0,
+      "stagedModesRegularNonExecutable": true
+    }
+  ],
+  "sourceMappings": 810,
+  "losslessContainers": 30,
+  "findings": [],
+  "publicAdvisoryAttribution": {
+    "publishedImmutableLicenseBlob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+    "remoteSourceRepository": "github/advisory-database",
+    "fullPublishedLicenseReadAndByteCompared": true,
+    "license": "CC-BY-4.0",
+    "dependencyOrProductLegalClearance": false
+  },
+  "historicalOutcomesModified": false,
+  "testRunsPerformed": false,
+  "sourceModifiedByReviewer": false,
+  "gitRefsOrObjectsUpdatedByReviewer": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "limits": [
+    "Company report §15/Master/task/global retrieval routing added after this scope are not implicitly reviewed.",
+    "Observed source anchor and evidence-only staging do not make original historical test results valid for a different runtime source.",
+    "Storage containers are reversible data, not a way to authorize secret retention; decoded bytes were checked.",
+    "Technical source/content/attribution checks do not accept remaining dependency legal, SEC104, platform, security or release holds."
+  ]
+}

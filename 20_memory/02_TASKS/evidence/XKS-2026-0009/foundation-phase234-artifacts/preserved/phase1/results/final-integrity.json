@@ -1,0 +1,30 @@
+{
+  "catalogBlob": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+  "catalogCount": 139,
+  "coverageCount": 139,
+  "uniqueIds": 139,
+  "namesAndOrderPreserved": true,
+  "repositories": [
+    {
+      "repository": "xk-base",
+      "branchCount": 16,
+      "refsMatchSourceInventory": true,
+      "trackedUnchanged": true,
+      "diffCheck": "PASS"
+    },
+    {
+      "repository": "xk-upms",
+      "branchCount": 10,
+      "refsMatchSourceInventory": true,
+      "trackedUnchanged": true,
+      "diffCheck": "PASS"
+    },
+    {
+      "repository": "xk-adm",
+      "branchCount": 9,
+      "refsMatchSourceInventory": true,
+      "trackedUnchanged": true,
+      "diffCheck": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "kind": "Bounded read-only recovery/necessary-evidence integrity audit, not a new report or formal QA/Security",
+  "observedUtc": "2026-12-15T08:45:42.769511+00:00",
+  "chains": [
+    {
+      "round": "convergence",
+      "sha256": "da6a51f123f7215fbe2ed880696b848fa5f9469c12b895184325ade7e21fbc7a",
+      "bytes": 1937818,
+      "manifestRows": 168,
+      "crcValid": true,
+      "allManifestDiskArchiveHashesMatch": true,
+      "sourceGraphReadback": [
+        {
+          "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+          "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+          "branch": "fix/XKS-2026-0009-identity-verification",
+          "sourceRepository": "/workspace/phase1-baseline/repos/xk-upms",
+          "basePrerequisites": [
+            "a7583c0aad07f79bba25ebabfb06a37b60ca35f1"
+          ]
+        },
+        {
+          "head": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+          "tree": "566132ae6e15ec85a8fdb1cf9dbba850a6fccac1",
+          "branch": "doc/XKS-2026-0009-foundation-phase234",
+          "sourceRepository": "/workspace/phase234-company",
+          "basePrerequisites": [
+            "39b9c27f3d3976596d946bbcf5871c5ac9413788"
+          ]
+        }
+      ]
+    },
+    {
+      "round": "stabilization",
+      "sha256": "a85bc73b16be14bf699de9b9281587d89dfbeab05b5cc39038ea0d60f96421a1",
+      "bytes": 1440529,
+      "manifestRows": 239,
+      "crcValid": true,
+      "allManifestDiskArchiveHashesMatch": true,
+      "sourceGraphReadback": [
+        {
+          "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+          "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+          "branch": "feat/XKS-2026-0009-core-incremental",
+          "sourceRepository": "/workspace/phase1-baseline/repos/xk-base",
+          "basePrerequisites": [
+            "f7d8316708397466e1ae82ec2c4b4de19cd51904"
+          ]
+        },
+        {
+          "head": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+          "tree": "51d49faca921b78063fa2471b39df87897c54b0b",
+          "branch": "doc/XKS-2026-0009-foundation-phase234",
+          "sourceRepository": "/workspace/phase234-company",
+          "basePrerequisites": [
+            "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7"
+          ]
+        }
+      ]
+    },
+    {
+      "round": "phase234",
+      "sha256": "4b1c0caa4b6d5d0bf317c1ceb0c051766cb922514516fb5ec1beff4474f53e04",
+      "bytes": 679506,
+      "manifestRows": 164,
+      "crcValid": true,
+      "allManifestDiskArchiveHashesMatch": true,
+      "sourceGraphReadback": [
+        {
+          "head": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+          "tree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+          "branch": "feat/XKS-2026-0009-core-incremental",
+          "sourceRepository": "/workspace/phase1-baseline/repos/xk-base",
+          "basePrerequisites": [
+            "fae0903732a39b7275b1ad4b39cea6380ac732aa"
+          ]
+        },
+        {
+          "head": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+          "tree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+          "branch": "fix/XKS-2026-0009-identity-verification",
+          "sourceRepository": "/workspace/phase1-baseline/repos/xk-upms",
+          "basePrerequisites": [
+            "3777a09afcfc3256813506c8b8aaa09b006eef86",
+            "87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+          ]
+        },
+        {
+          "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+          "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+          "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+          "sourceRepository": "/workspace/phase1-baseline/repos/xk-adm",
+          "basePrerequisites": [
+            "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+          ]
+        },
+        {
+          "head": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+          "tree": "c6e4cecb8ad6598b92284c4438b520908f48613f",
+          "branch": "doc/XKS-2026-0009-foundation-phase234",
+          "sourceRepository": "/workspace/phase234-company",
+          "basePrerequisites": [
+            "7753f87504edbc6d2144185f21f23e4fb83d10b5"
+          ]
+        }
+      ]
+    }
+  ],
+  "restoredOrImportedObjects": false,
+  "sourceChanges": false,
+  "sutExecuted": false,
+  "remoteWrites": false
+}

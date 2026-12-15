@@ -1,0 +1,31 @@
+{
+  "kind": "Local evidence consistency readback, not formal QA/Security",
+  "repositories": 4,
+  "remoteBranchRefs": 8,
+  "sourcePolicies": 7,
+  "issue99Comments": 11,
+  "lastIssue99Comment": 7719851985,
+  "currentWorkflowBlobsUnchangedAtObservedLocalCandidates": true,
+  "deniedApiReprobes": 0,
+  "newPushEnablingEvidence": false,
+  "remoteWrites": false,
+  "companyDocumentChanges": false,
+  "files": [
+    {
+      "path": "/workspace/phase234-stabilization/governance/readback-input.json",
+      "bytes": 21343,
+      "sha256": "10efa7b54a79433d8f0f3c966446ef4111df539141612c38af46ef56eb32b99a"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/governance/governance-readback.json",
+      "bytes": 64085,
+      "sha256": "dac5e5d50d6f1acf41cb1ed0667f0f73106f39a2d23fb428b3b6bd9a53b65a32"
+    },
+    {
+      "path": "/workspace/phase234-stabilization/governance/preservation-dev-matrix.csv",
+      "bytes": 8498,
+      "sha256": "bd72a157c48b0693fcaa38724ad553a05bfedbf9e838b2af28221ac6229f29c4"
+    }
+  ],
+  "boundedSensitivePatternScreen": "No matches in emitted attachments; not universal proof"
+}

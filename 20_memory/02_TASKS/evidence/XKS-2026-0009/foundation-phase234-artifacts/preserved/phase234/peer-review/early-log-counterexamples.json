@@ -1,0 +1,7 @@
+{
+  "kind": "Nonformal pure-Java synthetic logging counterexample; no credential input",
+  "source": "backend/xk-base-pii/src/main/java/com/xk/base/pii/LogRedactor.java",
+  "sourceSha256": "09e8027ced5c1ae93973d8f9a83881710a014e962f16994f4e85d80de0749c95",
+  "stdout": "api_key_sensitive_field_emitted=true\nprivate_key_sensitive_field_emitted=true\n",
+  "exit": 0
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "Local D07 evidence consistency readback; not formal QA/Security or a new approval",
+  "repositories": 4,
+  "latestIssue99Comment": 7719851985,
+  "policiesUnchanged": true,
+  "ordinarySaveSeparatedFromDEVAndRelease": true,
+  "newConcretePushEnablingEvidenceFound": false,
+  "known403Or404Reprobes": 0,
+  "remoteWrites": false,
+  "companyDocumentsModified": false,
+  "files": [
+    {
+      "path": "/workspace/phase234-convergence/governance/d07-readback-input.json",
+      "bytes": 13863,
+      "sha256": "a86a42b5be6eb76b8c5e7ae80d70dddcd0f8b833b90746ca61cfecefb8fd62a8"
+    },
+    {
+      "path": "/workspace/phase234-convergence/governance/d07-baseline-assessment.json",
+      "bytes": 59169,
+      "sha256": "a91b8539fd30d0f649b0e4067ee9a38bf39cabf296137752de93ba2694edd73d"
+    },
+    {
+      "path": "/workspace/phase234-convergence/governance/manual-evidence-checklist.json",
+      "bytes": 14279,
+      "sha256": "aa531caacae8673dd517d0666f63c40dd50302b90fb31c7a966a1977fdf4cdbc"
+    },
+    {
+      "path": "/workspace/phase234-convergence/governance/d07-save-dev-release-matrix.csv",
+      "bytes": 5988,
+      "sha256": "42bda5b55c2aec8bfdffd80ddc2a701bd8785cd85daafa207b9e5032644e4148"
+    }
+  ],
+  "boundedSensitivePatternScreen": "No matches in emitted attachments; not universal proof"
+}

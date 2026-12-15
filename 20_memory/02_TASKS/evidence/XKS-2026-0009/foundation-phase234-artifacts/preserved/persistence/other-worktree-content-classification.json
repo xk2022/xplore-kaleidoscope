@@ -1,0 +1,3507 @@
+{
+  "task": "XKS-2026-0009",
+  "kind": "Bounded 78 historical status-entry content classification, not a new Master/checklist/security approval",
+  "observedUtc": "2026-12-15T09:03:35.435145+00:00",
+  "carrierCount": 5,
+  "statusEntries": 78,
+  "uniqueRelativePaths": 34,
+  "countLimit": "78 entries are cross-worktree observations, not78 distinct business documents or unique assets. Staged/working versions are counted separately only in memory verification.",
+  "versionsScannedInMemory": 115,
+  "scanner": {
+    "path": "/workspace/phase234-persistence/scan-outgoing.py",
+    "sha256": "bcf59f8033538eb107ab6e872d74ae23c90d502c83fab07f2fb9a83d67e4cde4",
+    "scope": "Existing root bounded known-private/runtime/SEC and token rules; no finding values emitted; no new security scan baseline or formal SecurityPASS"
+  },
+  "main": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "publishedRootsAvailable": [
+    {
+      "object": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "ref": "refs/heads/main"
+    },
+    {
+      "object": "70b580090ef21a49b9b569c19afd51f67e3cc9a0",
+      "ref": "refs/pull/103/head"
+    },
+    {
+      "object": "3575d42dd19a546dff08a8d34d5c4021df358bdc",
+      "ref": "refs/pull/104/head"
+    },
+    {
+      "object": "5ddbad416c532513c452b44611a8c1538b537746",
+      "ref": "refs/pull/105/head"
+    },
+    {
+      "object": "609a0ab9a041900c0b0baad5f3d607bf0973f69c",
+      "ref": "refs/pull/106/head"
+    }
+  ],
+  "publishedRootsNotAvailableWithoutFetch": [],
+  "publishedHistoryBlobSetKeptOnlyInMemory": true,
+  "candidateHeadBefore": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+  "candidateHeadAfter": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+  "candidateHeadUnchangedDuringRead": true,
+  "candidateIndexObservation": "Read-only stage0 object IDs; no write-tree/hash-object-w/index update or git object creation",
+  "preparedPayloadManifestSources": [
+    {
+      "path": "/workspace/phase1-baseline/repos/xk-base/docs/evidence/XKS-2026-0009/manifest.json",
+      "sha256": "4e99a7f02bc65a464231721e4866bd823077b893bc865f1ad6c87d9ef1ed4349",
+      "sourceMappings": 176,
+      "payloads": 170
+    },
+    {
+      "path": "/workspace/phase1-baseline/repos/xk-upms/docs/evidence/XKS-2026-0009/manifest.json",
+      "sha256": "db0c200546c940c6c10353ffe9066baa226df41e9a4d5ce58bbd6625ac5c3b8f",
+      "sourceMappings": 433,
+      "payloads": 326
+    },
+    {
+      "path": "/workspace/phase1-baseline/repos/xk-adm/docs/evidence/XKS-2026-0009/manifest.json",
+      "sha256": "d27e2d045852f695a9a804d0040fa3ac2f348192df928929d44fba43438bd3cb",
+      "sourceMappings": 81,
+      "payloads": 76
+    },
+    {
+      "path": "/workspace/phase234-company/20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/manifest.json",
+      "sha256": "1b1bb7987d98ac32d037f63323627f10f50f194242fb41daaa542a2f67ce87de",
+      "sourceMappings": 120,
+      "payloads": 119
+    }
+  ],
+  "classificationCounts": {
+    "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS": 77,
+    "RESTRICTED_POSITIVE_EXCLUDED_FROM_NEW_GIT_PAYLOAD": 1
+  },
+  "rows": [
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "00_governance/repository-authority-split.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "68c77e4df15d6002cd163016c978f7762e64763d92fc631d5a798fbacf93b384",
+          "gitBlob": "c6e983ddad8ae183ec807ad0695a2a808b11a0c1",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "68c77e4df15d6002cd163016c978f7762e64763d92fc631d5a798fbacf93b384",
+          "gitBlob": "c6e983ddad8ae183ec807ad0695a2a808b11a0c1",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "04_products/README.md",
+      "statusCode": "M ",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "5071b7bf58c1d7e5192f4b511f3751d42258bbaa36d1d9ef243ed75f3ae08e8d",
+          "gitBlob": "0d47b75d538f6c2133111ff0e28a780db5b748d9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "5071b7bf58c1d7e5192f4b511f3751d42258bbaa36d1d9ef243ed75f3ae08e8d",
+          "gitBlob": "0d47b75d538f6c2133111ff0e28a780db5b748d9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "04_products/industry-product-roadmap.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "5d5217c333ca666727007c1c85c0ebaccfecbecde0f713bebe81309e53741240",
+          "gitBlob": "f8b6c4006d1c15b75b51a74cc3419f1741596037",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "5d5217c333ca666727007c1c85c0ebaccfecbecde0f713bebe81309e53741240",
+          "gitBlob": "f8b6c4006d1c15b75b51a74cc3419f1741596037",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "04_products/product-development-strategy.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "a6286ef840bad90a7868958a31de4748927cd9a8d7b9d4e1240bf6a88fe03040",
+          "gitBlob": "45ecab65d58420370884039e2c05c61459b51658",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "a6286ef840bad90a7868958a31de4748927cd9a8d7b9d4e1240bf6a88fe03040",
+          "gitBlob": "45ecab65d58420370884039e2c05c61459b51658",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/README.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "a4fea9fe15d2ba2e3e98f3026144bed5c4b75998ec42b1dddc5e0dda5d53bcae",
+          "gitBlob": "d8518f6d05b6165ff0a00281140d6abeb9f5a664",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "a4fea9fe15d2ba2e3e98f3026144bed5c4b75998ec42b1dddc5e0dda5d53bcae",
+          "gitBlob": "d8518f6d05b6165ff0a00281140d6abeb9f5a664",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/api-and-data.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "de0447ba80d0d8c94236c8dd78af47b9800feff6e79a8ce0e7ee32ac4c183b5c",
+          "gitBlob": "800dbbc34953fd379513500e7eeb7e76df3c1ca7",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "de0447ba80d0d8c94236c8dd78af47b9800feff6e79a8ce0e7ee32ac4c183b5c",
+          "gitBlob": "800dbbc34953fd379513500e7eeb7e76df3c1ca7",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/architecture.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "51e78b0d4d04ba5c02f4fb6c3f807a218b0ebd4673b086abab6f0537e3460a60",
+          "gitBlob": "5b3fcc0172d0cfc55f92bd2d31e7c076e0b4cbf5",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "51e78b0d4d04ba5c02f4fb6c3f807a218b0ebd4673b086abab6f0537e3460a60",
+          "gitBlob": "5b3fcc0172d0cfc55f92bd2d31e7c076e0b4cbf5",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/development-workflow.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "509ce8c798fdfd3679b77b587c31871e8401b51f4e37182a7df5aa32a07a6f4d",
+          "gitBlob": "ce0a0d9f9cff1ca72f98fcd8e5b7f981352d2a38",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "509ce8c798fdfd3679b77b587c31871e8401b51f4e37182a7df5aa32a07a6f4d",
+          "gitBlob": "ce0a0d9f9cff1ca72f98fcd8e5b7f981352d2a38",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/shared-capability-catalog.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "f05032f6a9d5cca38d1f2f26dc9511eba78e770557ac51267097ac2b0c12c460",
+          "gitBlob": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "f05032f6a9d5cca38d1f2f26dc9511eba78e770557ac51267097ac2b0c12c460",
+          "gitBlob": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/shared-module-development-standard.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "b2755931c2c457f29143239bb3a45e46e95f7f9bd0792a9db88bccd2ed378c10",
+          "gitBlob": "b34c46580817538f9a349b40a2a930b771b3139a",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b2755931c2c457f29143239bb3a45e46e95f7f9bd0792a9db88bccd2ed378c10",
+          "gitBlob": "b34c46580817538f9a349b40a2a930b771b3139a",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/shared-module-inventory.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "eee206d797406981040b013e5c7ad7881fc2ebd8569f8f7d660248d57fbc3225",
+          "gitBlob": "116253e76c57bcc7b28b0b536e4a7a9ce0168f28",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "eee206d797406981040b013e5c7ad7881fc2ebd8569f8f7d660248d57fbc3225",
+          "gitBlob": "116253e76c57bcc7b28b0b536e4a7a9ce0168f28",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/shared-module-roadmap.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "8f9b04e68a3064eaa9682316c7bd156e72276daa1da1870f2089017dd57a38e2",
+          "gitBlob": "e5e9898b6da6468ea9011e04c32703842f42f1bd",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "8f9b04e68a3064eaa9682316c7bd156e72276daa1da1870f2089017dd57a38e2",
+          "gitBlob": "e5e9898b6da6468ea9011e04c32703842f42f1bd",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/shared-modules-product-plan.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "1e3a5a38b5eaba62e0025fbf361a3967314f0b37a08e1a727c805dadca1dfc9a",
+          "gitBlob": "e0e34def1e729b13750c633b7f4cfe24f5bf5e84",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "1e3a5a38b5eaba62e0025fbf361a3967314f0b37a08e1a727c805dadca1dfc9a",
+          "gitBlob": "e0e34def1e729b13750c633b7f4cfe24f5bf5e84",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/shared-modules.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "e10b9020842977c3609eb531a13784b910788d4bf7b12063cbd3e6f44ddfbc90",
+          "gitBlob": "240720849831be1cd6251639ded4d169b1ec28e9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "e10b9020842977c3609eb531a13784b910788d4bf7b12063cbd3e6f44ddfbc90",
+          "gitBlob": "240720849831be1cd6251639ded4d169b1ec28e9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/website-project-readme-template.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "65eec630c38b0f70b10bd82b6327d53bfb71710e43af833f6a06ffffc1bfd135",
+          "gitBlob": "bc7a40de99c326b9f9b3b3623a01cb5e3094f717",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "65eec630c38b0f70b10bd82b6327d53bfb71710e43af833f6a06ffffc1bfd135",
+          "gitBlob": "bc7a40de99c326b9f9b3b3623a01cb5e3094f717",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "06_engineering/xk-l1-foundation-module-blueprint.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "b772822032ce358d4cec475a2ef72ce93c878fe8911a70538623fdd3c62fcb7f",
+          "gitBlob": "942346eec71366c253352404b4edefea337381c8",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b772822032ce358d4cec475a2ef72ce93c878fe8911a70538623fdd3c62fcb7f",
+          "gitBlob": "942346eec71366c253352404b4edefea337381c8",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "09_knowledge/work-index.md",
+      "statusCode": "M ",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "51cc9a818fe6545b4db24fec92de7aef01960115ae1fed63655c72975717ee39",
+          "gitBlob": "648f0e5a554ab05bd35bf74c5dfe679f03106fb9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "51cc9a818fe6545b4db24fec92de7aef01960115ae1fed63655c72975717ee39",
+          "gitBlob": "648f0e5a554ab05bd35bf74c5dfe679f03106fb9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "10_decisions/2026-11-30-shared-modules.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "6870e1db23e39fd96d4f9aabd86788e99bb5a10d5255f637454a66cb84dff8e5",
+          "gitBlob": "677cbdcc27acbd65efad632c093e6e823727353d",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "6870e1db23e39fd96d4f9aabd86788e99bb5a10d5255f637454a66cb84dff8e5",
+          "gitBlob": "677cbdcc27acbd65efad632c093e6e823727353d",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "10_decisions/2026-12-08-infra-002-v9.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "b85b544fb12dddf7844d9597325bd7a7f9929bb887f6e84e096145b6c745755d",
+          "gitBlob": "b32bc2c478f6f76de8eb7d9f7c8632c35b7246b4",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b85b544fb12dddf7844d9597325bd7a7f9929bb887f6e84e096145b6c745755d",
+          "gitBlob": "b32bc2c478f6f76de8eb7d9f7c8632c35b7246b4",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "10_decisions/README.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "8cc553de351f230eec777a0f7d7052e41b2c6aa879e3565d4a2d68f265a6276f",
+          "gitBlob": "3c4540412760419e31dd57c321283304bfc4d080",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "8cc553de351f230eec777a0f7d7052e41b2c6aa879e3565d4a2d68f265a6276f",
+          "gitBlob": "3c4540412760419e31dd57c321283304bfc4d080",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "13dd2673610cbc38598463e638ec4ca28091db87e71c3168a000608f686b3151",
+          "gitBlob": "1e85fe285e6d63f9ef8d0c8dec555c171674386e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "13dd2673610cbc38598463e638ec4ca28091db87e71c3168a000608f686b3151",
+          "gitBlob": "1e85fe285e6d63f9ef8d0c8dec555c171674386e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "10_decisions/XK-DEC-0013-shared-modules-v2.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "3f3e50e332669528e222b72acc2782098f9825cc7763c47049c139bb666b1a61",
+          "gitBlob": "312e8e344187d4d723bb5bcaf68594efddfce457",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "3f3e50e332669528e222b72acc2782098f9825cc7763c47049c139bb666b1a61",
+          "gitBlob": "312e8e344187d4d723bb5bcaf68594efddfce457",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "10_decisions/XK-DEC-0014-three-stage-product-strategy.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "0a6d4ce92a714de375a70726624937cd054d89e6cd033a72c5d6b93078b24162",
+          "gitBlob": "318f4b867ad7cb4957370aa296a7867fe40afd0c",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "0a6d4ce92a714de375a70726624937cd054d89e6cd033a72c5d6b93078b24162",
+          "gitBlob": "318f4b867ad7cb4957370aa296a7867fe40afd0c",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "20_memory/01_COMPANY/operating-status.md",
+      "statusCode": "M ",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "93886f634672db7092961bf7300f9066fd3fa0c7d9b5a85fed28fbf3ae7e40da",
+          "gitBlob": "e9651120d6f78334d8452a6d87572bb3ae6dbd93",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "93886f634672db7092961bf7300f9066fd3fa0c7d9b5a85fed28fbf3ae7e40da",
+          "gitBlob": "e9651120d6f78334d8452a6d87572bb3ae6dbd93",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "20_memory/02_TASKS/README.md",
+      "statusCode": "M ",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "12a593f22a3680029e7964c9a68a72fe7faf497187a11a53bd78407c0fed3aad",
+          "gitBlob": "f74cff36ae7fb9ff57d664d990128d9803fa1dfc",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "12a593f22a3680029e7964c9a68a72fe7faf497187a11a53bd78407c0fed3aad",
+          "gitBlob": "f74cff36ae7fb9ff57d664d990128d9803fa1dfc",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "81057da29abfba7d05aa9b034b67636adacc7e9e65b60a7d699918b6cfb746a6",
+          "gitBlob": "273c6afcec1dddd8fb06fb985749decb187267ed",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "81057da29abfba7d05aa9b034b67636adacc7e9e65b60a7d699918b6cfb746a6",
+          "gitBlob": "273c6afcec1dddd8fb06fb985749decb187267ed",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+      "statusCode": "M ",
+      "sourceScope": "CUSTOMER_BUSINESS_OR_INCIDENT_CONTROLLED_COPY_NOT_NEW_FOUNDATION_PAYLOAD",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "742ce6914bbd21778d3c0b0b85c7f633138bd7cc9142d799c75198cc7ef8941a",
+          "gitBlob": "e349e5984f8d4022dbccaa7a77a32250fd9eeb54",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "742ce6914bbd21778d3c0b0b85c7f633138bd7cc9142d799c75198cc7ef8941a",
+          "gitBlob": "e349e5984f8d4022dbccaa7a77a32250fd9eeb54",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "DO_NOT_ADD_AS_NEW_FOUNDATION_PAYLOAD_EVEN_IF_BOUNDED_NEGATIVE"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "20_memory/04_DAILY_LOG/2026-12-14.md",
+      "statusCode": "A ",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "32e51d32aab656c31673ea1602d39d456076e0105f663677d545bc711b7244c7",
+          "gitBlob": "76c6bc522d6c2c9966aae00547f62a8f39530ede",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "32e51d32aab656c31673ea1602d39d456076e0105f663677d545bc711b7244c7",
+          "gitBlob": "76c6bc522d6c2c9966aae00547f62a8f39530ede",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/qa-worktree",
+      "path": "README.md",
+      "statusCode": "M ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "b4985692b910f16acbfb90c487791ca3757f0d5631b236fe5c054802dfb81c05",
+          "gitBlob": "35ed124d050a54bdd255e1468432bfcbd556c152",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b4985692b910f16acbfb90c487791ca3757f0d5631b236fe5c054802dfb81c05",
+          "gitBlob": "35ed124d050a54bdd255e1468432bfcbd556c152",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "04_products/README.md",
+      "statusCode": " M",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "103cd72c937e40759fd08330e6206883b861924da09c95d1297787bbf64f023f",
+          "gitBlob": "983a69ea3811e8a16ddb163b2cccb03857e33767",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "06_engineering/README.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "dd554d52d89ff788f958a91992e9decdf5801348de71e75aec97dfb8d45b0310",
+          "gitBlob": "19b50772815a7e2944f994d4543a040c16f80812",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "06_engineering/shared-module-inventory.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "32f9e836d149b0b16b21c55bd69d5f38e5f328f6834f98f462a468fab911d25b",
+          "gitBlob": "87c4e749dcfe046c80a7e38c10dd26680dcf8b0f",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "06_engineering/shared-module-roadmap.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "48cb90632457413f9ed11965c9e9e44326a6aa495a01c0e2f68cae37f355d15e",
+          "gitBlob": "14a34127f478afc8cd75546961300fcedf4fe098",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "06_engineering/shared-modules-product-plan.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "e5ac85665f54992d94d946c4f82b542cacd166fe047822a3ad6a030fbe352682",
+          "gitBlob": "0c4fd3f5e2812918bbc34970dab1c44c2eabc0b1",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "09_knowledge/work-index.md",
+      "statusCode": " M",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "156297e1ea897166947d0fee011dd02a9c5b6904db4b1535384290292720dabe",
+          "gitBlob": "646569d210fb186e59445c16ab8ab7e67e8803a2",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "10_decisions/README.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "aad65ad4aad3cce2ed26ef55adf047e5dbcbfe8368429b53802f38e7e0e70394",
+          "gitBlob": "bba546922acdaa5c1d926707604017dc162591f2",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "README.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "1a7ec43183112a68a35a524cc9c63720ea3af56e437f521cf30d12d4f15a8fa8",
+          "gitBlob": "4d9ecd54c569b47dbdfbe07e8361e72af47158ff",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "04_products/industry-product-roadmap.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "185e2e7385ba7c88d8b2b84b7273cb4bba331e3fa3e1e9856ab57ebc522336a5",
+          "gitBlob": "7c673ce05c3b25cc94d8a9c0ab41dbd26bc0bfab",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "04_products/product-development-strategy.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "f718120e35d071524f32e4722f57afcb4500b057c6c4c25c00c8b92f8a6d7d0e",
+          "gitBlob": "88f1085614f87582e533edc941c29b7fb562dadb",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "06_engineering/shared-capability-catalog.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "e7c44d898a5e7d06b2a658b4675463ddae29931a2567aeaf413ebc3d7213d6b1",
+          "gitBlob": "7204cb7e9c33c95a517c7cb9124c0168720ce017",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/acceptance/before104",
+      "path": "10_decisions/XK-DEC-0014-three-stage-product-strategy.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b221017593a8aa89d856d507fb57ff2203fe4cd7fd2d1910ab2a948dfebb8f12",
+          "gitBlob": "f82c5e0f5a98fa2302b62f0c5dafe2c1389d26d2",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/bc-review/b-check",
+      "path": "06_engineering/development-workflow.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "0fd6dabbef2116370e506b371b7c3712bb0c388cafc6084203e0f8f946f57c2b",
+          "gitBlob": "4ec868d22b26e5d43e78b0a1a2840be4ba213a59",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "0fd6dabbef2116370e506b371b7c3712bb0c388cafc6084203e0f8f946f57c2b",
+          "gitBlob": "4ec868d22b26e5d43e78b0a1a2840be4ba213a59",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/bc-review/b-check",
+      "path": "10_decisions/2026-12-14-independent-document-review-carriers.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "78f0cc12bb2fa638dd0ab25b8d30f826055da4b949b15ac8a1c7b8e4ece2659d",
+          "gitBlob": "41976ceaf437e3083057e46f636bd7b3d2b2351d",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "78f0cc12bb2fa638dd0ab25b8d30f826055da4b949b15ac8a1c7b8e4ece2659d",
+          "gitBlob": "41976ceaf437e3083057e46f636bd7b3d2b2351d",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/bc-review/b-check",
+      "path": "10_decisions/README.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "aac0eccc0faf65a4afa43a6570f9885e5fb2493d75a9e0307faeb4d18f6c501e",
+          "gitBlob": "eefe29406d4a9d715e4d6e354192b3f92c607221",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "aac0eccc0faf65a4afa43a6570f9885e5fb2493d75a9e0307faeb4d18f6c501e",
+          "gitBlob": "eefe29406d4a9d715e4d6e354192b3f92c607221",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/bc-review/b-check",
+      "path": "AGENTS.md",
+      "statusCode": "A ",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "149ef9a93eaf82dc40e296c60b7dcb0eab11e8af5852bb54c1ea1a6bae807ba3",
+          "gitBlob": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "149ef9a93eaf82dc40e296c60b7dcb0eab11e8af5852bb54c1ea1a6bae807ba3",
+          "gitBlob": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/sec104-repair/whitespace-check",
+      "path": "20_memory/02_TASKS/README.md",
+      "statusCode": "A ",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "8287077d6423d452119317e392dd6116a14875f1763012b33eb6ba27e7ee1b9c",
+          "gitBlob": "c051913c97b25c067e4e5820109d0f94652dee4b",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "8287077d6423d452119317e392dd6116a14875f1763012b33eb6ba27e7ee1b9c",
+          "gitBlob": "c051913c97b25c067e4e5820109d0f94652dee4b",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/sec104-repair/whitespace-check",
+      "path": "20_memory/02_TASKS/active/XKS-2026-0004.yaml",
+      "statusCode": "A ",
+      "sourceScope": "CUSTOMER_BUSINESS_OR_INCIDENT_CONTROLLED_COPY_NOT_NEW_FOUNDATION_PAYLOAD",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "1089818900d2b8364adaa07024defafe3003161a4ab4600dfbb1f547f433cfc8",
+          "gitBlob": "3326732a401740ed64afd9cc897649e690c9f92e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "1089818900d2b8364adaa07024defafe3003161a4ab4600dfbb1f547f433cfc8",
+          "gitBlob": "3326732a401740ed64afd9cc897649e690c9f92e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "DO_NOT_ADD_AS_NEW_FOUNDATION_PAYLOAD_EVEN_IF_BOUNDED_NEGATIVE"
+    },
+    {
+      "sourceDirectory": "/workspace/sec104-repair/whitespace-check",
+      "path": "20_memory/03_PROJECTS/PROJ-2026-004-qingyun-packaging/project-initiation-assessment.md",
+      "statusCode": "A ",
+      "sourceScope": "CUSTOMER_BUSINESS_OR_INCIDENT_CONTROLLED_COPY_NOT_NEW_FOUNDATION_PAYLOAD",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "RESTRICTED_POSITIVE_EXCLUDED_FROM_NEW_GIT_PAYLOAD",
+      "type": "BOUNDED_KNOWN_PRIVATE_SEC_OR_TOKEN_FINDING",
+      "findingTypes": [
+        "exact-controlled-event-field"
+      ],
+      "versionStatus": [
+        {
+          "version": "INDEX_STAGED",
+          "status": "RESTRICTED_POSITIVE",
+          "findingTypes": [
+            "exact-controlled-event-field"
+          ]
+        },
+        {
+          "version": "WORKING_TREE",
+          "status": "RESTRICTED_POSITIVE",
+          "findingTypes": [
+            "exact-controlled-event-field"
+          ]
+        }
+      ],
+      "hashesRecorded": false,
+      "comparisonPerformed": false
+    },
+    {
+      "sourceDirectory": "/workspace/sec104-repair/whitespace-check",
+      "path": "20_memory/03_PROJECTS/PROJ-2026-004-qingyun-packaging/quote-draft-plan-a.md",
+      "statusCode": "A ",
+      "sourceScope": "CUSTOMER_BUSINESS_OR_INCIDENT_CONTROLLED_COPY_NOT_NEW_FOUNDATION_PAYLOAD",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "INDEX_STAGED",
+          "boundedFindingTypes": [],
+          "sha256": "7631d387de7d922fa0eef26c587c8fdd10fdb3769e72b8f23877bf7b21c00fbc",
+          "gitBlob": "e1b75dbd451c4dabc42cc25908c484354d0024ba",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        },
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "7631d387de7d922fa0eef26c587c8fdd10fdb3769e72b8f23877bf7b21c00fbc",
+          "gitBlob": "e1b75dbd451c4dabc42cc25908c484354d0024ba",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "DO_NOT_ADD_AS_NEW_FOUNDATION_PAYLOAD_EVEN_IF_BOUNDED_NEGATIVE"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "00_governance/repository-authority-split.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "68c77e4df15d6002cd163016c978f7762e64763d92fc631d5a798fbacf93b384",
+          "gitBlob": "c6e983ddad8ae183ec807ad0695a2a808b11a0c1",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "04_products/README.md",
+      "statusCode": " M",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "5071b7bf58c1d7e5192f4b511f3751d42258bbaa36d1d9ef243ed75f3ae08e8d",
+          "gitBlob": "0d47b75d538f6c2133111ff0e28a780db5b748d9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/README.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "a4fea9fe15d2ba2e3e98f3026144bed5c4b75998ec42b1dddc5e0dda5d53bcae",
+          "gitBlob": "d8518f6d05b6165ff0a00281140d6abeb9f5a664",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/api-and-data.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "de0447ba80d0d8c94236c8dd78af47b9800feff6e79a8ce0e7ee32ac4c183b5c",
+          "gitBlob": "800dbbc34953fd379513500e7eeb7e76df3c1ca7",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/architecture.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "51e78b0d4d04ba5c02f4fb6c3f807a218b0ebd4673b086abab6f0537e3460a60",
+          "gitBlob": "5b3fcc0172d0cfc55f92bd2d31e7c076e0b4cbf5",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/development-workflow.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "509ce8c798fdfd3679b77b587c31871e8401b51f4e37182a7df5aa32a07a6f4d",
+          "gitBlob": "ce0a0d9f9cff1ca72f98fcd8e5b7f981352d2a38",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/shared-module-development-standard.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b2755931c2c457f29143239bb3a45e46e95f7f9bd0792a9db88bccd2ed378c10",
+          "gitBlob": "b34c46580817538f9a349b40a2a930b771b3139a",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/shared-module-inventory.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "eee206d797406981040b013e5c7ad7881fc2ebd8569f8f7d660248d57fbc3225",
+          "gitBlob": "116253e76c57bcc7b28b0b536e4a7a9ce0168f28",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/shared-module-roadmap.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "8f9b04e68a3064eaa9682316c7bd156e72276daa1da1870f2089017dd57a38e2",
+          "gitBlob": "e5e9898b6da6468ea9011e04c32703842f42f1bd",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/shared-modules-product-plan.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "1e3a5a38b5eaba62e0025fbf361a3967314f0b37a08e1a727c805dadca1dfc9a",
+          "gitBlob": "e0e34def1e729b13750c633b7f4cfe24f5bf5e84",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/shared-modules.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "e10b9020842977c3609eb531a13784b910788d4bf7b12063cbd3e6f44ddfbc90",
+          "gitBlob": "240720849831be1cd6251639ded4d169b1ec28e9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/website-project-readme-template.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "65eec630c38b0f70b10bd82b6327d53bfb71710e43af833f6a06ffffc1bfd135",
+          "gitBlob": "bc7a40de99c326b9f9b3b3623a01cb5e3094f717",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/xk-l1-foundation-module-blueprint.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b772822032ce358d4cec475a2ef72ce93c878fe8911a70538623fdd3c62fcb7f",
+          "gitBlob": "942346eec71366c253352404b4edefea337381c8",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "09_knowledge/work-index.md",
+      "statusCode": " M",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "51cc9a818fe6545b4db24fec92de7aef01960115ae1fed63655c72975717ee39",
+          "gitBlob": "648f0e5a554ab05bd35bf74c5dfe679f03106fb9",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "10_decisions/2026-11-30-shared-modules.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "6870e1db23e39fd96d4f9aabd86788e99bb5a10d5255f637454a66cb84dff8e5",
+          "gitBlob": "677cbdcc27acbd65efad632c093e6e823727353d",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "10_decisions/2026-12-08-infra-002-v9.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b85b544fb12dddf7844d9597325bd7a7f9929bb887f6e84e096145b6c745755d",
+          "gitBlob": "b32bc2c478f6f76de8eb7d9f7c8632c35b7246b4",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "10_decisions/README.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "8cc553de351f230eec777a0f7d7052e41b2c6aa879e3565d4a2d68f265a6276f",
+          "gitBlob": "3c4540412760419e31dd57c321283304bfc4d080",
+          "equivalence": {
+            "canonicalMainSamePath": false,
+            "canonicalMainAnyBlob": false,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_PUBLISHED_HISTORY_BLOB"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "13dd2673610cbc38598463e638ec4ca28091db87e71c3168a000608f686b3151",
+          "gitBlob": "1e85fe285e6d63f9ef8d0c8dec555c171674386e",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "20_memory/01_COMPANY/operating-status.md",
+      "statusCode": " M",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "93886f634672db7092961bf7300f9066fd3fa0c7d9b5a85fed28fbf3ae7e40da",
+          "gitBlob": "e9651120d6f78334d8452a6d87572bb3ae6dbd93",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "20_memory/02_TASKS/README.md",
+      "statusCode": " M",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "12a593f22a3680029e7964c9a68a72fe7faf497187a11a53bd78407c0fed3aad",
+          "gitBlob": "f74cff36ae7fb9ff57d664d990128d9803fa1dfc",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "README.md",
+      "statusCode": " M",
+      "sourceScope": "HISTORICAL_COMPANY_GOVERNANCE_OR_VALIDATION_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "b4985692b910f16acbfb90c487791ca3757f0d5631b236fe5c054802dfb81c05",
+          "gitBlob": "35ed124d050a54bdd255e1468432bfcbd556c152",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "04_products/industry-product-roadmap.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "5d5217c333ca666727007c1c85c0ebaccfecbecde0f713bebe81309e53741240",
+          "gitBlob": "f8b6c4006d1c15b75b51a74cc3419f1741596037",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "04_products/product-development-strategy.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "a6286ef840bad90a7868958a31de4748927cd9a8d7b9d4e1240bf6a88fe03040",
+          "gitBlob": "45ecab65d58420370884039e2c05c61459b51658",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "06_engineering/shared-capability-catalog.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "f05032f6a9d5cca38d1f2f26dc9511eba78e770557ac51267097ac2b0c12c460",
+          "gitBlob": "95c9d557c18b6fa3620aec5d33204b7b7be73519",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "10_decisions/XK-DEC-0013-shared-modules-v2.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "3f3e50e332669528e222b72acc2782098f9825cc7763c47049c139bb666b1a61",
+          "gitBlob": "312e8e344187d4d723bb5bcaf68594efddfce457",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "10_decisions/XK-DEC-0014-three-stage-product-strategy.md",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "0a6d4ce92a714de375a70726624937cd054d89e6cd033a72c5d6b93078b24162",
+          "gitBlob": "318f4b867ad7cb4957370aa296a7867fe40afd0c",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "statusCode": "??",
+      "sourceScope": "HISTORICAL_FOUNDATION_STRATEGY_OR_TASK_DOCUMENT",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "81057da29abfba7d05aa9b034b67636adacc7e9e65b60a7d699918b6cfb746a6",
+          "gitBlob": "273c6afcec1dddd8fb06fb985749decb187267ed",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": false,
+            "currentCandidateHeadAnyBlob": false,
+            "currentCandidateIndexSamePath": false,
+            "currentCandidateIndexAnyBlob": false,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+      "statusCode": "??",
+      "sourceScope": "CUSTOMER_BUSINESS_OR_INCIDENT_CONTROLLED_COPY_NOT_NEW_FOUNDATION_PAYLOAD",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "742ce6914bbd21778d3c0b0b85c7f633138bd7cc9142d799c75198cc7ef8941a",
+          "gitBlob": "e349e5984f8d4022dbccaa7a77a32250fd9eeb54",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "DO_NOT_ADD_AS_NEW_FOUNDATION_PAYLOAD_EVEN_IF_BOUNDED_NEGATIVE"
+    },
+    {
+      "sourceDirectory": "/workspace/xplore-kaleidoscope",
+      "path": "20_memory/04_DAILY_LOG/2026-12-14.md",
+      "statusCode": "??",
+      "sourceScope": "OTHER_HISTORICAL_DOCUMENT_SCOPE_UNCONFIRMED",
+      "carrierRole": "Historical validation/synthetic replay or old drafting checkout with no origin; not an authorized new remote target by itself",
+      "automaticNewGitPayload": false,
+      "classification": "ALREADY_REPRESENTED_IN_PUBLISHED_BLOBS",
+      "type": "BOUNDED_DOCUMENT_BYTES_NO_MATCHING_RESTRICTED_VALUE",
+      "findingTypes": [],
+      "hashesRecorded": true,
+      "versions": [
+        {
+          "version": "WORKING_TREE",
+          "boundedFindingTypes": [],
+          "sha256": "32e51d32aab656c31673ea1602d39d456076e0105f663677d545bc711b7244c7",
+          "gitBlob": "76c6bc522d6c2c9966aae00547f62a8f39530ede",
+          "equivalence": {
+            "canonicalMainSamePath": true,
+            "canonicalMainAnyBlob": true,
+            "readablePublishedMainOrKnownPrHistoryBlob": true,
+            "currentCandidateHeadSamePath": true,
+            "currentCandidateHeadAnyBlob": true,
+            "currentCandidateIndexSamePath": true,
+            "currentCandidateIndexAnyBlob": true,
+            "preparedManifestOriginalGitBlob": false,
+            "preparedManifestOriginalSha256": false,
+            "preparedManifestStoredSha256": false
+          },
+          "classification": "BYTE_IDENTICAL_CURRENT_REMOTE_MAIN_SAME_PATH"
+        }
+      ],
+      "notSemanticOrPolicyApproval": "Exact bytes establish storage equivalence only; do not infer current formal effect or authorization from old published blobs.",
+      "scopeDisposition": "NO_DUPLICATE_COPY_NEEDED_FOR_BYTE_PRESERVATION; original historical validation location retained"
+    }
+  ],
+  "positiveContentHashPolicy": "Positive entries contain path/type/status and finding labels only; no SHA256/Gitblob/content length/content or reversible mask recorded.",
+  "fileBytesOrValuesCopied": false,
+  "sourceDiffPrinted": false,
+  "unsafeFileOrCacheOrDatabaseReadByType": false,
+  "sourceModified": false,
+  "gitObjectsOrRefsModified": false,
+  "remoteWrites": false,
+  "historyFetched": false,
+  "testOrScaExecuted": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "remainingScope": "Unmatched safe old drafts require responsibility/equivalence review; customer/incident controlled copies are not new Foundation payload; do not blindly Push originless validation repos or synthetic commits.",
+  "storageEquivalenceSummary": {
+    "allVersionsEqualCurrentMainSamePath": 58,
+    "entriesWithAtLeastOneVersionOnlyPublishedHistory": 19,
+    "entriesWithAnyCurrentPreservationCandidateExactBlob": 52,
+    "entriesMatchingPreparedManifestOriginalOrStored": 0,
+    "safeEntryCount": 77,
+    "unmatchedSafeEntries": 0,
+    "restrictedPositiveEntries": 1
+  }
+}

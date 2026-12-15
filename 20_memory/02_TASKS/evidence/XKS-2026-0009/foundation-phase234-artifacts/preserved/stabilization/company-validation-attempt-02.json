@@ -1,0 +1,11 @@
+{
+  "observedUtc": "2026-12-15T03:22:15.242132+00:00",
+  "result": "DOCUMENT_LINE_ENDING_CORRECTED",
+  "cause": "Source CSV uses CRLF; repo git diff --check flagged84 trailing CR lines after adding the new file.",
+  "fix": "Candidate CSV only normalized CRLF to LF; no content/rows/test results changed and no git whitespace rule disabled.",
+  "sourceCsvSha256": "48449a979b3399a0669c8117ee6b67af337a25d9977da00bd8ab6f23c811185f",
+  "candidateCsvSha256": "b6a404eeb794dca235536d7bfb23b736cf5ddecb3bba6802c3fe1c803ec0917c",
+  "parsedCsvRowsEqual": true,
+  "rows": 83,
+  "originalSourceCsvUnchanged": true
+}

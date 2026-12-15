@@ -1,0 +1,69 @@
+# Foundation V2.0 Phase 1｜139 Capability 固定來源對照
+
+本檔是 XKS-2026-0009／Issue #99 的一次性唯讀盤點附錄，不是新 Master、第二份 Capability Catalog 或工程工單。能力定義、ID、責任及原三振判讀仍唯一由公司 `XK-DOC-0080` 維護；本輪不修改任何 Capability ID、原 Catalog 或三庫原始碼，不遠端寫入。
+
+## 固定來源與範圍
+
+| 來源 | 固定 Commit | Tree／Blob |
+| --- | --- | --- |
+| 公司 main／Catalog | `064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227` | Catalog blob `95c9d557c18b6fa3620aec5d33204b7b7be73519` |
+| BASE dev | `fae0903732a39b7275b1ad4b39cea6380ac732aa` | `c610ac442bd86af1993129a26ac56dfd69f985c6` |
+| UPMS 完整保存／修復來源 | `3777a09afcfc3256813506c8b8aaa09b006eef86` | `30e9398474281a0a14d9e00d64d2fc62edc7a795` |
+| ADM dev | `f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded` | `45239c22f47b72acd2e58743f83047f75ada7689` |
+| BASE legacy 保留枝（僅補充唯讀） | `3ba2923b561361a4458b13a086977b658f679746` | 以 `git show` 核對 Web auto-configuration／MethodOverride／Dictionary DTO；未搬入 dev |
+
+公司 Catalog 的139張卡片、原名稱及ID順序已逐一保留於對照 CSV；CSV 只增加此輪的能力存在性、實際缺口與證據欄，未複製維護整份候選規範正文。`catalog-source.md` 是固定 blob 的本機唯讀快取，SHA-1 Git blob 已核對，不作新權威來源。
+
+本輪語意盤點檢視三庫已追蹤原始碼、build／package 定義、公開型別、測試與 runner、DDL 及相關證據索引。Identity／ADM 的50張卡另由隔離唯讀子任務讀碼，結果保留於 `identity-adm-capabilities.json`；這是來源盤點分工，不是正式 Reviewer QA／Security，也不符合自動開放新工具／新制度的意思。
+
+## 如何讀取狀態
+
+- `IMPLEMENTED_EXISTING`：列明的既有功能行為有可讀實碼與消費位置，仍受該列的缺口及封裝限制約束；不代表完整候選能力、獨立 Artifact、正式安全或產品發布已驗收。
+- `EXISTING_LIMITED`：已找到限定用途元件、原生機制或領域內實作；不把其提升為通用 SPI／共用模組完成。
+- `SCAFFOLD_AND_EXISTING_LIMITED`：BASE 新 dev 對應模組仍是 package-info 骨架；UPMS 或保留枝可能已有不同範圍的限定實作。保留不等於准許搬舊 SM 程式碼，BASE AGENTS 的禁止搬入條件繼續適用。
+- `EXISTING_TOOLING_LIMITED`：既有庫內工程工具或設定，有公開來源；工具不是產品執行期能力，也不代表檢查已在本輪執行。
+- `NOT_FOUND_IN_REVIEWED_SOURCES`：在列明的固定來源及實讀範圍未見該通用能力；不是斷言全公司或未盤點客戶產品不存在。既有安全用途、UI按鈕或依賴名稱不能代替實作。
+- `OUTSIDE_THREE_REPO_SCOPE`：Module／Product／文件格式／在地化的候選責任，不在本輪三底座工程範圍；不因規劃完整而新增開發。
+
+完整139列的來源 URL 綁定 Commit，公開契約與三庫內 consumer 引用另列。表中所有歷史三振狀態直接承接固定 Catalog，不冒充本輪產品實測。三個 Repository、三個測試、跨元件 imports 或三個 UI 頁面，都不構成三個獨立客戶產品重用證據；本輪沒有新增三振達標判定。Catalog 所載 LM／YPY／RMP 歷史實碼與 draft 證據應沿原卡片查核，未在本輪重測客戶產品。
+
+## 16 項優先能力的具體結果
+
+| 順序 | ID／能力 | 固定來源所見 | 必須保留的缺口 |
+| --- | --- | --- | --- |
+| 1 | SFC-0042 Test Support | UPMS AuthTestSupport、BASE ResponseContract、ADM testing-library setup | 庫內測試用途，尚非獨立 Testing Artifact，不以案例數代三案 |
+| 2 | SFC-0015 Idempotency | 未見通用 idempotency-key／結果重放契約 | grant／refresh／bootstrap 一次性機制是安全用途，不能冒認通用冪等 |
+| 3 | SFC-0048 Observability | UPMS authenticated status、traceId 與安全 audit/error 回應 | 缺完整 metrics/tracing SPI；不預設外部 APM |
+| 4 | SFC-0028 HTTP Integration | ADM fetch client、base URL／路徑／型別界線及 AbortSignal | 無通用後端 HTTP adapter、無內建 timeout；不得抽走產品整合流程 |
+| 5 | SFC-0013 Cache | ADM DictionaryCache 30分鐘TTL、pending去重、身分context清除 | 瀏覽器字典用途，不是通用後端 Cache SPI，不預設 Redis |
+| 6 | SFC-0009 Validation | UPMS Jakarta DTO constraints、AuthService、BASE ContractChecks | 領域規則與通用輸入驗證分責，台灣格式規則未封裝 |
+| 7 | SFC-0012 Crypto | UPMS JCA/Spring SecureRandom、SHA-256、Argon2、RS256 | 限定安全原語用途，無獨立 Crypto SPI，不複製自創演算法 |
+| 8 | SFC-0061 Import | 三庫未見完整資料匯入 pipeline | 不把一般JSON body／測試載入當業務匯入 |
+| 9 | SFC-0058 Notify | 三庫未見通知Provider與交付SPI | UI error/status notice不是通知通道能力 |
+| 10 | SFC-0064 Workflow | 三庫未見通用流程／簽核SPI | 身份狀態／grant安全流程不是通用Workflow引擎需求 |
+| 11 | SFC-0035 Scheduler | 三庫未見排程SPI／重複執行控制 | 瀏覽器TTL計時器不是業務排程框架 |
+| 12 | SFC-0062 Report | 三庫未見受控報表渲染／匯出SPI | DEV CSV及統計卡不是正式Report／Export Center |
+| 13 | SFC-0057 OSS | 三庫未見物件儲存／檔案存取SPI | 不預設建立儲存服務或新Repo |
+| 14 | SFC-0010 Time | UPMS可注入Clock；legacy BASE亦有Clock bean | 新BASE靜態UTC+8 now與legacy Clock參數不同；不是排程或工作日政策 |
+| 15 | SFC-0014 Lock | UPMS FOR UPDATE及ADM Web Locks有不同實際用途 | 不抽象成分散式exactly-once框架；鎖與DB constraints並存 |
+| 16 | SFC-0031 Event | 未見領域event type/publish/subscribe SPI | 前端observer／BroadcastChannel不等於交易事件交付能力 |
+
+以上列示能力分布，不是完成率、品質分數或新工程排程。任何「未見」都不代表應立即開發。
+
+## 直接影響最小增量方案的界線
+
+1. BASE dev 的 Contract/BOM 已存在，但 Web／Persistence／TLS／Security／PII／Audit 仍是骨架。legacy Web auto-configuration、MethodOverride及Dictionary DTO來源保留；遵守G0禁止搬舊碼，應先決定既有公開契約相容策略，不按目錄清單重新寫完一遍。
+2. UPMS保存來源使用 legacy `com.xk:xk-base:0.0.0-SNAPSHOT`、四欄位 `0000`／`E####`及七欄位PageResult；新BASE成功碼 `SUCCESS`、Problem及公開方法簽章／分頁欄位不同。ADM validator同樣限制legacy envelope。不可將新BASE artifact直接替換後宣稱Golden Path相容。
+3. Identity User／Role／Permission／Session／Organization／Membership 有真實限定實作；Policy缺可注入決策SPI，Tenant仍為application/composite-FK隔離，未完成選配FORCE RLS。Password Step-up不是第二因素，不因依賴oauth2-jose稱Federation完成；Group／Department／Invitation／MFA等未見完整模型/API。
+4. ADM有真實auth-session、RBAC、AdminLayout、CRUD與DictionaryCache，但仍是一個private Vite app，無`frontend/packages`／exports/types／可消費九套件。固定中文／品牌、import.meta.env及DOM邊界尚需解耦；正式Dictionary provider保持CONTRACT_PENDING。
+5. UI平面nav不是Menu服務、DEV數字卡不是Dashboard、CSV helper不是Report/Export Center，Role/Organization不可改稱Group/Department；UPMS身份Membership不可充當產業Membership或CRM。
+
+## 檢查與未執行事項
+
+- 對照完整性：139列、139唯一ID、SFC-0001～SFC-0139完整有序，16項優先能力各一列，名稱沿原Catalog。
+- 所列本機來源路徑已驗證存在；輸出GitHub URL綁定固定Commit。少數legacy URL由git show讀碼核實。
+- 本子任務沒有執行Build、JUnit、Vitest、Browser、runtime資安或第三方依賴掃描。真正本輪測試結果由主代理以原始命令／完整SHA另附；不得從本CSV推認PASS。
+- 未修改三庫來源、未改Catalog、未做遠端寫入、未新增ID／Repo／Artifact／依賴，未改名、遷移、發布或部署。
+- SEC104-001 OPEN、原Security FAIL及平台／Owner缺證保留；UPMS自己的歷史安全阻擋亦不因此盤點解除。正式QA／Security、治理候選生效與工程授權分開判定。
+
+輸出：`capability-coverage.csv`供逐項查核、`capability-coverage.json`保留機讀來源與統計、`identity-adm-capabilities.json`保留子任務原判讀。這些是本輪本機分析證據，未推送為公司正式規範。

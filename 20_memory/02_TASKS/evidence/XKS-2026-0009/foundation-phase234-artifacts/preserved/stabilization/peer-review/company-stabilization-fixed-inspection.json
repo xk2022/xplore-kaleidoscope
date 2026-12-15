@@ -1,0 +1,43 @@
+{
+  "kind": "Fixed six-blob company stabilization candidate narrow technical readback, not formal Gate2",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:23:22.714247+00:00",
+  "repository": "xk2022/xplore-kaleidoscope",
+  "baseLocalCandidate": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+  "head": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+  "tree": "51d49faca921b78063fa2471b39df87897c54b0b",
+  "ordinarySingleParentCommitConfirmed": true,
+  "workingTreeClean": true,
+  "sixChangedBlobsReadbackExactlyMatchWorkingFiles": true,
+  "fourPriorReviewedFilesByteIdentical": [
+    "06_engineering/shared-module-inventory.md",
+    "06_engineering/shared-module-roadmap.md",
+    "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web-findings.json"
+  ],
+  "narrowChangedFiles": [
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web83.csv"
+  ],
+  "summaryOnlyAdditionalTwoCookieExactIdsAdded": [
+    "com.xk.base.web.ErrorContractRegressionTest#requiredCookieSucceedsWhenPresent",
+    "com.xk.base.web.ErrorContractRegressionTest#missingRequiredCookieIsASafeFieldErrorRatherThanAServerError"
+  ],
+  "candidateCsvOnlyCrLfToLfChange": true,
+  "candidateCsvParsedRows83AllValuesEqualOriginalSource": true,
+  "originalExternalSourceCsvUnmodified": true,
+  "all21EvidenceHashesStillValid": true,
+  "diffCheckExit": 0,
+  "priorTechnicalCrosscheck": "company-stabilization-candidate-inspection.json",
+  "sourceModifiedByReviewer": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "No SUT tests rerun; fixed document/blob readback only.",
+    "No company main merge, remote persistence, nativeChecks or chairman approval is asserted.",
+    "Independent fixed review stays outside the company-referenced peer index to prevent cyclic hashes."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "observedUtc": "2026-12-15T03:22:15.415809+00:00",
+  "sourceBase": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+  "changedFiles": [
+    "06_engineering/shared-module-inventory.md",
+    "06_engineering/shared-module-roadmap.md",
+    "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web83.csv",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web-findings.json"
+  ],
+  "formalIdsRetained": [
+    "XK-DOC-0069",
+    "XK-DOC-0072"
+  ],
+  "newFormalIds": 0,
+  "metadataCandidateStatusRetained": true,
+  "singleIntegratedReport": true,
+  "previousReportBodyPreserved": true,
+  "historicalTaskSectionsPreserved": true,
+  "catalog139Unchanged": true,
+  "webCsvCaseIds": 83,
+  "extraCookieIdsInFixedMatrixAndSummary": 2,
+  "technicalLegacyFindings": 12,
+  "sourceCsvCrlfNormalizedToLf": true,
+  "evidenceIndexHashesChecked": 21,
+  "addedLocalMarkdownLinksChecked": [
+    "shared-module-inventory.md#foundation-v2-stabilization-20261215"
+  ],
+  "gitDiffCachedCheckExit": 0,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN"
+}

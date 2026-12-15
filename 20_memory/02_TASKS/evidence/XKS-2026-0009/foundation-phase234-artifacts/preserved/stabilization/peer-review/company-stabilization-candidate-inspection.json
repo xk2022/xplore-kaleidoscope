@@ -1,0 +1,92 @@
+{
+  "kind": "Uncommitted company six-document candidate technical crosscheck, not formal QA/Security or final-Head approval",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:20:19.041818+00:00",
+  "observedLocalBaseHead": "cd89d92ca1fd4f61b348fd07acd9c3cc963935a7",
+  "fixedCandidateHead": "NOT_YET_COMMITTED",
+  "candidateFileManifest": [
+    {
+      "path": "06_engineering/shared-module-inventory.md",
+      "sha256": "21c631d0a0724533774339b74e266a44a74ade1f7e27e9e227675fc12e4fb3f0",
+      "bytes": 346226
+    },
+    {
+      "path": "06_engineering/shared-module-roadmap.md",
+      "sha256": "ebf4281d06a36306cfbb80f9d191eb42318e05bff59316300919f25713a860cf",
+      "bytes": 25254
+    },
+    {
+      "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "sha256": "aac3ce6841fd39fc4177483b5ff4fcaf09ea04a75771a0b541b9805b7180ec39",
+      "bytes": 30129
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json",
+      "sha256": "9712682b24717bd72072ebd1d8db3288b69fc34a1c3706699bd5f1b2905b27bd",
+      "bytes": 21384
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web-findings.json",
+      "sha256": "4dacd177f7bcdf65a77a0018401944b020724e90c501da9c729b76fdbfefbbdb",
+      "bytes": 22468
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web83.csv",
+      "sha256": "48449a979b3399a0669c8117ee6b67af337a25d9977da00bd8ab6f23c811185f",
+      "bytes": 31510
+    }
+  ],
+  "evidenceIndexHashesVerified": 21,
+  "oldSummaryExistingTopLevelFieldsExactlyPreserved": true,
+  "oldTaskAllHistoricalDictionariesExactlyPreserved": true,
+  "oldWorkingMemoryFullySnapshotted": true,
+  "originalReportSections1To12ExactlyPreserved": true,
+  "numbersCrosschecked": {
+    "coreJUnit": 142,
+    "upmsSourceCompiled": 27,
+    "packagedConsumer": 7,
+    "corePgMixedChecks": 7,
+    "corePgActualJdbcSubset": 4,
+    "identityJUnit": 176,
+    "identityBoundary": 18,
+    "newAuthBrowser": 3,
+    "previousUnitRetained": 125,
+    "previousDefaultBrowserRetained": 8,
+    "originalWebIds": 83,
+    "historicalPhase4Web": {
+      "pass": 85,
+      "fail": 0
+    },
+    "actualLegacyWithAndWithout5": {
+      "pass": 73,
+      "fail": 12
+    },
+    "original83Actual": {
+      "pass": 72,
+      "fail": 11
+    },
+    "additional2Actual": {
+      "pass": 1,
+      "fail": 1
+    },
+    "scaIdentities": 147,
+    "openHighComponents": 2
+  },
+  "nativeNewContractWeb": "BLOCKED/0equivalence execution; no false completion",
+  "restrictedWriteGate": "Save baseline and DEV independently judged; allremoteWritesfalse, formal roles NOT_RUN, no new exception",
+  "closedFixtureEvidence": "Author closeout records exactargv/session/UID beforeSIGTERM and marker-ownedPGstop; historical carrier failure remains retained",
+  "lowTextIssueCorrected": "Four optional-dependency cases now distinguish one filtered-classloader and three physically missing-classpath cases",
+  "sameUidBeforeStopEvidenceAdded": true,
+  "secretPatternBoundedScreen": "No match in six new/modified files; does not certify universal secret absence",
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "Author execution results are readback/crosschecked, not rerun by this reviewer.",
+    "Current six mutable file hashes bind this observation only; final fixed commit needs narrow readback.",
+    "This file is deliberately outside the company-referenced peer-summary hash graph to avoid cyclic artifact hashes."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "Independent technical mapping integrity and scope review; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T02:55:59.464928+00:00",
+  "matrixSource": "/workspace/phase234-stabilization/core/web83/web83-matrix.json",
+  "matrixSha256": "b607626d35422b706ccef730edd27ddc8c6b0591373d5f14e4c24c7530e8849f",
+  "historicalArchiveVerified": "baced22a739b145f2dc08d4e9e0b39e27aa18ad402a8ce8edede2adf9e435618",
+  "original83XmlIdsExactlyMatch": true,
+  "uniqueCaseIds": 83,
+  "individualSourceBlobHashMethodLineBindingsVerified": true,
+  "sourceFilesReadFromFixedGitObjects": 8,
+  "separatePhase4CookieCases": 2,
+  "phase4CookiePairSemantics": "present succeeds; missing is a safe field400, not two failures",
+  "standaloneMvcFilterCases": 29,
+  "fullRuntimeEquivalenceRun": false,
+  "currentAll83Plus2Results": "NOT_RUN",
+  "assessment": "Mapping conservatively preserves missing/partial/different behavior and does not substitute utility/adapter tests for runtime equivalence. Five noncolliding modules plus legacy BASE do not establish any new Contract/Web equivalence.",
+  "requiredIntegrationBoundaries": [
+    "Four-field 0000/Edddd legacy envelope including null and +08 timestamp; seven-field 1-based legacy paging; dictionary wrapper; full source/binary compatibility are separate from new strict Contract.",
+    "Servlet/MVC/Jackson/Validation optional activation and host bean backoff cannot be inferred from current LegacyResponseAdapter auto-configuration.",
+    "Input versus return-value validation, safe 404/405/415, rejected-value/exception leakage must be verified at actual HTTP and log boundary.",
+    "Method override off by default; only JSON POST + single supported header; body preserved, no URL/body switch, api/v1/context boundary.",
+    "Effective method authorization and session-bound CSRF require real security chain; standalone29 does not substitute for those cases."
+  ],
+  "sourceModified": false,
+  "historicalCodeCopiedIntoRepository": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "This is source/evidence mapping inspection, not behavior equivalence execution or Gate2.",
+    "Original historical results remain historical only. New Contract/Web direct replacement remains BLOCKED pending explicit compatibility and behavior work."
+  ]
+}

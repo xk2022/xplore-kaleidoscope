@@ -1,0 +1,19 @@
+import com.xk.base.web.LegacyWireAdapter; import com.xk.base.contract.ApiResponse; import com.xk.base.pii.LogRedactor; import com.xk.base.security.IpLiteral; import java.util.*;
+public class FixedHeadRecheck {
+ static int checks=0;
+ static void rejected(String name,Runnable r){boolean rejected=false;try{r.run();}catch(IllegalArgumentException expected){rejected=true;}if(!rejected)throw new AssertionError(name);checks++;System.out.println(name+"=rejected");}
+ static void accepted(String name,Runnable r){r.run();checks++;System.out.println(name+"=accepted");}
+ static Map<String,Object> page(){var p=new HashMap<String,Object>();p.put("items",List.of("synthetic"));p.put("total",1L);p.put("page",1L);p.put("pageSize",1L);p.put("totalPages",1L);p.put("hasNext",false);p.put("hasPrevious",false);return p;}
+ public static void main(String[] a){
+  var p=page();p.put("page",-4294967295L);rejected("PEER-CORE-001-negative-page",()->LegacyWireAdapter.readPage(p));
+  var s=page();s.put("pageSize",-4294967295L);rejected("PEER-CORE-001-negative-size",()->LegacyWireAdapter.readPage(s));
+  accepted("legacy-page-positive",()->LegacyWireAdapter.readPage(page()));
+  accepted("PEER-CORE-002-primitive-array",()->LegacyWireAdapter.success(ApiResponse.success("ok",new int[]{1,2})));
+  accepted("PEER-CORE-002-object-array",()->LegacyWireAdapter.success(ApiResponse.success("ok",new String[]{"synthetic"})));
+  for(String key:List.of("api_key","private_key","private__key","tax_id","bankAccount"))rejected("PEER-CORE-003-"+key,()->new LogRedactor(Set.of(key)));
+  accepted("technical-field-positive",()->{var v=new LogRedactor(Set.of("eventType")).redact(Map.of("eventType","REQUEST_OK"));if(!"REQUEST_OK".equals(v.get("eventType")))throw new AssertionError();});
+  rejected("parent-ip-ambiguity-negative",()->IpLiteral.parse("::ffff:010.0.0.1"));
+  accepted("ip-literal-positive",()->IpLiteral.parse("::ffff:127.0.0.1"));
+  System.out.println("checks="+checks);
+ }
+}

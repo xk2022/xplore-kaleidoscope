@@ -1,0 +1,59 @@
+{
+  "kind": "Independent bounded synthetic fixture preflight recheck, not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:00:08.792574+00:00",
+  "fixedSourceSha256": "d737a95ee128b0889769594704505c69aa06e47c3a0ad468d878f9eabe78364a",
+  "fixedEntrypointSha256": "80b7d39a8da23051a77d598c722593387f36f3acba0d11f02b84287450a6d52f",
+  "harnessJarSha256": "d8da1538618353d78d23f6505110b42b1518ebc64682f40271698feab9263b9c",
+  "syntheticEnvironmentIngressExcluded": 12,
+  "identicalSyntheticStateAccepted": true,
+  "changedSyntheticStatesRejected": [
+    "artifact",
+    "composition",
+    "classProperties",
+    "privateInputs"
+  ],
+  "javaNegativeCases": [
+    {
+      "case": "digest-mismatch",
+      "exitCode": 1,
+      "failedBeforeApplicationLoad": true
+    },
+    {
+      "case": "empty-fixed-set",
+      "exitCode": 1,
+      "failedBeforeApplicationLoad": true
+    }
+  ],
+  "propertiesHashAndExactNineClassSetBound": true,
+  "runtimeReceiptReadbackChecksAllNineNamesHashesAndUniqueness": true,
+  "findings": [
+    {
+      "id": "PEER-STAB-FIXTURE-001",
+      "technicalRecheck": "CORRECTED",
+      "scope": "fixed source/preflight only; actual Core+UPMS runtime still separate NOT_RUN evidence"
+    },
+    {
+      "id": "PEER-STAB-FIXTURE-002",
+      "technicalRecheck": "CORRECTED",
+      "scope": "fixed source/preflight only; actual Core+UPMS runtime still separate NOT_RUN evidence"
+    },
+    {
+      "id": "PEER-STAB-FIXTURE-003",
+      "technicalRecheck": "CORRECTED",
+      "scope": "fixed source/preflight only; actual Core+UPMS runtime still separate NOT_RUN evidence"
+    }
+  ],
+  "sourceModified": false,
+  "productRuntimeStarted": false,
+  "databaseStarted": false,
+  "privateStateOrCredentialsRead": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "limits": [
+    "Pure helper functions and Java fail-closed preflight only; unchanged SUT suites were not rerun.",
+    "Existing author test counts are retained as author evidence, not reviewer execution or company Gate2."
+  ]
+}

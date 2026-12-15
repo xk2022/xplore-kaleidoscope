@@ -1,0 +1,87 @@
+from pathlib import Path
+import copy
+import datetime
+import hashlib
+import json
+import re
+import subprocess
+import yaml
+
+repo = Path('/workspace/phase234-company')
+root = Path('/workspace/phase234-convergence')
+base = '39b9c27f3d3976596d946bbcf5871c5ac9413788'
+folder = '20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/'
+paths = ['06_engineering/shared-module-inventory.md', '06_engineering/shared-module-roadmap.md',
+         '20_memory/02_TASKS/active/XKS-2026-0009.yaml', folder + 'summary.json',
+         folder + 'stabilization-web-findings.json', folder + 'd07-manual-evidence.json']
+
+def old(path):
+    return subprocess.check_output(['git', 'show', base + ':' + path], cwd=repo, text=True)
+
+for path, doc_id in zip(paths[:2], ['XK-DOC-0072', 'XK-DOC-0069']):
+    metadata = yaml.safe_load((repo / path).read_text().split('---', 2)[1])
+    assert metadata['id'] == doc_id and metadata['kind'] == 'document'
+    assert metadata['status'] == 'confirmed' and isinstance(metadata['version'], str)
+    assert metadata['publication_status'] in ['candidate', 'candidate_update']
+
+heading = '## Foundation V2.0｜Phase 2～4 整合增量工程報告'
+note = '\n\n> **最新輪次**：D05～D08收斂與工程持久化見§14；§1～13為各前輪固定紀錄，保留原文與其當時判定。'
+current_doc = (repo / paths[0]).read_text()
+assert current_doc.count(heading) == 1 and current_doc.count('id="foundation-v2-convergence-20261215"') == 1
+assert current_doc.split('---', 2)[2].startswith(old(paths[0]).split('---', 2)[2].replace(heading, heading + note, 1).rstrip())
+assert (repo / paths[1]).read_text().split('---', 2)[2].startswith(old(paths[1]).split('---', 2)[2].rstrip())
+
+previous_task = yaml.safe_load(old(paths[2]))
+current_task = yaml.safe_load((repo / paths[2]).read_text())
+assert all(current_task[key] == value for key, value in previous_task.items() if key != 'working_memory_summary')
+assert current_task['convergence_round_2026_12_15']['working_memory_before_convergence'] == previous_task['working_memory_summary']
+
+previous_index = json.loads(old(paths[3]))
+current_index = json.loads((repo / paths[3]).read_text())
+assert all(current_index[key] == value for key, value in previous_index.items() if key not in ['latestExecutionRound', 'priorTopLevelResultScope'])
+summary = current_index['convergence']
+assert summary == json.loads((root / 'convergence-summary.json').read_text())
+assert summary['previousIndexRouting'] == {key: previous_index[key] for key in ['latestExecutionRound', 'priorTopLevelResultScope']}
+for item in summary['evidenceFiles']:
+    data = (root / item['path']).read_bytes()
+    assert len(data) == item['bytes'] and hashlib.sha256(data).hexdigest() == item['sha256'], item['path']
+
+findings = json.loads((repo / paths[4]).read_text())
+assert len(findings['findings']) == 12
+original_findings = copy.deepcopy(findings)
+mitigation = next(row for row in original_findings['findings'] if row['id'] == 'STAB-WEB-08').pop('convergenceHostMitigation')
+assert original_findings == json.loads(old(paths[4]))
+assert mitigation['state'] == 'PASS_LOCAL' and mitigation['baseFindingClosure'] == 'NOT_GRANTED'
+assert (repo / paths[5]).read_bytes() == (root / 'governance/manual-evidence-checklist.json').read_bytes()
+
+catalog = '06_engineering/shared-capability-catalog.md'
+assert subprocess.check_output(['git', 'hash-object', catalog], cwd=repo, text=True).strip() == subprocess.check_output(['git', 'rev-parse', base + ':' + catalog], cwd=repo, text=True).strip() == '95c9d557c18b6fa3620aec5d33204b7b7be73519'
+assert len(re.findall(r'^### SFC-\d{4}｜', (repo / catalog).read_text(), re.M)) == 139
+
+links = []
+diff = subprocess.check_output(['git', 'diff', base, '--', *paths[:2]], cwd=repo, text=True)
+for line in diff.splitlines():
+    if not line.startswith('+') or line.startswith('+++'):
+        continue
+    for label, target in re.findall(r'\[([^\]]+)\]\(([^)]+)\)', line):
+        if '://' in target:
+            continue
+        path, separator, anchor = target.partition('#')
+        destination = (repo / '06_engineering' / path).resolve()
+        assert destination.is_file(), target
+        if separator:
+            assert 'id="' + anchor + '"' in destination.read_text(), target
+        links.append(target)
+
+subprocess.run(['git', 'add', '--', *paths], cwd=repo, check=True)
+check = subprocess.run(['git', 'diff', '--cached', '--check'], cwd=repo, capture_output=True, text=True)
+assert check.returncode == 0, 'Cached diff whitespace errors; inspect without printing data.'
+result = {'observedUtc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'base': base,
+          'changedFiles': paths, 'newFormalIds': 0, 'originalMetadataIdsAndCandidateStatusRetained': True,
+          'singleIntegratedReport': True, 'previousReportSections1Through13Preserved': True,
+          'oldTaskAndPriorEngineeringIndexPreserved': True, 'original12FindingsNotClosed': True,
+          'catalogUnique139Unchanged': True, 'newEvidenceHashesChecked': len(summary['evidenceFiles']),
+          'addedLocalMarkdownLinksChecked': links, 'gitDiffCachedCheckExit': 0,
+          'formalQA': 'NOT_RUN', 'formalSecurity': 'NOT_RUN'}
+(root / 'company-validation.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+print(json.dumps(result, ensure_ascii=False, indent=2))

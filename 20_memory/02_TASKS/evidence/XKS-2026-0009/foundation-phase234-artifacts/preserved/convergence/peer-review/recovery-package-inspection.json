@@ -1,0 +1,144 @@
+{
+  "kind": "Corrected fixed minimum recovery package independent technical readback; not formalQA/Security or restore rehearsal",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T05:07:04.808323+00:00",
+  "archive": "/workspace/foundation-phase234-convergence-recovery.zip",
+  "bytes": 1937818,
+  "sha256": "da6a51f123f7215fbe2ed880696b848fa5f9469c12b895184325ade7e21fbc7a",
+  "manifestRows": 168,
+  "entries": 169,
+  "crcValid": true,
+  "all168ManifestDiskZipBytesSizesAndSha256Match": true,
+  "uniqueRelativePathsAndNoSymlinks": true,
+  "immutable1440529BytePrerequisiteArchiveUnchanged": true,
+  "incrementalBundles": [
+    {
+      "repository": "xk2022/xk-upms",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "prerequisite": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+      "bundleSha256": "343b9839ffbda211ce9529a130b721702686ab63eba3b924a6dac6d67bda4400",
+      "bundleBytesSameAsAttempt01": true,
+      "onlyExpectedAdvertisedWorkBranch": true,
+      "sourceAndExistingBareVerifyExit": 0,
+      "existingBarePrerequisiteAndHeadTreeReadback": true,
+      "bareRefsUnchangedDuringReviewerReads": true,
+      "binaryPatchMatchesFixedDiff": true
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "head": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+      "tree": "566132ae6e15ec85a8fdb1cf9dbba850a6fccac1",
+      "prerequisite": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+      "bundleSha256": "d0f3edd9e1807777e4d0161b3aa2b76fc6023cf42a50fae76c0594d81a7276a0",
+      "bundleBytesSameAsAttempt01": true,
+      "onlyExpectedAdvertisedWorkBranch": true,
+      "sourceAndExistingBareVerifyExit": 0,
+      "existingBarePrerequisiteAndHeadTreeReadback": true,
+      "bareRefsUnchangedDuringReviewerReads": true,
+      "binaryPatchMatchesFixedDiff": true
+    }
+  ],
+  "sixFixedCompanyBlobs": "Same711eb51 sixblobs already independently verified; source andtest inputs unchanged during package correction.",
+  "unchangedCoreAndAdminSources": "4aa822d/528782c retained viaunchanged prerequisitearchive; exacttrees previously checked.",
+  "freshRawJUnitXmlCount": 27,
+  "freshRawJUnitBatches": [
+    {
+      "batch": "red-01",
+      "freshSuites": 1,
+      "totals": {
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0
+      },
+      "hashReadback": true
+    },
+    {
+      "batch": "green-01",
+      "freshSuites": 11,
+      "totals": {
+        "tests": 184,
+        "failures": 2,
+        "errors": 1,
+        "skipped": 0
+      },
+      "hashReadback": true
+    },
+    {
+      "batch": "green-02",
+      "freshSuites": 11,
+      "totals": {
+        "tests": 184,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "hashReadback": true
+    },
+    {
+      "batch": "green-03",
+      "freshSuites": 2,
+      "totals": {
+        "tests": 5,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0
+      },
+      "hashReadback": true
+    },
+    {
+      "batch": "green-04",
+      "freshSuites": 2,
+      "totals": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "hashReadback": true
+    }
+  ],
+  "originalFailureAndRetestScopes": "red1failure;green01full184with2FAIL/1ERROR;green02full184PASSat44f;green03unit4PASS+1contextERROR;green04affected23PASSat13bd.185union isnotfull185.",
+  "packageDeltaFromFailedAttempt": [
+    "Removedsole node_modules/.vite cache result",
+    "Updatedselection/build exclusionguards",
+    "Addedfourminimalclosure/failurepreservationmetadata records; noSUT/source/test evidence change"
+  ],
+  "excludedStandaloneMembers": {
+    "node_modulesViteCachePycache": 0,
+    "privateEnvStateKeysDatabase": 0,
+    "rawPrivateLogsScreenshots": 0,
+    "executableJarsClassesCaches": 0,
+    "historicalBaseFullImplementation": 0
+  },
+  "boundedPublicMemberKeyTokenJwtPatternMatches": 0,
+  "source14NewBlobPatternScreenMatches": 0,
+  "findingRetest": [
+    {
+      "id": "PEER-CONV-PKG-001",
+      "severity": "Low",
+      "originalFailedArchiveSha256": "a2f1a51d395cf97a34b4a9fbe9ea82c610244b23d4f227c7ad63315b49565c0c",
+      "originalFailedArchivePreservedByteExact": true,
+      "originalEvidence": "recovery-package-attempt01-inspection.json",
+      "technicalStatus": "CORRECTED_ON_DISTINCT_PACKAGE_RETEST",
+      "evidence": "Offendingcachememberabsent;168fixedmembersstrictpath/suffixchecksvalid;canonicalVitestresults,27freshXMLand2bundlesretainedunchanged."
+    }
+  ],
+  "remainingTechnicalFindings": [],
+  "restoredOrImportedObjectsOrAppliedPatchesByReviewer": false,
+  "refsUpdatedOrExistingTreesOverwrittenByReviewer": false,
+  "sourceModified": false,
+  "sutRerun": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "limits": [
+    "Bounded0patternsisnotformalSecurityPASSoruniversalabsence;reviewer didnotreadprivateknownsecretinputs.",
+    "Existingbareobjects previously importedbyauthor;reviewer onlyverified/readprerequisites/heads,withoutunbundle.",
+    "Thisisaminimumincrementalchain,notafullmirror/environmentrebuild.",
+    "Originalfailureandcurrenttechnicalretestareseparate;noSEC104/Basefindingclosure,platformPASSorDEVapproval.",
+    "ExternalresultnotaddedtofixedarchiveorcompanyreferencedengineeringpeerIndex,avoidinghashcycles."
+  ]
+}

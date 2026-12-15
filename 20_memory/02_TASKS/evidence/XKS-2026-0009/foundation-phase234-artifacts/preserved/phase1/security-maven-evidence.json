@@ -1,0 +1,36 @@
+{
+  "retrievedUtc": "2026-12-15T01:25:33.316178+00:00",
+  "method": "official Maven Central GET, inherited network and TLS verification",
+  "results": [
+    {
+      "name": "pg_metadata",
+      "url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/maven-metadata.xml",
+      "status": "UNKNOWN",
+      "error": "<urlopen error [Errno 1] Operation not permitted>"
+    },
+    {
+      "name": "pg_42_7_10_pom",
+      "url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.10/postgresql-42.7.10.pom",
+      "status": "UNKNOWN",
+      "error": "<urlopen error [Errno 1] Operation not permitted>"
+    },
+    {
+      "name": "pg_42_7_15_pom",
+      "url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.15/postgresql-42.7.15.pom",
+      "status": "UNKNOWN",
+      "error": "<urlopen error [Errno 1] Operation not permitted>"
+    },
+    {
+      "name": "pg_42_7_15_jar",
+      "url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.15/postgresql-42.7.15.jar",
+      "status": "UNKNOWN",
+      "error": "<urlopen error [Errno 1] Operation not permitted>"
+    },
+    {
+      "name": "scram_metadata",
+      "url": "https://repo.maven.apache.org/maven2/com/ongres/scram/scram-client/maven-metadata.xml",
+      "status": "UNKNOWN",
+      "error": "<urlopen error [Errno 1] Operation not permitted>"
+    }
+  ]
+}

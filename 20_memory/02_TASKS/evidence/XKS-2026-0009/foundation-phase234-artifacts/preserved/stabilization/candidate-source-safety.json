@@ -1,0 +1,29 @@
+{
+  "observedUtc": "2026-12-15T03:18:44.172992+00:00",
+  "scope": "Current tracked source plus six company candidate files; exact known synthetic runtime credential values and bounded key/token shapes only; no values emitted, not formal Security or universal secret proof",
+  "repositories": [
+    {
+      "repository": "xk-base",
+      "filesChecked": 100,
+      "matches": []
+    },
+    {
+      "repository": "xk-upms",
+      "filesChecked": 182,
+      "matches": []
+    },
+    {
+      "repository": "xk-adm",
+      "filesChecked": 175,
+      "matches": []
+    },
+    {
+      "repository": "phase234-company",
+      "filesChecked": 407,
+      "matches": []
+    }
+  ],
+  "privateValuesEmitted": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN"
+}

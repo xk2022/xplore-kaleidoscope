@@ -1,0 +1,967 @@
+{
+  "task": "XKS-2026-0009 / existing Issue99",
+  "kind": "Read-only stabilization governance evidence attachment; no new Master, report, gate, reviewer result or authorization",
+  "observedUtc": "2026-12-15 02:53:04 UTC",
+  "finishedUtc": "2026-12-15T02:55:58.515003+00:00",
+  "company": {
+    "commit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+  },
+  "brain": {
+    "commit": "3aaa89181347a59e90df83c40074af53b1327930",
+    "tree": "d687fac9b3dd083fdce524ab958453b0819f9028"
+  },
+  "policies": [
+    {
+      "path": "AGENTS.md",
+      "blob": "21fca27fd96514bfc64dbcf90d41d01e6efe472e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/AGENTS.md",
+      "publicationContext": "v1.8 pending index; existing v1.7 formal parts explicitly retained, no new reviewer tool authorization"
+    },
+    {
+      "path": "06_engineering/development-workflow.md",
+      "blob": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md",
+      "publicationContext": "v1.14 pending B/Library additions; existing V8/V9 safe-persistence and ordinary-DEV clauses retained; section1.3 additions5-8 cannot self-unlock"
+    },
+    {
+      "path": "06_engineering/engineering-persistence.md",
+      "blob": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md",
+      "publicationContext": "v1.3 confirmed with formal V9 effectiveness already recorded; persistence does not imply DEV/release pass"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/QA_AGENT.md",
+      "blob": "07840efc008d0324acc73c5323cef787a9975c6a",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/QA_AGENT.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+      "blob": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/SECURITY_AGENT.md"
+    },
+    {
+      "path": "02_ORGANIZATION/prompts/ARCHITECT_AGENT.md",
+      "blob": "48caa49e2a50396a354afdcfca5c2b08a7227dc2",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/ARCHITECT_AGENT.md"
+    },
+    {
+      "path": "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "blob": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md"
+    }
+  ],
+  "applicableClauses": {
+    "dev": {
+      "document": "XK-DOC-0046",
+      "section": "2.1",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#21-一般-dev-持續整合預先授權",
+      "quote": "### 2.1 一般 DEV 持續整合預先授權\n\n本決議持續授權一般 DEV 工程，不再逐案請示工作分支 Push、dev PR 或 Merge Commit；本授權不涵蓋公司 main、sit／uat、release 或產品發布。執行條件與順序：\n\n1. 明確任務、Repository、修改範圍及工作分支；完成全部適用本機 L0～L2及必要安全檢查，保存實際命令、環境、結果與原失敗／有效重測。\n2. 完成獨立覆核（單帳號格式見 §1.3），固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。\n3. 自動 Commit、受控 Push 獨立工作分支並讀回；建立 PR 至 dev，以本決議作持續合併授權來源，核對必要 checks 後自動 Merge Commit。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。\n4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Merge Commit、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。\n\n未通過適用驗收的成果仍依 §3 安全保存於工作分支，標 WIP／FAIL／BLOCKED，不稱 DEV 整合通過。產品安全、法律、合約及發布阻擋與 DEV 整合分別判定：發布 hold 不自動等於 DEV 整合禁令，也不因 DEV 合併自動解除；若 finding 實際影響本次整合安全或存在明確整合禁令，禁止自動合併，保留原因與最小補救。不得以標籤重新分類掩蓋安全問題。\n\n"
+    },
+    "preservation": {
+      "document": "XK-DOC-0046",
+      "section": "3.1",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#31-逐-repository-一次性遠端安全管理基線",
+      "quote": "### 3.1 逐 Repository 一次性遠端安全管理基線\n\n在該庫既有 README／任務／PR 或授權治理紀錄登記一次性基線，列 Repository ID／可見性、管理者、確認來源／時間、適用 ref／事件、實際設定與結論、有效範圍及變更／失效條件。涵蓋 Actions／Workflow、Webhooks、GitHub Apps、外部部署平台、自動 PR Review／Agent／Autofix、自動 DB 分支／Migration／Preview、計費及超額控制；不得把 Secrets 值寫入基線。\n\n已確認、未變更且有效的證據直接沿用，不每輪重新查整合。只在設定變更、權限變更、證據失效或出現異常觸發時，重新驗證受影響項目；有效期限依既有核准或來源要求，不自訂一律重新查核週期。403 不等於無整合，App 能力／訂閱亦不等於本庫已啟用或停用。未核實項目保留 UNKNOWN／INTEGRATION_NOT_VERIFIED，不能用 V8 授權補認安全 PASS。\n\n若仍有具體安全保存阻擋，明列未保存成果、缺少的管理證據、受影響事件及最小補救；必要時採已授權的最小替代保存，避免工作區回收造成成果遺失。不擴大停住其他安全獨立工程，不以未知副作用為由擅改設定或增加費用。\n\n"
+    },
+    "commentFormat": {
+      "document": "XK-DOC-0046",
+      "section": "1.3 current items1-4",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3",
+      "quote": "### 1.3 單帳號 PR 覆核格式（XK-DEC-0009 R3）\n\n所有 AI 角色共用單一 GitHub 帳號 `xk2022`，平台不允許作者自按 Approved，且免費私有庫無法強制分支保護；因此「獨立覆核」以 PR COMMENT 為依據，不以 GitHub Approved 綠勾為依據：\n\n1. **覆核留言固定首行**：`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`。ROLE 為覆核角色（如 QA、SECURITY、ARCHITECT）；Head SHA 為被覆核的 PR Head 完整 SHA；結論僅 PASS 或 FAIL；「GATE2 隔離」表示覆核角色與撰寫角色隔離、非自審。其後各行列硬證據（指令、結果、檢查項）。\n2. **Head SHA 變動即失效**：PR Head 變更後，舊覆核留言不再適用，須就新 Head 重新留言。\n3. **董事長核准**：董事長核准以 PR COMMENT `CHAIRMAN-APPROVED <SHA>` 記錄，`<SHA>` 須等於合併時的 PR Head SHA。\n4. **合併條件**：B 級 PR 須有對應該 Head SHA 的 PASS 覆核與 `CHAIRMAN-APPROVED <SHA>`，並以 `--merge` 合併；AI 代理不得自行合併。\n\n"
+    },
+    "necessaryPersistence": {
+      "document": "XK-DOC-0068",
+      "section": "二.1",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md#1-github-為日常工程主要持久化平台",
+      "quote": "### 1. GitHub 為日常工程主要持久化平台\n\n1. 工程任務以 GitHub 已保存來源作為開發依據，在 Codex 工作區開發及本機驗證。原始碼、必要設定、文件及驗收摘要必須保存於適當可見性的 GitHub Repository；每次任務結束、暫停、交接與重要里程碑前，完成安全 Commit／受控 Push、遠端 SHA／Tree 讀回並提供工作分支及 Commit URL，不再逐案要求一般工程保存的管理核准。Codex 虛擬硬碟不得為唯一保存位置；Tag 用於版本里程碑，不要求每次修改或測試建立 Tag。\n2. 日常工程已完成安全檢查、受控 Push 與遠端 SHA／必要 Tree 讀回，即滿足相應 Git 成果的持久化要求；不再以另有 Git Mirror、Bundle、Patch ZIP 或 Google Drive 副本作為通用完成條件。備份工具仍可按需要使用，但不是一般開發前置依賴。\n3. 公司規範、產品程式與客戶交付內容繼續分庫、依授權保存；分支不構成讀取權限隔離。憑證不得提交至任何 Git 庫，客戶資料不得因以 GitHub 保存而被轉入公司庫或公開庫。\n4. 未完成、測試失敗或發布受阻的成果，安全條件成立後仍須以 WIP／FAIL／BLOCKED 等真實狀態保存於遠端獨立工作分支，並分別記錄 NOT RUN 項目；不得冒稱測試或發布通過。保存不代表 DEV 整合或發布驗收通過：一般 DEV 整合依 V8 預先授權及適用驗收執行；其他 Merge、CI/CD、套件發布與部署仍依各自授權，不因保存自動取得。\n5. 遠端保存失敗時，先記錄未保存的具體成果與風險；僅在存在不可重建內容或工作區即將失效等必要情況，採最小範圍、已授權的替代保存。不預設全庫 Mirror／Bundle／ZIP／Drive，也不得為完成保存而複製 Secrets、擴大分享或採購。\n\n保存前依逐 Repository 的一次性遠端安全管理基線，確認 Workflow、Webhooks、GitHub Apps、外部部署平台、自動 Review／Agent／Autofix、資料庫分支／Migration／Preview，以及計費與超額控制。已確認、有效且未變更的證據可沿用；僅於設定或權限變更、證據失效或異常觸發時重新驗證。403 或無法讀取不得視為不存在整合；具體保存阻擋須記錄缺少證據及最小補救方式，不以重複全查或暫存工作區作為替代。\n\n"
+    }
+  },
+  "formalRoleEvidence": {
+    "02_ORGANIZATION/prompts/QA_AGENT.md": {
+      "blob": "07840efc008d0324acc73c5323cef787a9975c6a",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/QA_AGENT.md",
+      "quotes": [
+        "1. **絕對獨立性（唯讀程式碼）**：**嚴禁直接修改開發者的程式碼**，亦不得覆核自己撰寫的 PR；發現問題一律產出《缺陷清單》退回 `REWORK`。",
+        "4. **固定首行覆核（`XK-DEC-0009` R3）**：每張 PR 之 PR COMMENT 首行固定為 `Reviewer: QA｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據，Head SHA 變動須重新留言；僅依凍結版 PRD、實際產出與編譯測試日誌審查，不採信開發者辯解。",
+        "5. **Git 與版本查核**：查核 PR 為標準雙父節點 `--merge`（無 Squash／Rebase、分支保留）、分支自 `dev` 切出進 `dev`、`XK-DOC-0048` 目錄適用、Spring Boot 4.2.x；本角色禁用 Codex（`DEC-2026-1211-04`），亦不得合併 PR。"
+      ]
+    },
+    "02_ORGANIZATION/prompts/SECURITY_AGENT.md": {
+      "blob": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+      "quotes": [
+        "3. **獨立客觀原則**：不得審查自己參與設計之系統模組。",
+        "5. **固定首行覆核（`XK-DEC-0009` R3）**：PR COMMENT 首行固定為 `Reviewer: SECURITY｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據，Head SHA 變動須重新留言。",
+        "8. **工具與合併**：本角色禁用 Codex（`DEC-2026-1211-04`），不得自行合併 PR；合併須標準 `--merge` 並取得董事長 `CHAIRMAN-APPROVED <SHA>`。"
+      ]
+    },
+    "02_ORGANIZATION/prompts/ARCHITECT_AGENT.md": {
+      "blob": "48caa49e2a50396a354afdcfca5c2b08a7227dc2",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/ARCHITECT_AGENT.md",
+      "quotes": [
+        "7. **覆核與 Git**：覆核留言首行 `Reviewer: ARCHITECT｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不得覆核自己撰寫之文件；入庫經工作分支 → PR、標準 `--merge`、不自行合併。",
+        "8. **禁用 Codex**：依 `DEC-2026-1211-04` 不得使用 Codex；資料遵守 `XK-DOC-0023` 方案 B（零憑證、零個資、零華威／遠雄資料）。"
+      ]
+    },
+    "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md": {
+      "blob": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+      "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+      "quotes": [
+        "| **GATE 2：獨立技術與資安審查**<br>_(Independent Review)_ | `QA_AGENT` ＋<br>`SECURITY_AGENT`    | 功能逐條對照 PRD、邊界異常條件測試、RWD 跨裝置相容性、OWASP 資安與敏感資料掃描、PR 經手紀錄格式。   | 1. 獨立撰寫之 **《QA 與資安覆核報告》**（含具體測試案例與異常測試結果）。<br>2. 驗證過之 Build Log Hash 與 `375px/768px/1440px` 截圖路徑。<br>3. 明確簽署 `PASS` 結論。 | 退回 `REWORK` 狀態，附帶《缺陷清單》強制原執行者修正（`rework_count + 1`）。 |",
+        "- **只傳遞三樣資料**：`凍結版 PRD 規格` ＋ `實際產出之程式碼/部署預覽` ＋ `編譯測試日誌`。"
+      ]
+    }
+  },
+  "formalReviewAvailability": {
+    "currentToolPolicyChanged": false,
+    "qualifiedRolesExistInCompanyDocuments": true,
+    "qualifiedExecutionCarrierInThisSession": "NOT_ESTABLISHED",
+    "codexTechnicalPeerReviewIsFormalGate2": false,
+    "formalQA": "NOT_RUN",
+    "formalSecurity": "NOT_RUN",
+    "minimumRemedy": "GM assigns an existing authorized non-Codex QA/Security carrier or supplies a separate explicit applicable valid management exception; real independent review still required. Do not add accounts, credentials or paid services merely to obtain PASS."
+  },
+  "recentManagementEvidence": {
+    "issue99": {
+      "number": 99,
+      "state": "open",
+      "updated": "2026-12-15T01:23:10Z",
+      "comments": 11,
+      "labels": [
+        "卡關",
+        "專案主追蹤"
+      ]
+    },
+    "comments": [
+      {
+        "id": 7703702533,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7703702533",
+        "created": "2026-12-14T15:12:32Z",
+        "updated": "2026-12-14T15:12:32Z",
+        "bodyCharacters": 866
+      },
+      {
+        "id": 7705085894,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705085894",
+        "created": "2026-12-14T15:57:38Z",
+        "updated": "2026-12-14T15:57:38Z",
+        "bodyCharacters": 1127
+      },
+      {
+        "id": 7705884973,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7705884973",
+        "created": "2026-12-14T16:21:27Z",
+        "updated": "2026-12-14T16:21:27Z",
+        "bodyCharacters": 960
+      },
+      {
+        "id": 7707000851,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7707000851",
+        "created": "2026-12-14T16:58:57Z",
+        "updated": "2026-12-14T16:58:57Z",
+        "bodyCharacters": 1578
+      },
+      {
+        "id": 7716411255,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7716411255",
+        "created": "2026-12-14T22:44:34Z",
+        "updated": "2026-12-14T22:44:34Z",
+        "bodyCharacters": 1395
+      },
+      {
+        "id": 7717645869,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7717645869",
+        "created": "2026-12-14T23:38:32Z",
+        "updated": "2026-12-14T23:38:32Z",
+        "bodyCharacters": 1612
+      },
+      {
+        "id": 7718117791,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718117791",
+        "created": "2026-12-15T00:00:22Z",
+        "updated": "2026-12-15T00:00:22Z",
+        "bodyCharacters": 1531
+      },
+      {
+        "id": 7718428132,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718428132",
+        "created": "2026-12-15T00:14:25Z",
+        "updated": "2026-12-15T00:14:25Z",
+        "bodyCharacters": 2032
+      },
+      {
+        "id": 7718844960,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7718844960",
+        "created": "2026-12-15T00:34:12Z",
+        "updated": "2026-12-15T00:34:12Z",
+        "bodyCharacters": 2687
+      },
+      {
+        "id": 7719533803,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719533803",
+        "created": "2026-12-15T01:07:29Z",
+        "updated": "2026-12-15T01:07:29Z",
+        "bodyCharacters": 3066
+      },
+      {
+        "id": 7719851985,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719851985",
+        "created": "2026-12-15T01:23:10Z",
+        "updated": "2026-12-15T01:23:10Z",
+        "bodyCharacters": 1173
+      }
+    ],
+    "newIssue99ManagementOrBaselineEvidenceSincePriorLatest7719851985": false,
+    "latestCommentId": 7719851985,
+    "latestCommentCreated": "2026-12-15T01:23:10Z",
+    "refreshed106ManagementCommentMetadataUnchanged": true,
+    "scope": "This conclusion is limited to the actually reviewed GitHub records, not a claim that no evidence exists anywhere outside this session."
+  },
+  "repositories": [
+    {
+      "repository": "xk2022/xk-base",
+      "repositoryMetadata": {
+        "repository": "xk2022/xk-base",
+        "id": 1478104529,
+        "private": true,
+        "visibility": "private",
+        "defaultBranch": "main",
+        "deleteBranchOnMerge": false,
+        "reportedPermissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "updatedAt": "2026-11-30T16:13:12Z",
+        "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+      },
+      "remoteRefs": {
+        "dev": {
+          "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+          "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+          "protectedSummary": false,
+          "scope": "Branch protected flag is summary only; not full protection/check rules."
+        },
+        "main": {
+          "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+          "tree": "066d731d51b3da66b23a3a080d71c50103090cc1",
+          "protectedSummary": false,
+          "scope": "Branch protected flag is summary only; not full protection/check rules."
+        }
+      },
+      "sourceWorkflowEvidence": {
+        "path": ".github/workflows/.gitkeep",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/.github/workflows/.gitkeep",
+        "nativeSourceConclusion": "The fixed engineering tree contains only .github/workflows/.gitkeep and no executable workflow.",
+        "limits": "Source inspection is not proof that Webhooks/Apps/external Agent/DB/preview/billing side effects are disabled; no actual CI was triggered."
+      },
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xk-base/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-base/settings/rules",
+        "actions": "https://github.com/xk2022/xk-base/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-base/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-base/settings/installations"
+      },
+      "priorDeniedApiEvidenceReusedWithoutNewProbe": {
+        "audit": "/workspace/phase234-evidence/governance/external-baseline-audit.json",
+        "auditSha256": "38b1dec7c4856284b70eab41b27609e16b138de4f86a49c76aa1399c2c789e3d",
+        "observedUtc": "2026-12-15 01:51:04 UTC",
+        "supplementObservedUtc": "2026-12-15 01:54:17 UTC",
+        "liveReadOnlyEvidence": [
+          {
+            "repo": "xk-base",
+            "path": "branches",
+            "url": "https://api.github.com/repos/xk2022/xk-base/branches",
+            "isError": false,
+            "count": 16
+          },
+          {
+            "repo": "xk-base",
+            "path": "actions/workflows",
+            "url": "https://api.github.com/repos/xk2022/xk-base/actions/workflows",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xk-base",
+            "path": "actions/runs?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xk-base/actions/runs?per_page=1",
+            "isError": false,
+            "total_count": 0,
+            "runs": []
+          },
+          {
+            "repo": "xk-base",
+            "path": "rulesets",
+            "url": "https://api.github.com/repos/xk2022/xk-base/rulesets",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-base",
+            "path": "branches/main/protection",
+            "url": "https://api.github.com/repos/xk2022/xk-base/branches/main/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-base",
+            "path": "branches/dev/protection",
+            "url": "https://api.github.com/repos/xk2022/xk-base/branches/dev/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-base",
+            "path": "hooks",
+            "url": "https://api.github.com/repos/xk2022/xk-base/hooks",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xk-base",
+            "path": "deployments?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xk-base/deployments?per_page=1",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          }
+        ]
+      },
+      "safetyPreservation": {
+        "authority": "DOC0046 section3.1 / DOC0068 section2.1; safe private work-branch persistence is separate from DEV merge",
+        "existingEffectiveCompleteManagerBaseline": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+        "newEvidenceFoundEnablingPush": false,
+        "factsThatMayBeReusedOnlyWithinTheirProvenScope": [
+          "The fixed engineering tree contains only .github/workflows/.gitkeep and no executable workflow.",
+          "Repository is currently private and automatic branch deletion is false; permission summary is not administration-setting evidence."
+        ],
+        "missingApplicableEvidence": [
+          "An existing effective per-repository manager baseline link covering the actual work-branch Push and PR event/ref scope, or minimal reliable management evidence for missing categories.",
+          "External Webhook/App/PR Agent/Autofix/deployment/Preview/database branch or migration/billing and overage trigger controls for those actual events; preserve UNKNOWN until supported.",
+          "Manager/source/observation time, validity/expiry if specified by source, applicable repo ID/ref/events and change/invalidation conditions."
+        ],
+        "owner": "Repository administrator / actual integration owner supplies the facts; coordinating GM checks applicability and unchanged validity.",
+        "interpretation": "UNKNOWN is not proof of an active danger or absence of integrations. Source YAML alone does not establish a complete section3.1 baseline; do not invent PASS or a new expiration.",
+        "notAutomaticallyRequiredBeforeIsolatedWorkBranchSave": [
+          "Formal QA/Security PASS or product release acceptance",
+          "main/dev native required-check conclusions solely because a future merge is planned",
+          "Resolution of release-only HIGH/legal holds that do not prohibit the authorized safe source preservation"
+        ],
+        "mustStillObey": "Any actual work-branch protection, data/credential/source-right restriction, or explicit integration prohibition; never bypass settings or use another write path to avoid the same unverified side effect."
+      },
+      "devOrCompanyIntegration": {
+        "action": "ordinary DEV Merge Commit",
+        "authority": "DOC0046 section2.1 preauthorizes qualifying ordinary DEV integration; no new per-case approval is invented",
+        "currentPrerequisitesEstablished": false,
+        "remaining": [
+          "Conforming applicable independent review bound to exact final Head; current formal QA/SEC roles still prohibit Codex and no fresh override/carrier is established.",
+          "Exact Base/Head/candidate Merge Tree with applicable local L0-L2, dependency/contract/safety evidence and no merge conflicts.",
+          "Actual applicable protection/Required Checks conclusions or an effective scoped compensation where required; previously denied settings remain UNKNOWN, not absence.",
+          "Classify each existing finding against the exact integration; preserve real integration prohibitions, while not turning every release-only hold into a blanket ban.",
+          "Effective event-side-effect baseline for relevant PR/merge events; standard two-parent merge, no force/rebase/squash/delete and final remote Tree readback."
+        ],
+        "owner": "GM coordinates qualified independent roles and applicable integration evidence; repository administrator supplies actual settings; relevant incident/security/source Owner resolves scoped blockers.",
+        "devProtectionCaveat": "Company rules do not universally require platform protection for dev/sit/uat, but actual imposed native checks/rules must be honored. Do not invent a required check or assume none from zero observed runs."
+      },
+      "retainedUnknowns": [
+        "Webhooks events/filters/active state",
+        "Installed GitHub Apps and external PR Agent/Autofix",
+        "External deployment/ref trigger filters",
+        "Automatic DB branch/Migration/Preview",
+        "Billing/overage safeguards",
+        "Native main/dev protection details and required status checks"
+      ],
+      "localCandidateObserved": {
+        "head": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+        "tree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+        "branch": "feat/XKS-2026-0009-core-incremental",
+        "scope": "Local commit only; not claimed remotely saved",
+        "workflowEntries": [
+          {
+            "path": ".github/workflows/.gitkeep",
+            "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+          }
+        ],
+        "fixedWorkflowBlobUnchanged": true
+      },
+      "plannedEventScope": "Normal Push to feat/XKS-2026-0009-core-incremental; eventual PR-to-dev only after its separate requirements are met; no release ref or dispatch.",
+      "otherCompensation": "No effective compensation covering this engineering repository/ref/event established by the reviewed records; PR106 corporate compensation does not transfer across repositories."
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "repositoryMetadata": {
+        "repository": "xk2022/xk-upms",
+        "id": 1478104996,
+        "private": true,
+        "visibility": "private",
+        "defaultBranch": "main",
+        "deleteBranchOnMerge": false,
+        "reportedPermissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "updatedAt": "2026-11-30T16:13:33Z",
+        "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+      },
+      "remoteRefs": {
+        "dev": {
+          "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+          "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222",
+          "protectedSummary": false,
+          "scope": "Branch protected flag is summary only; not full protection/check rules."
+        },
+        "main": {
+          "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+          "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88",
+          "protectedSummary": false,
+          "scope": "Branch protected flag is summary only; not full protection/check rules."
+        }
+      },
+      "sourceWorkflowEvidence": {
+        "path": ".github/workflows/ci.yml",
+        "blob": "ea66f952f8734a5ae22ad8a33578a868c3ace1a3",
+        "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/.github/workflows/ci.yml",
+        "nativeSourceConclusion": "The fixed YAML only declares pull_request against release/dev and release/prod; no push/schedule/workflow_dispatch/pull_request_target/workflow_run trigger. A PR into dev or an ordinary branch push does not satisfy these YAML triggers.",
+        "limits": "Source inspection is not proof that Webhooks/Apps/external Agent/DB/preview/billing side effects are disabled; no actual CI was triggered."
+      },
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xk-upms/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-upms/settings/rules",
+        "actions": "https://github.com/xk2022/xk-upms/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-upms/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-upms/settings/installations"
+      },
+      "priorDeniedApiEvidenceReusedWithoutNewProbe": {
+        "audit": "/workspace/phase234-evidence/governance/external-baseline-audit.json",
+        "auditSha256": "38b1dec7c4856284b70eab41b27609e16b138de4f86a49c76aa1399c2c789e3d",
+        "observedUtc": "2026-12-15 01:51:04 UTC",
+        "supplementObservedUtc": "2026-12-15 01:54:17 UTC",
+        "liveReadOnlyEvidence": [
+          {
+            "repo": "xk-upms",
+            "path": "branches",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/branches",
+            "isError": false,
+            "count": 10
+          },
+          {
+            "repo": "xk-upms",
+            "path": "actions/workflows",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/actions/workflows",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xk-upms",
+            "path": "actions/runs?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/actions/runs?per_page=1",
+            "isError": false,
+            "total_count": 1,
+            "runs": [
+              {
+                "id": 47729959663,
+                "event": "push",
+                "head_sha": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+                "status": "completed",
+                "conclusion": "failure"
+              }
+            ]
+          },
+          {
+            "repo": "xk-upms",
+            "path": "rulesets",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/rulesets",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-upms",
+            "path": "branches/main/protection",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/branches/main/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-upms",
+            "path": "branches/dev/protection",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/branches/dev/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-upms",
+            "path": "hooks",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/hooks",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xk-upms",
+            "path": "deployments?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xk-upms/deployments?per_page=1",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          }
+        ]
+      },
+      "safetyPreservation": {
+        "authority": "DOC0046 section3.1 / DOC0068 section2.1; safe private work-branch persistence is separate from DEV merge",
+        "existingEffectiveCompleteManagerBaseline": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+        "newEvidenceFoundEnablingPush": false,
+        "factsThatMayBeReusedOnlyWithinTheirProvenScope": [
+          "The fixed YAML only declares pull_request against release/dev and release/prod; no push/schedule/workflow_dispatch/pull_request_target/workflow_run trigger. A PR into dev or an ordinary branch push does not satisfy these YAML triggers.",
+          "Repository is currently private and automatic branch deletion is false; permission summary is not administration-setting evidence."
+        ],
+        "missingApplicableEvidence": [
+          "An existing effective per-repository manager baseline link covering the actual work-branch Push and PR event/ref scope, or minimal reliable management evidence for missing categories.",
+          "External Webhook/App/PR Agent/Autofix/deployment/Preview/database branch or migration/billing and overage trigger controls for those actual events; preserve UNKNOWN until supported.",
+          "Manager/source/observation time, validity/expiry if specified by source, applicable repo ID/ref/events and change/invalidation conditions."
+        ],
+        "owner": "Repository administrator / actual integration owner supplies the facts; coordinating GM checks applicability and unchanged validity.",
+        "interpretation": "UNKNOWN is not proof of an active danger or absence of integrations. Source YAML alone does not establish a complete section3.1 baseline; do not invent PASS or a new expiration.",
+        "notAutomaticallyRequiredBeforeIsolatedWorkBranchSave": [
+          "Formal QA/Security PASS or product release acceptance",
+          "main/dev native required-check conclusions solely because a future merge is planned",
+          "Resolution of release-only HIGH/legal holds that do not prohibit the authorized safe source preservation"
+        ],
+        "mustStillObey": "Any actual work-branch protection, data/credential/source-right restriction, or explicit integration prohibition; never bypass settings or use another write path to avoid the same unverified side effect."
+      },
+      "devOrCompanyIntegration": {
+        "action": "ordinary DEV Merge Commit",
+        "authority": "DOC0046 section2.1 preauthorizes qualifying ordinary DEV integration; no new per-case approval is invented",
+        "currentPrerequisitesEstablished": false,
+        "remaining": [
+          "Conforming applicable independent review bound to exact final Head; current formal QA/SEC roles still prohibit Codex and no fresh override/carrier is established.",
+          "Exact Base/Head/candidate Merge Tree with applicable local L0-L2, dependency/contract/safety evidence and no merge conflicts.",
+          "Actual applicable protection/Required Checks conclusions or an effective scoped compensation where required; previously denied settings remain UNKNOWN, not absence.",
+          "Classify each existing finding against the exact integration; preserve real integration prohibitions, while not turning every release-only hold into a blanket ban.",
+          "Effective event-side-effect baseline for relevant PR/merge events; standard two-parent merge, no force/rebase/squash/delete and final remote Tree readback."
+        ],
+        "owner": "GM coordinates qualified independent roles and applicable integration evidence; repository administrator supplies actual settings; relevant incident/security/source Owner resolves scoped blockers.",
+        "devProtectionCaveat": "Company rules do not universally require platform protection for dev/sit/uat, but actual imposed native checks/rules must be honored. Do not invent a required check or assume none from zero observed runs."
+      },
+      "retainedUnknowns": [
+        "Webhooks events/filters/active state",
+        "Installed GitHub Apps and external PR Agent/Autofix",
+        "External deployment/ref trigger filters",
+        "Automatic DB branch/Migration/Preview",
+        "Billing/overage safeguards",
+        "Native main/dev protection details and required status checks"
+      ],
+      "localCandidateObserved": {
+        "head": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+        "tree": "cc859a7cb2f879104ac7814779c28a79831ce6e9",
+        "branch": "fix/XKS-2026-0009-identity-verification",
+        "scope": "Local commit only; not claimed remotely saved",
+        "workflowEntries": [
+          {
+            "path": ".github/workflows/ci.yml",
+            "blob": "ea66f952f8734a5ae22ad8a33578a868c3ace1a3"
+          }
+        ],
+        "fixedWorkflowBlobUnchanged": true
+      },
+      "plannedEventScope": "Normal Push to fix/XKS-2026-0009-identity-verification; eventual PR-to-dev only after its separate requirements are met; no release ref or dispatch.",
+      "otherCompensation": "No effective compensation covering this engineering repository/ref/event established by the reviewed records; PR106 corporate compensation does not transfer across repositories."
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "repositoryMetadata": {
+        "repository": "xk2022/xk-adm",
+        "id": 1478105432,
+        "private": true,
+        "visibility": "private",
+        "defaultBranch": "main",
+        "deleteBranchOnMerge": false,
+        "reportedPermissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "updatedAt": "2026-11-30T16:13:52Z",
+        "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+      },
+      "remoteRefs": {
+        "dev": {
+          "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+          "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+          "protectedSummary": false,
+          "scope": "Branch protected flag is summary only; not full protection/check rules."
+        },
+        "main": {
+          "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+          "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529",
+          "protectedSummary": false,
+          "scope": "Branch protected flag is summary only; not full protection/check rules."
+        }
+      },
+      "sourceWorkflowEvidence": {
+        "path": ".github/workflows/ci.yml",
+        "blob": "64b168ede7d72e42191ad15d200f05b2daec5ad6",
+        "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/.github/workflows/ci.yml",
+        "nativeSourceConclusion": "The fixed YAML only declares pull_request against release/dev and release/prod; no push/schedule/workflow_dispatch/pull_request_target/workflow_run trigger. A PR into dev or an ordinary branch push does not satisfy these YAML triggers.",
+        "limits": "Source inspection is not proof that Webhooks/Apps/external Agent/DB/preview/billing side effects are disabled; no actual CI was triggered."
+      },
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xk-adm/settings/branches",
+        "rulesets": "https://github.com/xk2022/xk-adm/settings/rules",
+        "actions": "https://github.com/xk2022/xk-adm/settings/actions",
+        "webhooks": "https://github.com/xk2022/xk-adm/settings/hooks",
+        "apps": "https://github.com/xk2022/xk-adm/settings/installations"
+      },
+      "priorDeniedApiEvidenceReusedWithoutNewProbe": {
+        "audit": "/workspace/phase234-evidence/governance/external-baseline-audit.json",
+        "auditSha256": "38b1dec7c4856284b70eab41b27609e16b138de4f86a49c76aa1399c2c789e3d",
+        "observedUtc": "2026-12-15 01:51:04 UTC",
+        "supplementObservedUtc": "2026-12-15 01:54:17 UTC",
+        "liveReadOnlyEvidence": [
+          {
+            "repo": "xk-adm",
+            "path": "branches",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/branches",
+            "isError": false,
+            "count": 9
+          },
+          {
+            "repo": "xk-adm",
+            "path": "actions/workflows",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/actions/workflows",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xk-adm",
+            "path": "actions/runs?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/actions/runs?per_page=1",
+            "isError": false,
+            "total_count": 0,
+            "runs": []
+          },
+          {
+            "repo": "xk-adm",
+            "path": "rulesets",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/rulesets",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-adm",
+            "path": "branches/main/protection",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/branches/main/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-adm",
+            "path": "branches/dev/protection",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/branches/dev/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xk-adm",
+            "path": "hooks",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/hooks",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xk-adm",
+            "path": "deployments?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xk-adm/deployments?per_page=1",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          }
+        ]
+      },
+      "safetyPreservation": {
+        "authority": "DOC0046 section3.1 / DOC0068 section2.1; safe private work-branch persistence is separate from DEV merge",
+        "existingEffectiveCompleteManagerBaseline": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+        "newEvidenceFoundEnablingPush": false,
+        "factsThatMayBeReusedOnlyWithinTheirProvenScope": [
+          "The fixed YAML only declares pull_request against release/dev and release/prod; no push/schedule/workflow_dispatch/pull_request_target/workflow_run trigger. A PR into dev or an ordinary branch push does not satisfy these YAML triggers.",
+          "Repository is currently private and automatic branch deletion is false; permission summary is not administration-setting evidence."
+        ],
+        "missingApplicableEvidence": [
+          "An existing effective per-repository manager baseline link covering the actual work-branch Push and PR event/ref scope, or minimal reliable management evidence for missing categories.",
+          "External Webhook/App/PR Agent/Autofix/deployment/Preview/database branch or migration/billing and overage trigger controls for those actual events; preserve UNKNOWN until supported.",
+          "Manager/source/observation time, validity/expiry if specified by source, applicable repo ID/ref/events and change/invalidation conditions."
+        ],
+        "owner": "Repository administrator / actual integration owner supplies the facts; coordinating GM checks applicability and unchanged validity.",
+        "interpretation": "UNKNOWN is not proof of an active danger or absence of integrations. Source YAML alone does not establish a complete section3.1 baseline; do not invent PASS or a new expiration.",
+        "notAutomaticallyRequiredBeforeIsolatedWorkBranchSave": [
+          "Formal QA/Security PASS or product release acceptance",
+          "main/dev native required-check conclusions solely because a future merge is planned",
+          "Resolution of release-only HIGH/legal holds that do not prohibit the authorized safe source preservation"
+        ],
+        "mustStillObey": "Any actual work-branch protection, data/credential/source-right restriction, or explicit integration prohibition; never bypass settings or use another write path to avoid the same unverified side effect."
+      },
+      "devOrCompanyIntegration": {
+        "action": "ordinary DEV Merge Commit",
+        "authority": "DOC0046 section2.1 preauthorizes qualifying ordinary DEV integration; no new per-case approval is invented",
+        "currentPrerequisitesEstablished": false,
+        "remaining": [
+          "Conforming applicable independent review bound to exact final Head; current formal QA/SEC roles still prohibit Codex and no fresh override/carrier is established.",
+          "Exact Base/Head/candidate Merge Tree with applicable local L0-L2, dependency/contract/safety evidence and no merge conflicts.",
+          "Actual applicable protection/Required Checks conclusions or an effective scoped compensation where required; previously denied settings remain UNKNOWN, not absence.",
+          "Classify each existing finding against the exact integration; preserve real integration prohibitions, while not turning every release-only hold into a blanket ban.",
+          "Effective event-side-effect baseline for relevant PR/merge events; standard two-parent merge, no force/rebase/squash/delete and final remote Tree readback."
+        ],
+        "owner": "GM coordinates qualified independent roles and applicable integration evidence; repository administrator supplies actual settings; relevant incident/security/source Owner resolves scoped blockers.",
+        "devProtectionCaveat": "Company rules do not universally require platform protection for dev/sit/uat, but actual imposed native checks/rules must be honored. Do not invent a required check or assume none from zero observed runs."
+      },
+      "retainedUnknowns": [
+        "Webhooks events/filters/active state",
+        "Installed GitHub Apps and external PR Agent/Autofix",
+        "External deployment/ref trigger filters",
+        "Automatic DB branch/Migration/Preview",
+        "Billing/overage safeguards",
+        "Native main/dev protection details and required status checks"
+      ],
+      "localCandidateObserved": {
+        "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+        "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+        "branch": "fix/XKS-2026-0009-admin-contract-hardening",
+        "scope": "Local commit only; not claimed remotely saved",
+        "workflowEntries": [
+          {
+            "path": ".github/workflows/ci.yml",
+            "blob": "64b168ede7d72e42191ad15d200f05b2daec5ad6"
+          }
+        ],
+        "fixedWorkflowBlobUnchanged": true
+      },
+      "plannedEventScope": "Normal Push to fix/XKS-2026-0009-admin-contract-hardening; eventual PR-to-dev only after its separate requirements are met; no release ref or dispatch.",
+      "otherCompensation": "No effective compensation covering this engineering repository/ref/event established by the reviewed records; PR106 corporate compensation does not transfer across repositories."
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "repositoryMetadata": {
+        "repository": "xk2022/xplore-kaleidoscope",
+        "id": 1431260636,
+        "private": true,
+        "visibility": "private",
+        "defaultBranch": "main",
+        "deleteBranchOnMerge": false,
+        "reportedPermissions": {
+          "admin": true,
+          "maintain": true,
+          "push": true,
+          "triage": true,
+          "pull": true
+        },
+        "updatedAt": "2026-12-04T04:49:28Z",
+        "scopeLimit": "Repository metadata/permission summary does not prove administration API scope, external integration settings, required checks or safe event side effects."
+      },
+      "remoteRefs": {
+        "main": {
+          "commit": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+          "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+        }
+      },
+      "sourceWorkflowEvidence": {
+        "path": ".github/workflows/**",
+        "blob": null,
+        "tree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+        "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/git/trees/7753f87504edbc6d2144185f21f23e4fb83d10b5?recursive=1",
+        "recursiveTreeTruncated": false,
+        "nativeSourceConclusion": "The entire fixed main tree has no .github path or executable workflow, so no source workflow is declared at that ref.",
+        "limits": "This does not prove Actions is disabled or that external Apps/Agents/deployments/database previews cannot respond to doc branch pushes or PRs."
+      },
+      "settingsLinks": {
+        "branches": "https://github.com/xk2022/xplore-kaleidoscope/settings/branches",
+        "rulesets": "https://github.com/xk2022/xplore-kaleidoscope/settings/rules",
+        "actions": "https://github.com/xk2022/xplore-kaleidoscope/settings/actions",
+        "webhooks": "https://github.com/xk2022/xplore-kaleidoscope/settings/hooks",
+        "apps": "https://github.com/xk2022/xplore-kaleidoscope/settings/installations"
+      },
+      "priorDeniedApiEvidenceReusedWithoutNewProbe": {
+        "audit": "/workspace/phase234-evidence/governance/external-baseline-audit.json",
+        "auditSha256": "38b1dec7c4856284b70eab41b27609e16b138de4f86a49c76aa1399c2c789e3d",
+        "observedUtc": "2026-12-15 01:51:04 UTC",
+        "supplementObservedUtc": "2026-12-15 01:54:17 UTC",
+        "liveReadOnlyEvidence": [
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "branches/main/protection",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/branches/main/protection",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "rulesets",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/rulesets",
+            "isError": true,
+            "errorText": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "actions/runs?head_sha=7753f87504edbc6d2144185f21f23e4fb83d10b5&per_page=100",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/actions/runs?head_sha=7753f87504edbc6d2144185f21f23e4fb83d10b5&per_page=100",
+            "isError": false,
+            "total_count": 0,
+            "runs": []
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-suites",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-suites",
+            "isError": false,
+            "total_count": 2,
+            "suites": [
+              {
+                "id": 133640942868,
+                "app": "render",
+                "status": "queued",
+                "conclusion": null,
+                "head_sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+                "created_at": "2026-12-15T01:21:15Z",
+                "updated_at": "2026-12-15T01:21:15Z",
+                "latest_check_runs_count": 0
+              },
+              {
+                "id": 133640943290,
+                "app": "cursor",
+                "status": "queued",
+                "conclusion": null,
+                "head_sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+                "created_at": "2026-12-15T01:21:15Z",
+                "updated_at": "2026-12-15T01:21:15Z",
+                "latest_check_runs_count": 0
+              }
+            ]
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-runs",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/check-runs",
+            "isError": false,
+            "total_count": 0,
+            "check_runs": []
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/status",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/commits/7753f87504edbc6d2144185f21f23e4fb83d10b5/status",
+            "isError": false,
+            "total_count": 0,
+            "combinedStatus": {
+              "state": "pending",
+              "total_count": 0,
+              "statuses": []
+            }
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "hooks",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/hooks",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          },
+          {
+            "repo": "xplore-kaleidoscope",
+            "path": "deployments?per_page=1",
+            "url": "https://api.github.com/repos/xk2022/xplore-kaleidoscope/deployments?per_page=1",
+            "isError": true,
+            "errorText": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)"
+          }
+        ]
+      },
+      "safetyPreservation": {
+        "authority": "DOC0046 section3.1 / DOC0068 section2.1; safe private work-branch persistence is separate from DEV merge",
+        "existingEffectiveCompleteManagerBaseline": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+        "newEvidenceFoundEnablingPush": false,
+        "factsThatMayBeReusedOnlyWithinTheirProvenScope": [
+          "The entire fixed main tree has no .github path or executable workflow, so no source workflow is declared at that ref.",
+          "Repository is currently private and automatic branch deletion is false; permission summary is not administration-setting evidence."
+        ],
+        "missingApplicableEvidence": [
+          "An existing effective per-repository manager baseline link covering the actual work-branch Push and PR event/ref scope, or minimal reliable management evidence for missing categories.",
+          "External Webhook/App/PR Agent/Autofix/deployment/Preview/database branch or migration/billing and overage trigger controls for those actual events; preserve UNKNOWN until supported.",
+          "Manager/source/observation time, validity/expiry if specified by source, applicable repo ID/ref/events and change/invalidation conditions."
+        ],
+        "owner": "Repository administrator / actual integration owner supplies the facts; coordinating GM checks applicability and unchanged validity.",
+        "interpretation": "UNKNOWN is not proof of an active danger or absence of integrations. Source YAML alone does not establish a complete section3.1 baseline; do not invent PASS or a new expiration.",
+        "notAutomaticallyRequiredBeforeIsolatedWorkBranchSave": [
+          "Formal QA/Security PASS or product release acceptance",
+          "main/dev native required-check conclusions solely because a future merge is planned",
+          "Resolution of release-only HIGH/legal holds that do not prohibit the authorized safe source preservation"
+        ],
+        "mustStillObey": "Any actual work-branch protection, data/credential/source-right restriction, or explicit integration prohibition; never bypass settings or use another write path to avoid the same unverified side effect."
+      },
+      "devOrCompanyIntegration": {
+        "action": "Company main document merge",
+        "authority": "Current task does not authorize company main merge",
+        "currentPrerequisitesEstablished": false,
+        "remaining": [
+          "Conforming applicable independent review bound to exact final Head; current formal QA/SEC roles still prohibit Codex and no fresh override/carrier is established.",
+          "Exact Base/Head/candidate Merge Tree with applicable local L0-L2, dependency/contract/safety evidence and no merge conflicts.",
+          "Actual applicable protection/Required Checks conclusions or an effective scoped compensation where required; previously denied settings remain UNKNOWN, not absence.",
+          "Classify each existing finding against the exact integration; preserve real integration prohibitions, while not turning every release-only hold into a blanket ban.",
+          "Effective event-side-effect baseline for relevant PR/merge events; standard two-parent merge, no force/rebase/squash/delete and final remote Tree readback."
+        ],
+        "owner": "GM coordinates qualified independent roles and applicable integration evidence; repository administrator supplies actual settings; relevant incident/security/source Owner resolves scoped blockers.",
+        "devProtectionCaveat": "B-level file merge retains its formal procedure and current explicit no-main-merge stop; this read-only audit grants no SHA approval."
+      },
+      "retainedUnknowns": [
+        "UNKNOWN. Current main exposes two queued/null check-suite metadata entries for Render and Cursor; zero check-runs/statuses/Actions runs do not prove no external integrations or side effects.",
+        "UNKNOWN; integration403 and private-plan Rulesets403 do not prove no check is required."
+      ],
+      "plannedEventScope": "New doc/XKS-2026-0009-* branch Push and PR-to-main; exact candidate ref still must be fixed before any write.",
+      "finiteCompensation": {
+        "existingSourceComments": [
+          {
+            "id": 7718411073,
+            "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718411073",
+            "created": "2026-12-15T00:13:38Z",
+            "updated": "2026-12-15T00:13:38Z",
+            "bodyCharacters": 6798
+          },
+          {
+            "id": 7718614184,
+            "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718614184",
+            "created": "2026-12-15T00:23:07Z",
+            "updated": "2026-12-15T00:23:07Z",
+            "bodyCharacters": 2381
+          },
+          {
+            "id": 7718826557,
+            "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/106#issuecomment-7718826557",
+            "created": "2026-12-15T00:33:19Z",
+            "updated": "2026-12-15T00:33:19Z",
+            "bodyCharacters": 7062
+          }
+        ],
+        "metadataUnchangedSincePriorAudit": true,
+        "registeredScope": "PR106 on xk2022/xplore-kaleidoscope, fixed Head609a0ab9a041900c0b0baad5f3d607bf0973f69c and its registered platform control scope; not repo-wide section3.1",
+        "registeredPlatformWindow": "2026-12-15T00:21:01Z through 2026-12-22T00:21:01Z maximum, subject to original change/revocation controls",
+        "reviewExceptionEnded": "QA/Security completed their review/readback at00:30:11Z/00:30:18Z; no automatic resumption, extension or application to this task",
+        "result": "No COMPENSATING_CONTROL_PASS established; old104 C remains stopped; no substitution for the new doc branch external baseline or formal review."
+      },
+      "otherCompensation": "No other currently applicable complete compensation or external-baseline evidence found in the reviewed recent Issue99 sources."
+    }
+  ],
+  "newEvidenceFoundEnablingPush": false,
+  "remoteWrites": false,
+  "companyDocumentsModified": false,
+  "nativeDeniedApiReprobes": 0,
+  "settingsChanged": false,
+  "COr106ExceptionsRestored": false,
+  "safeUnrelatedWork": "Continue authorized local stabilization, meaningful tests, fixed-source/sensitive-content validation, exact evidence and safe recovery preparation; one missing external fact is not a reason to stop unrelated local work.",
+  "limits": [
+    "No prior403/400 administration endpoint was retried; old denied evidence was reused with dated provenance.",
+    "Workflow/ref/repository metadata does not attest external deployment/Agent/DB/billing behavior or final native required checks.",
+    "Company main and engineering dev/main remained at their observed fixed versions; local candidates are separately labelled not saved.",
+    "Formal reviewer availability is not proof that the company lacks staff or roles; no applicable execution carrier or new tool override is evidenced in this session."
+  ]
+}

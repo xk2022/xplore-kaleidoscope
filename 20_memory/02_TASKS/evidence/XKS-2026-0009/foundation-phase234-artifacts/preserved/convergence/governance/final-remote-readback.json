@@ -1,0 +1,107 @@
+{
+  "task": "XKS-2026-0009 / D05–D08 convergence",
+  "kind": "Final minimal read-only remote-ref and Issue99 drift observation; not formal review or approval",
+  "observedUtc": "2026-12-15 04:40:07 UTC",
+  "companyMain": {
+    "sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "tree": "d15127f9729d3463f77bcb52e59e7772760135e9"
+  },
+  "engineering": {
+    "xk-base": {
+      "dev": {
+        "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6"
+      },
+      "main": {
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "tree": "066d731d51b3da66b23a3a080d71c50103090cc1"
+      }
+    },
+    "xk-upms": {
+      "dev": {
+        "sha": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+        "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222"
+      },
+      "main": {
+        "sha": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+        "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88"
+      }
+    },
+    "xk-adm": {
+      "dev": {
+        "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+        "tree": "45239c22f47b72acd2e58743f83047f75ada7689"
+      },
+      "main": {
+        "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+        "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529"
+      }
+    }
+  },
+  "issue99": {
+    "number": 99,
+    "state": "open",
+    "updatedAt": "2026-12-15T01:23:10Z",
+    "commentCount": 11,
+    "labels": [
+      "卡關",
+      "專案主追蹤"
+    ],
+    "latestComment": {
+      "id": 7719851985,
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99#issuecomment-7719851985",
+      "createdAt": "2026-12-15T01:23:10Z",
+      "updatedAt": "2026-12-15T01:23:10Z",
+      "bodyCharacters": 1173
+    },
+    "latestIsHistoricalWorkspaceRecord": true
+  },
+  "newEffectiveManagerEventBaselineFound": false,
+  "perRepositoryEventSaveConclusion": {
+    "xk2022/xk-base": {
+      "externalEventFacts": "UNKNOWN / not established from reviewed complete baseline",
+      "newPushOnlyEvidenceFound": false,
+      "highOrUnrunFormalReviewIsBlanketSaveBan": false,
+      "condition": "D07 already authorizes safe work-branch preservation when actual applicable Push/create facts and final content conditions are established; PR-event facts may be resolved separately."
+    },
+    "xk2022/xk-upms": {
+      "externalEventFacts": "UNKNOWN / not established from reviewed complete baseline",
+      "newPushOnlyEvidenceFound": false,
+      "highOrUnrunFormalReviewIsBlanketSaveBan": false,
+      "condition": "D07 already authorizes safe work-branch preservation when actual applicable Push/create facts and final content conditions are established; PR-event facts may be resolved separately."
+    },
+    "xk2022/xk-adm": {
+      "externalEventFacts": "UNKNOWN / not established from reviewed complete baseline",
+      "newPushOnlyEvidenceFound": false,
+      "highOrUnrunFormalReviewIsBlanketSaveBan": false,
+      "condition": "D07 already authorizes safe work-branch preservation when actual applicable Push/create facts and final content conditions are established; PR-event facts may be resolved separately."
+    },
+    "xk2022/xplore-kaleidoscope": {
+      "externalEventFacts": "UNKNOWN / not established from reviewed complete baseline",
+      "newPushOnlyEvidenceFound": false,
+      "highOrUnrunFormalReviewIsBlanketSaveBan": false,
+      "condition": "D07 already authorizes safe work-branch preservation when actual applicable Push/create facts and final content conditions are established; PR-event facts may be resolved separately."
+    }
+  },
+  "devIntegration": "Separate exact-candidate/local-gate/qualified-independent-review/native-check/integration-finding requirements remain; no DEV PASS or merge is granted by this readback.",
+  "companyMainConstraint": "Corporate B-level documentation is not ordinary DEV standing authority. AI may not self-merge company main; this round still prohibits main merge and retains the separate formal procedure plus chairman exact-Head approval.",
+  "rootSuppliedContext": {
+    "noNewAsyncManagerEventFactsReceived": true,
+    "uiObservation": "Root separately recorded one Core settings URL GitHub404 plus global Sign in, with no configuration/login/settings modification; it remains UNKNOWN and is not used to infer no integration.",
+    "uiAttachment": "/workspace/phase234-convergence/governance/ui-settings-access-observation.json",
+    "sourceLimit": "Root message summary only; this final remote-only pass did not re-probe or reinterpret Settings."
+  },
+  "scopeLimit": "Only company main, the six engineering dev/main refs, Issue99 metadata and its latest comment were read. This does not attest remote candidate work-branch presence or all possible evidence outside reviewed sources.",
+  "remoteWrites": false,
+  "companyDocumentsModified": false,
+  "settingsDeniedApiReprobes": 0,
+  "wholeRepositoryOrPrScan": false,
+  "previousEvidenceOverwritten": false,
+  "remoteRefsChangedFromD07Readback": false,
+  "issue99LatestMetadataChangedFromD07Readback": false,
+  "priorAssessmentPreserved": {
+    "path": "/workspace/phase234-convergence/governance/d07-baseline-assessment.json",
+    "sha256": "a91b8539fd30d0f649b0e4067ee9a38bf39cabf296137752de93ba2694edd73d",
+    "unchanged": true
+  }
+}

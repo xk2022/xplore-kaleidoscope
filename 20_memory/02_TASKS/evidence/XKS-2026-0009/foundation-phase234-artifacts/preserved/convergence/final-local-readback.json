@@ -1,0 +1,30 @@
+{
+  "scope": "Last local four-worktree readback; no source, ref or remote mutation",
+  "candidates": [
+    {
+      "role": "Core",
+      "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+      "allTrackedAndUntrackedClean": true
+    },
+    {
+      "role": "Identity",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+      "allTrackedAndUntrackedClean": true
+    },
+    {
+      "role": "Admin",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "allTrackedAndUntrackedClean": true
+    },
+    {
+      "role": "Company",
+      "head": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+      "tree": "566132ae6e15ec85a8fdb1cf9dbba850a6fccac1",
+      "allTrackedAndUntrackedClean": true
+    }
+  ],
+  "catalogUnchanged": true
+}

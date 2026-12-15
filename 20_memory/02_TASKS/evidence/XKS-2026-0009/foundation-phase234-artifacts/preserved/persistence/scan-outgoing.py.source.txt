@@ -1,0 +1,74 @@
+from pathlib import Path
+import datetime
+import importlib.util
+import json
+import re
+import subprocess
+
+ROOT = Path('/workspace/phase234-persistence')
+spec = importlib.util.spec_from_file_location(
+    'previous_bounded', '/workspace/phase234-convergence/bounded-secret-check.py'
+)
+bounded = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(bounded)
+
+
+def git(repo, *args):
+    return subprocess.check_output(['git', *args], cwd=repo)
+
+
+# Read only the four already-authorized event-source documents in memory.
+# Neither the original field values nor reversible hashes are emitted or saved.
+event = json.loads(Path('/workspace/sec104-repair/safe-input.json').read_text())
+restricted = set()
+for row in event['files']:
+    data = git('/workspace/phase234-company', 'show', event['source_base_sha'] + ':' + row['path'])
+    restricted.update(re.findall(rb'(?<![A-Za-z0-9])\d{8}(?![A-Za-z0-9])', data))
+
+
+def findings(data):
+    result = bounded.findings(data)
+    if any(value in data for value in restricted):
+        result.append('exact-controlled-event-field')
+    if re.search(rb'(?:\xe7\xb5\xb1\xe7\xb7\xa8|\xe7\xb5\xb1\xe4\xb8\x80\xe7\xb7\xa8\xe8\x99\x9f)\s*(?::|\xef\xbc\x9a)?\s*\d{8}', data):
+        result.append('restricted-commercial-identifier-shape')
+    return sorted(set(result))
+
+
+if __name__ == '__main__':
+    scopes = json.loads((ROOT / 'inventory/new-object-scope.json').read_text())
+    results = []
+    for row in scopes['rows']:
+        directory = '/workspace/phase1-baseline/repos/' + row['repository'].split('/')[-1]
+        found = []
+        for blob in row['newBlobs']:
+            data = git(directory, 'cat-file', 'blob', blob['object'])
+            labels = findings(data)
+            if labels:
+                found.append({'object': blob['object'], 'path': blob['gitObjectPathHint'], 'types': labels})
+        results.append({'repository': row['repository'], 'newBlobsChecked': len(row['newBlobs']), 'findings': found})
+    # Company source scope includes every blob not already reachable from the observed main.
+    directory = '/workspace/phase234-company'
+    found = []
+    count = 0
+    for entry in git(directory, 'rev-list', '--objects', 'HEAD', '^7753f87504edbc6d2144185f21f23e4fb83d10b5').splitlines():
+        parts = entry.split(b' ', 1)
+        oid = parts[0].decode()
+        if git(directory, 'cat-file', '-t', oid).strip() != b'blob':
+            continue
+        count += 1
+        labels = findings(git(directory, 'cat-file', 'blob', oid))
+        if labels:
+            found.append({'object': oid, 'path': parts[1].decode() if len(parts) > 1 else None, 'types': labels})
+    results.append({'repository': 'xk2022/xplore-kaleidoscope', 'newBlobsChecked': count, 'findings': found})
+    result = {
+        'observedUtc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        'scope': 'All initially outgoing incremental Git blobs, not all repository history or product Security certification',
+        'runtimeExactValuesAndKeyTokenJwtShapesChecked': True,
+        'controlledSec104SourceDocumentsReadInMemory': 4,
+        'controlledValuesOrReversibleHashesEmitted': False,
+        'rows': results,
+        'formalSecurity': 'NOT_RUN',
+    }
+    (ROOT / 'initial-outgoing-content-screen.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps(result, ensure_ascii=False))

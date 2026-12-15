@@ -1,0 +1,6 @@
+{
+  "observedUtc": "2026-12-15T03:21:17.779049+00:00",
+  "result": "VALIDATOR_ASSUMPTION_CORRECTED",
+  "cause": "CSV intentionally contains original83, additional2 are separate in fixed JSON matrix. Initial validator incorrectly required85 CSV rows. No SUT or data failure.",
+  "fix": "Check83 CSV plus2 distinct exact IDs in source JSON and persisted summary; retain both sets."
+}

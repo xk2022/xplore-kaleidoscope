@@ -1,0 +1,86 @@
+{
+  "kind": "External fixture source-only technical review; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T02:58:10.793786+00:00",
+  "fixedInputFiles": [
+    {
+      "path": "/workspace/phase234-stabilization/fixture-sources/CoreCoexistenceEntrypoint.java",
+      "sha256": "5e44b61e361d94d08928170b708245b2c787e51be3370fc8fc4615877ce418ba",
+      "bytes": 3578
+    },
+    {
+      "path": "/workspace/phase234-stabilization/fixture-sources/auth-runtime.py.template",
+      "sha256": "59997c4c23ccd0e0331e4a711bab0b3b2d2acf026e2c0c82d7af85809d32d858",
+      "bytes": 19265
+    },
+    {
+      "path": "/workspace/phase234-stabilization/fixture-sources/manifest.json",
+      "sha256": "c09e1ce465e8c7fda5f74c2856ab9127205a238888739729064f2ab056ec2340",
+      "bytes": 833
+    }
+  ],
+  "readOnlySourceInspection": true,
+  "syntheticEnvironmentNamesPreservedByCurrentFilter": [
+    "SPRING_APPLICATION_JSON",
+    "SPRING_CONFIG_IMPORT",
+    "SPRING_CONFIG_LOCATION",
+    "JAVA_TOOL_OPTIONS",
+    "JDK_JAVA_OPTIONS",
+    "_JAVA_OPTIONS",
+    "LOADER_PATH",
+    "LOADER_MAIN"
+  ],
+  "observedOverrideVariableNamesPresent": [],
+  "findings": [
+    {
+      "id": "PEER-STAB-FIXTURE-001",
+      "kind": "author correction or explicit bounded-environment evidence",
+      "severity": "Medium",
+      "file": "auth-runtime.py.template",
+      "line": 234,
+      "evidence": "Fixture builds process environment by exclusion. Synthetic keys SPRING_APPLICATION_JSON, SPRING_CONFIG_IMPORT/LOCATION, JAVA_TOOL_OPTIONS/JDK_JAVA_OPTIONS/_JAVA_OPTIONS remain inherited. The known override variable names are absent in this reviewer process, so no actual contaminated invocation is asserted.",
+      "counterexample": "Launching prepare from a shell with SPRING_APPLICATION_JSON containing a synthetic alternate datasource or TLS property preserves that higher-precedence Spring property source despite the explicitly assigned UPMS_DB_URL/TLS environment values. Java tool/loader options likewise remain externally mutable.",
+      "impact": "Could invalidate fixture confinement/provenance or activate external configuration; this is a local fixture reproducibility boundary, not an asserted production exploit.",
+      "minimalCorrection": "Use a minimal allowlisted process environment or reject/clear Spring configuration/application JSON, Java option, and loader option override ingress before bootstrap and backend launch. Record a synthetic environment preflight without secret values.",
+      "status": "OPEN_TECHNICAL_REVIEW",
+      "formalFinding": false
+    },
+    {
+      "id": "PEER-STAB-FIXTURE-002",
+      "kind": "author correction",
+      "severity": "Low",
+      "file": "CoreCoexistenceEntrypoint.java",
+      "line": 26,
+      "evidence": "Properties file is loaded without comparing its hash to the composition. count zero or a reduced class list skips the matching portion of the loop; no fixed required class set is asserted before emitting PROVENANCE_PASS.",
+      "counterexample": "class.count=0 performs no class uniqueness or digest checks but can still succeed if legacy ApiResponse.success returns0000. A truncated properties list therefore cannot support a five-Core-runtime provenance claim.",
+      "impact": "False-complete runtime provenance record from an incomplete local class index.",
+      "minimalCorrection": "Bind classProperties SHA256 to the composition; validate the exact expected representative/all fixed class set and a positive expected count, including legacy ApiResponse and unchanged UpmsApplication.",
+      "status": "OPEN_TECHNICAL_REVIEW",
+      "formalFinding": false
+    },
+    {
+      "id": "PEER-STAB-FIXTURE-003",
+      "kind": "author correction",
+      "severity": "Medium",
+      "file": "auth-runtime.py.template",
+      "line": 213,
+      "evidence": "Existing STATE validation compares only sourcePgEnv path and UPMS jar hash. backendPid suppresses launch on a subsequent prepare call; ready record always takes coreHead/composition SHA from the current argument, without binding it to the existing process state.",
+      "counterexample": "First prepare uses Core composition A and starts backend. Second prepare in the same private ROOT supplies valid reviewed composition B with the same UPMS JAR/PG env. Validation accepts it; existing backendPid keeps process A alive, while ready.json records B/coreHeadB.",
+      "impact": "Auth regression can be attributed to a Core artifact set that the running JVM did not load.",
+      "minimalCorrection": "Bind composition SHA256, classProperties SHA256 and all artifact hashes/database identity into private state before launch; reject any differing reuse, or require fresh private ROOT for every composition. Require runtime provenance from the launched owned process and compare it before ready.",
+      "status": "OPEN_TECHNICAL_REVIEW",
+      "formalFinding": false
+    }
+  ],
+  "sourceModified": false,
+  "candidateModified": false,
+  "runtimeStarted": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "limits": [
+    "Counterexamples derive from source control/data flow; no product runtime or actual alternate datasource was invoked.",
+    "No private runtime state, credential or real value was read or exported."
+  ]
+}

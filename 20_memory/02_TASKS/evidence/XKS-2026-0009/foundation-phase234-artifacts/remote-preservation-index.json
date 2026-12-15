@@ -1,0 +1,197 @@
+{
+  "task": "XKS-2026-0009",
+  "createdUtc": "2026-12-15T09:08:06.235834+00:00",
+  "kind": "Current preservation routing/status index to the original single engineering report, not a new Master, checklist or governance rule",
+  "canonicalReport": "06_engineering/shared-module-inventory.md#foundation-v2-persistence-20261215",
+  "master": "06_engineering/shared-module-roadmap.md",
+  "issue": "https://github.com/xk2022/xplore-kaleidoscope/issues/99",
+  "originalChecklist": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/d07-manual-evidence.json",
+  "inputPlanSha256": "133911a49cf8e837c3dd4379a4027734763b14b232d9240f60b19851962fc619",
+  "sourceMappings": 810,
+  "originalPlanMappings": 795,
+  "newPayloadsIncludingRecoveryReceiptsAndPublicLicense": 691,
+  "bytePreservingContainers": 30,
+  "originalInputsAndTestsChanged": false,
+  "testResults": "No test/SCA rerun. Every original batch retains its actual recorded source/Head/artifact and failure/retest results; current documentation-only commits do not reattribute historical tests.",
+  "repositories": [
+    {
+      "owner": "Core",
+      "repositoryDirectory": "/workspace/phase1-baseline/repos/xk-base",
+      "sourceAnchor": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "manifest": "/workspace/phase1-baseline/repos/xk-base/docs/evidence/XKS-2026-0009/manifest.json",
+      "manifestSha256": "4e99a7f02bc65a464231721e4866bd823077b893bc865f1ad6c87d9ef1ed4349",
+      "sourceMappings": 176,
+      "newPayloads": 170,
+      "losslessContainers": 12,
+      "stagedFiles": 172,
+      "stagedDiffCheckExit": 0,
+      "stagedGitBlobBytesMatchFiles": true,
+      "productionAndTestSourcesModified": false,
+      "repository": "xk2022/xk-base",
+      "manifestRepositoryPath": "docs/evidence/XKS-2026-0009/manifest.json",
+      "currentLocalEvidenceCommit": {
+        "head": "789ad58bf6b2090e5fd13ea3a5b06060540a405e",
+        "tree": "f0cdbcef7a3aeb9753dfd3e82bd26c7bd3c293ef",
+        "branch": "feat/XKS-2026-0009-core-incremental"
+      },
+      "workBranchRemoteSaved": false,
+      "remoteBranchUrl": null,
+      "prUrl": null,
+      "saveGate": "UNKNOWN_EXTERNAL_EVENT_FACTS",
+      "formalQA": "NOT_RUN",
+      "formalSecurity": "NOT_RUN",
+      "devIntegrated": false
+    },
+    {
+      "owner": "Identity",
+      "repositoryDirectory": "/workspace/phase1-baseline/repos/xk-upms",
+      "sourceAnchor": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "manifest": "/workspace/phase1-baseline/repos/xk-upms/docs/evidence/XKS-2026-0009/manifest.json",
+      "manifestSha256": "db0c200546c940c6c10353ffe9066baa226df41e9a4d5ce58bbd6625ac5c3b8f",
+      "sourceMappings": 433,
+      "newPayloads": 326,
+      "losslessContainers": 10,
+      "stagedFiles": 328,
+      "stagedDiffCheckExit": 0,
+      "stagedGitBlobBytesMatchFiles": true,
+      "productionAndTestSourcesModified": false,
+      "repository": "xk2022/xk-upms",
+      "manifestRepositoryPath": "docs/evidence/XKS-2026-0009/manifest.json",
+      "currentLocalEvidenceCommit": {
+        "head": "0fc58865201b1c6284db835edb447307444c16cd",
+        "tree": "7efea51e3de26873a80d2a7ace9eea78799737e5",
+        "branch": "fix/XKS-2026-0009-identity-verification"
+      },
+      "workBranchRemoteSaved": false,
+      "remoteBranchUrl": null,
+      "prUrl": null,
+      "saveGate": "UNKNOWN_EXTERNAL_EVENT_FACTS",
+      "formalQA": "NOT_RUN",
+      "formalSecurity": "NOT_RUN",
+      "devIntegrated": false
+    },
+    {
+      "owner": "Admin",
+      "repositoryDirectory": "/workspace/phase1-baseline/repos/xk-adm",
+      "sourceAnchor": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "manifest": "/workspace/phase1-baseline/repos/xk-adm/docs/evidence/XKS-2026-0009/manifest.json",
+      "manifestSha256": "d27e2d045852f695a9a804d0040fa3ac2f348192df928929d44fba43438bd3cb",
+      "sourceMappings": 81,
+      "newPayloads": 76,
+      "losslessContainers": 1,
+      "stagedFiles": 78,
+      "stagedDiffCheckExit": 0,
+      "stagedGitBlobBytesMatchFiles": true,
+      "productionAndTestSourcesModified": false,
+      "repository": "xk2022/xk-adm",
+      "manifestRepositoryPath": "docs/evidence/XKS-2026-0009/manifest.json",
+      "currentLocalEvidenceCommit": {
+        "head": "058526157075a18e0f4e2b4b0422b8af49d83d55",
+        "tree": "7eb6ee1f7c9fece352eba4d398190952f76ead71",
+        "branch": "fix/XKS-2026-0009-admin-contract-hardening"
+      },
+      "workBranchRemoteSaved": false,
+      "remoteBranchUrl": null,
+      "prUrl": null,
+      "saveGate": "UNKNOWN_EXTERNAL_EVENT_FACTS",
+      "formalQA": "NOT_RUN",
+      "formalSecurity": "NOT_RUN",
+      "devIntegrated": false
+    },
+    {
+      "owner": "Company",
+      "repositoryDirectory": "/workspace/phase234-company",
+      "sourceAnchor": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+      "manifest": "/workspace/phase234-company/20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/manifest.json",
+      "manifestSha256": "1b1bb7987d98ac32d037f63323627f10f50f194242fb41daaa542a2f67ce87de",
+      "sourceMappings": 120,
+      "newPayloads": 119,
+      "losslessContainers": 7,
+      "stagedFiles": 121,
+      "stagedDiffCheckExit": 0,
+      "stagedGitBlobBytesMatchFiles": true,
+      "productionAndTestSourcesModified": false,
+      "repository": "xk2022/xplore-kaleidoscope",
+      "manifestRepositoryPath": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/manifest.json",
+      "currentLocalEvidenceCommit": {
+        "parent": "711eb51c1bd6ec7f2c3006fe81d535de0e872f4c",
+        "branch": "doc/XKS-2026-0009-foundation-phase234",
+        "currentHeadAndTree": "Resolve this candidate from Git; external final delivery/readback supplies exact SHA without a self-referential hash."
+      },
+      "workBranchRemoteSaved": false,
+      "remoteBranchUrl": null,
+      "prUrl": null,
+      "saveGate": "PENDING_AFFECTED_RENDER_EVENT_SCOPE",
+      "formalQA": "NOT_RUN",
+      "formalSecurity": "NOT_RUN",
+      "devIntegrated": false
+    }
+  ],
+  "currentRoundEvidence": [
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/prepared-payload-readback.json",
+      "source": "/workspace/phase234-persistence/content-review/prepared-payload-readback.json",
+      "bytes": 18570,
+      "sha256": "d5e59b2ed39fa9d803e4c40f7055910932d4cf447cc07e4419749fd23162a9d8"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/public-license-readback.json",
+      "source": "/workspace/phase234-persistence/content-review/public-license-readback.json",
+      "bytes": 386,
+      "sha256": "1b2feafc9b1c9f2ccff5cde526a6a1829f7271459619204bcab205e529ff0fb1"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/other-worktrees.json",
+      "source": "/workspace/phase234-persistence/inventory/other-worktrees.json",
+      "bytes": 49673,
+      "sha256": "67a60bfec6ab9758ebd84e41ab65d79a3ae78197a926005c1e5c06cd5bd1b314"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/other-worktree-content-classification.json",
+      "source": "/workspace/phase234-persistence/inventory/other-worktree-content-classification.json",
+      "bytes": 174827,
+      "sha256": "843260f100bd683bd8efe6ef3ac1591919a8abb3ed7496fbeb1f8a23515c4984"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/program-evidence-commits.json",
+      "source": "/workspace/phase234-persistence/local-persistence-commits.json",
+      "bytes": 2207,
+      "sha256": "d242166dbec0b68967c3d67c1e17d4efd1f3ca43d37606e75cd8cfca9e720f9e"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/original-routing-plan.json",
+      "source": "/workspace/phase234-persistence/evidence-audit/required-evidence-plan.json",
+      "bytes": 1049433,
+      "sha256": "133911a49cf8e837c3dd4379a4027734763b14b232d9240f60b19851962fc619"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/scan-outgoing.py.source.txt",
+      "source": "/workspace/phase234-persistence/scan-outgoing.py",
+      "bytes": 3390,
+      "sha256": "bcf59f8033538eb107ab6e872d74ae23c90d502c83fab07f2fb9a83d67e4cde4"
+    },
+    {
+      "target": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/preserved/persistence/prepare-evidence.py.source.txt",
+      "source": "/workspace/phase234-persistence/prepare-evidence.py",
+      "bytes": 13160,
+      "sha256": "0cc9c8df16a635325058b7847b8a181007a0a645def166e903f7a2d6b690face"
+    }
+  ],
+  "priorCompanyBaseline": "Actual historical manager no-side-effect confirmation in PR42 and reuse in PR43 remains evidence. Cursor queued/null existed then. Newly observed Render metadata requires only its affected event scope to be resolved; it is not proof of deployment or spending.",
+  "libraryMainCodeAllowed": false,
+  "formalBasis": "DOC0046 effectivev1.12 §1 lines38/47 and §1.2C line87: main remains documents/version index. Candidate Library text does not grant a code-main exception.",
+  "safeSaveIndependentOfFunctionalAcceptance": true,
+  "remotePersistenceState": "ENGINEERING_PERSISTENCE_BLOCKED; local complete payloads are prepared, no remote save claimed",
+  "issue99RemoteUpdated": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "holdsRetained": [
+    "SCRAM HIGH",
+    "SEC104-001 OPEN/original Security FAIL",
+    "303 UNRECOVERED",
+    "12 Legacy findings",
+    "Contract/Web retirement conditions",
+    "platform evidence gaps"
+  ],
+  "cashTwd": 0
+}

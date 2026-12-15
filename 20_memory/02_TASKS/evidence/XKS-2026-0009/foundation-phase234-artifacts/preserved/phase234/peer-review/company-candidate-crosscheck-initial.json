@@ -1,0 +1,88 @@
+{
+  "kind": "Nonformal engineering evidence consistency crosscheck only, not company QA/Security or B-level approval",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T02:39:04.783068+00:00",
+  "candidateCommit": "9e1740778c817c5573b3529c3dcff6bb35af10c1",
+  "candidateTree": "52bb415fef9995a3a1a5496ac2021f0c882b6216",
+  "parent": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+  "files": [
+    {
+      "path": "06_engineering/shared-module-inventory.md",
+      "sha256": "e70e9ebfc0f9695fe21b520c24c98681dacda7bd53629e50367cbe1dd813f971"
+    },
+    {
+      "path": "06_engineering/shared-module-roadmap.md",
+      "sha256": "d8b6758cca34a9e52fcbd0119e9058b675fbe62a371f63f46dd01a19c5193058"
+    },
+    {
+      "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "sha256": "9d9fa871110f0029450fe7219ca194730914b6de087a898ed7a69c982324df87"
+    },
+    {
+      "path": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json",
+      "sha256": "f61da6795e9c5597d6292ca0ff4178aff3f95a95d5676555cd8a8a473fb45966"
+    }
+  ],
+  "checkedClaims": {
+    "coreJUnit": {
+      "xmlSuites": 19,
+      "tests": 142,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "identityJUnit": {
+      "xmlSuites": 10,
+      "tests": 176,
+      "retained": 165,
+      "added": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "identityBoundaryChecks": 18,
+    "adminLatestUnit": 125,
+    "adminRetainedHistoricalCases": 98,
+    "adminAddedCases": 27,
+    "adminDefaultBrowser": 8,
+    "adminAuthBrowser": 3,
+    "actualLegacyWireConsumer": 7,
+    "corePgTlsMixedChecks": 7,
+    "corePgTlsRealJdbcSubset": 4,
+    "dependencyIdentities": 147,
+    "highAffectedComponents": 2,
+    "distinctHighAdvisory": 1,
+    "publicDumpJsonFiles": 7354,
+    "publicDumpSha256": "03dfb26472eaf15ece51bbc74ea6180b5c4b6b89771aacbbf64f581f737cc5d9",
+    "historical303": "UNRECOVERED"
+  },
+  "sourceHeadsMatchEvidence": true,
+  "fullAbiIncompatibilityExplicitlyRetained": true,
+  "upmsSourceParentAndDocumentMergeSeparated": true,
+  "oldDoc0072BodyBytePreserved": true,
+  "oldDoc0069BodyPreservedApartFromAddedScopeBanner": true,
+  "historicalTaskGovernanceAndReviewPolicyDictsPreserved": true,
+  "existingDocumentIdsAndCandidateStatusPreserved": true,
+  "claimsRemoteSavedOrPrCreated": false,
+  "claimsFormalQaSecurityPass": false,
+  "finding": {
+    "id": "PEER-DOC-001",
+    "severity": "Low",
+    "file": "06_engineering/shared-module-inventory.md",
+    "section": "report subsection: 65 / historical106 /108 differences",
+    "problem": "Two added required non-auth cookie tests are described together as two400 cases, but one is success when cookie present and the other is missing-cookie safe400",
+    "evidence": "core/legacy-test-delta.json phase3To4.newCaseIds",
+    "suggestion": "Describe as positive/negative cookie pair: present success, missing safe400",
+    "status": "SENT_TO_AUTHOR_PENDING_CORRECTION"
+  },
+  "conclusion": "Numbers and evidence-state distinctions match within inspected scope; one small factual wording correction requested. No false formal PASS or deleted original source identified.",
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "candidateModifiedByReviewer": false,
+  "remoteWrites": false,
+  "sutTestsRerun": false,
+  "limitations": [
+    "This does not independently rerun SUTs, attest platform integrations or approve legal/security risk.",
+    "Actor-produced evidence was crosschecked with raw existing XML/JSON and fixed Git inputs; technical review is not formal Gate2."
+  ]
+}

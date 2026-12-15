@@ -1,0 +1,51 @@
+{
+  "observedUtc": "2026-12-15T04:47:17.027942+00:00",
+  "scope": "Assigned local synthetic fixture ports only, not a broad network scan",
+  "checks": [
+    {
+      "host": "127.0.0.1",
+      "port": 15432,
+      "connectErrno": 111
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 19443,
+      "connectErrno": 111
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 19444,
+      "connectErrno": 111
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 19445,
+      "connectErrno": 111
+    },
+    {
+      "host": "::1",
+      "port": 15432,
+      "connectErrno": 111
+    },
+    {
+      "host": "::1",
+      "port": 19443,
+      "connectErrno": 111
+    },
+    {
+      "host": "::1",
+      "port": 19444,
+      "connectErrno": 111
+    },
+    {
+      "host": "::1",
+      "port": 19445,
+      "connectErrno": 111
+    }
+  ],
+  "backendOwnerEvidence": "auth-fixture/backend-closeout.json",
+  "postgresOwnerEvidence": "identity/fixture-closeout.json",
+  "previousAndCurrentDataRetained": true,
+  "privateValuesIncluded": false,
+  "otherServicesStopped": false
+}

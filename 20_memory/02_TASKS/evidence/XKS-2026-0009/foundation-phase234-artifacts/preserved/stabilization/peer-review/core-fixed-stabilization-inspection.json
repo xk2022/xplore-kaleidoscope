@@ -1,0 +1,97 @@
+{
+  "kind": "Fixed Core stabilization source, graph and author evidence independent technical inspection; not formal Gate2",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T03:01:34.199278+00:00",
+  "base": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+  "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+  "tree": "94e7cc6836cc799b45cbb24948be393bd8a8a848",
+  "cleanWorkingTree": true,
+  "changedFiles": [
+    "README.md",
+    "backend/xk-base-persistence/pom.xml",
+    "backend/xk-base-pii/pom.xml",
+    "backend/xk-base-security/pom.xml",
+    "tests/contract/LegacyCoexistenceConsumer.java",
+    "tests/contract/README.md",
+    "tests/contract/verify-legacy-coexistence.py"
+  ],
+  "productionJavaUnchanged": true,
+  "r9RuleUnchanged": true,
+  "removedEdges": "Exactly three unused compile dependencies from security/persistence/pii to new contract; no rule relaxation.",
+  "resolvedConsumerJars": [
+    {
+      "artifact": "xk-base",
+      "sha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6",
+      "classes": 17
+    },
+    {
+      "artifact": "xk-base-datasource-tls",
+      "sha256": "17d5879cba0257e58d70dcfcd4445183aef5dcbeea4ca6e36c4650bd454efad5",
+      "classes": 3
+    },
+    {
+      "artifact": "xk-base-security",
+      "sha256": "71419e32e09dc2742699ee6fbe9f0422f6e7b3b004435d756cd5956a079adadd",
+      "classes": 4
+    },
+    {
+      "artifact": "xk-base-persistence",
+      "sha256": "67967e321c9eab56e1019c5e883891cc1bf15a35f511b4e8521b7391fa6bf42f",
+      "classes": 3
+    },
+    {
+      "artifact": "xk-base-pii",
+      "sha256": "fb4ae8d462fde4630fd9fe6c1ef154034f3f306adc4fd7400662a87f7a05a427",
+      "classes": 3
+    },
+    {
+      "artifact": "xk-base-audit",
+      "sha256": "635a786b4aa9cc37fa7ce6ea13b8ff6a909bca67e73f3a220a8f4f8749bfb9f3",
+      "classes": 5
+    }
+  ],
+  "newContractOrWebInResolvedClasspath": false,
+  "independentlyCountedDuplicateFqcn": 0,
+  "preservedFailureDuplicateFqcn": 3,
+  "authorCurrentJunitRawXml": {
+    "tests": 142,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "junit142CaseIdsExactlyPreserved": true,
+  "authorSevenBoundedConsumerChecks": {
+    "compileExit": 0,
+    "runtimeExit": 0,
+    "checks": 7,
+    "legacyStatusControllerBinaryLinkage": true,
+    "realDatabaseChecks": false
+  },
+  "authorProductionUpmsCompile": {
+    "files": 27,
+    "exitCode": 0,
+    "sourceHashBindingsVerified": true,
+    "commandEvidence": {
+      "path": "/workspace/phase234-stabilization/core/green-01/production-source-compile-command.json",
+      "sha256": "5a11c2055dda0889740d3de81b13e02955275f35ce7ea0ab75e605428c76ad5b",
+      "exact27SourceAndFrameworkClasspathBound": true,
+      "newContractWebAbsentFromFullCompileClasspath": true,
+      "originalBinaryVersusFreshSourceCompileOutputsSeparate": true,
+      "fixedA758SourceBlobsExactlyMatch": true
+    }
+  },
+  "directNewContractWebReplacement": "BLOCKED; retained NoSuchMethodError/106 source errors are not erased by selective coexistence.",
+  "legacy83Plus2Retention": "WAITING_AUTHOR_EXECUTION; all newWeb equivalence remains NOT_RUN.",
+  "sourceModified": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "findings": [],
+  "limits": [
+    "This reads actual source, artifacts, resolved graph and raw outputs; it does not claim independent execution of all142 or27 compilation.",
+    "Packaged consumer proves seven bounded standalone checks only; audit SPI and URL validation do not prove database transactions/TLS.",
+    "Actual runtime class provenance and author historical83+2 retention execution are separately pending."
+  ],
+  "updatedUtc": "2026-12-15T03:02:06.804892+00:00"
+}

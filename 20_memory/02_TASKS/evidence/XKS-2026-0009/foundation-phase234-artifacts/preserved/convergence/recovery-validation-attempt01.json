@@ -1,0 +1,16 @@
+{
+  "archive": "/workspace/foundation-phase234-convergence-recovery.zip",
+  "bytes": 1933325,
+  "sha256": "a2f1a51d395cf97a34b4a9fbe9ea82c610244b23d4f227c7ad63315b49565c0c",
+  "zipCrcCheck": "PASS_LOCAL",
+  "manifestHashReadback": "PASS_LOCAL",
+  "manifestFiles": 165,
+  "newBundles": 2,
+  "rawJUnitXmlCount": 27,
+  "prerequisiteArchiveIncludedUnchanged": true,
+  "bundleObjectReadback": "PASS_LOCAL",
+  "remotePersistence": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "sourceAndEvidenceScreen": "Bounded0matches, not formalSecurityPASS"
+}

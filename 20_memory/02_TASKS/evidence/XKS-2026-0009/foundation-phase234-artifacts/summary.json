@@ -223,7 +223,7 @@
   "renamePerformed": false,
   "releaseOrDeploy": false,
   "singleReportPath": "06_engineering/shared-module-inventory.md#foundation-v2-phase234-20261215",
-  "latestExecutionRound": "convergence",
+  "latestExecutionRound": "remotePreservation",
   "priorTopLevelResultScope": "Previous incremental/stabilization results preserved; latest fixed facts are in convergence",
   "stabilization": {
     "instruction": "Foundation V2.0 Phase2–4 stabilization and DEV integration preparation",
@@ -938,5 +938,21 @@
       "priorTopLevelResultScope": "Previous incremental round; preserved, latest fixed sources/results are in stabilization"
     },
     "devScope": "Evaluated per repository, no mandatory simultaneous merge"
-  }
+  },
+  "remotePreservation": {
+    "index": "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/remote-preservation-index.json",
+    "sourceScope": "Original fixed sources retained as ancestors; new documentation-only preservation commits",
+    "previousIndexRouting": {
+      "latestExecutionRound": "convergence",
+      "topLevelResultScope": null
+    },
+    "sourceMappings": 810,
+    "newPayloads": 691,
+    "losslessContainers": 30,
+    "noNewTestOrScaRun": true,
+    "remoteWrites": false,
+    "formalQA": "NOT_RUN",
+    "formalSecurity": "NOT_RUN"
+  },
+  "topLevelResultScope": "Follow the existing report §15/current index; preceding sections retain their original historical scopes and results."
 }

@@ -1,0 +1,27 @@
+{
+  "observedUtc": "2026-12-15T04:48:41.661226+00:00",
+  "base": "39b9c27f3d3976596d946bbcf5871c5ac9413788",
+  "changedFiles": [
+    "06_engineering/shared-module-inventory.md",
+    "06_engineering/shared-module-roadmap.md",
+    "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/summary.json",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/stabilization-web-findings.json",
+    "20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/d07-manual-evidence.json"
+  ],
+  "newFormalIds": 0,
+  "originalMetadataIdsAndCandidateStatusRetained": true,
+  "singleIntegratedReport": true,
+  "previousReportSections1Through13Preserved": true,
+  "oldTaskAndPriorEngineeringIndexPreserved": true,
+  "original12FindingsNotClosed": true,
+  "catalogUnique139Unchanged": true,
+  "newEvidenceHashesChecked": 25,
+  "addedLocalMarkdownLinksChecked": [
+    "../20_memory/02_TASKS/evidence/XKS-2026-0009/foundation-phase234-artifacts/d07-manual-evidence.json",
+    "shared-module-inventory.md#foundation-v2-convergence-20261215"
+  ],
+  "gitDiffCachedCheckExit": 0,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN"
+}

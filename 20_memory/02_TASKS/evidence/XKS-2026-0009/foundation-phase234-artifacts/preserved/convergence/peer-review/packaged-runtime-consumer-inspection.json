@@ -1,0 +1,43 @@
+{
+  "kind": "Actual packaged-producer and unchanged ADM Consumer evidence independent technical readback; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:39:40.552186+00:00",
+  "fixedProducerHead": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+  "fixedProducerTree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+  "fixedProducerJarSha256": "a1d02bfb142429ec286d9cb2fbb7ca6cdf5963462a4f85756eb8d0dbdc271e1f",
+  "fixedAdmHead": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+  "fixedAdmTree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+  "producerProofSha256": "c1d6c299300dcb274089354cbcb8ddef5455f02375a8b66b5157be16150c0f5a",
+  "all12ActualRuntimeClassProofsEqualFixedPreflight": true,
+  "actualCurrentUserAndInvalidUuidConsumer": {
+    "vitestCases": 1,
+    "passed": 1,
+    "failed": 0,
+    "pending": 0,
+    "httpOperations": "One CurrentUser privilege GET plus two real invalid-UUID routes; not3JUnit cases.",
+    "errorAssertions": "ApiError400/E0400/http diagnostic; exactlydata.id Map; existingUI message; success-resourcevalidator notcalled.",
+    "testSourceSha256": "3b9e19367276716b1c399269dace726792ab93a13b5ee449b81f836f82fa6d8f"
+  },
+  "existingAdmHttpClientAndAuthSourceBlobsExactlyMatch528": true,
+  "authBrowser": {
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0
+  },
+  "metadataActivationAssessment": "Real invalid UUID responses through fixed unchanged ADM client and final packaged BOOT differ from original null data as intended; together with bound12classes/rootimports/source, this supports actual host adapter activation rather than class presence only.",
+  "firstConsumerSetupFailureRetained": "PATH toollookup failure;0client execution/emptylog, no product finding; existingNode directory used for successfulsecond invocation.",
+  "credentialHandlingScope": "Read source and non-sensitiveproof/results only; runner uses ephemeral childenvironment token, noargv/file/messagevalue; no privateenv/key/state read byreviewer.",
+  "sourceModified": false,
+  "sutTestsRunByReviewer": false,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "base12Findings": "OPEN_UNCHANGED; localhost mitigation notnativeWeb/wholeSecurityPass",
+  "findings": [],
+  "limits": [
+    "Author/parent actual executions are readback; reviewer did not rerunnetwork/API/browser tests.",
+    "Auth3manifest before this rootConsumer may retain pending field as historicalrecord; this separate final proof records currentConsumer result."
+  ]
+}

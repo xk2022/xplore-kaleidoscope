@@ -1,0 +1,149 @@
+from pathlib import Path
+import datetime,hashlib,importlib.util,json,subprocess,zipfile,xml.etree.ElementTree as ET
+ROOT=Path('/workspace/phase234-convergence')
+OUT=Path('/workspace/phase234-convergence-delivery')
+ARCHIVE=Path('/workspace/foundation-phase234-convergence-recovery.zip')
+def sha(data):return hashlib.sha256(data).hexdigest()
+def write(path,value):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
+def git(repo,*args):return subprocess.check_output(['git',*args],cwd=repo)
+def module(name,file):
+    spec=importlib.util.spec_from_file_location(name,ROOT/file)
+    obj=importlib.util.module_from_spec(spec);spec.loader.exec_module(obj);return obj
+screen=module('bounded','bounded-secret-check.py')
+selected=module('selection','recovery-selection.py').selection()
+selected.append(ROOT/'build-recovery.py')
+for path in selected:
+    assert not {'node_modules','.vite','.cache','__pycache__'}.intersection(path.relative_to(ROOT).parts)
+    assert path.is_file(),str(path)
+    assert not screen.findings(path.read_bytes()),str(path.relative_to(ROOT))+': bounded screen finding; values withheld'
+# Each selected fresh test report must bind the exact recorded batch, including failures.
+xml_checks=[]
+for batch,count in [('red-01',1),('green-01',11),('green-02',11),('green-03',2),('green-04',2)]:
+    result=json.loads((ROOT/'identity'/batch/'result.json').read_text())
+    assert len(result['suites'])==count
+    totals=dict.fromkeys(['tests','failures','errors','skipped'],0)
+    for suite in result['suites']:
+        p=ROOT/'identity'/batch/'junit'/('TEST-'+suite['suite']+'.xml')
+        assert p in selected
+        assert sha(p.read_bytes())==suite['publicSha256']
+        node=ET.fromstring(p.read_bytes())
+        for k in totals:
+            assert int(node.get(k,'0'))==suite[k]
+            totals[k]+=suite[k]
+    assert totals==result['totals']
+    xml_checks.append({'batch':batch,'freshSuites':count,'totals':totals,'hashReadback':True})
+previous=Path('/workspace/foundation-phase234-stabilization-recovery.zip')
+assert previous.stat().st_size==1440529
+assert sha(previous.read_bytes())=='a85bc73b16be14bf699de9b9281587d89dfbeab05b5cc39038ea0d60f96421a1'
+with zipfile.ZipFile(previous) as z:assert z.testzip() is None
+assert not OUT.exists() and not ARCHIVE.exists(),'Never overwrite an existing recovery package'
+OUT.mkdir()
+prior=OUT/'prerequisites'/previous.name
+prior.parent.mkdir();prior.write_bytes(previous.read_bytes())
+repos=[]
+for role,directory,branch,base,head,tree,checkrepo in [
+ ('Identity','/workspace/phase1-baseline/repos/xk-upms','fix/XKS-2026-0009-identity-verification','a7583c0aad07f79bba25ebabfb06a37b60ca35f1','13bd1d7f97910fcb658c7a64bf357a373b4573d4','8b701bc445afb804a4963af9dcf5c3965c82af3d','/workspace/phase234-recovery-import-check/identity.git'),
+ ('Company','/workspace/phase234-company','doc/XKS-2026-0009-foundation-phase234','39b9c27f3d3976596d946bbcf5871c5ac9413788','711eb51c1bd6ec7f2c3006fe81d535de0e872f4c','566132ae6e15ec85a8fdb1cf9dbba850a6fccac1','/workspace/phase234-recovery-import-check/company.git')]:
+    assert git(directory,'rev-parse','HEAD').decode().strip()==head
+    assert git(directory,'rev-parse','HEAD^{tree}').decode().strip()==tree
+    assert git(directory,'branch','--show-current').decode().strip()==branch
+    assert not git(directory,'status','--porcelain')
+    assert subprocess.run(['git','diff','--check',base,head],cwd=directory,capture_output=True).returncode==0
+    blob_count=0
+    for entry in git(directory,'rev-list','--objects',head,'^'+base).splitlines():
+        oid=entry.split(b' ',1)[0].decode()
+        if git(directory,'cat-file','-t',oid).strip()==b'blob':
+            assert not screen.findings(git(directory,'cat-file','blob',oid)),role+': incrementalblob screenfinding; valueswithheld'
+            blob_count+=1
+    folder=OUT/'git';folder.mkdir(exist_ok=True)
+    bundle=folder/(role.lower()+'-convergence.bundle')
+    subprocess.run(['git','bundle','create',str(bundle),'refs/heads/'+branch,'^'+base],cwd=directory,check=True,capture_output=True)
+    verify=subprocess.run(['git','bundle','verify',str(bundle)],cwd=directory,check=True,capture_output=True,text=True)
+    patch=folder/(role.lower()+'-convergence.patch');patch.write_bytes(git(directory,'diff','--binary',base,head))
+    assert not screen.findings(patch.read_bytes()),role+': patch screenfinding; valueswithheld'
+    # Existing disposable bare check repositories only; unbundle does not alter refs or working trees.
+    def refs():return subprocess.run(['git','show-ref'],cwd=checkrepo,capture_output=True).stdout
+    refs_before=refs()
+    imported_verify=subprocess.run(['git','bundle','verify',str(bundle)],cwd=checkrepo,capture_output=True,text=True)
+    assert imported_verify.returncode==0,role+': prerequisite missing in existing checkrepo'
+    subprocess.run(['git','bundle','unbundle',str(bundle)],cwd=checkrepo,check=True,capture_output=True)
+    assert git(checkrepo,'rev-parse',head+'^{tree}').decode().strip()==tree
+    assert refs()==refs_before
+    assert git(directory,'bundle','list-heads',str(bundle)).decode().strip()==head+' refs/heads/'+branch
+    repos.append({'role':role,'repository':'xk2022/'+('xk-upms' if role=='Identity' else 'xplore-kaleidoscope'),'sourceDirectory':directory,'branch':branch,'basePrerequisite':base,'head':head,'tree':tree,'bundle':str(bundle.relative_to(OUT)),'bundleSha256':sha(bundle.read_bytes()),'patch':str(patch.relative_to(OUT)),'patchSha256':sha(patch.read_bytes()),'sourceBundleVerifyExit':verify.returncode,'existingCheckRepoBundleVerifyExit':imported_verify.returncode,'readbackTreeMatches':True,'checkRepoRefsUnchanged':True,'newBlobsScreened':blob_count,'remotePush':False,'prUrl':None})
+for source in selected:
+    destination=OUT/'evidence'/source.relative_to(ROOT)
+    destination.parent.mkdir(parents=True,exist_ok=True);destination.write_bytes(source.read_bytes())
+for name in ['dependency-tree.json','bom.json']:
+    source=Path('/workspace/phase1-baseline/repos/xk-upms/backend/target')/name
+    assert not screen.findings(source.read_bytes())
+    destination=OUT/'evidence/identity/actual-runtime'/name
+    destination.parent.mkdir(parents=True,exist_ok=True);destination.write_bytes(source.read_bytes())
+body=Path('/workspace/phase234-company/06_engineering/shared-module-inventory.md').read_text()
+anchor='<a id="foundation-v2-convergence-20261215"></a>'
+assert body.count(anchor)==1
+export=('Canonical subsection export only, not a new Master/report ID.\n'
+ 'Company local Head711eb51c1bd6ec7f2c3006fe81d535de0e872f4c\n'
+ 'XK-DOC-0072:06_engineering/shared-module-inventory.md#foundation-v2-convergence-20261215\n\n'+body[body.index(anchor):])
+assert not screen.findings(export.encode())
+(OUT/'report-section-export.txt').write_text(export)
+(OUT/'README.txt').write_text('''Foundation V2.0 D05-D08 convergence: LOCAL incremental recovery and fixed-source handoff
+
+This is not remote persistence, formal QA/Security PASS, DEV integration, release, or a new Master.
+Source authority is the existing XK-DOC-0072 single integrated report, subsection14; existing Master,
+XKS-2026-0009 and Issue99 are retained. SEC104-001 OPEN, historical303 UNRECOVERED, SCRAM HIGH,
+12 native legacy Web findings and all other scoped holds remain. Host UUID mitigation is partial only.
+
+Recovery chain (never overwrite existing refs/work):
+1. Use an authorized existing repository with its original GitHub base prerequisites.
+2. Inspect prerequisites/foundation-phase234-stabilization-recovery.zip and its included previous
+   foundation-phase234-recovery.zip. Those immutable manifests describe the original four candidates,
+   then Core4aa822d and Company39b9c27. Verify/import objects without resetting or changing refs.
+3. Verify/import only the two new git/*-convergence.bundle candidates: Identity13bd1d7 againsta7583c0
+   and Company711eb51 against39b9c27. Full SHA/Tree/branches are in recovery-manifest.json.
+   Identity includes normal intermediate44f49c0 plus final13bd1d7. Core4aa822d/Admin528782c are unchanged.
+4. Inspect exact source, binary patches, test evidence and prerequisites. Do not force, rebase, squash,
+   delete branches, change main/dev or write remotely during recovery. This is not a full repository mirror.
+
+Test counts must remain source-scoped: full184 PASS at intermediate44f49c0; finalaffected23 PASS at
+13bd1d7, overlap22 and unchanged162 reused.185 is the unique applicable evidence union, NOT a final
+full185 run and NOT184+23. Red01 newly executed exactly one looping test failing at the first PUT;
+its stale original collector remains labelled historical/mixed, not a fresh163 run. Green01 original
+2FAIL/1ERROR and green03 initialization ERROR are retained. Final18 packaging checks, 5distinct
+liveharness tests times3actors (15invocations), Admin3authbrowser and1realHTTPclient case (3HTTP
+requests: authorityGET plus2invalidUUIDroutes) are separate scopes. FirstNodePATHsetup ran0tests.
+
+The original83Web+2Cookie case evidence is in the unchanged prerequisite archive. All12 nativeBASE
+findings remain OPEN; current-host invalidUUID mitigation does not repair globalquery behavior,
+replace nativeCoreContract/Web, or close binary conflicts.84nestedlibraries and62old productionclass
+bytes were identical; fixed source/compiled7class reconstruction evidence is explicitly after-run.
+
+Four-repository external event bindings remain UNKNOWN. Safe branchsave, PR, DEV and release gates
+are judged separately. Missing event facts prevent remote writes; QA/HIGH are not blanket save bans.
+Use the existing manual-evidence checklist, not repeated inaccessible endpoint probes. Codex technical
+peer evidence is not formal QA_AGENT/SECURITY_AGENT approval; stopped exceptions are not restored.
+
+External fixture source templates are code only. Runtime inputs/state/env/passwords/tokens/keys,
+private raw logs, database, screenshots, executableJARs, caches and historicalBASE implementation
+source are excluded. Do not reuse livePIDs or private runtime files. Owned backend/PGfixture04 and
+Adminpreview services were stopped with recorded ownership evidence; previous fixtures/data retained.
+No private coordinates were sent to OSV, no new unchangedSCA scan or officialfix is claimed.
+''')
+manifest={'task':'XKS-2026-0009','issue':'https://github.com/xk2022/xplore-kaleidoscope/issues/99','createdUtc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'kind':'Minimum local incremental recovery, not remote persistence','canonicalReport':'06_engineering/shared-module-inventory.md#foundation-v2-convergence-20261215','prerequisiteArchive':{'path':str(prior.relative_to(OUT)),'sha256':sha(prior.read_bytes()),'bytes':prior.stat().st_size,'unchanged':True},'incrementalCandidates':repos,'unchangedCandidates':[{'repository':'xk2022/xk-base','head':'4aa822d70f64b8a047015981ec00ad03ddb71f1c','tree':'94e7cc6836cc799b45cbb24948be393bd8a8a848'},{'repository':'xk2022/xk-adm','head':'528782c0c4c55668865c969ea2d9d4a543dec1ec','tree':'bbec815005b9baa32699cfe505fe92106fcd7fb4'}],'packageFailureHistory':'evidence/recovery-attempt01-preservation.json; initial cache-inclusion Low retained and corrected without SUT changes','freshRawJUnitBatches':xml_checks,'rawXmlCount':sum(row['freshSuites'] for row in xml_checks),'formalQA':'NOT_RUN','formalSecurity':'NOT_RUN','remoteWrites':False,'sourceAndEvidenceScreen':'Bounded exact private runtime values and private-key/token/JWT shapes:0matches; not universal Security certification','files':[]}
+for path in sorted(OUT.rglob('*')):
+    if path.is_file():manifest['files'].append({'path':str(path.relative_to(OUT)),'bytes':path.stat().st_size,'sha256':sha(path.read_bytes())})
+write(OUT/'recovery-manifest.json',manifest)
+with zipfile.ZipFile(ARCHIVE,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for path in sorted(OUT.rglob('*')):
+        if path.is_file():z.write(path,arcname='foundation-phase234-convergence/'+str(path.relative_to(OUT)))
+with zipfile.ZipFile(ARCHIVE) as z:
+    assert z.testzip() is None
+    assert json.loads(z.read('foundation-phase234-convergence/recovery-manifest.json'))==manifest
+    for item in manifest['files']:
+        data=z.read('foundation-phase234-convergence/'+item['path'])
+        assert len(data)==item['bytes'] and sha(data)==item['sha256']
+result={'archive':str(ARCHIVE),'bytes':ARCHIVE.stat().st_size,'sha256':sha(ARCHIVE.read_bytes()),'zipCrcCheck':'PASS_LOCAL','manifestHashReadback':'PASS_LOCAL','manifestFiles':len(manifest['files']),'newBundles':2,'rawJUnitXmlCount':manifest['rawXmlCount'],'prerequisiteArchiveIncludedUnchanged':True,'bundleObjectReadback':'PASS_LOCAL','remotePersistence':False,'formalQA':'NOT_RUN','formalSecurity':'NOT_RUN','sourceAndEvidenceScreen':'Bounded0matches, not formalSecurityPASS'}
+write(ROOT/'recovery-validation.json',result)
+print(json.dumps(result,ensure_ascii=False,indent=2))

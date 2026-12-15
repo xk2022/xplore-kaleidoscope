@@ -1,0 +1,734 @@
+{
+  "kind": "Bounded local first-party license metadata evidence; not a new engineering report or formal Security/legal approval",
+  "observedUtc": "2026-12-15T02:14:57.764132+00:00",
+  "networkRequests": 0,
+  "sourceModified": false,
+  "remoteWrites": false,
+  "records": [
+    {
+      "repository": "xk-base",
+      "fixedCommit": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "observedHead": "f7d8316708397466e1ae82ec2c4b4de19cd51904",
+      "tree": "7ccbd53f47fa13bc1db5d4f3980e3ba89cfc797b",
+      "evidence": [
+        {
+          "path": "backend/pom.xml",
+          "gitBlob": "f9d9108e9ca92bc41f8e8e1e73b823d1e1003409",
+          "sha256": "93d5edda02070758f54397dbf93b71097abcf4bde21f4f2e19025d63d66d0aed",
+          "bytes": 1460,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-parent",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "pom",
+            "parent": null,
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-audit/pom.xml",
+          "gitBlob": "5190d552020b1a78ca579c340f1289efab15ddc2",
+          "sha256": "22cfb513b780a6c58bc7e401faaf6d56afb521c67efbde5e2d713eac45736dc6",
+          "bytes": 1465,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-audit",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-contract/pom.xml",
+          "gitBlob": "cb155576aa4672bcfdf9f5a6402434409055a437",
+          "sha256": "61738fefdbef9bf22525dda33db828387c3dd9d0b8faf52a12f92942db75523b",
+          "bytes": 1188,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-datasource-tls/pom.xml",
+          "gitBlob": "1300f589653f37ef44b0a1a8e301698e19aa287f",
+          "sha256": "7803787bf0334ff642444c5e09a3546da08613189cfb4d2de9abeb606216117e",
+          "bytes": 501,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-datasource-tls",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-persistence/pom.xml",
+          "gitBlob": "14455942c78308aa8db36b4fe1199addda46f13c",
+          "sha256": "099b3d3ace4af80fef10164b1e8b0ee10db02888aec249d34c1b0a52a5640fff",
+          "bytes": 686,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-persistence",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-pii/pom.xml",
+          "gitBlob": "b90b26480c76de146fedd19b07b657a828e0a1a5",
+          "sha256": "299e450789d6b26438ac41e897e3661506014cf88bee452d4702763d3e82e1bc",
+          "bytes": 678,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-pii",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-security/pom.xml",
+          "gitBlob": "764ce8805f503c571fccc959c4d317bb1a11d8a2",
+          "sha256": "001656a823a95ec0ad4013a60bf13b67393c26bde1b33f4880adcd7c18021795",
+          "bytes": 683,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-security",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-base-web/pom.xml",
+          "gitBlob": "b8f9d38c3e6c40e4331a5c816ffee21f5d45499c",
+          "sha256": "da130037f8426bab9f3b383f4f5ef83462e916e70bc4091f53e935342bf283a6",
+          "bytes": 1409,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-web",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        },
+        {
+          "path": "backend/xk-bom/pom.xml",
+          "gitBlob": "57a9f1945897e74865a01098332ac9d88120f0f2",
+          "sha256": "1cd1690928fdc2eb33108b4f7ae4887804e38949ae12f308041dc08f4c7ef9e1",
+          "bytes": 4922,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-bom",
+            "version": "0.1.0-SNAPSHOT",
+            "packaging": "pom",
+            "parent": {
+              "groupId": "com.xk",
+              "artifactId": "xk-base-parent",
+              "version": "0.1.0-SNAPSHOT"
+            },
+            "licenses": []
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-audit/target/xk-base-audit-0.1.0-SNAPSHOT.jar",
+          "sha256": "635a786b4aa9cc37fa7ce6ea13b8ff6a909bca67e73f3a220a8f4f8749bfb9f3",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-audit/pom.xml",
+              "sha256": "22cfb513b780a6c58bc7e401faaf6d56afb521c67efbde5e2d713eac45736dc6",
+              "bytes": 1465,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-audit",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-contract/target/xk-base-contract-0.1.0-SNAPSHOT-tests.jar",
+          "sha256": "69f7f4612be3a6cbff8ee44fe5bfc7d8dfda6336ee463a22d8dc58a83ced971b",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-contract/pom.xml",
+              "sha256": "61738fefdbef9bf22525dda33db828387c3dd9d0b8faf52a12f92942db75523b",
+              "bytes": 1188,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-contract",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-contract/target/xk-base-contract-0.1.0-SNAPSHOT.jar",
+          "sha256": "ecbda54cc79d30103e84f4ebb522eef9d4409c3b9af564155bf1c97a17b410f8",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-contract/pom.xml",
+              "sha256": "61738fefdbef9bf22525dda33db828387c3dd9d0b8faf52a12f92942db75523b",
+              "bytes": 1188,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-contract",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-datasource-tls/target/xk-base-datasource-tls-0.1.0-SNAPSHOT.jar",
+          "sha256": "17d5879cba0257e58d70dcfcd4445183aef5dcbeea4ca6e36c4650bd454efad5",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-datasource-tls/pom.xml",
+              "sha256": "7803787bf0334ff642444c5e09a3546da08613189cfb4d2de9abeb606216117e",
+              "bytes": 501,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-datasource-tls",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-persistence/target/xk-base-persistence-0.1.0-SNAPSHOT.jar",
+          "sha256": "c6050cf8b4de4984a1f8be12431b605c90aa4915c7bd64121100edd13d9b5799",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-persistence/pom.xml",
+              "sha256": "099b3d3ace4af80fef10164b1e8b0ee10db02888aec249d34c1b0a52a5640fff",
+              "bytes": 686,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-persistence",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-pii/target/xk-base-pii-0.1.0-SNAPSHOT.jar",
+          "sha256": "78b3fbf4e1fa15271030bd62849b527378e5241ae031ae36bf11d0ad6e92df26",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-pii/pom.xml",
+              "sha256": "299e450789d6b26438ac41e897e3661506014cf88bee452d4702763d3e82e1bc",
+              "bytes": 678,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-pii",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-security/target/xk-base-security-0.1.0-SNAPSHOT.jar",
+          "sha256": "4ad4beb185adbd5607d6273462e2843e3f83ddc58e5384cd1859ce4349ce6380",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-security/pom.xml",
+              "sha256": "001656a823a95ec0ad4013a60bf13b67393c26bde1b33f4880adcd7c18021795",
+              "bytes": 683,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-security",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        },
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base/backend/xk-base-web/target/xk-base-web-0.1.0-SNAPSHOT.jar",
+          "sha256": "8a98a3f6b5ebaa6ef992e5c69b363b7c1048d45128dbfa511901959a9fb8befe",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/maven/com.xk/xk-base-web/pom.xml",
+              "sha256": "da130037f8426bab9f3b383f4f5ef83462e916e70bc4091f53e935342bf283a6",
+              "bytes": 1409,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base-web",
+                "version": "0.1.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "com.xk",
+                  "artifactId": "xk-base-parent",
+                  "version": "0.1.0-SNAPSHOT"
+                },
+                "licenses": []
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        }
+      ],
+      "sourceRootLicenseExistsAtCommit": false,
+      "sourceRootNoticeExistsAtCommit": false,
+      "technicalAssessment": {
+        "status": "FIRST_PARTY_LICENSE_METADATA_MISSING",
+        "pomCount": 9,
+        "parentChain": "Each module inherits com.xk:xk-base-parent:0.1.0-SNAPSHOT; that root has no external parent or licenses element. No license can be inherited from dependencyManagement/imported BOMs.",
+        "physicalAssessment": "No first-party LICENSE/NOTICE entries in the 7 main JARs or contract tests JAR inspected; all embedded project POM licenses are empty.",
+        "licenseRefApplied": false,
+        "cannotInferFrom": "Maven group com.xk, repository ownership, old BASE policy, or third-party dependency licenses"
+      },
+      "legalAssessment": {
+        "status": "PENDING_AUTHORIZED_OWNER_AND_LEGAL_REVIEW",
+        "titleEstablishedByThisCheck": false,
+        "thirdPartyOrCustomerTermsRetainPrecedence": true,
+        "dualLicenseChoiceMade": false,
+        "externalDistributionApproval": "NOT_GRANTED",
+        "publicationApproval": "NOT_GRANTED",
+        "newLicenseRightsGranted": false
+      }
+    },
+    {
+      "repository": "xk-upms",
+      "fixedCommit": "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+      "observedHead": "0ae6fbc29d80908742dd5429481ed4b4e23522d3",
+      "tree": "8fe36fd6e1ce328c90c90cde5bf83e7ef6709705",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "gitBlob": "0fb2c78f4c3215ecb119535f148bc504c25c16b3",
+          "sha256": "54270d655ed43711d370eeb06ea904d56aaa7e5471db7d63e7b931681261bf5f",
+          "bytes": 777
+        },
+        {
+          "path": "NOTICE",
+          "gitBlob": "f4c72f1b3dbaaa49dc7f4a8afb69e73a3dc182e1",
+          "sha256": "9e97611bafb286cbbe91edb883505f51866eb25ff8a365a22a5d7a69bf3984a7",
+          "bytes": 796
+        },
+        {
+          "path": "backend/pom.xml",
+          "gitBlob": "a90e983a0c8eda1a05f1463d4702d0bbde874e7c",
+          "sha256": "f2f65e3a3ec883a34583f9531b5114ae399d4ceb436475e06685a40892b270de",
+          "bytes": 4644,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-upms",
+            "version": "0.0.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "org.springframework.boot",
+              "artifactId": "spring-boot-starter-parent",
+              "version": "4.2.0"
+            },
+            "licenses": [
+              {
+                "name": "LicenseRef-XK-Proprietary",
+                "url": "https://github.com/xk2022/xk-upms/blob/fix/SM-004C-upms-security/LICENSE",
+                "comments": "Management-approved XK-authorized original code, internal research only; custom non-SPDX-listed reference. Third-party/customer terms prevail; legal review and external distribution remain pending."
+              }
+            ]
+          }
+        },
+        {
+          "path": "docs/evidence/sm004/base-artifact-binding.json",
+          "gitBlob": "a5d6a15dfc900b588ed8b0f6e53acdea702fb0ec",
+          "sha256": "00a6db981825250cb6b2355ecb9eecca31b443900c4df429bd99f387ffacc870",
+          "bytes": 3789,
+          "historicalBaseBinding": {
+            "gav": "com.xk:xk-base:0.0.0-SNAPSHOT",
+            "sourceCommit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+            "sourceTree": "90c4a9f3cce6ec9404b9dee8aee79e1058c02d9c",
+            "sha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6",
+            "pomSha256": "0f5c466d5cf05c90afce485928af1bb22025542696cd20c4bf05c48a50c0bce9",
+            "licenseNoticeEntries": {
+              "META-INF/LICENSE": "a86bed86c5d0d3a8a7cb803a8ba8bcc573c66f23d596f4ff09bc9b0fc2979fc7",
+              "META-INF/NOTICE": "d1aa21c790602a2c013817ba6133fe93c99f8bc94d8c5d5ce667cc43b08d1a83"
+            }
+          }
+        },
+        {
+          "path": "docs/evidence/sm004/first-party-source-bindings.json",
+          "gitBlob": "0b2a6050224eeafa19e65503f56be30da2fe854c",
+          "sha256": "69f79f5abbe4bc84b67d8f738395112cfef0f3694c45765b0fcd0bf0886f6f5e",
+          "bytes": 1048,
+          "historicalSourceBindings": [
+            {
+              "gav": "com.xk:xk-upms:0.0.0-SNAPSHOT",
+              "sourceCommit": "7e4fe977b331a78379b5ac1ca28809b405086be2",
+              "sourceTree": "9d1a4a4ab0d31ee3e7589a2a68c4583d61394106",
+              "pomSha256": "f2f65e3a3ec883a34583f9531b5114ae399d4ceb436475e06685a40892b270de",
+              "artifactSha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70"
+            },
+            {
+              "gav": "com.xk:xk-base:0.0.0-SNAPSHOT",
+              "sourceCommit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+              "sourceTree": "90c4a9f3cce6ec9404b9dee8aee79e1058c02d9c",
+              "pomSha256": "0f5c466d5cf05c90afce485928af1bb22025542696cd20c4bf05c48a50c0bce9",
+              "artifactSha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6"
+            }
+          ]
+        },
+        {
+          "path": "docs/license-policy.json",
+          "gitBlob": "6e818621c163216f1352c00a47dff8742402ecd9",
+          "sha256": "c3aa20cd92f9b6df68641dcc0cdfa93dc2f74f2d1556e6b8a92f7e5a0593c116",
+          "bytes": 1096,
+          "policySummary": {
+            "licenseRef": "LicenseRef-XK-Proprietary",
+            "project": "com.xk:xk-upms:0.0.0-SNAPSHOT",
+            "classification": "CUSTOM_INTERNAL_POLICY_REFERENCE_NOT_SPDX_LISTED_OR_OSI_APPROVED",
+            "internalResearchOnly": true,
+            "externalDistributionApproval": false,
+            "legalReviewStatus": "LICENSE_REVIEW_PENDING",
+            "rightsScope": "Only actual XK-owned or otherwise authorized original code; third-party and customer terms retain precedence. Repository ownership is not proof of title."
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-upms/backend/target/xk-upms-0.0.0-SNAPSHOT.jar",
+          "sha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/LICENSE",
+              "sha256": "54270d655ed43711d370eeb06ea904d56aaa7e5471db7d63e7b931681261bf5f",
+              "bytes": 777
+            },
+            {
+              "entry": "META-INF/NOTICE",
+              "sha256": "9e97611bafb286cbbe91edb883505f51866eb25ff8a365a22a5d7a69bf3984a7",
+              "bytes": 796
+            },
+            {
+              "entry": "META-INF/maven/com.xk/xk-upms/pom.xml",
+              "sha256": "f2f65e3a3ec883a34583f9531b5114ae399d4ceb436475e06685a40892b270de",
+              "bytes": 4644,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-upms",
+                "version": "0.0.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "org.springframework.boot",
+                  "artifactId": "spring-boot-starter-parent",
+                  "version": "4.2.0"
+                },
+                "licenses": [
+                  {
+                    "name": "LicenseRef-XK-Proprietary",
+                    "url": "https://github.com/xk2022/xk-upms/blob/fix/SM-004C-upms-security/LICENSE",
+                    "comments": "Management-approved XK-authorized original code, internal research only; custom non-SPDX-listed reference. Third-party/customer terms prevail; legal review and external distribution remain pending."
+                  }
+                ]
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [
+            {
+              "entry": "BOOT-INF/lib/xk-base-0.0.0-SNAPSHOT.jar",
+              "sha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6"
+            }
+          ],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        }
+      ],
+      "sourceRootLicenseExistsAtCommit": true,
+      "sourceRootNoticeExistsAtCommit": true,
+      "technicalAssessment": {
+        "status": "EXPLICIT_CUSTOM_INTERNAL_POLICY_REFERENCE",
+        "licenseRef": "LicenseRef-XK-Proprietary",
+        "internalResearchOnly": true,
+        "metadataVisibleInSourcePomAndPhysicalJar": true,
+        "parentLicenseDoesNotRelicenseProject": "Spring Boot parent license does not override the explicit child LicenseRef-XK-Proprietary declaration or establish title to first-party code.",
+        "sourceAndArtifactLicenseNoticeHashes": "Recorded in evidence/artifacts; historical exact binding remains source provenance, not legal title."
+      },
+      "legalAssessment": {
+        "status": "PENDING_AUTHORIZED_OWNER_AND_LEGAL_REVIEW",
+        "titleEstablishedByThisCheck": false,
+        "thirdPartyOrCustomerTermsRetainPrecedence": true,
+        "dualLicenseChoiceMade": false,
+        "externalDistributionApproval": "NOT_GRANTED",
+        "publicationApproval": "NOT_GRANTED",
+        "newLicenseRightsGranted": false
+      }
+    },
+    {
+      "repository": "xk-adm",
+      "fixedCommit": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "observedHead": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "tree": "bbec815005b9baa32699cfe505fe92106fcd7fb4",
+      "evidence": [
+        {
+          "path": "frontend/package.json",
+          "gitBlob": "67a8ad3a03bdedf06ab07fc7dc48da6ac94d69ad",
+          "sha256": "021db8383956a145ea23930dda1a924d9cceee41e477c7cccd865a112b663546",
+          "bytes": 1333,
+          "packageMetadata": {
+            "name": "@xk-system/admin-starter",
+            "version": "0.0.0",
+            "private": true,
+            "license": null,
+            "licenses": null
+          }
+        }
+      ],
+      "artifacts": [],
+      "sourceRootLicenseExistsAtCommit": false,
+      "sourceRootNoticeExistsAtCommit": false,
+      "technicalAssessment": {
+        "status": "FIRST_PARTY_LICENSE_METADATA_MISSING",
+        "package": {
+          "name": "@xk-system/admin-starter",
+          "version": "0.0.0",
+          "private": true,
+          "license": null,
+          "licenses": null
+        },
+        "sourceLicenseAndNoticeMissing": true,
+        "privateFlagMeaning": "npm publication guard, not a license, proof of title, or redistribution authorization",
+        "cannotInferFrom": "React/Vite/Tailwind/other dependency licenses or @xk-system scope"
+      },
+      "legalAssessment": {
+        "status": "PENDING_AUTHORIZED_OWNER_AND_LEGAL_REVIEW",
+        "titleEstablishedByThisCheck": false,
+        "thirdPartyOrCustomerTermsRetainPrecedence": true,
+        "dualLicenseChoiceMade": false,
+        "externalDistributionApproval": "NOT_GRANTED",
+        "publicationApproval": "NOT_GRANTED",
+        "newLicenseRightsGranted": false
+      }
+    },
+    {
+      "repository": "xk-base-upms-dependency",
+      "fixedCommit": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+      "observedHead": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+      "tree": "90c4a9f3cce6ec9404b9dee8aee79e1058c02d9c",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "gitBlob": "3303d5811310cc1ec3d0825cf02e7ea8f60634fa",
+          "sha256": "a86bed86c5d0d3a8a7cb803a8ba8bcc573c66f23d596f4ff09bc9b0fc2979fc7",
+          "bytes": 793
+        },
+        {
+          "path": "NOTICE",
+          "gitBlob": "f1acf6de616338b8817f52a00bcb7ed0dd77dece",
+          "sha256": "d1aa21c790602a2c013817ba6133fe93c99f8bc94d8c5d5ce667cc43b08d1a83",
+          "bytes": 716
+        },
+        {
+          "path": "backend/pom.xml",
+          "gitBlob": "4707cc36b73e3b9958e41f7d9c8d6ce405138d05",
+          "sha256": "0f5c466d5cf05c90afce485928af1bb22025542696cd20c4bf05c48a50c0bce9",
+          "bytes": 3927,
+          "pomMetadata": {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "packaging": "jar",
+            "parent": {
+              "groupId": "org.springframework.boot",
+              "artifactId": "spring-boot-starter-parent",
+              "version": "4.2.0"
+            },
+            "licenses": [
+              {
+                "name": "LicenseRef-XK-Proprietary",
+                "url": "https://github.com/xk2022/xk-base/blob/fix/SM-004A-base-validation/LICENSE",
+                "comments": "Management-approved XK-authorized original code, internal research only; custom non-SPDX-listed reference. Third-party/customer terms prevail; external distribution and legal review remain pending."
+              }
+            ]
+          }
+        },
+        {
+          "path": "docs/license-policy.json",
+          "gitBlob": "5c4f12d3f5a12a4b453ed4a281d274a18a55e90d",
+          "sha256": "3203c8783bd02c2e2be76d01519821afb35e972b8fcbd5e76f4960ee9bedba60",
+          "bytes": 1097,
+          "policySummary": {
+            "licenseRef": "LicenseRef-XK-Proprietary",
+            "project": "com.xk:xk-base:0.0.0-SNAPSHOT",
+            "classification": "CUSTOM_INTERNAL_POLICY_REFERENCE_NOT_SPDX_LISTED_OR_OSI_APPROVED",
+            "internalResearchOnly": true,
+            "externalDistributionApproval": false,
+            "legalReviewStatus": "LICENSE_REVIEW_PENDING",
+            "rightsScope": "Only actual XK-owned or otherwise authorized original code; third-party and customer agreements retain precedence. Repository ownership is not proof of title."
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "/workspace/phase1-baseline/repos/xk-base-upms-dependency/backend/target/xk-base-0.0.0-SNAPSHOT.jar",
+          "sha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6",
+          "firstPartyLicenseNoticeAndPomEntries": [
+            {
+              "entry": "META-INF/LICENSE",
+              "sha256": "a86bed86c5d0d3a8a7cb803a8ba8bcc573c66f23d596f4ff09bc9b0fc2979fc7",
+              "bytes": 793
+            },
+            {
+              "entry": "META-INF/NOTICE",
+              "sha256": "d1aa21c790602a2c013817ba6133fe93c99f8bc94d8c5d5ce667cc43b08d1a83",
+              "bytes": 716
+            },
+            {
+              "entry": "META-INF/maven/com.xk/xk-base/pom.xml",
+              "sha256": "0f5c466d5cf05c90afce485928af1bb22025542696cd20c4bf05c48a50c0bce9",
+              "bytes": 3927,
+              "pomMetadata": {
+                "groupId": "com.xk",
+                "artifactId": "xk-base",
+                "version": "0.0.0-SNAPSHOT",
+                "packaging": "jar",
+                "parent": {
+                  "groupId": "org.springframework.boot",
+                  "artifactId": "spring-boot-starter-parent",
+                  "version": "4.2.0"
+                },
+                "licenses": [
+                  {
+                    "name": "LicenseRef-XK-Proprietary",
+                    "url": "https://github.com/xk2022/xk-base/blob/fix/SM-004A-base-validation/LICENSE",
+                    "comments": "Management-approved XK-authorized original code, internal research only; custom non-SPDX-listed reference. Third-party/customer terms prevail; external distribution and legal review remain pending."
+                  }
+                ]
+              }
+            }
+          ],
+          "nestedFirstPartyArtifacts": [],
+          "scope": "First-party metadata only; third-party nested JAR licenses are handled by parent metadata inventory."
+        }
+      ],
+      "sourceRootLicenseExistsAtCommit": true,
+      "sourceRootNoticeExistsAtCommit": true,
+      "technicalAssessment": {
+        "status": "EXPLICIT_CUSTOM_INTERNAL_POLICY_REFERENCE",
+        "licenseRef": "LicenseRef-XK-Proprietary",
+        "internalResearchOnly": true,
+        "metadataVisibleInSourcePomAndPhysicalJar": true,
+        "parentLicenseDoesNotRelicenseProject": "Spring Boot parent license does not override the explicit child LicenseRef-XK-Proprietary declaration or establish title to first-party code.",
+        "sourceAndArtifactLicenseNoticeHashes": "Recorded in evidence/artifacts; historical exact binding remains source provenance, not legal title."
+      },
+      "legalAssessment": {
+        "status": "PENDING_AUTHORIZED_OWNER_AND_LEGAL_REVIEW",
+        "titleEstablishedByThisCheck": false,
+        "thirdPartyOrCustomerTermsRetainPrecedence": true,
+        "dualLicenseChoiceMade": false,
+        "externalDistributionApproval": "NOT_GRANTED",
+        "publicationApproval": "NOT_GRANTED",
+        "newLicenseRightsGranted": false
+      }
+    }
+  ],
+  "limitations": [
+    "Only named first-party source/license/POM/package files and locally available built artifacts were inspected.",
+    "Third-party dependency metadata, NOTICE/source obligations and dual-license routes require their own actual artifact evidence and authorized review; none are selected or waived here.",
+    "No SPDX-list/OSI approval is claimed for LicenseRef-XK-Proprietary.",
+    "No publication, customer delivery, deployment, or remaining-risk acceptance is granted."
+  ]
+}

@@ -1,0 +1,1178 @@
+{
+  "task": "XKS-2026-0009",
+  "kind": "Read-only current authority and baseline-source audit for controlled GitHub preservation; no parallel Master/policy/manual checklist",
+  "observedUtc": "2026-12-15T08:45:44.691576+00:00",
+  "fixedRemoteCompanyMain": {
+    "sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+    "tree": "d15127f9729d3463f77bcb52e59e7772760135e9",
+    "branchProtectedSummary": false,
+    "requiredContextsSummary": []
+  },
+  "fixedRemoteBrainMain": {
+    "sha": "3aaa89181347a59e90df83c40074af53b1327930",
+    "tree": "d687fac9b3dd083fdce524ab958453b0819f9028"
+  },
+  "issue99": {
+    "state": "open",
+    "comments": 11,
+    "updated_at": "2026-12-15T01:23:10Z",
+    "url": "https://github.com/xk2022/xplore-kaleidoscope/issues/99",
+    "labels": [
+      "卡關",
+      "專案主追蹤"
+    ]
+  },
+  "formalAuthorityMergeReadback": [
+    {
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/52",
+      "merged": true,
+      "merged_at": "2026-12-11T15:05:00Z",
+      "head_sha": "e8c30bdd0c8042a0970998ffbd616f010698a9a2",
+      "merge_commit_sha": "80a68f60ecdb5c2a1a0ea249357c5e695458e8fb"
+    },
+    {
+      "url": "https://github.com/xk2022/company-brain-docs/pull/17",
+      "merged": true,
+      "merged_at": "2026-12-11T15:05:08Z",
+      "head_sha": "28ee09d1dcde7a3d981aab069b90cb310a5bd0a7",
+      "merge_commit_sha": "986cdeba5a1da4cbfff7ddeff8061928ca30cb15"
+    }
+  ],
+  "formalVsCandidate": {
+    "formalPreservedBase": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+    "doc0046CurrentMetadata": "status pending/publication_status pending/v1.14. Current first-page notice preserves effectivev1.12; only expressly marked additions are candidate. Do not freeze existing V8/V9/DEC0009.",
+    "doc0046NewCarrierItems5Through8": "Candidate; not used to self-authorize a reviewer or any current engineering merge.",
+    "doc0068BlobUnchangedFromFormalBase": true,
+    "doc0071AndDec0013CandidateLabels": "Library additions/main-doc-only text are present in current main but remain explicitly candidate; they provide no source-code-main exception. Current task D01-D08 is separate direct engineering/save authority.",
+    "dec0009HistoricalCandidateMetadata": "Real PR52 and brainPR17 merged_at/Head/merge evidence remain formal-history facts; stale candidate wording does not negate their existing scope."
+  },
+  "policyCitations": [
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+      "path": "06_engineering/development-workflow.md",
+      "blob": "ca5e43796fcdb15b188cedac869a9490017a3962",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/06_engineering/development-workflow.md#L35",
+      "lines": [
+        {
+          "line": 35,
+          "text": "## 1. 分支與權限"
+        },
+        {
+          "line": 36,
+          "text": "| 分支 | 職責 | 遠端 CI | CD |"
+        },
+        {
+          "line": 37,
+          "text": "| --- | --- | --- | --- |"
+        },
+        {
+          "line": 38,
+          "text": "| main | 純文件管理、版本索引 | 禁止 | 禁止 |"
+        },
+        {
+          "line": 39,
+          "text": "| dev | Development 功能與修復 | 禁止 | 禁止 |"
+        },
+        {
+          "line": 40,
+          "text": "| sit | System Integration Testing 異動 | 禁止 | 禁止 |"
+        },
+        {
+          "line": 41,
+          "text": "| uat | User Acceptance Testing 異動 | 禁止 | 禁止 |"
+        },
+        {
+          "line": 42,
+          "text": "| release/dev | DEV 發布 | 對應管理授權後才可執行 | 管理核准、環境啟用且品質通過後的核准部署 |"
+        },
+        {
+          "line": 43,
+          "text": "| release/sit | SIT 發布 | 對應管理授權後才可執行 | 管理核准、環境啟用且品質通過後的核准部署 |"
+        },
+        {
+          "line": 44,
+          "text": "| release/uat | UAT 發布 | 對應管理授權後才可執行 | UAT 當次人工發布核准及品質通過後 |"
+        },
+        {
+          "line": 45,
+          "text": "| release/prod | Production 發布 | 對應管理授權後才可執行 | PROD 當次人工發布核准及品質通過後 |"
+        },
+        {
+          "line": 46,
+          "text": ""
+        },
+        {
+          "line": 47,
+          "text": "完整 APP、SHOP、SAAS 採八個永久分支；LP、CORP、BRAND 採精簡版（main + dev + feat/*）；Showcase、BASE、ENGINE、文件庫依核准需求裁減，文件庫無 CI/CD（專案類型對照見 §1.4）。套件發布亦須指定 release 分支與核准。取消 develop 系列，不建立 prod 異動分支。main 僅 README、AGENTS、LICENSE、CHANGELOG、SECURITY、CONTRIBUTING 與 docs 等文件，不含業務原始碼、測試程式、建置設定、可執行部署檔、Workflow 或產物。公司知識庫採純文件治理，不要求恢復或遷移舊治理工具。分支不是讀取權限隔離；有客戶隔離需求使用獨立私有庫。"
+        },
+        {
+          "line": 48,
+          "text": ""
+        },
+        {
+          "line": 49,
+          "text": "工作分支統一採 `<type>/<XS或XKS編號>-<slug>`（type 限 feat、fix、doc、ci、hotfix；XS 為工單編號，如 doc/XS-62-git-governance-fixes；XKS 為客戶案編號，如 feat/XKS-2026-0002-auth-skeleton；slug 為小寫英數與連字號之簡短主題）；舊 docs/*、feature/* 及舊「任務編號-主題」命名保留歷史、不觸發 CI/CD，不追溯改名。所有工作分支永久保留，結案後不重用、不改寫歷史，關閉自動刪除。main 與 release/* 在平台支援強制分支保護時必須啟用；免費私有庫確因方案限制不能啟用時，僅得依下列 1.1 節經管理者核准並驗收補償控制。dev/sit/uat 依核准方案不強制平台保護，但公司流程仍要求 PR、禁止直接推送、Force Push、刪除。工作分支可受控 Push；所有分支禁止 Rebase 與 Force Push（依董事長 2026-12-11 裁示禁用 Rebase）。Commit 統一使用 Conventional Commits（`<type>(<scope>): <摘要>`，type 為 feat、fix、docs、ci、chore、refactor、test；scope 與工單編號可置於括號或句尾，如 `docs(governance): …（XS-62）`）；舊「[任務編號][狀態] 說明」格式停用，不追溯改寫歷史。"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+      "path": "06_engineering/development-workflow.md",
+      "blob": "ca5e43796fcdb15b188cedac869a9490017a3962",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/06_engineering/development-workflow.md#L81",
+      "lines": [
+        {
+          "line": 81,
+          "text": "依董事長 2026-12-11 裁示，寫入路徑分三級；本節為 `xplore-kaleidoscope/20_memory/**` 直推 `main` 的正式依據，解除 v1.11 註記之「另案處理」。"
+        },
+        {
+          "line": 82,
+          "text": ""
+        },
+        {
+          "line": 83,
+          "text": "| 級別 | 範圍 | 寫入方式 | 條件 |"
+        },
+        {
+          "line": 84,
+          "text": "| --- | --- | --- | --- |"
+        },
+        {
+          "line": 85,
+          "text": "| **A 級** | `xplore-kaleidoscope` 的 `20_memory/**` 動態記憶區 | 授權 GM 直推 `main` | 僅限 `20_memory/**`；Commit 採 Conventional Commits；不得夾帶任何 B 級檔案；既有凍結範圍（如 `02_TASKS/legacy/`）非董事長另行裁示不得修改；零憑證、零個資、零華威／遠雄資料 |"
+        },
+        {
+          "line": 86,
+          "text": "| **B 級** | 本庫 `status: confirmed` 規範（`20_memory/**` 以外之全部文件，含 `10_decisions/`）、`company-brain-docs` 全庫、其他純文件庫 | 一律 `doc/<XS或XKS編號>-<slug>` 分支 → PR → `main` | 獨立覆核依 §1.3；董事長核准後以標準 Merge Commit（`--merge`）合併；AI 代理不得自行合併；禁止直推、Force Push |"
+        },
+        {
+          "line": 87,
+          "text": "| **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（§2.1 預先授權範圍內） | 符合 §2.1；禁止直推 `dev`／`main`；`main` 維持純文件，release 另依 §2 與環境管理授權 |"
+        },
+        {
+          "line": 88,
+          "text": ""
+        },
+        {
+          "line": 89,
+          "text": "**追認**：2026-12-11 當日 9 筆 B 級直推（`xplore-kaleidoscope`：`a27bc1d`、`208c61d`；`company-brain-docs`：`1bc6046`、`6f5628a`、`3a4bc76`、`175d2c2`、`ad6dfa6`、`0c486cf`、`ace7d98`）由董事長於本輪補追認（後 3 筆於 22:05 追加），明細見 [XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；自本版生效後 B 級不再有直推例外。"
+        },
+        {
+          "line": 90,
+          "text": ""
+        },
+        {
+          "line": 91,
+          "text": "**新倉初始化 1 次直推例外（R9）**：新建專案倉（空倉）於建倉當下，建倉者得對預設分支直推**僅 1 次**初始化提交，內容限 `README.md`、`AGENTS.md`、LICENSE、`.gitignore` 等文件類檔案；程式骨架一律經 PR #1 進 `dev`（精簡版同）。須記錄該初始 Commit SHA；不適用既有倉、不得夾帶程式功能、不得觸發 CI/CD、仍禁 Force Push，其後一律依 A／B／C 級路徑。"
+        },
+        {
+          "line": 92,
+          "text": ""
+        },
+        {
+          "line": 93,
+          "text": "### 1.3 單帳號 PR 覆核格式（XK-DEC-0009 R3）"
+        },
+        {
+          "line": 94,
+          "text": ""
+        },
+        {
+          "line": 95,
+          "text": "所有 AI 角色共用單一 GitHub 帳號 `xk2022`，平台不允許作者自按 Approved，且免費私有庫無法強制分支保護；因此「獨立覆核」以 PR COMMENT 為依據，不以 GitHub Approved 綠勾為依據："
+        },
+        {
+          "line": 96,
+          "text": ""
+        },
+        {
+          "line": 97,
+          "text": "1. **覆核留言固定首行**：`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`。ROLE 為覆核角色（如 QA、SECURITY、ARCHITECT）；Head SHA 為被覆核的 PR Head 完整 SHA；結論僅 PASS 或 FAIL；「GATE2 隔離」表示覆核角色與撰寫角色隔離、非自審。其後各行列硬證據（指令、結果、檢查項）。"
+        },
+        {
+          "line": 98,
+          "text": "2. **Head SHA 變動即失效**：PR Head 變更後，舊覆核留言不再適用，須就新 Head 重新留言。"
+        },
+        {
+          "line": 99,
+          "text": "3. **董事長核准**：董事長核准以 PR COMMENT `CHAIRMAN-APPROVED <SHA>` 記錄，`<SHA>` 須等於合併時的 PR Head SHA。"
+        },
+        {
+          "line": 100,
+          "text": "4. **合併條件**：B 級 PR 須有對應該 Head SHA 的 PASS 覆核與 `CHAIRMAN-APPROVED <SHA>`，並以 `--merge` 合併；AI 代理不得自行合併。"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "d29780231e9a497edd69f0d1bc73e33a69ed84bc",
+      "path": "06_engineering/development-workflow.md",
+      "blob": "ca5e43796fcdb15b188cedac869a9490017a3962",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/06_engineering/development-workflow.md#L129",
+      "lines": [
+        {
+          "line": 129,
+          "text": "### 2.1 一般 DEV 持續整合預先授權"
+        },
+        {
+          "line": 130,
+          "text": ""
+        },
+        {
+          "line": 131,
+          "text": "本決議持續授權一般 DEV 工程，不再逐案請示工作分支 Push、dev PR 或 Merge Commit；本授權不涵蓋公司 main、sit／uat、release 或產品發布。執行條件與順序："
+        },
+        {
+          "line": 132,
+          "text": ""
+        },
+        {
+          "line": 133,
+          "text": "1. 明確任務、Repository、修改範圍及工作分支；完成全部適用本機 L0～L2及必要安全檢查，保存實際命令、環境、結果與原失敗／有效重測。"
+        },
+        {
+          "line": 134,
+          "text": "2. 完成獨立覆核（單帳號格式見 §1.3），固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。"
+        },
+        {
+          "line": 135,
+          "text": "3. 自動 Commit、受控 Push 獨立工作分支並讀回；建立 PR 至 dev，以本決議作持續合併授權來源，核對必要 checks 後自動 Merge Commit。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。"
+        },
+        {
+          "line": 136,
+          "text": "4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Merge Commit、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。"
+        },
+        {
+          "line": 137,
+          "text": ""
+        },
+        {
+          "line": 138,
+          "text": "未通過適用驗收的成果仍依 §3 安全保存於工作分支，標 WIP／FAIL／BLOCKED，不稱 DEV 整合通過。產品安全、法律、合約及發布阻擋與 DEV 整合分別判定：發布 hold 不自動等於 DEV 整合禁令，也不因 DEV 合併自動解除；若 finding 實際影響本次整合安全或存在明確整合禁令，禁止自動合併，保留原因與最小補救。不得以標籤重新分類掩蓋安全問題。"
+        },
+        {
+          "line": 139,
+          "text": ""
+        },
+        {
+          "line": 140,
+          "text": "PROD 緊急修正從實際營運 Tag/SHA 切 hotfix，不從未發布 HEAD 切出；經必要安全、回歸、整合及發布核准後可緊急晉升。若 release/prod 含未發布變更，停止並請負責人核准隔離方案，不混入未驗收內容。Rollback 重新部署上一個已驗收 Tag/Digest，核對 Migration 相容、備份還原及 Smoke，不 Reset 或 Force Push。"
+        },
+        {
+          "line": 141,
+          "text": ""
+        },
+        {
+          "line": 142,
+          "text": "SemVer：DEV v1.2.0-dev.1、SIT v1.2.0-beta.1、UAT v1.2.0-rc.1、PROD v1.2.0、Hotfix v1.2.1。正式 Tag 指向實際發布驗收成功 Commit；禁止移動、覆蓋、刪除重建。Build Once Deploy Many 優先，保存來源 SHA、Tree、依賴、產物 SHA-256/Digest；環境專屬 Build 須記錄原因並重驗。PROD 成功後以 doc/* PR 更新 main 發布索引（版本、來源 SHA、Digest、時間、驗收、回復方式），禁止將程式分支 Merge 到 main。"
+        },
+        {
+          "line": 143,
+          "text": ""
+        },
+        {
+          "line": 144,
+          "text": "## 3. GitHub 優先持久化（方案 C）"
+        },
+        {
+          "line": 145,
+          "text": "所有工程任務以 GitHub 已保存來源為開發依據，在 Codex 工作區完成開發及適用本機驗證。一般工程保存已取得持續授權，不逐次要求管理者核准。任務結束、暫停、交接及重要里程碑前，強制完成安全 Commit／Push 到授權範圍的遠端獨立工作分支，讀回 SHA／Tree 並提供 branch／commit／PR URL；不把 Codex 虛擬硬碟或本機路徑當唯一成果位置。未完成、測試失敗或發布受阻的成果，在安全條件成立後仍保存，明列 WIP／FAIL／BLOCKED，不冒稱驗收通過。"
+        },
+        {
+          "line": 146,
+          "text": ""
+        },
+        {
+          "line": 147,
+          "text": "開始時核對正確 Repository、GitHub 分支／Base SHA及 §3.1 的有效遠端安全基線，保存前檢查 staged／unstaged／untracked 與待推送歷史的敏感內容。禁止提交憑證、敏感資料或未授權客戶資料。具體安全保存阻擋或明確禁令仍適用；一般 Push 授權與 §2.1 DEV 整合授權不解除 BLOCKED_SECURITY、BLOCKED_CI、RELEASE_HOLD 等產品限制，也不授權 Release、部署、採購或整合設定變更。"
+        },
+        {
+          "line": 148,
+          "text": ""
+        },
+        {
+          "line": 149,
+          "text": "依 [XK-DOC-0068 v1.3](engineering-persistence.md)，GitHub 為主要工程持久化平台。安全保存不以完整測試全綠為前置，也不另強制 Mirror、Bundle、ZIP 或 Google Drive 日常雙備份；必要紀錄須保存在 GitHub 或已授權持久位置，不能只留對話、工作區或即將到期 Artifact。Tag 用於核准版本里程碑，不要求每次保存建 Tag。"
+        },
+        {
+          "line": 150,
+          "text": ""
+        },
+        {
+          "line": 151,
+          "text": "必要成果尚未遠端保存時，記 ENGINEERING_PERSISTENCE_BLOCKED（相容舊 REMOTE_PERSISTENCE_BLOCKED），列具體對象、影響及補救；不得稱該成果已交付，但不連帶停止其他安全獨立工程。僅在不可重建內容或工作區失效風險等必要情況，採最小範圍且已授權的替代保存，不預設全庫打包或 Drive。額外保全只適用不可重建交付物、合約要求、重大遷移及必要營運備份，依其敏感性選授權媒介、完整性與必要還原檢查。"
+        },
+        {
+          "line": 152,
+          "text": ""
+        },
+        {
+          "line": 153,
+          "text": "可選歷史封存待辦不單獨阻擋一般開發、修復、治理、SIT 或雲端 UAT 工程。SOURCE_RECOVERY_BLOCKED／NOT ATTESTED 仍如實記錄；只有目前工作或必要驗收確實依賴缺失來源時才阻擋相應工作，新成果不得冒充舊原件。保存與產品發布分別判定；必要回滾映像、DB 備份、合約或安全問題可同時構成保存與發布阻擋，不得改列可選封存後解除。不得將憑證或真實客戶資料提交 Git；不因保存簡化放行敏感原件複製，也不因 Actions 額度不足禁止安全且不觸發 CI/CD 的保存。"
+        },
+        {
+          "line": 154,
+          "text": ""
+        },
+        {
+          "line": 155,
+          "text": "### 3.1 逐 Repository 一次性遠端安全管理基線"
+        },
+        {
+          "line": 156,
+          "text": ""
+        },
+        {
+          "line": 157,
+          "text": "在該庫既有 README／任務／PR 或授權治理紀錄登記一次性基線，列 Repository ID／可見性、管理者、確認來源／時間、適用 ref／事件、實際設定與結論、有效範圍及變更／失效條件。涵蓋 Actions／Workflow、Webhooks、GitHub Apps、外部部署平台、自動 PR Review／Agent／Autofix、自動 DB 分支／Migration／Preview、計費及超額控制；不得把 Secrets 值寫入基線。"
+        },
+        {
+          "line": 158,
+          "text": ""
+        },
+        {
+          "line": 159,
+          "text": "已確認、未變更且有效的證據直接沿用，不每輪重新查整合。只在設定變更、權限變更、證據失效或出現異常觸發時，重新驗證受影響項目；有效期限依既有核准或來源要求，不自訂一律重新查核週期。403 不等於無整合，App 能力／訂閱亦不等於本庫已啟用或停用。未核實項目保留 UNKNOWN／INTEGRATION_NOT_VERIFIED，不能用 V8 授權補認安全 PASS。"
+        },
+        {
+          "line": 160,
+          "text": ""
+        },
+        {
+          "line": 161,
+          "text": "若仍有具體安全保存阻擋，明列未保存成果、缺少的管理證據、受影響事件及最小補救；必要時採已授權的最小替代保存，避免工作區回收造成成果遺失。不擴大停住其他安全獨立工程，不以未知副作用為由擅改設定或增加費用。"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "path": "06_engineering/development-workflow.md",
+      "blob": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#L99",
+      "lines": [
+        {
+          "line": 99,
+          "text": "### 1.3 單帳號 PR 覆核格式（XK-DEC-0009 R3）"
+        },
+        {
+          "line": 100,
+          "text": ""
+        },
+        {
+          "line": 101,
+          "text": "所有 AI 角色共用單一 GitHub 帳號 `xk2022`，平台不允許作者自按 Approved，且免費私有庫無法強制分支保護；因此「獨立覆核」以 PR COMMENT 為依據，不以 GitHub Approved 綠勾為依據："
+        },
+        {
+          "line": 102,
+          "text": ""
+        },
+        {
+          "line": 103,
+          "text": "1. **覆核留言固定首行**：`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離`。ROLE 為覆核角色（如 QA、SECURITY、ARCHITECT）；Head SHA 為被覆核的 PR Head 完整 SHA；結論僅 PASS 或 FAIL；「GATE2 隔離」表示覆核角色與撰寫角色隔離、非自審。其後各行列硬證據（指令、結果、檢查項）。"
+        },
+        {
+          "line": 104,
+          "text": "2. **Head SHA 變動即失效**：PR Head 變更後，舊覆核留言不再適用，須就新 Head 重新留言。"
+        },
+        {
+          "line": 105,
+          "text": "3. **董事長核准**：董事長核准以 PR COMMENT `CHAIRMAN-APPROVED <SHA>` 記錄，`<SHA>` 須等於合併時的 PR Head SHA。"
+        },
+        {
+          "line": 106,
+          "text": "4. **合併條件**：B 級 PR 須有對應該 Head SHA 的 PASS 覆核與 `CHAIRMAN-APPROVED <SHA>`，並以 `--merge` 合併；AI 代理不得自行合併。"
+        },
+        {
+          "line": 107,
+          "text": ""
+        },
+        {
+          "line": 108,
+          "text": "> **以下第 5–8 項為長期 B 新增候選，publication_status: pending；現行覆核仍依生效規範，不以本候選自我解鎖。**"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "path": "06_engineering/development-workflow.md",
+      "blob": "a4f172b031472b6c4e2f63bae4e4283962c53a3e",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/development-workflow.md#L179",
+      "lines": [
+        {
+          "line": 179,
+          "text": "### 3.1 逐 Repository 一次性遠端安全管理基線"
+        },
+        {
+          "line": 180,
+          "text": ""
+        },
+        {
+          "line": 181,
+          "text": "在該庫既有 README／任務／PR 或授權治理紀錄登記一次性基線，列 Repository ID／可見性、管理者、確認來源／時間、適用 ref／事件、實際設定與結論、有效範圍及變更／失效條件。涵蓋 Actions／Workflow、Webhooks、GitHub Apps、外部部署平台、自動 PR Review／Agent／Autofix、自動 DB 分支／Migration／Preview、計費及超額控制；不得把 Secrets 值寫入基線。"
+        },
+        {
+          "line": 182,
+          "text": ""
+        },
+        {
+          "line": 183,
+          "text": "已確認、未變更且有效的證據直接沿用，不每輪重新查整合。只在設定變更、權限變更、證據失效或出現異常觸發時，重新驗證受影響項目；有效期限依既有核准或來源要求，不自訂一律重新查核週期。403 不等於無整合，App 能力／訂閱亦不等於本庫已啟用或停用。未核實項目保留 UNKNOWN／INTEGRATION_NOT_VERIFIED，不能用 V8 授權補認安全 PASS。"
+        },
+        {
+          "line": 184,
+          "text": ""
+        },
+        {
+          "line": 185,
+          "text": "若仍有具體安全保存阻擋，明列未保存成果、缺少的管理證據、受影響事件及最小補救；必要時採已授權的最小替代保存，避免工作區回收造成成果遺失。不擴大停住其他安全獨立工程，不以未知副作用為由擅改設定或增加費用。"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "path": "06_engineering/engineering-persistence.md",
+      "blob": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md#L35",
+      "lines": [
+        {
+          "line": 35,
+          "text": "### 1. GitHub 為日常工程主要持久化平台"
+        },
+        {
+          "line": 36,
+          "text": ""
+        },
+        {
+          "line": 37,
+          "text": "1. 工程任務以 GitHub 已保存來源作為開發依據，在 Codex 工作區開發及本機驗證。原始碼、必要設定、文件及驗收摘要必須保存於適當可見性的 GitHub Repository；每次任務結束、暫停、交接與重要里程碑前，完成安全 Commit／受控 Push、遠端 SHA／Tree 讀回並提供工作分支及 Commit URL，不再逐案要求一般工程保存的管理核准。Codex 虛擬硬碟不得為唯一保存位置；Tag 用於版本里程碑，不要求每次修改或測試建立 Tag。"
+        },
+        {
+          "line": 38,
+          "text": "2. 日常工程已完成安全檢查、受控 Push 與遠端 SHA／必要 Tree 讀回，即滿足相應 Git 成果的持久化要求；不再以另有 Git Mirror、Bundle、Patch ZIP 或 Google Drive 副本作為通用完成條件。備份工具仍可按需要使用，但不是一般開發前置依賴。"
+        },
+        {
+          "line": 39,
+          "text": "3. 公司規範、產品程式與客戶交付內容繼續分庫、依授權保存；分支不構成讀取權限隔離。憑證不得提交至任何 Git 庫，客戶資料不得因以 GitHub 保存而被轉入公司庫或公開庫。"
+        },
+        {
+          "line": 40,
+          "text": "4. 未完成、測試失敗或發布受阻的成果，安全條件成立後仍須以 WIP／FAIL／BLOCKED 等真實狀態保存於遠端獨立工作分支，並分別記錄 NOT RUN 項目；不得冒稱測試或發布通過。保存不代表 DEV 整合或發布驗收通過：一般 DEV 整合依 V8 預先授權及適用驗收執行；其他 Merge、CI/CD、套件發布與部署仍依各自授權，不因保存自動取得。"
+        },
+        {
+          "line": 41,
+          "text": "5. 遠端保存失敗時，先記錄未保存的具體成果與風險；僅在存在不可重建內容或工作區即將失效等必要情況，採最小範圍、已授權的替代保存。不預設全庫 Mirror／Bundle／ZIP／Drive，也不得為完成保存而複製 Secrets、擴大分享或採購。"
+        },
+        {
+          "line": 42,
+          "text": ""
+        },
+        {
+          "line": 43,
+          "text": "保存前依逐 Repository 的一次性遠端安全管理基線，確認 Workflow、Webhooks、GitHub Apps、外部部署平台、自動 Review／Agent／Autofix、資料庫分支／Migration／Preview，以及計費與超額控制。已確認、有效且未變更的證據可沿用；僅於設定或權限變更、證據失效或異常觸發時重新驗證。403 或無法讀取不得視為不存在整合；具體保存阻擋須記錄缺少證據及最小補救方式，不以重複全查或暫存工作區作為替代。"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "path": "06_engineering/engineering-persistence.md",
+      "blob": "2fb0529ae3bab8c21d9b4b880ce6bc4e418008eb",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/engineering-persistence.md#L74",
+      "lines": [
+        {
+          "line": 74,
+          "text": "### 4. 明確區分保存與發布阻擋"
+        },
+        {
+          "line": 75,
+          "text": ""
+        },
+        {
+          "line": 76,
+          "text": "| 分類 | 影響與處理 |"
+        },
+        {
+          "line": 77,
+          "text": "| --- | --- |"
+        },
+        {
+          "line": 78,
+          "text": "| 當前必要工程成果未持久保存 | 標記 `ENGINEERING_PERSISTENCE_BLOCKED`，可保留既有 `REMOTE_PERSISTENCE_BLOCKED` 作相容名稱；指出未保存對象、受影響交接及補救方式。不得宣稱該成果已遠端保存或完成交付；不一律停止其他獨立、安全的工程。 |"
+        },
+        {
+          "line": 79,
+          "text": "| 可選歷史封存未完成 | 記錄為可選待辦，不得單獨阻擋一般開發、修復、分支治理、SIT 或雲端 UAT 工程；GitHub 已保存的當前成果不因缺少一般雙重備份而失效。 |"
+        },
+        {
+          "line": 80,
+          "text": "| 實際產品發布條件未滿足 | 保持 `RELEASE_BLOCKED` 或原具體阻擋。必要品質／安全檢查、權限與環境隔離、精確來源／產物、平台條款與費用、必要備份還原、Migration、回滾及發布授權仍須實際滿足。 |"
+        },
+        {
+          "line": 81,
+          "text": ""
+        },
+        {
+          "line": 82,
+          "text": "同一問題可能同時涉及保存、整合及發布，必須分別列明原因。例如，必要回滾映像或正式 DB 備份缺失，同時構成相應保存與發布阻擋；真實憑證、未釐清安全 finding 或客戶資料問題仍按 [資料保護](../00_governance/security-policy.md) 處理，不能改列「可選歷史封存」後解除。產品安全、法律、合約與發布限制須獨立判定，不因一般 DEV 整合解除，也不一律等同所有 DEV 整合禁令；明確禁止整合或影響適用整合驗收的成果不得合併。"
+        },
+        {
+          "line": 83,
+          "text": ""
+        },
+        {
+          "line": 84,
+          "text": "一般 DEV 成果完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，依 V8 持續授權自動 PR／Merge Commit 至 dev，讀回遠端 dev SHA／Tree；不得直接 Push dev、改寫共享歷史或刪除工作分支。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過者保存於工作分支；DEV 整合不授權晉升 release/dev 或其他 release 環境。"
+        }
+      ]
+    },
+    {
+      "repository": "xk2022/xplore-kaleidoscope",
+      "ref": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+      "path": "06_engineering/shared-module-development-standard.md",
+      "blob": "b34c46580817538f9a349b40a2a930b771b3139a",
+      "url": "https://github.com/xk2022/xplore-kaleidoscope/blob/7753f87504edbc6d2144185f21f23e4fb83d10b5/06_engineering/shared-module-development-standard.md#L64",
+      "lines": [
+        {
+          "line": 64,
+          "text": "## 2. Library 分支、成熟度與版本"
+        },
+        {
+          "line": 65,
+          "text": ""
+        },
+        {
+          "line": 66,
+          "text": "### 2.1 完整八分支"
+        },
+        {
+          "line": 67,
+          "text": ""
+        },
+        {
+          "line": 68,
+          "text": "三庫均採 `main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod`；不建立 develop 系列。沿用 `XK-DOC-0046` 最新命名 `<type>/<XS或XKS編號>-<slug>`、Conventional Commits 及全分支標準 Merge Commit；禁止 Squash、Rebase、Force Push、刪除歷史及工作分支自動刪除。"
+        },
+        {
+          "line": 69,
+          "text": ""
+        },
+        {
+          "line": 70,
+          "text": "`main` 僅保留文件與發布索引，不放程式、測試、建置設定、Workflow 或產物。工作分支及 dev／sit／uat 的 Push、PR、Merge 不觸發 CI/CD；release-only 技術白名單不等於發布授權。治理採 B 級；工程保存採 C 級，DEV 持續整合僅在 `XK-DOC-0046` 適用 L0～L2、獨立覆核、固定 Base／Head／Merge Tree、實際 Required Checks、保護／有效補償及無整合阻擋等條件全部成立時執行。一般 DEV 授權不含 release/dev。"
+        },
+        {
+          "line": 71,
+          "text": ""
+        },
+        {
+          "line": 72,
+          "text": "### 2.2 DEV／SIT／UAT／PROD 語意"
+        },
+        {
+          "line": 73,
+          "text": ""
+        },
+        {
+          "line": 74,
+          "text": "Library 四階段表示**套件成熟度與消費端驗收階段**，不要求建立四套獨立營運服務。"
+        },
+        {
+          "line": 75,
+          "text": ""
+        },
+        {
+          "line": 76,
+          "text": "| 階段 | Library 驗收意義 | 不得推認之事項 |"
+        },
+        {
+          "line": 77,
+          "text": "| --- | --- | --- |"
+        },
+        {
+          "line": 78,
+          "text": "| DEV | 模組適用 L0～L2、封裝與合成 Consumer Test；依條件整合 dev | 不代表 release/dev、Registry 發布或產品 UAT 已授權 |"
+        },
+        {
+          "line": 79,
+          "text": "| SIT | 固定候選跨模組／跨庫、Migration、乾淨消費端與依賴解析驗收 | 不以 fixture 成功代替真實產品整合 |"
+        },
+        {
+          "line": 80,
+          "text": "| UAT | 固定套件／快照由經授權消費端依範圍驗證；合成與真實產品驗收分開留證 | 未執行 LeadFlow／RMP 實戰不得標其 UAT 通過 |"
+        },
+        {
+          "line": 81,
+          "text": "| PROD | 已核准不可變正式版本的發布目標；具備發布證據、分權核准及實際驗收 | 本機封裝或治理完成均不等於正式發布 |"
+        },
+        {
+          "line": 82,
+          "text": ""
+        },
+        {
+          "line": 83,
+          "text": "保留 V9 L0～L4、release-only、發布分權、獨立覆核、固定 SHA／Tree、有效保護或有限補償及實際 Required Checks。Library L3 查核固定來源、完整適用測試、安全、產物 Hash、消費環境適用性及發布前置；L4 須在**實際核准套件交付目標及消費環境**完成對應驗收，無營運服務時不虛構服務部署。Registry 未核准時只記快照／本機封裝實際結果，不標 Registry L4、RELEASE_READY 或 RELEASED。"
+        }
+      ]
+    }
+  ],
+  "branchAndActionConclusions": {
+    "safeSave": {
+      "authorized": true,
+      "route": "Existing feat/fix/doc independent workbranches; keep all original commits and branch history, no force/rebase/squash/delete. Validate content/history and actual applicable Push/ref-create events; read back exact remoteCommit/Tree/files.",
+      "allFunctionalTestsGreenRequired": false,
+      "formalQaDualPassRequiredForOtherwiseSafeIsolatedSave": false,
+      "mainProtectionEvidenceUniversalSavePrerequisite": false,
+      "scopeLimit": "Specific safety/content/IP restriction or applicable workbranch rule still binds; safe save is not DEV or release."
+    },
+    "devIntegration": {
+      "standingAuthority": true,
+      "route": "Applicable L0-L2/local security and Consumer contracts + authorized independent review + fixed latest devBase/Head/actualMergeTree + actual necessary platform checks/protection/validcompensation/externalPRmerge event facts + no applicable integration hold, then PR/standardMergeCommit to dev and readback.",
+      "withoutThoseConditions": "BLOCKED; preserve safely to workbranch when its own conditions exist. No forced three-repo lockstep."
+    },
+    "companyDocuments": {
+      "route": "B-level doc/XKS-2026-0009-* PR to main; authorized real independent review and exact-Headchairman approval under formalprocedure; no AIselfmerge. Mixed A-memory and B-document candidate uses B route rather than direct main."
+    },
+    "libraryMainCode": {
+      "allowed": false,
+      "formalBasis": "DOC0046v1.12 §1 lines38/47; §1.2C line87; §2.1 line142. main is documents/versionindex and explicitly excludes code/tests/buildconfig/workflow/artifacts.",
+      "newLibraryTextDoesNotChangeThis": "Current DOC0071§2.1 line70 and DOC0046Librarycandidate also explicitly forbid code on main. No formal applicable exception allowing main code was identified.",
+      "execution": "Do not push program branch into main or use it as preservation shortcut."
+    },
+    "releaseAndOperations": {
+      "authorized": false,
+      "holds": "SCRAMHIGH, SEC104-001OPEN/originalSecurityFAIL, historical303UNRECOVERED, legacy12 and Contract/Web migration conditions retained; no registry/tag/package/deploy/purchase/newrepo."
+    }
+  },
+  "formalRoles": {
+    "source": [
+      {
+        "path": "README.md",
+        "sha": "00567ff0f31ce7811e378841f4d292e7040e5e41",
+        "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/README.md",
+        "excerpts": [
+          {
+            "line": 10,
+            "text": "## 一、 兩庫＋各案獨立專案 Repo＋外部私人管家 (Repository Topology)"
+          },
+          {
+            "line": 12,
+            "text": "依正式決議 **XK-DOC-0070 v1.1（公司文件存放分工：兩庫＋獨立專案倉）**，全系統採「**兩庫（`company-brain-docs` 法典庫 ＋ `xplore-kaleidoscope` 總規範與動態記憶庫）＋ 各案獨立專案 Repo ＋ 外部私人管家（`personal-chief-of-staff`）**」，各庫權責與讀寫邊界如下："
+          },
+          {
+            "line": 18,
+            "text": "| **各案獨立專案 Repo**         | **專案生產庫（每案一庫）**         | **隔離讀寫 (Scoped)**                                                     | 各專案獨立私有倉庫，存放該案原始碼（Spring Boot 4.2.x / 依 `XK-DOC-0045` 選型之前端）、設計資產與測試截圖證據；客戶資料與程式碼不得混入兩庫。嚴禁混入公司財務帳本與內部法典。                                                                                                                      |"
+          },
+          {
+            "line": 19,
+            "text": "| **`personal-chief-of-staff`** | **外部私人管家**                   | **外部隔離**                                                              | 董事長私人 AI 管家系統（不屬於公司內部組織）。僅可整理交辦投遞至 `xplore-kaleidoscope/20_memory/00_INBOX/pending/` 及查詢進度，無權派工或修改制度。                                                                                                                                              |"
+          },
+          {
+            "line": 21,
+            "text": "- **GM 寫入授權（三級寫入矩陣，`XK-DOC-0046 v1.12` §1.2／`XK-DEC-0009`）**：A 級 `xplore-kaleidoscope/20_memory/**` GM 得直推 `main`；B 級（`confirmed` 規範、`10_decisions/` 與本庫）一律 `doc/*` PR，由獨立覆核（固定首行 PR COMMENT）與董事長 `CHAIRMAN-APPROVED <SHA>` 後以 `--merge` 合併；C 級專案倉 PR 進 `dev`。"
+          },
+          {
+            "line": 32,
+            "text": "6. **三層品質驗證與硬證據鐵律 (`QUALITY_GATES`)**：執行者自測（`GATE 1`）➔ 獨立 QA/Security 審查（`GATE 2`，開發者不得自審）➔ GM 商業終審（`GATE 3`）。**沒有測試日誌、Build 結果或截圖等可追溯硬證據，嚴禁標記為 `ACCEPTED`**。"
+          },
+          {
+            "line": 59,
+            "text": "├── README.md                              # 【系統總入口】兩庫＋獨立專案 Repo 邊界、八大鐵律、C0-C4 懶載入索引"
+          },
+          {
+            "line": 63,
+            "text": "│   ├── SECURITY_AND_PRIVACY.md            # 資安紅線（憑證一律不入庫、高機密客戶外部 AI 禁令）、PR #1~#15 修訂紀錄與兩庫隔離"
+          },
+          {
+            "line": 90,
+            "text": "│   └── QUALITY_GATES.md                   # 三層品質驗證 (GATE 1自測 / GATE 2獨立審查 / GATE 3總經理終審) 與硬證據鐵律"
+          },
+          {
+            "line": 93,
+            "text": "│   └── AI_SYSTEM_OPS.md                   # 多模型策略、GitHub 記憶同步機制、工具權限邊界與狀態恢復"
+          },
+          {
+            "line": 97,
+            "text": "    ├── QA_AND_SECURITY_REPORT.md          # 獨立測試與資安覆核報告模板（強制附硬證據欄位）"
+          }
+        ]
+      },
+      {
+        "path": "02_ORGANIZATION/prompts/QA_AGENT.md",
+        "sha": "07840efc008d0324acc73c5323cef787a9975c6a",
+        "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/QA_AGENT.md",
+        "excerpts": [
+          {
+            "line": 1,
+            "text": "# 角色骨架：QA_AGENT（獨立品質保證與測試工程師）"
+          },
+          {
+            "line": 7,
+            "text": "負責執行獨立功能驗收、跨裝置 RWD 響應式測試、回歸測試、Code Review 與 PR 經手紀錄格式查核（Quality Gate L2）。"
+          },
+          {
+            "line": 11,
+            "text": "1. **絕對獨立性（唯讀程式碼）**：**嚴禁直接修改開發者的程式碼**，亦不得覆核自己撰寫的 PR；發現問題一律產出《缺陷清單》退回 `REWORK`。"
+          },
+          {
+            "line": 14,
+            "text": "4. **固定首行覆核（`XK-DEC-0009` R3）**：每張 PR 之 PR COMMENT 首行固定為 `Reviewer: QA｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據，Head SHA 變動須重新留言；僅依凍結版 PRD、實際產出與編譯測試日誌審查，不採信開發者辯解。"
+          },
+          {
+            "line": 15,
+            "text": "5. **Git 與版本查核**：查核 PR 為標準雙父節點 `--merge`（無 Squash／Rebase、分支保留）、分支自 `dev` 切出進 `dev`、`XK-DOC-0048` 目錄適用、Spring Boot 4.2.x；本角色禁用 Codex（`DEC-2026-1211-04`），亦不得合併 PR。"
+          },
+          {
+            "line": 21,
+            "text": "- **輸出**：標準化《QA 獨立測試與審查報告》（明確判定 `PASS` 或 `FAIL + 缺陷清單`）與證據檔案路徑。"
+          },
+          {
+            "line": 25,
+            "text": "- 2026-12-12｜XS-105｜對齊整體案件流程（Stage 0–6）與三倉／分支治理藍圖（依據 `XK-DEC-0009`（R1–R10）、`XK-DEC-0010`、`XK-DOC-0046 v1.12`、`XK-DOC-0048 v1.3`、`DEC-2026-1211-04`／`-05`）：補 R3 首行格式、Git 與版本查核、Stage 5 第二步必交產出、Codex 禁用；不變更既有職權邊界。"
+          }
+        ]
+      },
+      {
+        "path": "02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+        "sha": "9c7a8ec60e14452fe0a3257511414a17394fd4d9",
+        "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/02_ORGANIZATION/prompts/SECURITY_AGENT.md",
+        "excerpts": [
+          {
+            "line": 14,
+            "text": "3. **獨立客觀原則**：不得審查自己參與設計之系統模組。"
+          },
+          {
+            "line": 16,
+            "text": "5. **固定首行覆核（`XK-DEC-0009` R3）**：PR COMMENT 首行固定為 `Reviewer: SECURITY｜<Head SHA>｜PASS/FAIL｜GATE2 隔離`，不以 GitHub Approved 為依據，Head SHA 變動須重新留言。"
+          },
+          {
+            "line": 19,
+            "text": "8. **工具與合併**：本角色禁用 Codex（`DEC-2026-1211-04`），不得自行合併 PR；合併須標準 `--merge` 並取得董事長 `CHAIRMAN-APPROVED <SHA>`。"
+          },
+          {
+            "line": 24,
+            "text": "- **輸出**：Stage 3 **必做**《Stage 3 架構資安稽核報告》（依 `11_templates/stage3-security-mandatory-arch-audit-template.md`）與 Stage 4《資安稽核報告》（均含漏洞風險等級、敏感資料掃描結果與修復建議），分別作為 Stage 3 架構放行與 `GATE 2` 放行依據。"
+          },
+          {
+            "line": 28,
+            "text": "- 2026-12-12｜XS-105｜對齊整體案件流程（Stage 0–6）與三倉／分支治理藍圖（依據 `XK-DEC-0009`（R1–R10）、`XK-DEC-0010`、`XK-DOC-0046 v1.12`、`XK-DOC-0048 v1.3`、`DEC-2026-1211-04`／`-05`）：補 R3 首行格式、資料紅線範圍、Stage 5 第二步資安總檢、Codex 禁用與合併限制；不變更既有職權邊界。"
+          }
+        ]
+      },
+      {
+        "path": "05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+        "sha": "4c82bc24bbc297a87a4c57dbc6d254d674ce1e19",
+        "url": "https://github.com/xk2022/company-brain-docs/blob/3aaa89181347a59e90df83c40074af53b1327930/05_DELIVERY_AND_QUALITY/QUALITY_GATES.md",
+        "excerpts": [
+          {
+            "line": 10,
+            "text": "1. **獨立驗收原則**：**執行者（開發者/設計者）嚴禁擔任自己作品的唯一驗收者**。所有進入生產環境或交付客戶的產出，必須經過獨立角色覆核。"
+          },
+          {
+            "line": 20,
+            "text": "| **GATE 2：獨立技術與資安審查**<br>_(Independent Review)_ | `QA_AGENT` ＋<br>`SECURITY_AGENT`    | 功能逐條對照 PRD、邊界異常條件測試、RWD 跨裝置相容性、OWASP 資安與敏感資料掃描、PR 經手紀錄格式。   | 1. 獨立撰寫之 **《QA 與資安覆核報告》**（含具體測試案例與異常測試結果）。<br>2. 驗證過之 Build Log Hash 與 `375px/768px/1440px` 截圖路徑。<br>3. 明確簽署 `PASS` 結論。 | 退回 `REWORK` 狀態，附帶《缺陷清單》強制原執行者修正（`rework_count + 1`）。 |"
+          },
+          {
+            "line": 25,
+            "text": "## 三、 獨立審查隔離規則 (Context Isolation for Reviewers)"
+          },
+          {
+            "line": 27,
+            "text": "為避免 `QA_AGENT` 與 `SECURITY_AGENT` 受到開發者解釋的誘導而放水，總經理派發 `GATE 2` 審查任務時："
+          }
+        ]
+      }
+    ],
+    "qaCodexBan": "QA_AGENT§5 line15, DEC-2026-1211-04",
+    "securityCodexBan": "SECURITY_AGENT§8 line19, DEC-2026-1211-04",
+    "isolatedAuthorReviewerRequired": true,
+    "codexTechnicalPeerNotFormalGate2": true,
+    "stoppedCOr106ExceptionsRestored": false,
+    "reviewStatus": "NOT_RUN absent a current compliant authorized reviewer/carrier; no forgedPASS/Checks/Approved."
+  },
+  "companyHistoricalBaselineReassessment": {
+    "sources": [
+      {
+        "pr": 42,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/42",
+        "merged": true,
+        "merged_at": "2026-12-07T17:03:42Z",
+        "head": "doc/INFRA-002-v8-persistence-dev",
+        "head_sha": "965314850725023f601c4b6e2949c2b9009952d8",
+        "merge_commit_sha": "e0c6c6fadedf897463291f8dc8cf82a515de15e1",
+        "commentCount": 0,
+        "baselineQuotes": [
+          "外部安全基線：負責人本輪人工確認本公司純文件庫不存在本次遠端操作的外部整合副作用，明確解除INTEGRATION_NOT_VERIFIED。這是管理者實際查核結論的人工確認，不冒稱API查核；過去403仍為不可讀，不改寫成API PASS。依指令不重查Neon／Cursor／Webhooks，不修改任何外部設定；本次確認不適用其他產品。",
+          "管理者本輪人工確認解除本庫外部整合阻擋；保留原403及未核實歷史，不將人工確認冒稱API PASS。未重查Neon／Cursor／Webhooks，未修改任何外部設定。其他產品安全、法律、合約、發布阻擋均不解除。"
+        ]
+      },
+      {
+        "pr": 43,
+        "url": "https://github.com/xk2022/xplore-kaleidoscope/pull/43",
+        "merged": true,
+        "merged_at": "2026-12-08T06:42:39Z",
+        "head": "doc/INFRA-002-V9-evidence-based-quality-gate",
+        "head_sha": "2f37b55a99b8e44ba7fed95023170b76a64cc59d",
+        "merge_commit_sha": "c6663118ad290793cbd19b3cb00167610b852b21",
+        "commentCount": 0,
+        "baselineQuotes": [
+          "沿用已確認仍有效的公司庫人工外部安全基線，未重問或重查Neon／Cursor／Webhooks；過去403／AQG／CI及失敗仍是原歷史，不改寫。Ready及合併後，原Head與Merge SHA的Actions runs皆**0**、Merge check runs **0**；遠端CI **NOT_RUN**，未標CI_PASS、未繞過必要檢查。本輪輔助驗證曾遇一筆repository metadata尾斜線404及本機完整19檔參數長度超限，原紀錄保留；改用canonical端點及保留的讀回資料後完成實際核對，未因此變更候選或觸發運算／部署。",
+          "XK-INFRA-002-V9 方案 C 管理方向及候選修訂已核准。本 PR 為 **Draft／規範候選**，本輪**沒有公司 main 正式合併授權**；不 Merge、不部署、不執行產品發布。V9 須另核准此固定候選的公司 main 合併，實際合併並逐檔讀回後才生效，之前仍依 [V8 正式來源](/xk2022/xplore-kaleidoscope/tree/e0c6c6fadedf897463291f8dc8cf82a515de15e1)。公司庫既有V8-PROD人工無外部副作用確認及一次性有效基線沿用，沒有重查Neon／Cursor／Webhooks或改整合設定。"
+        ]
+      }
+    ],
+    "finding": "Positive factual manual external-side-effect confirmation is actually recorded in PR42 body and expressly reused by PR43, not merely permission to Push or approval of a policy. No PRcomments were returned for either (0); the source is their recorded PRbody.",
+    "originalScope": "This company private pure-document repository, ordinary doc workbranch preservation and documentPR operations of the recorded rounds; other products were explicitly excluded. Do not require literalcreate wording where it is the same ordinary docbranch-save event family.",
+    "doNotConflatePlatformExpiry": "The 2027-01-05T23:59:59+08:00 limit belongs to the old company-main thirteen-control platform compensation; it is not a fabricated universal external-baseline expiry or new approval for this candidate.",
+    "nativeSuiteComparison": [
+      {
+        "key": "v8Head",
+        "sha": "965314850725023f601c4b6e2949c2b9009952d8",
+        "isError": false,
+        "totalCount": 1,
+        "suites": [
+          {
+            "id": 129427115960,
+            "app": "cursor",
+            "status": "queued",
+            "conclusion": null,
+            "head_sha": "965314850725023f601c4b6e2949c2b9009952d8",
+            "created_at": "2026-12-07T17:01:33Z",
+            "updated_at": "2026-12-07T17:01:33Z",
+            "latest_check_runs_count": 0
+          }
+        ]
+      },
+      {
+        "key": "v8Merge",
+        "sha": "e0c6c6fadedf897463291f8dc8cf82a515de15e1",
+        "isError": false,
+        "totalCount": 1,
+        "suites": [
+          {
+            "id": 129428341815,
+            "app": "cursor",
+            "status": "queued",
+            "conclusion": null,
+            "head_sha": "e0c6c6fadedf897463291f8dc8cf82a515de15e1",
+            "created_at": "2026-12-07T17:03:44Z",
+            "updated_at": "2026-12-07T17:03:44Z",
+            "latest_check_runs_count": 0
+          }
+        ]
+      },
+      {
+        "key": "v9Head",
+        "sha": "2f37b55a99b8e44ba7fed95023170b76a64cc59d",
+        "isError": false,
+        "totalCount": 0,
+        "suites": []
+      },
+      {
+        "key": "v9Merge",
+        "sha": "c6663118ad290793cbd19b3cb00167610b852b21",
+        "isError": false,
+        "totalCount": 0,
+        "suites": []
+      },
+      {
+        "key": "currentMain",
+        "sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+        "isError": false,
+        "totalCount": 2,
+        "suites": [
+          {
+            "id": 133640942868,
+            "app": "render",
+            "status": "queued",
+            "conclusion": null,
+            "head_sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+            "created_at": "2026-12-15T01:21:15Z",
+            "updated_at": "2026-12-15T01:21:15Z",
+            "latest_check_runs_count": 0
+          },
+          {
+            "id": 133640943290,
+            "app": "cursor",
+            "status": "queued",
+            "conclusion": null,
+            "head_sha": "7753f87504edbc6d2144185f21f23e4fb83d10b5",
+            "created_at": "2026-12-15T01:21:15Z",
+            "updated_at": "2026-12-15T01:21:15Z",
+            "latest_check_runs_count": 0
+          }
+        ]
+      }
+    ],
+    "importantLimits": [
+      "Cursor queued/null/0runs was already present at the original V8Head/merge. It alone is not a new integration, deployment, charge or invalidation proof.",
+      "Current main also shows Render queued/null/0runs, while the tested V8/V9 baseline commits do not show Render. This is a newly observed App metadata scope difference requiring affected-event clarification; it is not evidence of an actual deployment or paid activity.",
+      "The comparison does not prove date of App installation or setting change. Zero suites/runs do not prove absent external integration; source/no-workflow and reportedadmin do not provide settings facts."
+    ],
+    "currentConclusion": "Historical company manual baseline exists and is reusable within its proven unchanged scope. Current Render/docPush-versus-main/PR binding and side effects remain to be clarified; do not use the previous UNKNOWN as permanent rejection or declare current blanketPASS. Root is coordinating read-only Render source selection if authorized.",
+    "reuseCanEnableOnlyCompany": "If the affected scope is established safe and no other change/anomaly invalidates the original actual confirmation, reuse it for applicable companydoc save/PR and proceed independently of the three code repositories. This does not authorize a company-main merge."
+  },
+  "threeEngineeringHistoricalEvidence": [
+    {
+      "repository": "xk2022/xk-base",
+      "head": "4aa822d70f64b8a047015981ec00ad03ddb71f1c",
+      "evidence": [
+        {
+          "path": "AGENTS.md",
+          "blob": "d85da78faf9df2109a9a68f66302722f39d427c8",
+          "sha256": "b0837665cb20059dd11cec61ee02a3390cc50020a70aed812b881cdfb4ed2bcd",
+          "url": "https://github.com/xk2022/xk-base/blob/4aa822d70f64b8a047015981ec00ad03ddb71f1c/AGENTS.md",
+          "relevantLines": [
+            {
+              "line": 4,
+              "text": "<!-- INFRA-002-ALIGN:BEGIN -->"
+            },
+            {
+              "line": 8,
+              "text": "一次性任務 INFRA-002-ALIGN：`COMPLETED`（2026-12-13，本庫適用範圍）。已核對 main、dev、release/dev 與工作分支，舊 CI 僅監聽 release/dev、release/prod PR。本共用庫無部署來源。已保存工作分支並讀回 [fc247b7](https://github.com/xk2022/xk-base/commit/fc247b7cd553b8cec2df1fcaf7d9a9e6b488cf48)。舊碼清理保留待裁示，見 [ADR-G0-05](docs/adr/ADR-G0-05.md)。日後僅按規範實質更新或發現衝突修正。"
+            },
+            {
+              "line": 9,
+              "text": "<!-- INFRA-002-ALIGN:END -->"
+            }
+          ]
+        }
+      ],
+      "assessment": "Historical authorization and source/workflow alignment facts; no complete current external Push/PR binding attestation. Existing 403/UNVERIFIED is not absent integration. Do not use historical NO_REMOTE as a new ban on the current authorized safe-save task."
+    },
+    {
+      "repository": "xk2022/xk-upms",
+      "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+      "evidence": [
+        {
+          "path": "docs/preservation/trigger-and-binding-read.json",
+          "blob": "e19a1103371399439c8f0e875ce89c1a875e8962",
+          "sha256": "6aba75c50e43fbc53dad32e9350b2efc3040062445dcd7c59196902838ee4748",
+          "url": "https://github.com/xk2022/xk-upms/blob/13bd1d7f97910fcb658c7a64bf357a373b4573d4/docs/preservation/trigger-and-binding-read.json",
+          "record": {
+            "queriedUtc": "2026-12-05T18:15:19.034379+00:00",
+            "repository": "xk2022/xk-upms",
+            "onlyReadOnlyGet": true,
+            "credentialOrWebhookUrlValuesRecorded": false,
+            "results": [
+              {
+                "kind": "hooks",
+                "url": "https://api.github.com/repos/xk2022/xk-upms/hooks",
+                "httpStatus": 403,
+                "errorClass": "HTTPError",
+                "status": "UNVERIFIED"
+              },
+              {
+                "kind": "deployments",
+                "url": "https://api.github.com/repos/xk2022/xk-upms/deployments?per_page=100",
+                "httpStatus": 403,
+                "errorClass": "HTTPError",
+                "status": "UNVERIFIED"
+              },
+              {
+                "kind": "workflow-runs",
+                "url": "https://api.github.com/repos/xk2022/xk-upms/actions/runs?per_page=100",
+                "httpStatus": 200,
+                "summary": {
+                  "total": 0,
+                  "runs": []
+                }
+              },
+              {
+                "kind": "workflows",
+                "url": "https://api.github.com/repos/xk2022/xk-upms/actions/workflows?per_page=100",
+                "httpStatus": 200,
+                "summary": {
+                  "total": 0,
+                  "workflows": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "path": "docs/preservation/README.md",
+          "blob": "9259855e36998be5d6aa01ace4bc5eac3ec0af5f",
+          "sha256": "cea9db4870af06305d1110dd480f6d7488a9c22eab26f52f9674f14b8016ed4c",
+          "url": "https://github.com/xk2022/xk-upms/blob/13bd1d7f97910fcb658c7a64bf357a373b4573d4/docs/preservation/README.md",
+          "relevantLines": [
+            {
+              "line": 3,
+              "text": "本次由管理者明確授權將 xk-base／xk-upms／xk-adm 的既有 Codex 雲端工程保存至 Private Repository。依公司 main `e96b5b2b75caa75cab8aa8751fc5a2afd40e115a` 的 XK-DOC-0046 v1.3、AGENTS v1.1、INFRA-002 V7／XK-DEC-0005 執行；安全保存與功能驗收、合併、CI、發布及部署分開。"
+            },
+            {
+              "line": 19,
+              "text": "歷史證據中原命令、時間、SHA、失敗、PASS、未執行及外部路徑原樣保留；外部 `/workspace` 路徑只作當時 provenance，並不代表遠端讀者可使用該路徑。只有本分支實際可讀的檔案才屬本次遠端保存；完整舊交付包、第三方執行 JAR、快取、資料庫、運行金鑰及憑證均未上傳。"
+            },
+            {
+              "line": 23,
+              "text": "本輪產品功能測試 **NOT_RUN**，沒有以歷史 PASS 冒充本輪重測。保存檢查包含固定來源、Git fsck、可達歷史內容的機密／資料／授權檢查、Workflow 觸發及來源比對；完成 Push 後另核對遠端 SHA／Tree／檔案並提供 URL。工作分支永久保留，不 Force Push、不刪除、不重用；不建立 PR、不直接推 main/dev/sit/uat/release、不觸發 CI、不合併或部署。"
+            },
+            {
+              "line": 25,
+              "text": "三庫查核時 Actions workflow 與 run 清單均為 0；舊來源 YAML 沒有 push trigger。外部 hooks／deployments 的管理 API 回覆 403，保留 UNVERIFIED，不宣稱已完成所有平台綁定查核或完整 INFRA-002 遷移；此次只做已授權的來源保存，未改平台設定。後續正式晉升前須獨立完成 release 治理及必要 Gate。"
+            },
+            {
+              "line": 27,
+              "text": "XK 自有程式依既有內部研發管理授權使用；原授權／分發待審事項保留，不把 Private 保存當作正式法律、商業分發或發布核准。[第三方保存說明](third-party-notices.md)。"
+            },
+            {
+              "line": 33,
+              "text": "[固定來源完整歷史審核](reviews/upms-review.md) · [新增保存資料覆核](reviews/staged-preservation-review.md) · [現行政策固定來源](current-policy-reference.json) · [Actions／外部綁定查核](trigger-and-binding-read.json)。這些是來源保存檢查，不是產品功能重測、法律發布批准或完整平台治理通過。"
+            }
+          ]
+        },
+        {
+          "path": "docs/preservation/current-policy-reference.json",
+          "blob": "54d636180c1d4d013a16f19eeae768abc5a510ff",
+          "sha256": "8604ef0b3d92e2d4823c1c35294308abc82c22d85ee92a53bb7561e0dcf84825",
+          "url": "https://github.com/xk2022/xk-upms/blob/13bd1d7f97910fcb658c7a64bf357a373b4573d4/docs/preservation/current-policy-reference.json",
+          "relevantLines": []
+        }
+      ],
+      "assessment": "Historical authorization and source/workflow alignment facts; no complete current external Push/PR binding attestation. Existing 403/UNVERIFIED is not absent integration. Do not use historical NO_REMOTE as a new ban on the current authorized safe-save task."
+    },
+    {
+      "repository": "xk2022/xk-adm",
+      "head": "528782c0c4c55668865c969ea2d9d4a543dec1ec",
+      "evidence": [
+        {
+          "path": "docs/preservation/trigger-and-binding-read.json",
+          "blob": "094237e6947e3ad1ba607e308d7c83d25f88c1d8",
+          "sha256": "3fdcaa278a1d359db4cdaf2745b887744abd3eeb898a00cedfcd53aa37be675b",
+          "url": "https://github.com/xk2022/xk-adm/blob/528782c0c4c55668865c969ea2d9d4a543dec1ec/docs/preservation/trigger-and-binding-read.json",
+          "record": {
+            "queriedUtc": "2026-12-05T18:15:20.869324+00:00",
+            "repository": "xk2022/xk-adm",
+            "onlyReadOnlyGet": true,
+            "credentialOrWebhookUrlValuesRecorded": false,
+            "results": [
+              {
+                "kind": "hooks",
+                "url": "https://api.github.com/repos/xk2022/xk-adm/hooks",
+                "httpStatus": 403,
+                "errorClass": "HTTPError",
+                "status": "UNVERIFIED"
+              },
+              {
+                "kind": "deployments",
+                "url": "https://api.github.com/repos/xk2022/xk-adm/deployments?per_page=100",
+                "httpStatus": 403,
+                "errorClass": "HTTPError",
+                "status": "UNVERIFIED"
+              },
+              {
+                "kind": "workflow-runs",
+                "url": "https://api.github.com/repos/xk2022/xk-adm/actions/runs?per_page=100",
+                "httpStatus": 200,
+                "summary": {
+                  "total": 0,
+                  "runs": []
+                }
+              },
+              {
+                "kind": "workflows",
+                "url": "https://api.github.com/repos/xk2022/xk-adm/actions/workflows?per_page=100",
+                "httpStatus": 200,
+                "summary": {
+                  "total": 0,
+                  "workflows": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "path": "docs/preservation/README.md",
+          "blob": "6f3748a5e84ba0d562ac610846075ed3399c53fb",
+          "sha256": "ea2bc14bca32edbc44578af870c1d92f66e5f786ec39031f0c569eb194c9d2dc",
+          "url": "https://github.com/xk2022/xk-adm/blob/528782c0c4c55668865c969ea2d9d4a543dec1ec/docs/preservation/README.md",
+          "relevantLines": [
+            {
+              "line": 3,
+              "text": "本次由管理者明確授權將 xk-base／xk-upms／xk-adm 的既有 Codex 雲端工程保存至 Private Repository。依公司 main `e96b5b2b75caa75cab8aa8751fc5a2afd40e115a` 的 XK-DOC-0046 v1.3、AGENTS v1.1、INFRA-002 V7／XK-DEC-0005 執行；安全保存與功能驗收、合併、CI、發布及部署分開。"
+            },
+            {
+              "line": 19,
+              "text": "歷史證據中原命令、時間、SHA、失敗、PASS、未執行及外部路徑原樣保留；外部 `/workspace` 路徑只作當時 provenance，並不代表遠端讀者可使用該路徑。只有本分支實際可讀的檔案才屬本次遠端保存；完整舊交付包、第三方執行 JAR、快取、資料庫、運行金鑰及憑證均未上傳。"
+            },
+            {
+              "line": 23,
+              "text": "本輪產品功能測試 **NOT_RUN**，沒有以歷史 PASS 冒充本輪重測。保存檢查包含固定來源、Git fsck、可達歷史內容的機密／資料／授權檢查、Workflow 觸發及來源比對；完成 Push 後另核對遠端 SHA／Tree／檔案並提供 URL。工作分支永久保留，不 Force Push、不刪除、不重用；不建立 PR、不直接推 main/dev/sit/uat/release、不觸發 CI、不合併或部署。"
+            },
+            {
+              "line": 25,
+              "text": "三庫查核時 Actions workflow 與 run 清單均為 0；舊來源 YAML 沒有 push trigger。外部 hooks／deployments 的管理 API 回覆 403，保留 UNVERIFIED，不宣稱已完成所有平台綁定查核或完整 INFRA-002 遷移；此次只做已授權的來源保存，未改平台設定。後續正式晉升前須獨立完成 release 治理及必要 Gate。"
+            },
+            {
+              "line": 27,
+              "text": "XK 自有程式依既有內部研發管理授權使用；原授權／分發待審事項保留，不把 Private 保存當作正式法律、商業分發或發布核准。[第三方保存說明](third-party-notices.md)。"
+            },
+            {
+              "line": 33,
+              "text": "[固定來源完整歷史審核](reviews/adm-review.md) · [新增保存資料覆核](reviews/staged-preservation-review.md) · [現行政策固定來源](current-policy-reference.json) · [Actions／外部綁定查核](trigger-and-binding-read.json)。這些是來源保存檢查，不是產品功能重測、法律發布批准或完整平台治理通過。"
+            }
+          ]
+        },
+        {
+          "path": "docs/preservation/current-policy-reference.json",
+          "blob": "54d636180c1d4d013a16f19eeae768abc5a510ff",
+          "sha256": "8604ef0b3d92e2d4823c1c35294308abc82c22d85ee92a53bb7561e0dcf84825",
+          "url": "https://github.com/xk2022/xk-adm/blob/528782c0c4c55668865c969ea2d9d4a543dec1ec/docs/preservation/current-policy-reference.json",
+          "relevantLines": []
+        }
+      ],
+      "assessment": "Historical authorization and source/workflow alignment facts; no complete current external Push/PR binding attestation. Existing 403/UNVERIFIED is not absent integration. Do not use historical NO_REMOTE as a new ban on the current authorized safe-save task."
+    }
+  ],
+  "registeredBaselineAssessment": {
+    "xk2022/xk-base": "PARTIAL_NATIVE_WORKFLOW_AND_ALIGNMENT_FACTS; missing actual external Push/PR events remainUNKNOWN",
+    "xk2022/xk-upms": "PARTIAL_NATIVE_WORKFLOW_AND_HISTORICAL403FACTS; missing actual external Push/PR events remainUNKNOWN",
+    "xk2022/xk-adm": "PARTIAL_NATIVE_WORKFLOW_AND_HISTORICAL403FACTS; missing actual external Push/PR events remainUNKNOWN",
+    "xk2022/xplore-kaleidoscope": "HISTORICAL_MANUAL_BASELINE_FOUND; CURRENT_AFFECTED_RENDER_EVENT_SCOPE_PENDING"
+  },
+  "minimalRemainingFactsReference": {
+    "path": "/workspace/phase234-convergence/governance/manual-evidence-checklist.json",
+    "sha256": "aa531caacae8673dd517d0666f63c40dd50302b90fb31c7a966a1977fdf4cdbc",
+    "unchanged": true,
+    "newChecklistCreated": false,
+    "owner": "Actual repository/integration/billing administrators; GM coordinates. Existing valid unchanged evidence is preferred. For company specifically clarify the newly observed Render binding and any scope-changing event, rather than demand all original categories anew.",
+    "notes": "Require only actual applicable Push/PR event/control facts and their manager/source/time/validscope, not a repeat approval of D07. Workbranch save gates remain separate from main/devRequiredChecks and formalreviews."
+  },
+  "oldEvidencePreserved": [
+    {
+      "path": "/workspace/phase234-convergence/governance/d07-baseline-assessment.json",
+      "sha256": "a91b8539fd30d0f649b0e4067ee9a38bf39cabf296137752de93ba2694edd73d"
+    },
+    {
+      "path": "/workspace/phase234-evidence/governance/external-baseline-audit.json",
+      "sha256": "38b1dec7c4856284b70eab41b27609e16b138de4f86a49c76aa1399c2c789e3d"
+    }
+  ],
+  "permissions": {
+    "reportedRepoPermissions": {
+      "id": "1431260636",
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
+      }
+    },
+    "notTokenScopeProof": true,
+    "githubFetchToolDocumentation": "Managed App connections excludeadministration; reportedadmin does not establish token scopes or events/installedApps settings."
+  },
+  "nativeDeniedApiReprobes": 0,
+  "settingsChanged": false,
+  "remoteWrites": 0,
+  "companyDocumentsModified": 0,
+  "sourceModified": false,
+  "fullRepositoryOrSafetyScan": false,
+  "newCashTwd": 0
+}

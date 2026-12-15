@@ -1,0 +1,85 @@
+{
+  "kind": "Fixed UUID host adapter independent technical source/evidence readback; not formal QA/Security",
+  "reviewer": "/root/p234_peer_review",
+  "observedUtc": "2026-12-15T04:32:42.880173+00:00",
+  "base": "a7583c0aad07f79bba25ebabfb06a37b60ca35f1",
+  "intermediate184Head": "44f49c04155aeca1f777d41e5952ce7635f41a33",
+  "head": "13bd1d7f97910fcb658c7a64bf357a373b4573d4",
+  "tree": "8b701bc445afb804a4963af9dcf5c3965c82af3d",
+  "workingTreeClean": true,
+  "changedFiles": [
+    "backend/src/main/java/com/xk/upms/config/IdentityPathBindingAdvice.java",
+    "backend/src/main/java/com/xk/upms/config/IdentityPathBindingAutoConfiguration.java",
+    "backend/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+    "backend/src/test/java/com/xk/upms/UpmsApiLifecycleIntegrationTest.java",
+    "backend/src/test/java/com/xk/upms/config/IdentityPathBindingAdviceTest.java",
+    "docs/api-and-consumers.md"
+  ],
+  "existingProductionJavaPomV1SecurityCodeUnchanged": true,
+  "scope": "ExistingMgmt10+Authentication.forceLogout1 UUIDid path sites; constant safe id field map through fixed legacy factory; no value/URL/exception echo, auth chain change or newCore Contract/Web dependency.",
+  "registration": "afterBase/Global-exists conditional factory; plain non-bean/non-configuration holder +nonstaticAdvice; bytypeClock preserves host override.",
+  "unknownMismatch": "Delegated to fixed Global.onInvalidRequest; other controllers excluded.",
+  "rawXmlReadback": {
+    "previous176": {
+      "tests": 176,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "intermediate44f49Full184": {
+      "tests": 184,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "latest13bdAffected23": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "evidenceCounts": {
+    "original176Preserved": 176,
+    "full184AtIntermediate": 184,
+    "latestAffected": 23,
+    "overlap": 22,
+    "unchangedReused": 162,
+    "union": 185,
+    "latestFull185Run": false
+  },
+  "unchangedTestSourceHashBindings": 9,
+  "reuseAssessment": "All19 current HTTPS API cases and4 adapter tests execute at final source.162 reused cases have unchanged9testsourcefiles;28Springservice cases use existingPrimaryAuthClock without new HTTPadvice assertions; DI/handler impact is assessed separately and not claimedrerun.",
+  "artifactByteComparison": {
+    "oldSha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70",
+    "newSha256": "a1d02bfb142429ec286d9cb2fbb7ca6cdf5963462a4f85756eb8d0dbdc271e1f",
+    "nestedJarsByteIdentical": 84,
+    "originalOwnClassesByteIdentical": 62,
+    "newClasses": [
+      "BOOT-INF/classes/com/xk/upms/config/IdentityPathBindingAdvice$UuidPathBindingAdvice.class",
+      "BOOT-INF/classes/com/xk/upms/config/IdentityPathBindingAdvice.class",
+      "BOOT-INF/classes/com/xk/upms/config/IdentityPathBindingAutoConfiguration.class"
+    ],
+    "rootAutoConfigurationImportsMatchSource": true
+  },
+  "failuresPreserved": [
+    "red01firstinvalidUUIDroute failure, not11 independentred routes",
+    "green01 full184 had2FAIL/1ERROR: ConfigurationClassParser member processing",
+    "green03 had4unitPASS+1APIinitERROR: testClock isolation"
+  ],
+  "intermediateSourceBinding": "Explicit post-run reconstruction;2sourcehashes and7compiledclasshashes verified. Not a pre-run attestation.",
+  "sourceModified": false,
+  "sutTestsRunByReviewer": false,
+  "privateEnvKeyOrStateRead": false,
+  "authorizedImmutableOldJarOnlyRead": true,
+  "remoteWrites": false,
+  "formalQA": "NOT_RUN",
+  "formalSecurity": "NOT_RUN",
+  "newRoleException": false,
+  "base12Findings": "OPEN_UNCHANGED; host mitigation does not close originalgenericBASE08 or newWebequivalence",
+  "findings": [],
+  "limits": [
+    "Parent-owned trueBOOT/Core5 plusauth3/currentclient route proof separate, not yet read here.",
+    "No formal Gate2 or DEVmerge approval; reuse remains explicitimpactassessment."
+  ]
+}
