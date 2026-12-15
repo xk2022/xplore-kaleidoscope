@@ -2051,7 +2051,7 @@ Test Support **SFC-0042**只補實際producer／packaged consumer與fixture缺�
 
 #### 65、歷史106及108的差異
 
-歷史106的原XML已恢復：受測Commit `d2fcc83938590ca5ccd1331952781a8dbee4c1c8`、Tree `659fbb61445ab4142b0290603f3f06e83e4e86d1`，來源是保存分支3ba2923b之phase3封存。phase4同9 suite為108，保留原106 IDs，再加兩個required non-auth cookie 400案例；不是任意把106更正成108。
+歷史106的原XML已恢復：受測Commit `d2fcc83938590ca5ccd1331952781a8dbee4c1c8`、Tree `659fbb61445ab4142b0290603f3f06e83e4e86d1`，來源是保存分支3ba2923b之phase3封存。phase4同9 suite為108，保留原106 IDs，再加兩個required non-auth cookie正／負向案例（有cookie成功、缺cookie安全400）；不是任意把106更正成108。
 
 Phase1的65是新版Contract／BOM／namespace／ArchUnit範圍，與歷史完整runtime測試不是同一母集合。本輪142亦不能抵充原runtime能力。**歷史有83項Web runtime行為在新Core尚無完整等價實作／驗收，這是真實能力保留缺口，不能宣稱無退化或V2已完整等價。** 舊來源與測試保留；沒有違反dev AGENTS把整棵舊SM樹搬回，也沒有重寫後刪除舊證據。
 
