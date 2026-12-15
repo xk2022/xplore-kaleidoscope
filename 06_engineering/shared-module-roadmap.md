@@ -3,8 +3,8 @@ id: XK-DOC-0069
 kind: document
 title: 共用模組 SM 任務卡
 status: confirmed
-version: "1.3"
-source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併"
+version: "1.4"
+source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併；2026-12-15 董事長直接交辦D01～D04（本輪執行範圍，非最終Head合併核准）"
 decision:
   - XK-DEC-0008
 related:
@@ -16,6 +16,8 @@ effective_when: "本主庫整合候選取得適用獨立QA及Security覆核、�
 ---
 
 # SM 任務卡
+
+> **最新執行範圍（2026-12-15 D01～D04）**：Phase 1盤點已由董事長核准結案，個別驗收阻擋保留；本輪已授權Core優先、Identity補驗及Admin有限並行的最小增量工程，詳見文末「Phase 1結案與Phase 2～4增量工程」。下方前輪「本次／NOT_RUN／不開工」為各原輪次凍結紀錄，不覆蓋本次明確授權；治理候選不因本段自行轉為正式規範或解除hold。
 
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 保留前輪 V2 Master B／A／A／B；本輪戰略 A／A／A／A 依 DEC0014 分列；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 
@@ -116,3 +118,50 @@ Stage 是公司資產成熟度；Phase 是 Master 工作包，SM 是既有任務
 | 本次實際結果 | 工程／Build／Consumer／DB TLS／RLS／完整SCA／package／產品UAT全NOT_RUN；只完成此啟動卡候選，新增現金NT$0 |
 
 由既有GM依正式生效文件與實際阻擋安排下一次派工。不得因本卡存在、候選文件合併或技術評閱完成自行開工；工程與Registry／發布權分別判定。
+
+## Phase 1結案與Phase 2～4增量工程（2026-12-15）
+
+沿用本Master、`XKS-2026-0009`與[Issue #99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)，不新立項、不新增平行Master、工單體系、Capability ID或品質關卡。本節來源是董事長本輪直接交辦《Foundation V2.0 Phase 2～4增量工程執行》的D01～D04，由執行者如實轉錄；不是董事長最終Head SHA核准留言，也不假稱已取得正式QA／Security。
+
+| 管理決策 | 已核准內容 | 本輪執行邊界 |
+| --- | --- | --- |
+| D01 | Phase 1盤點結案，保留UPMS完整驗收阻擋 | 只結束盤點工作包，不將部分本機通過補成UPMS全套／L3／Security通過 |
+| D02 | 保留歷史303項來源缺證，沿已核實工程來源增量推進 | 303維持UNRECOVERED；保留165／18歷史證據與原失敗，不重新開發或加總湊數；不無理由阻住其他安全獨立工作 |
+| D03 | Core優先、Identity補驗、Admin有限並行 | Core為P0主線；隔離PG17 fixture／Identity補驗可並行；Admin的修復／契約分析／九套件責任設計有限並行。涉及Core／Identity契約的整合待對應契約穩定 |
+| D04 | 三庫基線穩定後、Golden Path前另案執行全面命名遷移 | 本輪不改Repository／Maven Artifact／Java Package／npm Package名稱；Phase5及正式發布未啟動 |
+
+### Phase 1管理結案與保留事項
+
+本輪開工來源為公司main `7753f87504edbc6d2144185f21f23e4fb83d10b5`（Tree `d15127f9729d3463f77bcb52e59e7772760135e9`），Phase 1結束查核已確認該版較064c僅增加A區歷史證據，權威規範／139項Catalog未改。139項能力仍只由DOC0080維護，本節不複製完整目錄。
+
+三庫Phase 1固定工程來源為BASE dev `fae0903732a39b7275b1ad4b39cea6380ac732aa`（Tree `c610ac442bd86af1993129a26ac56dfd69f985c6`）、UPMS完整保存來源 `3777a09afcfc3256813506c8b8aaa09b006eef86`（Tree `30e9398474281a0a14d9e00d64d2fc62edc7a795`）、ADM dev `f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded`（Tree `45239c22f47b72acd2e58743f83047f75ada7689`）。工程開工前只重核實際ref／來源是否變動，已完成且仍有效的盤點不重做。
+
+- Phase 1當輪BASE新dev 65例、固定legacy BASE依賴89例、ADM 98 unit／8 default browser及typecheck／lint／build已實際通過；這是前輪本機證據，不冒稱本輪重跑或正式QA／Security。
+- UPMS Phase 1完整verify為exit1；JUnit觀察134項、84通過、50個環境／context錯誤、0 skipped，缺PG17 fixture，不是歷史165項全套完成。
+- 165／18來源、原XML與必要hash已核證；303原run／來源及計數口徑未恢復，保持UNRECOVERED。18項封裝檢查須真實JAR及固定BASE hash，本輪未執行前不得沿用舊PASS。
+- 原65例與使用者所指歷史106例之差異須依實際原測試來源核對；既有歷史108例紀錄亦不得改數抵充或把Smoke當功能完成。
+- 新舊success／error／page、Java呼叫、BOM跨庫版本耦合、UPMS未併dev有效能力及ADM app／library差異留給本輪具體驗證，不為新設計丟棄既有Consumer／測試。
+- SEC104-001維持Medium／OPEN；原Security FAIL、平台保護／Required Checks缺證、各庫HIGH與法律／分發等hold均分別保留。D01不是風險接受或事件結案。
+
+### 本輪可執行範圍與停止點
+
+| 原Master階段 | 本輪授權的最小增量 | 不可越過的停止點 |
+| --- | --- | --- |
+| Phase2 Core（P0） | 保留原八Maven模組，核對65與歷史106來源／退化風險；驗證BOM、Contract、Persistence、DB TLS、Security、PII、Audit及既有UPMS Consumer；Test Support／Validation／Time／Crypto僅實際缺口與適用授權內最小實作 | 不新增空模組或改名，不破壞既有Consumer；新增能力、重大契約取捨、來源複用及安全hold依實際適用證據處理 |
+| Phase3 Identity（P0） | 沿已核實原始碼及165／18來源，建立無客戶資料的隔離PG17 fixture，重跑完整測試，釐清50初始化錯誤；驗Authentication／Authorization／Session／Tenant／RLS／Resource Scope及Core相容性，僅修確認缺陷 | 無法取得合格PG17 fixture即保留BLOCKED，不用H2／stub或skip替代；不改既有已套用Migration、不偽造303，不擅自解除JDBC HIGH |
+| Phase4 Admin（P1） | 保留Starter、98／8與工具鏈證據；核對API Client、Auth Session、RBAC、Shell，評估原九套件實際責任／抽離界線；確認缺陷才最小修復／回歸 | 不建空套件、不新增Admin Backend、不publish；涉及不穩定上游契約的整合暫緩，不以UI Guard替代後端授權 |
+| Phase5／6及命名 | 只列下一階段前置，不開工 | 三庫穩定後先另案命名遷移；Golden Path、Registry、正式Tag、release、遠端CI/CD、發布、部署與採購均未授權 |
+
+本輪D01～D04是指定範圍的直接工程授權，優先於舊輪次「治理生效前不開工」的當次範圍限制；不把DOC0046、DOC0071、PR105等候選新增條文用來驗收自身，不修改正式QA／Security工具政策或續用已停止C／106例外。
+
+保存與DEV整合分別依DOC0046 §2.1／§3.1及DOC0068：確認各目標庫有效安全基線，安全Commit／受控Push獨立分支、遠端SHA／Tree讀回；適用L0～L2、獨立覆核、固定Base／Head／候選Merge Tree、實際Checks／保護條件及無整合禁令全部成立後，才可標準Merge Commit至dev。未齊者僅在安全保存條件成立時保存WIP／FAIL／BLOCKED工作分支，不冒稱DEV PASS。永久保留分支，禁Squash、Rebase、Force Push與歷史改寫；公司main不自行合併。
+
+本輪只交付一份整合增量工程報告，記實際能力／Catalog ID、三庫Commit／Tree／PR、Consumer／測試／安全與相容性、PG17完整重測、未解除阻擋及Owner／最小補救、基線穩定度／命名準備／Golden Path前置。原始失敗與有效重測另保必要證據，不另建平行Master或正式工程報告。主追蹤Issue／既有工單按真實結果同步，未執行不預填PASS；新增現金NT$0。
+
+### 本輪增量實績與呈核停止點
+
+本輪具體結果以[唯一整合增量工程報告](shared-module-inventory.md#foundation-v2-phase234-20261215)及其機讀索引為準：Core八模組增量142例、Identity原165＋11＝176與18封裝檢查、Admin125單元／8 default／3真auth均有本輪本機證據；原65、89及失敗歷史分列，不混稱當輪。UPMS缺PG17 fixture之完整補驗阻擋已排除，production／POM／V1與固定JAR不變。
+
+最新Core直接替換UPMS的實際ABI／API探針不相容；83項舊Web runtime行為未有新Core完整等價實現、shaded SCRAM HIGH、選配RLS／SDK封裝／授權metadata及303 UNRECOVERED仍待處理。SEC104-001 OPEN、原Security FAIL、平台缺證與正式角色工具限制不變。三庫及公司候選只本地提交，四庫外部安全基線UNKNOWN故未Push／PR／DEV或公司main Merge；已備本機恢復交付，不冒遠端保存。
+
+本輪獨立工程同儕為技術內容檢查，不是正式QA／Security／ARCHITECT或Gate2 PASS。三庫穩定後依D04另案命名，Phase5及正式發布未啟動。
