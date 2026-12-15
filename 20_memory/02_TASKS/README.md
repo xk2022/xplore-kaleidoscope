@@ -46,6 +46,8 @@
 
 | 工單 | 範圍 | 狀態／來源 |
 | --- | --- | --- |
-| [XKS-2026-0010](active/XKS-2026-0010.yaml) | 通用合約與法律合規體系V1.0完整候選；非客戶案 | 待董事長拍板／正式覆核及台灣律師審閱；[Issue107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) |
+| [XKS-2026-0010](active/XKS-2026-0010.yaml) | 通用合約與法律合規體系V1.0完整候選；非客戶案 | 商務政策已核准／正式覆核及台灣律師審閱待完成；[Issue107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) |
 
 本補充沿用工單索引；檔案原無metadata／版本，記為legacy，不新配公司文件ID。0010已依實際main、候選工單及Issue／分支防撞登記，非推估客戶專案號。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

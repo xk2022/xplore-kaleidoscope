@@ -3,7 +3,7 @@ id: XK-DOC-0013
 kind: document
 title: 工作範本
 status: pending
-version: "1.4"
+version: "1.5"
 source: "doc/06_templates/README.md"
 related:
   - XK-DOC-0055
@@ -38,4 +38,6 @@ related:
 
 ## 合約與法律合規體系候選（XKS-2026-0010）
 
-[合約與法律合規體系 V1.0 Master](stage2-ops-mandatory-contract-template.md)（沿用 XK-TPL-OPS-STAGE2-CONTRACT 特殊歷史ID，v1.0／pending）整編既有公版，含完整MSA及18項責任章節、法源與待決策。LEG為責任候選，不是正式配號。待符合現行規範的正式獨立覆核、台灣律師審閱及董事長核准；不可對外使用。實際客戶文件／敏感Owner確認書改存既有授權受控空間，不在Git填實值。報價、工程交接與契約UAT各有責任，依Master組裝指引引用。
+[合約與法律合規體系 V1.0 Master](stage2-ops-mandatory-contract-template.md)（沿用 XK-TPL-OPS-STAGE2-CONTRACT 特殊歷史ID，v1.1／pending）整編既有公版，含完整MSA及18項責任章節、法源與法律／個案待確認。LEG為責任候選，不是正式配號。待符合現行規範的正式獨立覆核、台灣律師審閱及董事長核准；不可對外使用。實際客戶文件／敏感Owner確認書改存既有授權受控空間，不在Git填實值。報價、工程交接與契約UAT各有責任，依Master組裝指引引用。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

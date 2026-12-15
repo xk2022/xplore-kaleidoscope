@@ -1,0 +1,2673 @@
+[
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/dev",
+    "commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+    "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT",
+        "packaging": "pom",
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": null,
+          "artifactId": null,
+          "version": null
+        },
+        "properties": {
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "spring-boot.version": "4.2.0",
+          "postgresql.version": "42.7.10"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-audit",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-audit/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-persistence",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "com.tngtech.archunit",
+            "artifactId": "archunit",
+            "version": "1.4.1",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-contract",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-contract/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "tools.jackson.core",
+            "artifactId": "jackson-databind",
+            "version": "3.1.8",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-datasource-tls",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-datasource-tls/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-persistence",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-persistence/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-pii",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-pii/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-security",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-security/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-web",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-web/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-bom",
+        "version": null,
+        "packaging": "pom",
+        "path": "backend/xk-bom/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/doc/xk-base-readme-v2",
+    "commit": "0b8d7897be21133c377322e121095802c6df3f17",
+    "tree": "6ce27bc448cf7c0b5b0c84454a37f84271241204",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "codes.rafael.asmjdkbridge",
+        "artifactId": "asm-jdk-bridge-parent",
+        "version": "0.0.14",
+        "packaging": "pom",
+        "path": "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+        "parent": {
+          "groupId": "org.sonatype.oss",
+          "artifactId": "oss-parent",
+          "version": "9"
+        },
+        "properties": {
+          "maven.compiler.release": "8",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": "tools.jackson.core",
+        "artifactId": "jackson-core",
+        "version": "3.1.8",
+        "packaging": "jar",
+        "path": "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+        "parent": {
+          "groupId": "tools.jackson",
+          "artifactId": "jackson-base",
+          "version": "3.1.8"
+        },
+        "properties": {
+          "javac.src.version": "17",
+          "javac.target.version": "17",
+          "version.android.sdk": "26",
+          "version.android.sdk.signature": "0.5.1",
+          "version.plugin.animal-sniffer": "1.24",
+          "osgi.export": "tools.jackson.core;version=${project.version},\ntools.jackson.core.*;version=${project.version}\n    ",
+          "osgi.import": "!ch.randelshofer.fastdoubleparser, *",
+          "packageVersion.dir": "tools/jackson/core/json",
+          "packageVersion.package": "${project.groupId}.json",
+          "project.build.outputTimestamp": "2026-10-18T00:03:37Z",
+          "jacocoStrict": "false"
+        },
+        "dependencies": [
+          {
+            "groupId": "ch.randelshofer",
+            "artifactId": "fastdoubleparser",
+            "version": "2.0.1",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter-api",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.assertj",
+            "artifactId": "assertj-core",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/SM-003-BASE-source-preservation",
+    "commit": "d390d233474c438bd20d1d919adc2f6dcc1e8074",
+    "tree": "ebb80b5800cbdddc688994d363fb88ccc16a936c",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/SM-005A-base-dev-integration",
+    "commit": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+    "tree": "2531145ac3835f5c4e051de4915d14265e547dc1",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/XK-BASE-OPT-002-boundary-validation",
+    "commit": "0758bcc7059609cc8731522a317459d99fa46793",
+    "tree": "b1706bfd19b2ba287573903fc3e05f93e9c69ad1",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "codes.rafael.asmjdkbridge",
+        "artifactId": "asm-jdk-bridge-parent",
+        "version": "0.0.14",
+        "packaging": "pom",
+        "path": "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+        "parent": {
+          "groupId": "org.sonatype.oss",
+          "artifactId": "oss-parent",
+          "version": "9"
+        },
+        "properties": {
+          "maven.compiler.release": "8",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": "tools.jackson.core",
+        "artifactId": "jackson-core",
+        "version": "3.1.8",
+        "packaging": "jar",
+        "path": "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+        "parent": {
+          "groupId": "tools.jackson",
+          "artifactId": "jackson-base",
+          "version": "3.1.8"
+        },
+        "properties": {
+          "javac.src.version": "17",
+          "javac.target.version": "17",
+          "version.android.sdk": "26",
+          "version.android.sdk.signature": "0.5.1",
+          "version.plugin.animal-sniffer": "1.24",
+          "osgi.export": "tools.jackson.core;version=${project.version},\ntools.jackson.core.*;version=${project.version}\n    ",
+          "osgi.import": "!ch.randelshofer.fastdoubleparser, *",
+          "packageVersion.dir": "tools/jackson/core/json",
+          "packageVersion.package": "${project.groupId}.json",
+          "project.build.outputTimestamp": "2026-10-18T00:03:37Z",
+          "jacocoStrict": "false"
+        },
+        "dependencies": [
+          {
+            "groupId": "ch.randelshofer",
+            "artifactId": "fastdoubleparser",
+            "version": "2.0.1",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter-api",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.assertj",
+            "artifactId": "assertj-core",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/XK-BASE-OPT-003-contract-compatibility",
+    "commit": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+    "tree": "87dfe90537b36f78c716168c58d16ef33b964246",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "codes.rafael.asmjdkbridge",
+        "artifactId": "asm-jdk-bridge-parent",
+        "version": "0.0.14",
+        "packaging": "pom",
+        "path": "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+        "parent": {
+          "groupId": "org.sonatype.oss",
+          "artifactId": "oss-parent",
+          "version": "9"
+        },
+        "properties": {
+          "maven.compiler.release": "8",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": "tools.jackson.core",
+        "artifactId": "jackson-core",
+        "version": "3.1.8",
+        "packaging": "jar",
+        "path": "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+        "parent": {
+          "groupId": "tools.jackson",
+          "artifactId": "jackson-base",
+          "version": "3.1.8"
+        },
+        "properties": {
+          "javac.src.version": "17",
+          "javac.target.version": "17",
+          "version.android.sdk": "26",
+          "version.android.sdk.signature": "0.5.1",
+          "version.plugin.animal-sniffer": "1.24",
+          "osgi.export": "tools.jackson.core;version=${project.version},\ntools.jackson.core.*;version=${project.version}\n    ",
+          "osgi.import": "!ch.randelshofer.fastdoubleparser, *",
+          "packageVersion.dir": "tools/jackson/core/json",
+          "packageVersion.package": "${project.groupId}.json",
+          "project.build.outputTimestamp": "2026-10-18T00:03:37Z",
+          "jacocoStrict": "false"
+        },
+        "dependencies": [
+          {
+            "groupId": "ch.randelshofer",
+            "artifactId": "fastdoubleparser",
+            "version": "2.0.1",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter-api",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.assertj",
+            "artifactId": "assertj-core",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/XK-BASE-OPT-004-engineering-quality",
+    "commit": "3ba2923b561361a4458b13a086977b658f679746",
+    "tree": "863fcd3c3c222552d5ce2d6bc96787fce67bd416",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "codes.rafael.asmjdkbridge",
+        "artifactId": "asm-jdk-bridge-parent",
+        "version": "0.0.14",
+        "packaging": "pom",
+        "path": "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+        "parent": {
+          "groupId": "org.sonatype.oss",
+          "artifactId": "oss-parent",
+          "version": "9"
+        },
+        "properties": {
+          "maven.compiler.release": "8",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": "tools.jackson.core",
+        "artifactId": "jackson-core",
+        "version": "3.1.8",
+        "packaging": "jar",
+        "path": "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+        "parent": {
+          "groupId": "tools.jackson",
+          "artifactId": "jackson-base",
+          "version": "3.1.8"
+        },
+        "properties": {
+          "javac.src.version": "17",
+          "javac.target.version": "17",
+          "version.android.sdk": "26",
+          "version.android.sdk.signature": "0.5.1",
+          "version.plugin.animal-sniffer": "1.24",
+          "osgi.export": "tools.jackson.core;version=${project.version},\ntools.jackson.core.*;version=${project.version}\n    ",
+          "osgi.import": "!ch.randelshofer.fastdoubleparser, *",
+          "packageVersion.dir": "tools/jackson/core/json",
+          "packageVersion.package": "${project.groupId}.json",
+          "project.build.outputTimestamp": "2026-10-18T00:03:37Z",
+          "jacocoStrict": "false"
+        },
+        "dependencies": [
+          {
+            "groupId": "ch.randelshofer",
+            "artifactId": "fastdoubleparser",
+            "version": "2.0.1",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter-api",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.assertj",
+            "artifactId": "assertj-core",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/xk-base-g0-adr-skeleton",
+    "commit": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+    "tree": "27947a383036a8b0d880823fad0e951eacef339f",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT",
+        "packaging": "pom",
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": null,
+          "artifactId": null,
+          "version": null
+        },
+        "properties": {
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "spring-boot.version": "4.2.0",
+          "postgresql.version": "42.7.10"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-audit",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-audit/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-persistence",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "com.tngtech.archunit",
+            "artifactId": "archunit",
+            "version": "1.4.1",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-contract",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-contract/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-datasource-tls",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-datasource-tls/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-persistence",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-persistence/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-pii",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-pii/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-security",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-security/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-web",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-web/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-bom",
+        "version": null,
+        "packaging": "pom",
+        "path": "backend/xk-bom/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/feat/xk-base-w1-a-bom-contract",
+    "commit": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+    "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT",
+        "packaging": "pom",
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": null,
+          "artifactId": null,
+          "version": null
+        },
+        "properties": {
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "spring-boot.version": "4.2.0",
+          "postgresql.version": "42.7.10"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-audit",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-audit/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-persistence",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "com.tngtech.archunit",
+            "artifactId": "archunit",
+            "version": "1.4.1",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-contract",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-contract/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "tools.jackson.core",
+            "artifactId": "jackson-databind",
+            "version": "3.1.8",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-datasource-tls",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-datasource-tls/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-persistence",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-persistence/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-pii",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-pii/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-security",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-security/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-base-web",
+        "version": null,
+        "packaging": null,
+        "path": "backend/xk-base-web/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base-contract",
+            "version": "${project.version}",
+            "scope": "compile",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": "5.14.5",
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": null,
+        "artifactId": "xk-bom",
+        "version": null,
+        "packaging": "pom",
+        "path": "backend/xk-bom/pom.xml",
+        "parent": {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-parent",
+          "version": "0.1.0-SNAPSHOT"
+        },
+        "properties": {},
+        "dependencies": [
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/fix/SM-004A-base-validation",
+    "commit": "b5681ba51c5afe1694bb27fbd273256af89311c8",
+    "tree": "b5d8da627f7259cc0a3ee680da13170efdcf60db",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-base",
+    "ref": "origin/fix/SM-005C-base-binary-sca",
+    "commit": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+    "tree": "7912ea432f29b658d8ce1a5f631cfc45e8eba6f2",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-base",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "project.build.outputTimestamp": "2026-12-05T18:29:10Z",
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.reporting.outputEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": "true"
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "com.xk.test",
+        "artifactId": "xk-base-jar-consumer-harness",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/src/test/consumer/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": "system",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      },
+      {
+        "groupId": "codes.rafael.asmjdkbridge",
+        "artifactId": "asm-jdk-bridge-parent",
+        "version": "0.0.14",
+        "packaging": "pom",
+        "path": "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+        "parent": {
+          "groupId": "org.sonatype.oss",
+          "artifactId": "oss-parent",
+          "version": "9"
+        },
+        "properties": {
+          "maven.compiler.release": "8",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": []
+      },
+      {
+        "groupId": "tools.jackson.core",
+        "artifactId": "jackson-core",
+        "version": "3.1.8",
+        "packaging": "jar",
+        "path": "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+        "parent": {
+          "groupId": "tools.jackson",
+          "artifactId": "jackson-base",
+          "version": "3.1.8"
+        },
+        "properties": {
+          "javac.src.version": "17",
+          "javac.target.version": "17",
+          "version.android.sdk": "26",
+          "version.android.sdk.signature": "0.5.1",
+          "version.plugin.animal-sniffer": "1.24",
+          "osgi.export": "tools.jackson.core;version=${project.version},\ntools.jackson.core.*;version=${project.version}\n    ",
+          "osgi.import": "!ch.randelshofer.fastdoubleparser, *",
+          "packageVersion.dir": "tools/jackson/core/json",
+          "packageVersion.package": "${project.groupId}.json",
+          "project.build.outputTimestamp": "2026-10-18T00:03:37Z",
+          "jacocoStrict": "false"
+        },
+        "dependencies": [
+          {
+            "groupId": "ch.randelshofer",
+            "artifactId": "fastdoubleparser",
+            "version": "2.0.1",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.junit.jupiter",
+            "artifactId": "junit-jupiter-api",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.assertj",
+            "artifactId": "assertj-core",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-upms",
+    "ref": "origin/ci/SM-005E-upms-workflow-validation",
+    "commit": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+    "tree": "30e9398474281a0a14d9e00d64d2fc62edc7a795",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-upms",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "postgresql.version": "42.7.15",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.build.outputTimestamp": "2026-12-06T00:00:00Z"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.security",
+            "artifactId": "spring-security-oauth2-jose",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-flyway",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.flywaydb",
+            "artifactId": "flyway-database-postgresql",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.postgresql",
+            "artifactId": "postgresql",
+            "version": null,
+            "scope": "runtime",
+            "optional": null
+          },
+          {
+            "groupId": "org.bouncycastle",
+            "artifactId": "bcprov-jdk18on",
+            "version": "1.87",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-upms",
+    "ref": "origin/doc/SM-005E-upms-official-check",
+    "commit": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+    "tree": "05c65733c1692684bab2b64db4ffba565fa06fe6",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-upms",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "postgresql.version": "42.7.15",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.build.outputTimestamp": "2026-12-06T00:00:00Z"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.security",
+            "artifactId": "spring-security-oauth2-jose",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-flyway",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.flywaydb",
+            "artifactId": "flyway-database-postgresql",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.postgresql",
+            "artifactId": "postgresql",
+            "version": null,
+            "scope": "runtime",
+            "optional": null
+          },
+          {
+            "groupId": "org.bouncycastle",
+            "artifactId": "bcprov-jdk18on",
+            "version": "1.87",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-upms",
+    "ref": "origin/feat/SM-003-UPMS-scram-poc-preservation",
+    "commit": "e8e3d30c24e85296fff146192670d27eab9831ea",
+    "tree": "ecee935996733ae6c97a08628ff5d017d4eeb89c",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-upms",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "postgresql.version": "42.7.15",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.security",
+            "artifactId": "spring-security-oauth2-jose",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-flyway",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.flywaydb",
+            "artifactId": "flyway-database-postgresql",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "com.xk.poc",
+            "artifactId": "postgresql-scram",
+            "version": "42.7.15-xk-poc.1",
+            "scope": "runtime",
+            "optional": null
+          },
+          {
+            "groupId": "org.bouncycastle",
+            "artifactId": "bcprov-jdk18on",
+            "version": "1.87",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-upms",
+    "ref": "origin/feat/SM-003-UPMS-source-preservation",
+    "commit": "e02ff197c28cfc0c674e345f8b36ede862114750",
+    "tree": "673e06439e8b3a8cdfe113368caa1af650af6176",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-upms",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "postgresql.version": "42.7.15",
+          "project.build.sourceEncoding": "UTF-8"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.security",
+            "artifactId": "spring-security-oauth2-jose",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-flyway",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.flywaydb",
+            "artifactId": "flyway-database-postgresql",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.postgresql",
+            "artifactId": "postgresql",
+            "version": null,
+            "scope": "runtime",
+            "optional": null
+          },
+          {
+            "groupId": "org.bouncycastle",
+            "artifactId": "bcprov-jdk18on",
+            "version": "1.87",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "xk2022/xk-upms",
+    "ref": "origin/fix/SM-004C-upms-security",
+    "commit": "91dcb1a8a94c92a36320443705f6ab337af3a128",
+    "tree": "0f6e5ec3354ddd165e21d483d56cb5b8d67f4d9e",
+    "poms": [
+      {
+        "groupId": "com.xk",
+        "artifactId": "xk-upms",
+        "version": "0.0.0-SNAPSHOT",
+        "packaging": null,
+        "path": "backend/pom.xml",
+        "parent": {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-parent",
+          "version": "4.2.0"
+        },
+        "properties": {
+          "java.version": "21",
+          "maven.compiler.release": "21",
+          "postgresql.version": "42.7.15",
+          "project.build.sourceEncoding": "UTF-8",
+          "project.build.outputTimestamp": "2026-12-06T00:00:00Z"
+        },
+        "dependencies": [
+          {
+            "groupId": "com.xk",
+            "artifactId": "xk-base",
+            "version": "0.0.0-SNAPSHOT",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-validation",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.security",
+            "artifactId": "spring-security-oauth2-jose",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-data-jpa",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-flyway",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.flywaydb",
+            "artifactId": "flyway-database-postgresql",
+            "version": null,
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.postgresql",
+            "artifactId": "postgresql",
+            "version": null,
+            "scope": "runtime",
+            "optional": null
+          },
+          {
+            "groupId": "org.bouncycastle",
+            "artifactId": "bcprov-jdk18on",
+            "version": "1.87",
+            "scope": null,
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-webmvc-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          },
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "spring-boot-starter-security-test",
+            "version": null,
+            "scope": "test",
+            "optional": null
+          }
+        ]
+      }
+    ]
+  }
+]

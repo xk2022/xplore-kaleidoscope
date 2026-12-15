@@ -1,0 +1,52 @@
+[
+  {
+    "repo": "/workspace/xplore-history",
+    "base": "63c8584a6e0133a313a72ffe245a948fad693b01",
+    "head": "560b6b73d1f2e026283ef5740052cb577fc55158",
+    "tree": "e6bbd56dade15026f983b6ebbbd908781b2c2187",
+    "candidate_merge_tree": "e6bbd56dade15026f983b6ebbbd908781b2c2187",
+    "files": [
+      "00_governance/repository-authority-split.md",
+      "06_engineering/api-and-data.md",
+      "06_engineering/architecture.md",
+      "06_engineering/development-workflow.md",
+      "06_engineering/shared-module-development-standard.md",
+      "06_engineering/shared-module-inventory.md",
+      "06_engineering/shared-module-roadmap.md",
+      "06_engineering/shared-modules-product-plan.md",
+      "06_engineering/shared-modules.md",
+      "06_engineering/website-project-readme-template.md",
+      "06_engineering/xk-l1-foundation-module-blueprint.md",
+      "09_knowledge/work-index.md",
+      "10_decisions/2026-11-30-shared-modules.md",
+      "10_decisions/2026-12-08-infra-002-v9.md",
+      "10_decisions/README.md",
+      "10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md",
+      "10_decisions/XK-DEC-0013-shared-modules-v2.md",
+      "20_memory/01_COMPANY/operating-status.md",
+      "20_memory/02_TASKS/README.md",
+      "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+      "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+      "20_memory/04_DAILY_LOG/2026-12-14.md",
+      "README.md"
+    ],
+    "sensitive_findings": [],
+    "diff_check_exit": 0,
+    "diff_check_output": "",
+    "working_tree_clean": true
+  },
+  {
+    "repo": "/workspace/brain-history",
+    "base": "3aaa89181347a59e90df83c40074af53b1327930",
+    "head": "bb854ca3b01659c4804184817cbba07ada4b8897",
+    "tree": "c3350c274c9b29a1fe808242dde7a5d91ddd5c89",
+    "candidate_merge_tree": "c3350c274c9b29a1fe808242dde7a5d91ddd5c89",
+    "files": [
+      "05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md"
+    ],
+    "sensitive_findings": [],
+    "diff_check_exit": 0,
+    "diff_check_output": "",
+    "working_tree_clean": true
+  }
+]

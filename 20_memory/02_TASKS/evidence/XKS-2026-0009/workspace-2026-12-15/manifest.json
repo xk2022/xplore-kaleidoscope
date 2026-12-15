@@ -1,0 +1,250 @@
+{
+  "task_id": "XKS-2026-0009",
+  "kind": "historical_research_evidence",
+  "preserved_at": "2026-12-15T01:14:26.486878+00:00",
+  "source_workspace": "/workspace",
+  "target_repository": "xk2022/xplore-kaleidoscope",
+  "target_visibility": "private",
+  "base_commit": "064c8fd1ff3f28d3da7421dac6d7d4ae57ec8227",
+  "file_count": 43,
+  "files": [
+    {
+      "path": "files/adm-baseline.json",
+      "bytes": 44518,
+      "sha256": "55a65848ced1f54297a5f5c17a4b62b23f174d3360f37e05521b2687baec9203"
+    },
+    {
+      "path": "files/adm-baseline.md",
+      "bytes": 21268,
+      "sha256": "df3989a1baf422dc289c29875060917112fa67db6d0c7490f7858ac1a0e93e13"
+    },
+    {
+      "path": "files/adm-remote-evidence.json",
+      "bytes": 9987,
+      "sha256": "86c168df7eb2b7ac30d967244e8a689ff1dc20c257aca9b9bfd9a0733d328dbb"
+    },
+    {
+      "path": "files/base-baseline-api.json",
+      "bytes": 94732,
+      "sha256": "14fbfd72ae5f844223a9ee0679b311d28ff434d3a7b8caab0e1c911fa0db187f"
+    },
+    {
+      "path": "files/base-baseline.json",
+      "bytes": 98443,
+      "sha256": "3bc2b66a50ce2f409cb5aa5af34aca4ee7bebcf830c21bb32be8fa7d24139a52"
+    },
+    {
+      "path": "files/base-baseline.md",
+      "bytes": 25315,
+      "sha256": "18287f8c67ad31a4973eac13baba1b8b43ccac587aa97dd146ee763289090c65"
+    },
+    {
+      "path": "files/baseline-audit.md",
+      "bytes": 5913,
+      "sha256": "2d9be7e687ee30c73ed2e10506b2311b7c7bebfca7fceb3c8f6f0ef7e3ccff62"
+    },
+    {
+      "path": "files/catalog-candidate.json",
+      "bytes": 1058230,
+      "sha256": "9469bab655d4dc6399b895ca57ce1db5ee0db2ac539bb30fb00a369e65f8fe41"
+    },
+    {
+      "path": "files/catalog-coverage-crosscheck.json",
+      "bytes": 373,
+      "sha256": "edb2abf4ef6f6f37d7f1de1bb0ec91ee1701b47fa2302202668fa3a9f6381abd"
+    },
+    {
+      "path": "files/catalog-fully-resolved.json",
+      "bytes": 1073631,
+      "sha256": "cdcfac18e77443bdccb2d7d9560d572505bd21513fd8ac26770ec2079c0f9e0c"
+    },
+    {
+      "path": "files/catalog-integrated.json",
+      "bytes": 560036,
+      "sha256": "8ad58e640cfd2a6acdfd3801ae5e003d07e7b936a54ead8a99845c3c0dd1e411"
+    },
+    {
+      "path": "files/catalog-summary.md",
+      "bytes": 10154,
+      "sha256": "6c9a5ffd4e9d47d7bc60ef4c625e9fee35b738429f3677e0a038888068cdd76b"
+    },
+    {
+      "path": "files/catalog-validation.json",
+      "bytes": 927,
+      "sha256": "8e9d96a5e945bf793d2ffb0bb99664d37bbe001f813561303299027a939a40f9"
+    },
+    {
+      "path": "files/dependency-assessment.json",
+      "bytes": 82588,
+      "sha256": "bf699cb6cd4e7aeacf0bed1a8c0916fdafed1fe5106a809633a22368bb37828f"
+    },
+    {
+      "path": "files/dependency-assessment.md",
+      "bytes": 31643,
+      "sha256": "0a2d1898d2c75fa050e57fd1170cdc768215e2ed5dfd323ba07fbb81f1081b3e"
+    },
+    {
+      "path": "files/dependency-bom-aligned-probes.json",
+      "bytes": 1688,
+      "sha256": "1e7c1568c72de5210de52c7600eccc5ef6367181249028fb9202cd396f3a8531"
+    },
+    {
+      "path": "files/dependency-npm-metadata.json",
+      "bytes": 26537,
+      "sha256": "7cf7ff0f8bff54f19819e540970b217b169670539a7cd992103758549f250a71"
+    },
+    {
+      "path": "files/dependency-official-docs.json",
+      "bytes": 1519202,
+      "sha256": "30e3de620a558a2ef1222c2592f8777d3fd41d1a84beb87288870fcc3ebe7a86"
+    },
+    {
+      "path": "files/dependency-official-metadata.json",
+      "bytes": 551797,
+      "sha256": "508d438beeb71aed3bfab2717596f5ea7e0169e8cb4a1884b5f75e493eef09f9"
+    },
+    {
+      "path": "files/dependency-source-poms.json",
+      "bytes": 80636,
+      "sha256": "353850e929823cd5f2026378073bae94283fbf6d0492e767999ddabfcbfe5da8"
+    },
+    {
+      "path": "files/extension-qa-catalog-validation.json",
+      "bytes": 326,
+      "sha256": "b89074d1fbd5cf93a7dfcfeb5dde82e295ea094fafbcfdfefaf71de200aa3b63"
+    },
+    {
+      "path": "files/extension-qa-comment-brain.md",
+      "bytes": 1747,
+      "sha256": "d040228f2bcb190896b1bf6b7e940c00663c50cb62686d6387ce3c29b34a1b36"
+    },
+    {
+      "path": "files/extension-qa-comment-ssot.md",
+      "bytes": 4793,
+      "sha256": "bcf123db270779792a4aaa4a51e56d2e10bdc72ca5a0e70a25e309d0c18f678c"
+    },
+    {
+      "path": "files/extension-qa-final-validation.json",
+      "bytes": 1509,
+      "sha256": "b3aeab72b7850beac0010d3198a5e66ece47b7117c3ac05f329458fc62d49054"
+    },
+    {
+      "path": "files/extension-qa-inputs.json",
+      "bytes": 2387,
+      "sha256": "53b8832530edc0b30ecdb868a0c255af38aedcd56216a08e78921b0f9d4784e1"
+    },
+    {
+      "path": "files/extension-qa-review.md",
+      "bytes": 11485,
+      "sha256": "909cbcbb4c0df9f95f0a80e720593d26f441d870091ed0334ba60153147a87ce"
+    },
+    {
+      "path": "files/extension-security-catalog-check.json",
+      "bytes": 647,
+      "sha256": "3bc6bd6a5f4716c4b0d299d0b79424550ba300550d4d07b192cecaa7c22425cf"
+    },
+    {
+      "path": "files/extension-security-comment-brain.md",
+      "bytes": 2459,
+      "sha256": "73f09a16740d7afe1b56ad950feefe88e0fd4a044f9596e411815798e0ab8385"
+    },
+    {
+      "path": "files/extension-security-comment-ssot.md",
+      "bytes": 3926,
+      "sha256": "b8b00e0f851713a1fd53a85046524f258189816f27c11218a4a0a156efaacb20"
+    },
+    {
+      "path": "files/extension-security-final-scan.json",
+      "bytes": 6585,
+      "sha256": "2f27ee535d05c1ee35f6efc1beb1366ab24557a097741f3ff24fffa61906fc9d"
+    },
+    {
+      "path": "files/extension-security-review.md",
+      "bytes": 9137,
+      "sha256": "cedde502cb79a1c2028a201ed98f4aef23c1ce900059147a64a25e7f02c8e785"
+    },
+    {
+      "path": "files/priority-evidence.json",
+      "bytes": 114287,
+      "sha256": "b8792daa654b4e50327014295e1e73d455a9a2edc209a714ca3bccf7d49aa319"
+    },
+    {
+      "path": "files/priority-evidence.md",
+      "bytes": 58767,
+      "sha256": "0aff757cee0f1395517450c6735a13316cdd38d8bfa3a02cefe89427f4330956"
+    },
+    {
+      "path": "files/publication-audit.md",
+      "bytes": 7666,
+      "sha256": "83745465f426f79b5ed2c3269d918aadcf43dbcf03130e9f0b37490c3bf4d9cd"
+    },
+    {
+      "path": "files/qa-comment-brain.md",
+      "bytes": 1759,
+      "sha256": "5d59f7fb52e716595e5a871d548ab6b29757a4ffa50de514a84657110e2f7653"
+    },
+    {
+      "path": "files/qa-comment-ssot.md",
+      "bytes": 2214,
+      "sha256": "76a747caba9968158750f6dba825089ec43942026ea6f2dde99a89ce62ec1a57"
+    },
+    {
+      "path": "files/qa-final-validation.json",
+      "bytes": 682,
+      "sha256": "a9d4135ef236e4ea38077aa9a84ec9d4d44bd227a3def06faf510f3e729819d6"
+    },
+    {
+      "path": "files/qa-review.md",
+      "bytes": 6430,
+      "sha256": "6d4cc8d017557303fffcd94b8ee0a20bee805b88679653873aae9fd1d1db5aa2"
+    },
+    {
+      "path": "files/security-fixed-scan.json",
+      "bytes": 2044,
+      "sha256": "6557a025b65cfe8df82847dc4fc2d23dc2705a7c20c530ee9473db5c49efa578"
+    },
+    {
+      "path": "files/security-review.md",
+      "bytes": 10702,
+      "sha256": "b189c918bf1457ca184982337696d8832b2857335ed8cfd8c1a5501a34f308eb"
+    },
+    {
+      "path": "files/shared-foundation-v2-complete.diff",
+      "bytes": 900337,
+      "sha256": "ca73060d9c242c4a236f97980783e166c152c4257b4aa8b61716b775cb39d58f"
+    },
+    {
+      "path": "files/upms-baseline.json",
+      "bytes": 65779,
+      "sha256": "fa45799570fe2c6413f83d7ed22a2db5098a3ec9269da8cb7d6b18588cad17a3"
+    },
+    {
+      "path": "files/upms-baseline.md",
+      "bytes": 16476,
+      "sha256": "7ec8378a8f787fa4d18d31e2e68ee4eb4361eae09bea0ff364b50d3f349d43a1"
+    }
+  ],
+  "authorization": "Current direct user instruction: 全部推送並合併; A級動態記憶保存，非confirmed規範修訂",
+  "safety_check": {
+    "scope": "43 explicit workspace candidates; known restricted field and high-confidence credential lexical checks only",
+    "known_restricted_matches": 0,
+    "high_confidence_credential_matches": 0,
+    "formal_security_pass": false
+  },
+  "exclusions": [
+    "PCS-ARCH-001 personal/company mixed reports: private destination pending",
+    "PCS raw source snapshot: contains private data; no duplication",
+    "unchanged product/shared repository checkouts",
+    "library-files/shared runtime support directories"
+  ],
+  "historical_status": "Original PASS/FAIL/UNKNOWN text applies only to each original frozen report and version; archive is not new formal acceptance or release approval.",
+  "validation": {
+    "full_diff_check_exit": 2,
+    "diagnostic_file": "files/shared-foundation-v2-complete.diff",
+    "diagnostics": 75,
+    "reason": "Preserved original unified-diff context whitespace; exact artifact bytes retained",
+    "excluding_original_diff_check_exit": 0,
+    "all43_original_sha256_equal": true,
+    "json_parse": "PASS"
+  }
+}

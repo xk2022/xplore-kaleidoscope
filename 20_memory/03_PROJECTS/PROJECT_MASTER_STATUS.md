@@ -3,7 +3,7 @@ id: XK-DOC-BOARD-001
 kind: document
 title: XK SYSTEM 專案主狀態表
 status: pending
-version: "1.2"
+version: "1.3"
 source: "XK SYSTEM 總經理派工（董事長透過 Grok Bot 交辦之專案管理優化第 1 項）；XK 維運商務部（OPS_AGENT）2026-12-13 彙整"
 related:
   - XK-DOC-0017
@@ -87,6 +87,10 @@ related:
 
 | 事項 | 階段與版本 | 主責與待辦 | 狀態 |
 | --- | --- | --- | --- |
-| [XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) | [完整Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.0；LEG責任候選非正式配號 | GM待協調商務、架構、QA／Security正式覆核；安排台灣執業律師、董事長選定未決條款 | 待董事長拍板；正式覆核待完成；不對外生效 |
+| [XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107) | [完整Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.1；LEG責任候選非正式配號 | GM待協調商務、架構、QA／Security正式覆核；安排台灣執業律師、落實D01～D16已核政策及安排法律審閱 | D01～D16已核；法律及正式覆核待完成；不對外生效 |
 
 本補充不更新其他專案之既有契約、事件或工程狀態。SEC104-001維持Medium／OPEN；106原正式QA PASS／Security FAIL，例外不恢復。候選PR不得自動合main。
+
+| v1.3 候選 | 2026-12-15（UTC+8） | 本次文件起草代理 | D01～D16商務政策整合與律師交接，正式覆核／法律審閱未完成 |
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

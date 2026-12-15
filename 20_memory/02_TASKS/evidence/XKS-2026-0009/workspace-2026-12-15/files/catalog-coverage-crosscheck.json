@@ -1,0 +1,8 @@
+{
+  "source": "independent QA parsed user list /workspace/extension-qa-inputs.json",
+  "originalUserCategoryOccurrences": 136,
+  "coveredOccurrences": 136,
+  "missing": [],
+  "normalization": "remove whitespace; Taiwan localization prefix treated same category specialization; H other-domain stored as admission rule, not emptycap",
+  "result": "PASS_DATA_COVERAGE_ONLY"
+}

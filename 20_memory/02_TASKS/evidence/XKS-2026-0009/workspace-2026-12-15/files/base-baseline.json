@@ -1,0 +1,1939 @@
+{
+  "schema_version": "1.0",
+  "kind": "read_only_raw_engineering_baseline_not_formal_policy",
+  "repository": "xk2022/xk-base",
+  "repository_id": 1478104529,
+  "visibility": "private",
+  "observed_at_utc": "2026-12-14T14:26:02.787445+00:00",
+  "current_assessment": {
+    "execution": "READ_ONLY_ONLY",
+    "builds": "NOT_RUN_BY_THIS_ASSESSMENT",
+    "tests": "NOT_RUN_BY_THIS_ASSESSMENT",
+    "dependency_resolution": "NOT_RUN_BY_THIS_ASSESSMENT",
+    "security_scans": "NOT_RUN_BY_THIS_ASSESSMENT",
+    "remote_mutations": false,
+    "workflow_execution": false,
+    "registry_release_deployment": false
+  },
+  "branch_refs": [
+    {
+      "ref": "origin/chore/remove-legacy-dev-tree",
+      "commit": "64bf2dcbd4c85f0f66f590be062d1c400084534a",
+      "tree": "25619abe209c9b55da971da0b0ddb6e3462eeb79",
+      "url": "https://github.com/xk2022/xk-base/commit/64bf2dcbd4c85f0f66f590be062d1c400084534a",
+      "tracked_files": 3,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [
+        6
+      ],
+      "production_java_paths": [],
+      "test_java_paths": []
+    },
+    {
+      "ref": "origin/dev",
+      "commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+      "url": "https://github.com/xk2022/xk-base/commit/fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "tracked_files": 70,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [],
+      "production_java_paths": [
+        "backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCode.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/FieldError.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+        "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java",
+        "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java",
+        "backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java",
+        "backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java",
+        "backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java"
+      ],
+      "test_java_paths": [
+        "backend/xk-base-audit/src/test/java/com/xk/base/audit/AuditSmokeTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractSmokeTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractTypesTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContractTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/SampleProvider.java",
+        "backend/xk-base-contract/src/test/resources/META-INF/services/com.xk.base.contract.ErrorCodeProvider",
+        "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/DatasourceTlsSmokeTest.java",
+        "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/PersistenceSmokeTest.java",
+        "backend/xk-base-pii/src/test/java/com/xk/base/pii/PiiSmokeTest.java",
+        "backend/xk-base-security/src/test/java/com/xk/base/security/SecuritySmokeTest.java",
+        "backend/xk-base-web/src/test/java/com/xk/base/web/WebSmokeTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/BomSmokeTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/package-info.java",
+        "tests/architecture/BoundaryTest.java",
+        "tests/contract/README.md"
+      ]
+    },
+    {
+      "ref": "origin/doc/SM-INFRA-002-base-branch-version",
+      "commit": "51eef23a151680a0633e7749f2d470f7fe13943e",
+      "tree": "b34b645a4d8d6494a7be98ebe7cb4bbc4ee3eee1",
+      "url": "https://github.com/xk2022/xk-base/commit/51eef23a151680a0633e7749f2d470f7fe13943e",
+      "tracked_files": 2,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [],
+      "production_java_paths": [],
+      "test_java_paths": []
+    },
+    {
+      "ref": "origin/doc/SM-INFRA-002-dev-initialization",
+      "commit": "00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231",
+      "tree": "dd71f337adb81379c49d05a36fca7a65f48f68ba",
+      "url": "https://github.com/xk2022/xk-base/commit/00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231",
+      "tracked_files": 2,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [],
+      "production_java_paths": [],
+      "test_java_paths": []
+    },
+    {
+      "ref": "origin/doc/xk-base-readme-v2",
+      "commit": "0b8d7897be21133c377322e121095802c6df3f17",
+      "tree": "6ce27bc448cf7c0b5b0c84454a37f84271241204",
+      "url": "https://github.com/xk2022/xk-base/commit/0b8d7897be21133c377322e121095802c6df3f17",
+      "tracked_files": 198,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/feat/SM-003-BASE-source-preservation",
+      "commit": "d390d233474c438bd20d1d919adc2f6dcc1e8074",
+      "tree": "ebb80b5800cbdddc688994d363fb88ccc16a936c",
+      "url": "https://github.com/xk2022/xk-base/commit/d390d233474c438bd20d1d919adc2f6dcc1e8074",
+      "tracked_files": 139,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/feat/SM-005A-base-dev-integration",
+      "commit": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+      "tree": "2531145ac3835f5c4e051de4915d14265e547dc1",
+      "url": "https://github.com/xk2022/xk-base/commit/31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+      "tracked_files": 151,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [
+        1
+      ],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/feat/XK-BASE-OPT-002-boundary-validation",
+      "commit": "0758bcc7059609cc8731522a317459d99fa46793",
+      "tree": "b1706bfd19b2ba287573903fc3e05f93e9c69ad1",
+      "url": "https://github.com/xk2022/xk-base/commit/0758bcc7059609cc8731522a317459d99fa46793",
+      "tracked_files": 219,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [
+        3
+      ],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/feat/XK-BASE-OPT-003-contract-compatibility",
+      "commit": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+      "tree": "87dfe90537b36f78c716168c58d16ef33b964246",
+      "url": "https://github.com/xk2022/xk-base/commit/8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+      "tracked_files": 225,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [
+        4
+      ],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/feat/XK-BASE-OPT-004-engineering-quality",
+      "commit": "3ba2923b561361a4458b13a086977b658f679746",
+      "tree": "863fcd3c3c222552d5ce2d6bc96787fce67bd416",
+      "url": "https://github.com/xk2022/xk-base/commit/3ba2923b561361a4458b13a086977b658f679746",
+      "tracked_files": 232,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [
+        5
+      ],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/feat/xk-base-g0-adr-skeleton",
+      "commit": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+      "tree": "27947a383036a8b0d880823fad0e951eacef339f",
+      "url": "https://github.com/xk2022/xk-base/commit/f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+      "tracked_files": 45,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [
+        7
+      ],
+      "production_java_paths": [
+        "backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+        "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java",
+        "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java",
+        "backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java",
+        "backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java",
+        "backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java"
+      ],
+      "test_java_paths": [
+        "backend/xk-base-audit/src/test/java/com/xk/base/audit/AuditSmokeTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractSmokeTest.java",
+        "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/DatasourceTlsSmokeTest.java",
+        "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/PersistenceSmokeTest.java",
+        "backend/xk-base-pii/src/test/java/com/xk/base/pii/PiiSmokeTest.java",
+        "backend/xk-base-security/src/test/java/com/xk/base/security/SecuritySmokeTest.java",
+        "backend/xk-base-web/src/test/java/com/xk/base/web/WebSmokeTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/BomSmokeTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/package-info.java",
+        "tests/architecture/BoundaryTest.java",
+        "tests/contract/README.md"
+      ]
+    },
+    {
+      "ref": "origin/feat/xk-base-w1-a-bom-contract",
+      "commit": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+      "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+      "url": "https://github.com/xk2022/xk-base/commit/a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+      "tracked_files": 70,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [
+        8
+      ],
+      "production_java_paths": [
+        "backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCode.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/FieldError.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+        "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+        "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java",
+        "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java",
+        "backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java",
+        "backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java",
+        "backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java"
+      ],
+      "test_java_paths": [
+        "backend/xk-base-audit/src/test/java/com/xk/base/audit/AuditSmokeTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractSmokeTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractTypesTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContractTest.java",
+        "backend/xk-base-contract/src/test/java/com/xk/base/contract/SampleProvider.java",
+        "backend/xk-base-contract/src/test/resources/META-INF/services/com.xk.base.contract.ErrorCodeProvider",
+        "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/DatasourceTlsSmokeTest.java",
+        "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/PersistenceSmokeTest.java",
+        "backend/xk-base-pii/src/test/java/com/xk/base/pii/PiiSmokeTest.java",
+        "backend/xk-base-security/src/test/java/com/xk/base/security/SecuritySmokeTest.java",
+        "backend/xk-base-web/src/test/java/com/xk/base/web/WebSmokeTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/BomSmokeTest.java",
+        "backend/xk-bom/src/test/java/com/xk/base/bom/package-info.java",
+        "tests/architecture/BoundaryTest.java",
+        "tests/contract/README.md"
+      ]
+    },
+    {
+      "ref": "origin/fix/SM-004A-base-validation",
+      "commit": "b5681ba51c5afe1694bb27fbd273256af89311c8",
+      "tree": "b5d8da627f7259cc0a3ee680da13170efdcf60db",
+      "url": "https://github.com/xk2022/xk-base/commit/b5681ba51c5afe1694bb27fbd273256af89311c8",
+      "tracked_files": 151,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/fix/SM-005C-base-binary-sca",
+      "commit": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+      "tree": "7912ea432f29b658d8ce1a5f631cfc45e8eba6f2",
+      "url": "https://github.com/xk2022/xk-base/commit/5908901616b39f9e41bb5c8085d147a1a776ade1",
+      "tracked_files": 197,
+      "is_ancestor_of_dev": false,
+      "matching_prs": [
+        2
+      ],
+      "production_java_paths": [
+        "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+        "backend/src/main/java/com/xk/base/error/BusinessException.java",
+        "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+        "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+        "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+        "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+      ],
+      "test_java_paths": [
+        "backend/src/test/consumer/README.md",
+        "backend/src/test/consumer/pom.xml",
+        "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "backend/src/test/contract/README.md",
+        "backend/src/test/contract/metadata.json",
+        "backend/src/test/contract/vendor/api.ts",
+        "backend/src/test/contract/vendor/dictionary-cache.ts",
+        "backend/src/test/contract/vendor/http-client.ts",
+        "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+        "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+        "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+        "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+        "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+        "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+      ]
+    },
+    {
+      "ref": "origin/main",
+      "commit": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "tree": "066d731d51b3da66b23a3a080d71c50103090cc1",
+      "url": "https://github.com/xk2022/xk-base/commit/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "tracked_files": 2,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [],
+      "production_java_paths": [],
+      "test_java_paths": []
+    },
+    {
+      "ref": "origin/release/dev",
+      "commit": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "tree": "066d731d51b3da66b23a3a080d71c50103090cc1",
+      "url": "https://github.com/xk2022/xk-base/commit/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "tracked_files": 2,
+      "is_ancestor_of_dev": true,
+      "matching_prs": [],
+      "production_java_paths": [],
+      "test_java_paths": []
+    }
+  ],
+  "tag_refs": [
+    {
+      "name": "archive/legacy-dev-2026-12-13",
+      "tag_object": "fec7b69014f64c1cc020ec04bf0e4907c0d37511",
+      "ref": "archive/legacy-dev-2026-12-13",
+      "commit": "a4942a25de418eab2689efae58026302089deac2",
+      "tree": "d9b24e8b22ecb50a717be78045a189d4c3d6a077",
+      "url": "https://github.com/xk2022/xk-base/commit/a4942a25de418eab2689efae58026302089deac2"
+    }
+  ],
+  "main": {
+    "ref": "origin/main",
+    "commit": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+    "tree": "066d731d51b3da66b23a3a080d71c50103090cc1",
+    "url": "https://github.com/xk2022/xk-base/commit/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+    "paths": [
+      "AGENTS.md",
+      "README.md"
+    ]
+  },
+  "dev": {
+    "ref": "origin/dev",
+    "commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+    "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+    "url": "https://github.com/xk2022/xk-base/commit/fae0903732a39b7275b1ad4b39cea6380ac732aa",
+    "paths": [
+      ".github/workflows/.gitkeep",
+      "AGENTS.md",
+      "README.md",
+      "backend/pom.xml",
+      "backend/xk-base-audit/pom.xml",
+      "backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java",
+      "backend/xk-base-audit/src/test/java/com/xk/base/audit/AuditSmokeTest.java",
+      "backend/xk-base-contract/pom.xml",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCode.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/FieldError.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractSmokeTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractTypesTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContractTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/SampleProvider.java",
+      "backend/xk-base-contract/src/test/resources/META-INF/services/com.xk.base.contract.ErrorCodeProvider",
+      "backend/xk-base-datasource-tls/pom.xml",
+      "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java",
+      "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/DatasourceTlsSmokeTest.java",
+      "backend/xk-base-persistence/pom.xml",
+      "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java",
+      "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/PersistenceSmokeTest.java",
+      "backend/xk-base-pii/pom.xml",
+      "backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java",
+      "backend/xk-base-pii/src/test/java/com/xk/base/pii/PiiSmokeTest.java",
+      "backend/xk-base-security/pom.xml",
+      "backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java",
+      "backend/xk-base-security/src/test/java/com/xk/base/security/SecuritySmokeTest.java",
+      "backend/xk-base-web/pom.xml",
+      "backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java",
+      "backend/xk-base-web/src/test/java/com/xk/base/web/WebSmokeTest.java",
+      "backend/xk-bom/pom.xml",
+      "backend/xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java",
+      "backend/xk-bom/src/test/java/com/xk/base/bom/BomSmokeTest.java",
+      "backend/xk-bom/src/test/java/com/xk/base/bom/package-info.java",
+      "docs/CHANGELOG.md",
+      "docs/adr/ADR-G0-01.md",
+      "docs/adr/ADR-G0-02.md",
+      "docs/adr/ADR-G0-03.md",
+      "docs/adr/ADR-G0-04.md",
+      "docs/adr/ADR-G0-05.md",
+      "docs/contracts/error-codes.md",
+      "docs/contracts/problem.md",
+      "docs/evidence/gitleaks-archive.json",
+      "docs/evidence/gitleaks-diff.json",
+      "docs/evidence/jscpd-report.json",
+      "docs/evidence/similarity.txt",
+      "docs/evidence/w1-a-gitleaks-archive.json",
+      "docs/evidence/w1-a-gitleaks-diff.json",
+      "docs/evidence/w1-a-jscpd-report.json",
+      "docs/evidence/w1-a-similarity.txt",
+      "docs/evidence/w1-a-verify.txt",
+      "docs/evidence/xk-base-g0-adr-skeleton-gate1.md",
+      "docs/evidence/xk-base-remove-legacy-dev-gate1.md",
+      "docs/evidence/xk-base-w1-a-bom-contract-gate1.md",
+      "frontend/.gitkeep",
+      "infrastructure/.gitkeep",
+      "tests/architecture/BoundaryTest.java",
+      "tests/contract/README.md"
+    ]
+  },
+  "preserved_legacy": {
+    "ref": "archive/legacy-dev-2026-12-13",
+    "commit": "a4942a25de418eab2689efae58026302089deac2",
+    "tree": "d9b24e8b22ecb50a717be78045a189d4c3d6a077",
+    "url": "https://github.com/xk2022/xk-base/commit/a4942a25de418eab2689efae58026302089deac2",
+    "paths": [
+      ".editorconfig",
+      ".gitattributes",
+      ".github/scripts/check-ci.py",
+      ".github/workflows/ci.yml",
+      ".gitignore",
+      "AGENTS.md",
+      "LICENSE",
+      "NOTICE",
+      "README.md",
+      "backend/.mvn/wrapper/maven-wrapper.properties",
+      "backend/README.md",
+      "backend/mvnw",
+      "backend/mvnw.cmd",
+      "backend/pom.xml",
+      "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+      "backend/src/main/java/com/xk/base/contract/FieldViolation.java",
+      "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+      "backend/src/main/java/com/xk/base/contract/PageResult.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+      "backend/src/main/java/com/xk/base/error/BusinessException.java",
+      "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+      "backend/src/main/java/com/xk/base/exception/BizException.java",
+      "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+      "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+      "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+      "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+      "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+      "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java",
+      "backend/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports",
+      "backend/src/main/resources/application-example.yaml",
+      "backend/src/test/consumer/README.md",
+      "backend/src/test/consumer/pom.xml",
+      "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+      "backend/src/test/contract/README.md",
+      "backend/src/test/contract/metadata.json",
+      "backend/src/test/contract/vendor/api.ts",
+      "backend/src/test/contract/vendor/dictionary-cache.ts",
+      "backend/src/test/contract/vendor/http-client.ts",
+      "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+      "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+      "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+      "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+      "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+      "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+      "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+      "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+      "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+      "backend/src/test/java/com/xk/base/web/config/XkBaseWebAutoConfigurationTest.java",
+      "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java",
+      "bak20261207_README.md",
+      "docs/acceptance.md",
+      "docs/architecture-assessment.md",
+      "docs/base-candidate.md",
+      "docs/baseline-recovery-consumers.md",
+      "docs/baseline-recovery-independent-review.md",
+      "docs/baseline-recovery-input-matrix.json",
+      "docs/baseline-recovery-input-matrix.md",
+      "docs/baseline-recovery-readme.diff",
+      "docs/baseline-repair-consumers.md",
+      "docs/baseline-repair-gates.json",
+      "docs/baseline-repair-independent-review.md",
+      "docs/ci-governance.md",
+      "docs/contract-matrix.md",
+      "docs/distribution-review.md",
+      "docs/engineering-baseline-recovery.md",
+      "docs/engineering-baseline-repair.md",
+      "docs/engineering-quality.md",
+      "docs/evidence/adm-contract-initial.log",
+      "docs/evidence/baseline-recovery/archive-manifest.json",
+      "docs/evidence/baseline-recovery/validation-evidence.tar.gz",
+      "docs/evidence/baseline-repair/archive-manifest.json",
+      "docs/evidence/baseline-repair/validation-evidence.tar.gz",
+      "docs/evidence/build-manifest.json",
+      "docs/evidence/ci-static.log",
+      "docs/evidence/dependency-resolution-initial.log",
+      "docs/evidence/dependency-resolution.log",
+      "docs/evidence/dependency-tree-3.5.16.json",
+      "docs/evidence/dependency-tree-initial.json",
+      "docs/evidence/environment-setup.json",
+      "docs/evidence/final-remote-refs.json",
+      "docs/evidence/final/adm-contract.log",
+      "docs/evidence/final/boundaries.log",
+      "docs/evidence/final/ci-static.log",
+      "docs/evidence/final/commands.json",
+      "docs/evidence/final/contract-fixtures.json",
+      "docs/evidence/final/dependency-tree.json",
+      "docs/evidence/final/environment.log",
+      "docs/evidence/final/maven-verify.log",
+      "docs/evidence/final/osv-results.json",
+      "docs/evidence/final/osv.log",
+      "docs/evidence/final/pure-jdk-compile.log",
+      "docs/evidence/final/summary.json",
+      "docs/evidence/final/surefire-reports/TEST-com.xk.base.contract.ContractFixtureTest.xml",
+      "docs/evidence/final/surefire-reports/TEST-com.xk.base.contract.CoreContractTest.xml",
+      "docs/evidence/final/surefire-reports/TEST-com.xk.base.web.EnabledOverrideIntegrationTest.xml",
+      "docs/evidence/final/surefire-reports/TEST-com.xk.base.web.WebIntegrationTest.xml",
+      "docs/evidence/final/surefire-reports/TEST-com.xk.base.web.override.HttpMethodOverrideTest.xml",
+      "docs/evidence/final/surefire-reports/com.xk.base.contract.ContractFixtureTest.txt",
+      "docs/evidence/final/surefire-reports/com.xk.base.contract.CoreContractTest.txt",
+      "docs/evidence/final/surefire-reports/com.xk.base.web.EnabledOverrideIntegrationTest.txt",
+      "docs/evidence/final/surefire-reports/com.xk.base.web.WebIntegrationTest.txt",
+      "docs/evidence/final/surefire-reports/com.xk.base.web.override.HttpMethodOverrideTest.txt",
+      "docs/evidence/final/test-counts.json",
+      "docs/evidence/final/wrapper.log",
+      "docs/evidence/maven-3.5.16-retest.log",
+      "docs/evidence/maven-test-initial.log",
+      "docs/evidence/maven-test-retest.log",
+      "docs/evidence/maven-test-retry-resolution.log",
+      "docs/evidence/maven-test-truststore-retest.log",
+      "docs/evidence/osv-3.5.16-results.json",
+      "docs/evidence/osv-3.5.16.log",
+      "docs/evidence/osv-initial-results.json",
+      "docs/evidence/osv-initial.log",
+      "docs/evidence/osv-metadata.json",
+      "docs/evidence/osv-results.json",
+      "docs/evidence/osv-security-patches.log",
+      "docs/evidence/osv-triage-script.py",
+      "docs/evidence/osv-triage.json",
+      "docs/evidence/osv-triage.log",
+      "docs/evidence/phase2/archive-manifest.json",
+      "docs/evidence/phase2/independent-review.json",
+      "docs/evidence/phase2/validation-evidence.tar.gz",
+      "docs/evidence/phase3/archive-manifest.json",
+      "docs/evidence/phase3/independent-review.json",
+      "docs/evidence/phase3/milestone-validation.json",
+      "docs/evidence/phase3/validation-evidence.tar.gz",
+      "docs/evidence/phase4/archive-manifest.json",
+      "docs/evidence/phase4/independent-review.json",
+      "docs/evidence/phase4/validation-evidence.tar.gz",
+      "docs/evidence/security-patches-retest.log",
+      "docs/evidence/sm004/acceptance.json",
+      "docs/evidence/sm004/archive-manifest.json",
+      "docs/evidence/sm004/artifact-manifest.json",
+      "docs/evidence/sm004/evidence-code-continuity.json",
+      "docs/evidence/sm004/repository-privacy-readback.json",
+      "docs/evidence/sm004/secondary-execution-ledger.json",
+      "docs/evidence/sm004/validation-evidence.tar.gz",
+      "docs/evidence/sm005c/acceptance.json",
+      "docs/evidence/sm005c/binary-regression-final.log",
+      "docs/evidence/sm005c/binary-regression-optimized-final.log",
+      "docs/evidence/sm005c/binary-sbom-schema.json",
+      "docs/evidence/sm005c/binary-sbom-schema.log",
+      "docs/evidence/sm005c/binary-sbom.json",
+      "docs/evidence/sm005c/ci-static.log",
+      "docs/evidence/sm005c/commands.json",
+      "docs/evidence/sm005c/component-provenance.json",
+      "docs/evidence/sm005c/evidence-locations.json",
+      "docs/evidence/sm005c/independent-review.json",
+      "docs/evidence/sm005c/manifest.json",
+      "docs/evidence/sm005c/osv-protocol-regression-optimized-retest.log",
+      "docs/evidence/sm005c/osv-protocol-regression-optimized.log",
+      "docs/evidence/sm005c/osv-protocol-regression-retest.log",
+      "docs/evidence/sm005c/osv-protocol-regression.log",
+      "docs/evidence/sm005c/osv-regression-optimized/summary.json",
+      "docs/evidence/sm005c/osv-regression/summary.json",
+      "docs/evidence/sm005c/osv-resolved87.json",
+      "docs/evidence/sm005c/osv-vendor-request.json",
+      "docs/evidence/sm005c/osv-vendor-response.json",
+      "docs/evidence/sm005c/osv-vendor-summary.json",
+      "docs/evidence/sm005c/persistence-secret-check.json",
+      "docs/evidence/sm005c/physical-inventory-final.log",
+      "docs/evidence/sm005c/physical-inventory.json",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/central-receipts.json",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/class-relocation-comparison.json",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/official-source-receipts.json",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/symbolic-class-comparison.json",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-license.txt",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+      "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-tag-object.json",
+      "docs/evidence/sm005c/provenance/jackson/raw/binary-META-INF__FastDoubleParser-LICENSE",
+      "docs/evidence/sm005c/provenance/jackson/raw/binary-META-INF__FastDoubleParser-ThirdParty-LICENSE",
+      "docs/evidence/sm005c/provenance/jackson/raw/binary-META-INF__NOTICE",
+      "docs/evidence/sm005c/provenance/jackson/raw/binary-META-INF__Schubfach-LICENSE",
+      "docs/evidence/sm005c/provenance/jackson/raw/central-receipts.json",
+      "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+      "docs/evidence/sm005c/provenance/jackson/raw/osv-query-summary.json",
+      "docs/evidence/sm005c/provenance/jackson/raw/source-byte-bindings.json",
+      "docs/evidence/sm005c/provenance/jackson/raw/source-jar-schubfach-hash-match.json",
+      "docs/evidence/sm005c/provenance/jackson/review.json",
+      "docs/evidence/sm005c/runtime-continuity.json",
+      "docs/evidence/sm005c/source-secret-scan.json",
+      "docs/evidence/tested-source-manifest.json",
+      "docs/evidence/wrapper-generation.log",
+      "docs/license-policy.json",
+      "docs/preflight-remote.json",
+      "docs/preflight.md",
+      "docs/preservation/README.md",
+      "docs/preservation/current-policy-reference.json",
+      "docs/preservation/evidence-copy-manifest.json",
+      "docs/preservation/git-history.json",
+      "docs/preservation/historical-evidence/consumer/TEST-com.xk.consumer.JarConsumerIntegrationTest.xml",
+      "docs/preservation/historical-evidence/final-source-integration-review.json",
+      "docs/preservation/historical-evidence/fixture-comparison-reproduction.json",
+      "docs/preservation/historical-evidence/osv-fixed-command.json",
+      "docs/preservation/historical-evidence/osv-fixed-results.json",
+      "docs/preservation/historical-evidence/sbom-schema-reproduction.json",
+      "docs/preservation/historical-evidence/scanner-219e-reproduction.log",
+      "docs/preservation/historical-evidence/scanner-fixed-optimized-regression.log",
+      "docs/preservation/historical-evidence/scanner-fixed-regression.log",
+      "docs/preservation/historical-evidence/unchanged-java-and-pom.json",
+      "docs/preservation/original-source-manifest.json",
+      "docs/preservation/original-source-remote-readback.json",
+      "docs/preservation/preservation.json",
+      "docs/preservation/reviews/base-review.json",
+      "docs/preservation/reviews/base-review.md",
+      "docs/preservation/reviews/staged-preservation-review.json",
+      "docs/preservation/reviews/staged-preservation-review.md",
+      "docs/preservation/third-party-notices.md",
+      "docs/preservation/trigger-and-binding-read.json",
+      "docs/security-review.md",
+      "docs/sm004-base-validation.md",
+      "docs/spring-boot4-poc.md",
+      "docs/usage.md",
+      "scripts/candidate_source.py",
+      "scripts/check-adm-contract.mjs",
+      "scripts/check-boundaries.py",
+      "scripts/check-poc-secrets.py",
+      "scripts/check-sbom-licenses.py",
+      "scripts/compare-contract-fixtures.py",
+      "scripts/inspect-binary-components.py",
+      "scripts/package-evidence.py",
+      "scripts/run-boot4-poc.py",
+      "scripts/run-candidate-gate.py",
+      "scripts/run-local-gate.py",
+      "scripts/scan-dependencies.py",
+      "scripts/test-binary-components.py",
+      "scripts/test-candidate-runner.py",
+      "scripts/test-candidate-source.py",
+      "scripts/test-contract-fixtures.py",
+      "scripts/test-evidence-package.py",
+      "scripts/test-sbom-licenses.py",
+      "scripts/test-scan-dependencies.py",
+      "scripts/validate-poc-sbom.py"
+    ]
+  },
+  "poms_static": [
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/pom.xml",
+      "groupId": "com.xk",
+      "artifactId": "xk-base-parent",
+      "version": "0.1.0-SNAPSHOT",
+      "packaging": "pom",
+      "parent": null,
+      "modules": [
+        "xk-bom",
+        "xk-base-contract",
+        "xk-base-web",
+        "xk-base-persistence",
+        "xk-base-datasource-tls",
+        "xk-base-security",
+        "xk-base-pii",
+        "xk-base-audit"
+      ],
+      "dependencies": [],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-audit/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-audit",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-persistence",
+          "version": "${project.version}",
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "com.tngtech.archunit",
+          "artifactId": "archunit",
+          "version": "1.4.1",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-contract/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-contract",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "tools.jackson.core",
+          "artifactId": "jackson-databind",
+          "version": "3.1.8",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-datasource-tls/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-datasource-tls",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-persistence/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-persistence",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-contract",
+          "version": "${project.version}",
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-pii/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-pii",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-contract",
+          "version": "${project.version}",
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-security/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-security",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-contract",
+          "version": "${project.version}",
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-base-web/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-base-web",
+      "version": null,
+      "packaging": "jar",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-contract",
+          "version": "${project.version}",
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": "5.14.5",
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-web/pom.xml"
+    },
+    {
+      "source_commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "path": "backend/xk-bom/pom.xml",
+      "groupId": null,
+      "artifactId": "xk-bom",
+      "version": null,
+      "packaging": "pom",
+      "parent": {
+        "groupId": "com.xk",
+        "artifactId": "xk-base-parent",
+        "version": "0.1.0-SNAPSHOT"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [
+        {
+          "groupId": "org.junit",
+          "artifactId": "junit-bom",
+          "version": "5.14.5",
+          "type": "pom",
+          "scope": "import"
+        },
+        {
+          "groupId": "tools.jackson",
+          "artifactId": "jackson-bom",
+          "version": "3.1.8",
+          "type": "pom",
+          "scope": "import"
+        },
+        {
+          "groupId": "org.testcontainers",
+          "artifactId": "testcontainers-bom",
+          "version": "2.0.5",
+          "type": "pom",
+          "scope": "import"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-dependencies",
+          "version": "${spring-boot.version}",
+          "type": "pom",
+          "scope": "import"
+        },
+        {
+          "groupId": "org.postgresql",
+          "artifactId": "postgresql",
+          "version": "${postgresql.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.tngtech.archunit",
+          "artifactId": "archunit",
+          "version": "1.4.1",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.bucket4j",
+          "artifactId": "bucket4j_jdk17-core",
+          "version": "8.23.0",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.github.ben-manes.caffeine",
+          "artifactId": "caffeine",
+          "version": "3.3.1",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "org.bouncycastle",
+          "artifactId": "bcprov-jdk18on",
+          "version": "1.87",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-bom",
+          "version": "${project.version}",
+          "type": "pom",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-contract",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-web",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-persistence",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-datasource-tls",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-security",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-pii",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base-audit",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-upms-core",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-upms-starter",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        },
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-upms-tenant",
+          "version": "${project.version}",
+          "type": "jar",
+          "scope": null
+        }
+      ],
+      "url": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-bom/pom.xml"
+    },
+    {
+      "source_commit": "a4942a25de418eab2689efae58026302089deac2",
+      "path": "backend/pom.xml",
+      "groupId": "com.xk",
+      "artifactId": "xk-base",
+      "version": "0.0.0-SNAPSHOT",
+      "packaging": "jar",
+      "parent": {
+        "groupId": "org.springframework.boot",
+        "artifactId": "spring-boot-starter-parent",
+        "version": "4.2.0"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-webmvc",
+          "version": null,
+          "scope": "compile",
+          "optional": "true"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-validation",
+          "version": null,
+          "scope": "compile",
+          "optional": "true"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-webmvc-test",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-security",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-security-test",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-configuration-processor",
+          "version": null,
+          "scope": "compile",
+          "optional": "true"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/pom.xml"
+    },
+    {
+      "source_commit": "a4942a25de418eab2689efae58026302089deac2",
+      "path": "backend/src/test/consumer/pom.xml",
+      "groupId": "com.xk.test",
+      "artifactId": "xk-base-jar-consumer-harness",
+      "version": "0.0.0-SNAPSHOT",
+      "packaging": "jar",
+      "parent": {
+        "groupId": "org.springframework.boot",
+        "artifactId": "spring-boot-starter-parent",
+        "version": "4.2.0"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "com.xk",
+          "artifactId": "xk-base",
+          "version": "0.0.0-SNAPSHOT",
+          "scope": "system",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-webmvc",
+          "version": null,
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-validation",
+          "version": null,
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-security",
+          "version": null,
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-webmvc-test",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "spring-boot-starter-security-test",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/consumer/pom.xml"
+    },
+    {
+      "source_commit": "a4942a25de418eab2689efae58026302089deac2",
+      "path": "docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml",
+      "groupId": "codes.rafael.asmjdkbridge",
+      "artifactId": "asm-jdk-bridge-parent",
+      "version": "0.0.14",
+      "packaging": "pom",
+      "parent": {
+        "groupId": "org.sonatype.oss",
+        "artifactId": "oss-parent",
+        "version": "9"
+      },
+      "modules": [
+        "asm-jdk-bridge",
+        "asm-jdk-bridge-test"
+      ],
+      "dependencies": [],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/docs/evidence/sm005c/provenance/asmjdk/raw/upstream-pom.xml"
+    },
+    {
+      "source_commit": "a4942a25de418eab2689efae58026302089deac2",
+      "path": "docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml",
+      "groupId": "tools.jackson.core",
+      "artifactId": "jackson-core",
+      "version": "3.1.8",
+      "packaging": "jar",
+      "parent": {
+        "groupId": "tools.jackson",
+        "artifactId": "jackson-base",
+        "version": "3.1.8"
+      },
+      "modules": [],
+      "dependencies": [
+        {
+          "groupId": "ch.randelshofer",
+          "artifactId": "fastdoubleparser",
+          "version": "2.0.1",
+          "scope": "compile",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.junit.jupiter",
+          "artifactId": "junit-jupiter-api",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        },
+        {
+          "groupId": "org.assertj",
+          "artifactId": "assertj-core",
+          "version": null,
+          "scope": "test",
+          "optional": "false"
+        }
+      ],
+      "dependencyManagement": [],
+      "url": "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/docs/evidence/sm005c/provenance/jackson/raw/official-pom.xml"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 8,
+      "url": "https://github.com/xk2022/xk-base/pull/8",
+      "title": "feat(base): W1-A 補齊 L1 BOM 與純 Java 契約型別",
+      "base": "3452e51c884e6d75eaf39c21080736a4181ae110",
+      "base_ref": "dev",
+      "head": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+      "head_ref": "feat/xk-base-w1-a-bom-contract",
+      "merged_at": "2026-12-13T14:35:46Z",
+      "merge": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "state": "closed"
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/xk2022/xk-base/pull/7",
+      "title": "feat(base): Wave 1 G0 ADR 與八模組骨架（LOW-6／LOW-7）",
+      "base": "fb0245e197182f3fa04fa5f45493649b7081ae06",
+      "base_ref": "dev",
+      "head": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+      "head_ref": "feat/xk-base-g0-adr-skeleton",
+      "merged_at": "2026-12-13T14:22:29Z",
+      "merge": "3452e51c884e6d75eaf39c21080736a4181ae110",
+      "state": "closed"
+    },
+    {
+      "number": 6,
+      "url": "https://github.com/xk2022/xk-base/pull/6",
+      "title": "chore: 清除 xk-base 舊 dev 樹（Wave 1 前置作業，§6.4 D-1）",
+      "base": "a4942a25de418eab2689efae58026302089deac2",
+      "base_ref": "dev",
+      "head": "64bf2dcbd4c85f0f66f590be062d1c400084534a",
+      "head_ref": "chore/remove-legacy-dev-tree",
+      "merged_at": "2026-12-13T14:17:52Z",
+      "merge": "fb0245e197182f3fa04fa5f45493649b7081ae06",
+      "state": "closed"
+    },
+    {
+      "number": 5,
+      "url": "https://github.com/xk2022/xk-base/pull/5",
+      "title": "fix(base): harden validation and preserve engineering evidence",
+      "base": "b011f0f7217e8c28b3de62b376befa04c839f4f6",
+      "base_ref": "dev",
+      "head": "3ba2923b561361a4458b13a086977b658f679746",
+      "head_ref": "feat/XK-BASE-OPT-004-engineering-quality",
+      "merged_at": "2026-12-08T02:29:30Z",
+      "merge": "4edcd65f49825e51481954a74d5d0202f952e8c5",
+      "state": "closed"
+    },
+    {
+      "number": 4,
+      "url": "https://github.com/xk2022/xk-base/pull/4",
+      "title": "fix(base): repair request error contracts and deterministic fixtures",
+      "base": "7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02",
+      "base_ref": "dev",
+      "head": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+      "head_ref": "feat/XK-BASE-OPT-003-contract-compatibility",
+      "merged_at": "2026-12-08T00:19:55Z",
+      "merge": "b011f0f7217e8c28b3de62b376befa04c839f4f6",
+      "state": "closed"
+    },
+    {
+      "number": 3,
+      "url": "https://github.com/xk2022/xk-base/pull/3",
+      "title": "fix(base): 整合工程基線修復與可選 Web 邊界防護",
+      "base": "0b8d7897be21133c377322e121095802c6df3f17",
+      "base_ref": "dev",
+      "head": "0758bcc7059609cc8731522a317459d99fa46793",
+      "head_ref": "feat/XK-BASE-OPT-002-boundary-validation",
+      "merged_at": "2026-12-07T17:29:05Z",
+      "merge": "7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02",
+      "state": "closed"
+    },
+    {
+      "number": 2,
+      "url": "https://github.com/xk2022/xk-base/pull/2",
+      "title": "fix(base): complete hash-bound embedded component inventory",
+      "base": "de8d3245025c27db480e5a9462a9a7383879bcf5",
+      "base_ref": "dev",
+      "head": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+      "head_ref": "fix/SM-005C-base-binary-sca",
+      "merged_at": "2026-12-07T06:09:06Z",
+      "merge": "fc84b081a8010ad45319f705ad7956df47d7af42",
+      "state": "closed"
+    },
+    {
+      "number": 1,
+      "url": "https://github.com/xk2022/xk-base/pull/1",
+      "title": "feat: integrate verified BASE foundation into dev (SM-005A)",
+      "base": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "base_ref": "dev",
+      "head": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+      "head_ref": "feat/SM-005A-base-dev-integration",
+      "merged_at": "2026-12-07T01:37:41Z",
+      "merge": "de8d3245025c27db480e5a9462a9a7383879bcf5",
+      "state": "closed"
+    }
+  ],
+  "open_pull_requests": [],
+  "api_evidence_file": "/workspace/base-baseline-api.json",
+  "settings": {
+    "allow_merge_commit": true,
+    "allow_squash_merge": false,
+    "allow_rebase_merge": false,
+    "delete_branch_on_merge": false,
+    "branch_protection_read": "403 Resource not accessible by integration; branch metadata reports protected=false; actual Required Checks UNKNOWN",
+    "rulesets_read": "403 Upgrade to GitHub Pro or make this repository public",
+    "actions_runs": {
+      "total_count": 0,
+      "workflow_runs": []
+    },
+    "native_checks_dev": {
+      "total_count": 0,
+      "check_runs": []
+    },
+    "external_integrations": "INTEGRATION_NOT_VERIFIED: webhook, apps, auto-agent/review/autofix, deployment, DB preview/migration and billing not established by available readonly evidence; no setting changes"
+  },
+  "permanent_branch_gap": [
+    "sit",
+    "uat",
+    "release/sit",
+    "release/uat",
+    "release/prod"
+  ],
+  "source_and_test_inventory": {
+    "dev_main_java": [
+      "backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ContractChecks.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCode.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/FieldError.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/PageResult.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+      "backend/xk-base-contract/src/main/java/com/xk/base/contract/package-info.java",
+      "backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java",
+      "backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java",
+      "backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java",
+      "backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java",
+      "backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java"
+    ],
+    "dev_test_java": [
+      "backend/xk-base-audit/src/test/java/com/xk/base/audit/AuditSmokeTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractSmokeTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractTypesTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContractTest.java",
+      "backend/xk-base-contract/src/test/java/com/xk/base/contract/SampleProvider.java",
+      "backend/xk-base-datasource-tls/src/test/java/com/xk/base/datasource/tls/DatasourceTlsSmokeTest.java",
+      "backend/xk-base-persistence/src/test/java/com/xk/base/persistence/PersistenceSmokeTest.java",
+      "backend/xk-base-pii/src/test/java/com/xk/base/pii/PiiSmokeTest.java",
+      "backend/xk-base-security/src/test/java/com/xk/base/security/SecuritySmokeTest.java",
+      "backend/xk-base-web/src/test/java/com/xk/base/web/WebSmokeTest.java",
+      "backend/xk-bom/src/test/java/com/xk/base/bom/BomPolicyTest.java",
+      "backend/xk-bom/src/test/java/com/xk/base/bom/BomSmokeTest.java",
+      "backend/xk-bom/src/test/java/com/xk/base/bom/package-info.java",
+      "tests/architecture/BoundaryTest.java",
+      "tests/contract/README.md"
+    ],
+    "legacy_main_java": [
+      "backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+      "backend/src/main/java/com/xk/base/contract/FieldViolation.java",
+      "backend/src/main/java/com/xk/base/contract/PageQuery.java",
+      "backend/src/main/java/com/xk/base/contract/PageResult.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+      "backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java",
+      "backend/src/main/java/com/xk/base/error/BusinessException.java",
+      "backend/src/main/java/com/xk/base/error/ErrorCode.java",
+      "backend/src/main/java/com/xk/base/exception/BizException.java",
+      "backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+      "backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+      "backend/src/main/java/com/xk/base/web/config/XkBaseWebProperties.java",
+      "backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+      "backend/src/main/java/com/xk/base/web/validation/DictionaryBatchRequestBody.java",
+      "backend/src/main/java/com/xk/base/web/validation/PageQueryRequest.java"
+    ],
+    "legacy_test_java": [
+      "backend/src/test/consumer/README.md",
+      "backend/src/test/consumer/pom.xml",
+      "backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+      "backend/src/test/contract/README.md",
+      "backend/src/test/contract/metadata.json",
+      "backend/src/test/contract/vendor/api.ts",
+      "backend/src/test/contract/vendor/dictionary-cache.ts",
+      "backend/src/test/contract/vendor/http-client.ts",
+      "backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java",
+      "backend/src/test/java/com/xk/base/contract/CoreContractTest.java",
+      "backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+      "backend/src/test/java/com/xk/base/web/EnabledOverrideIntegrationTest.java",
+      "backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java",
+      "backend/src/test/java/com/xk/base/web/FixtureApplication.java",
+      "backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+      "backend/src/test/java/com/xk/base/web/SecurityRegressionTest.java",
+      "backend/src/test/java/com/xk/base/web/WebIntegrationTest.java",
+      "backend/src/test/java/com/xk/base/web/config/XkBaseWebAutoConfigurationTest.java",
+      "backend/src/test/java/com/xk/base/web/override/HttpMethodOverrideTest.java"
+    ]
+  },
+  "current_scores": {
+    "architecture_design": null,
+    "engineering_maturity": null,
+    "release_readiness": null,
+    "status": "NOT_ASSESSED_ON_NEW_100_POINT_MODEL",
+    "historical_legacy_score": {
+      "score": 65,
+      "meaning": "Old Phase1 eight-dimension rubric only; not comparable or a new V2 score"
+    }
+  },
+  "limitations": [
+    "No source or dependency authority derives from README statements alone",
+    "Archived historical test results were read, not rerun",
+    "Branch and tag retention preserves provenance; does not grant code reuse rights or override legal holds",
+    "No three-project demand evidence verified; synthetic cases are not real product UAT"
+  ],
+  "capability_retention_matrix": [
+    {
+      "capability": "Response envelope and semantic errors",
+      "state": "IMPLEMENTED_DIFFERENT_CONTRACTS",
+      "retain_action": "MIGRATE_WITH_EXPLICIT_COMPATIBILITY; no deletion authorized",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiResponse.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java"
+      ],
+      "gap": "Legacy success0000/four-field errors/String timestamp and constructors versus dev SUCCESS/ten-field Problem/OffsetDateTime, changed parameter order. Major source/binary/wire compatibility not established."
+    },
+    {
+      "capability": "Pagination/sort/cursor",
+      "state": "IMPLEMENTED_DIFFERENT_CONTRACTS",
+      "retain_action": "MIGRATE_AND_PRESERVE_LEGACY_SORT_AND_DEFAULTS_OR_EXPLICIT_APPROVAL",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/PageQuery.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/PageResult.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/PageQuery.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/CursorResult.java"
+      ],
+      "gap": "Old page1/pageSize15/sort/order/offset/isDescending versus dev page0/size20 and different response names; no migration adapters verified."
+    },
+    {
+      "capability": "Dictionary DTOs",
+      "state": "LEGACY_IMPLEMENTED_NEW_DEV_ABSENT",
+      "retain_action": "RETAIN_AND_MIGRATE_CONTRACTS; formal provider remains CONTRACT_PENDING",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/CodeLabel.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchRequest.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/DictionaryBatchResponse.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/contract/dictionary/DictionaryOption.java"
+      ],
+      "gap": "DTO/consumer tests are not a formal Dictionary service/provider or approved unknown-type policy."
+    },
+    {
+      "capability": "Optional Web auto-configuration/error handlers/method override",
+      "state": "LEGACY_IMPLEMENTED_NEW_DEV_PACKAGE_METADATA_ONLY",
+      "retain_action": "MIGRATE_VALIDATED_BEHAVIOR_AND_TESTS_TO_WEB; do not blindly copy unapproved rights",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/config/XkBaseWebAutoConfiguration.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/override/MethodOverrideFilter.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/java/com/xk/base/web/OptionalIntegrationConditionsTest.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/java/com/xk/base/web/AutoConfigurationBackoffTest.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-web/src/main/java/com/xk/base/web/package-info.java"
+      ],
+      "gap": "New Web POM/smoke is not HTTP implementation. Preserve name-based conditions, bean backoff, null data retention, missing-cookie400 mapping, default-off override and host Security401/403 responsibility."
+    },
+    {
+      "capability": "ErrorCode ServiceLoader SPI",
+      "state": "DEV_IMPLEMENTED",
+      "retain_action": "RETAIN_WITH_CONTRACT_COMPATIBILITY_REVIEW",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeProvider.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ErrorCodeRegistry.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ApiException.java"
+      ],
+      "gap": "13 base codes and duplicate/conflicting HTTP checks are code evidence; not all consumer adoption or backward compatibility."
+    },
+    {
+      "capability": "TestSupport / contract assertions",
+      "state": "LIMITED_IMPLEMENTED_CLASSIFIER_AND_TEST_TOOLING; NOT_A_SEPARATE_TEST_SUPPORT_ARTIFACT",
+      "retain_action": "RETAIN_REAL_ASSERTIONS_AND_RAW_FAILURE_EVIDENCE; decide packaging from actual need",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/pom.xml",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/test/java/com/xk/base/contract/ResponseContract.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/tests/contract/README.md",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/test/consumer/src/test/java/com/xk/consumer/JarConsumerIntegrationTest.java",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/scripts/run-candidate-gate.py",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/scripts/package-evidence.py"
+      ],
+      "gap": "ResponseContract tests classifier exists; W1-F consumer replay explicitly not run. Legacy candidate runner/archiving/security test tools exist but were removed from dev and preserved in archive. No new xk-base-test-support module or three-project evidence."
+    },
+    {
+      "capability": "Idempotency",
+      "state": "ERROR_CODES_ONLY_NO_EXECUTION_IMPLEMENTATION_FOUND",
+      "retain_action": "DO_NOT_INVENT_MODULE_OR_EXISTING_BUSINESS_CAPABILITY",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/BaseErrorCode.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/test/java/com/xk/base/contract/ContractTypesTest.java"
+      ],
+      "gap": "IDEMPOTENCY_IN_PROGRESS and IDEMPOTENCY_KEY_MISMATCH enum entries do not implement key storage, duplicate request exclusion, result replay, TTL or transaction guarantees. No Idempotency production class/path found across all16 remote branch production trees or archived legacy."
+    },
+    {
+      "capability": "Observability",
+      "state": "TRACE_ID_VALUE_MODEL_ONLY_NO_RUNTIME_TRACING_OR_METRICS_IMPLEMENTATION_FOUND",
+      "retain_action": "PRESERVE_TRACE_CONTRACT_AND_SAFE_LOGGING; no unconfirmed module",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-contract/src/main/java/com/xk/base/contract/ProblemBody.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/docs/contracts/problem.md",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java"
+      ],
+      "gap": "traceId field and documented X-Trace-Id do not prove a runtime filter, propagation, MDC, metrics or tracing exporter. Legacy safe logging exists, not a full observability framework. No concrete Observability production class/path found."
+    },
+    {
+      "capability": "Persistence / datasource-TLS / Security / PII / Audit",
+      "state": "DEV_SIX_FUNCTION_MODULES_METADATA_AND_SMOKE_ONLY_INCLUDING_WEB",
+      "retain_action": "KEEP_GAPS_EXPLICIT; no stable or functional PASS and no empty-module completion claim",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-persistence/src/main/java/com/xk/base/persistence/package-info.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-datasource-tls/src/main/java/com/xk/base/datasource/tls/package-info.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-security/src/main/java/com/xk/base/security/package-info.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-pii/src/main/java/com/xk/base/pii/package-info.java",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-base-audit/src/main/java/com/xk/base/audit/package-info.java"
+      ],
+      "gap": "No actual DB/TLS/JDBC connection, RLS, credential/security, PII encryption, append-only audit implementation established by these package-info files; source rights/extraction require separate scoped evidence."
+    },
+    {
+      "capability": "BOM and per-repo versioning",
+      "state": "DEV_IMPLEMENTED_VERSION_DECLARATIONS",
+      "retain_action": "RETAIN_BOM; replace_cross_repo_project_version_coupling_when_engineering_authorized",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/pom.xml",
+        "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/backend/xk-bom/pom.xml"
+      ],
+      "gap": "BASE artifacts use0.1.0-SNAPSHOT; three UPMS managed coordinates also use project.version. Managed versions do not create dependency edges, but currently assume identical cross-repo version. No new dependency resolution or immutable release proven."
+    },
+    {
+      "capability": "Legal and distribution evidence",
+      "state": "LEGACY_POLICY_AND_PARTIAL_SUPPLY_CHAIN_EVIDENCE_PRESERVED_NEW_DEV_LICENSE_ABSENT",
+      "retain_action": "RETAIN_PENDING_REVIEW_AND_ATTRIBUTION_EVIDENCE; do not grant license",
+      "evidence": [
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/LICENSE",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/NOTICE",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/docs/license-policy.json",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/docs/distribution-review.md",
+        "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/docs/evidence/sm005c/physical-inventory.json"
+      ],
+      "gap": "LicenseRef-XK-Proprietary permits authorized own code internal research only, external distribution approvalfalse; current dev has no LICENSE/NOTICE or POM license metadata. Recreating code does not prove IP title or close third-party duties."
+    }
+  ],
+  "historical_evidence": [
+    {
+      "classification": "READ_ONLY_REVIEW_OF_PERSISTED_HISTORICAL_RECORD_NOT_RERUN",
+      "source": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/docs/evidence/xk-base-w1-a-bom-contract-gate1.md",
+      "tested_commit": "6e059ebf355b499fb92b5302532d73b938d28b8f",
+      "tested_tree": "e47b2345429f4710b0cb5234c136642e0a1833f0",
+      "final_head": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+      "final_tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+      "reported_result": "65 tests; failures/errors/skips0; main contract JAR java.base only; Gitleaks0; six function modules still placeholders; no DB/TLS/consumer replay",
+      "raw_summary": "https://github.com/xk2022/xk-base/blob/fae0903732a39b7275b1ad4b39cea6380ac732aa/docs/evidence/w1-a-verify.txt"
+    },
+    {
+      "classification": "READ_ONLY_REVIEW_OF_ARCHIVED_INDEPENDENT_RECORD_NOT_RERUN",
+      "source": "https://github.com/xk2022/xk-base/blob/a4942a25de418eab2689efae58026302089deac2/docs/evidence/phase4/independent-review.json",
+      "tested_commit": "8a8d6fb6b1873ed2b5ea205748ec1fb665dff7be",
+      "tested_tree": "c48e2d0efd2ea4d1666deea7b1073b2c79328f1c",
+      "artifact_sha256": "84c4b65f59aa176e91ce551721e01dcaf003be7a9c3093c9076aae2f4e6667a1",
+      "reported_result": "108BASE/4JAR/11ADM/165UPMS bounded; dependency87 OSV findings0 but physical88JAR/vendor exit3 SCAN_PARTIAL; license pending; coverage not measured",
+      "not_applicable_as_new_dev_pass": true
+    }
+  ],
+  "blockers": [
+    {
+      "id": "BASE-CONTRACT-DRIFT",
+      "kind": "CONTRACT",
+      "status": "UNRESOLVED",
+      "details": "Legacy success0000/four-field errors/String timestamp and constructors versus dev SUCCESS/ten-field Problem/OffsetDateTime, changed parameter order. Major source/binary/wire compatibility not established. Old page1/pageSize15/sort/order/offset/isDescending versus dev page0/size20 and different response names; no migration adapters verified."
+    },
+    {
+      "id": "BASE-LEGACY-NO-REUSE",
+      "kind": "GOVERNANCE",
+      "status": "CONFLICT_REQUIRES_FORMAL_SCOPE_CLARIFICATION",
+      "details": "dev AGENTS prohibits oldSM source/fragments; master requires retaining valid existing capability. Preserve both pinned trees; do not recreate/delete source as assumed authority."
+    },
+    {
+      "id": "BASE-SECURITY-REVIEW",
+      "kind": "SECURITY",
+      "status": "NOT_REVALIDATED",
+      "details": "Historical SCAN_PARTIAL and pgJDBC management42.7.10; no current resolved scan or patch applicability verification. Declared version is not actual runtime installation or fixed finding."
+    },
+    {
+      "id": "BASE-IP-DISTRIBUTION",
+      "kind": "LEGAL",
+      "status": "LICENSE_REVIEW_PENDING",
+      "details": "No new own-code or third-party title/distribution approval. New dev LICENSE absent; archival policy remains bounded internal research."
+    },
+    {
+      "id": "BASE-REQUIRED-CHECKS",
+      "kind": "GOVERNANCE",
+      "status": "UNKNOWN",
+      "details": "Branch metadata protectedfalse; native checks/statuses empty. Protection GET403, rulesets Pro limitation; no full compensation approvals proven."
+    },
+    {
+      "id": "BASE-NEW-PR-REVIEW",
+      "kind": "REVIEW",
+      "status": "EVIDENCE_INSUFFICIENT",
+      "details": "PR6/7/8 merged two-parent but comments=[] and native reviews=[]; bodies say pending. No fixedHead reviewer PASS or CHAIRMAN-APPROVED comment found in thesePRs; do not manufacture approval."
+    },
+    {
+      "id": "BASE-REGISTRY-RELEASE",
+      "kind": "RELEASE",
+      "status": "NOT_AUTHORIZED",
+      "details": "No SM005/RMP/Registry/Tag/release/deployment closure; current assessment only read-only."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "repository_path": "/workspace/xplore-history",
+    "base": "63c8584a6e0133a313a72ffe245a948fad693b01",
+    "head": "70b580090ef21a49b9b569c19afd51f67e3cc9a0",
+    "tree": "6d45975f25bd50ee263400480c0904a368eec416",
+    "candidate_merge_tree": "6d45975f25bd50ee263400480c0904a368eec416",
+    "files": 24,
+    "content_manifest": [
+      {
+        "path": "00_governance/repository-authority-split.md",
+        "sha256": "a6e2d1b45a433d52f937bb023d3683d721660adb11c1181890300fcff4ecf247",
+        "utf8_bytes": 3208
+      },
+      {
+        "path": "06_engineering/README.md",
+        "sha256": "630825393eae1125565cfca42dd913b8350bf412330ded3f46c965e10bf3ef0f",
+        "utf8_bytes": 15147
+      },
+      {
+        "path": "06_engineering/api-and-data.md",
+        "sha256": "de0447ba80d0d8c94236c8dd78af47b9800feff6e79a8ce0e7ee32ac4c183b5c",
+        "utf8_bytes": 13664
+      },
+      {
+        "path": "06_engineering/architecture.md",
+        "sha256": "51e78b0d4d04ba5c02f4fb6c3f807a218b0ebd4673b086abab6f0537e3460a60",
+        "utf8_bytes": 9946
+      },
+      {
+        "path": "06_engineering/development-workflow.md",
+        "sha256": "509ce8c798fdfd3679b77b587c31871e8401b51f4e37182a7df5aa32a07a6f4d",
+        "utf8_bytes": 36795
+      },
+      {
+        "path": "06_engineering/shared-module-development-standard.md",
+        "sha256": "6cd0162d18ee15bafe994421d886bb7d70a460b064487dcd83506da74932f2a0",
+        "utf8_bytes": 33508
+      },
+      {
+        "path": "06_engineering/shared-module-inventory.md",
+        "sha256": "4433dd0634e587a2851fbbc0cbddfb764231edb86586d8cb92d4e3cd2fcc7649",
+        "utf8_bytes": 187762
+      },
+      {
+        "path": "06_engineering/shared-module-roadmap.md",
+        "sha256": "ae977600419131b17db604c0b2437981492cff98b03f22263c1c255fa04cae14",
+        "utf8_bytes": 6311
+      },
+      {
+        "path": "06_engineering/shared-modules-product-plan.md",
+        "sha256": "81e8a3291fa0e10031e14d5292435726a36cfe305bcc19cf6fd564740550c785",
+        "utf8_bytes": 640748
+      },
+      {
+        "path": "06_engineering/shared-modules.md",
+        "sha256": "289a061b9c13ace188f71e2f5dbac05bab9d9765167c4b2674f2750143b29f47",
+        "utf8_bytes": 9986
+      },
+      {
+        "path": "06_engineering/website-project-readme-template.md",
+        "sha256": "65eec630c38b0f70b10bd82b6327d53bfb71710e43af833f6a06ffffc1bfd135",
+        "utf8_bytes": 18218
+      },
+      {
+        "path": "06_engineering/xk-l1-foundation-module-blueprint.md",
+        "sha256": "b772822032ce358d4cec475a2ef72ce93c878fe8911a70538623fdd3c62fcb7f",
+        "utf8_bytes": 57771
+      },
+      {
+        "path": "09_knowledge/work-index.md",
+        "sha256": "f0c8b733ab9d0a9d7b718d7dce98f115e3c4095b3984d4afc57654ba20d8c1a7",
+        "utf8_bytes": 4763
+      },
+      {
+        "path": "10_decisions/2026-11-30-shared-modules.md",
+        "sha256": "6870e1db23e39fd96d4f9aabd86788e99bb5a10d5255f637454a66cb84dff8e5",
+        "utf8_bytes": 1876
+      },
+      {
+        "path": "10_decisions/2026-12-08-infra-002-v9.md",
+        "sha256": "b85b544fb12dddf7844d9597325bd7a7f9929bb887f6e84e096145b6c745755d",
+        "utf8_bytes": 8414
+      },
+      {
+        "path": "10_decisions/README.md",
+        "sha256": "baffb1399bbe3c4a15d9fce244afe8b9ea9b210ddb3718c57816d7e34ffb7abe",
+        "utf8_bytes": 8517
+      },
+      {
+        "path": "10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md",
+        "sha256": "13dd2673610cbc38598463e638ec4ca28091db87e71c3168a000608f686b3151",
+        "utf8_bytes": 14856
+      },
+      {
+        "path": "10_decisions/XK-DEC-0013-shared-modules-v2.md",
+        "sha256": "e59f779f973879af399e36ac6fd112ba4e736fbc75e9c07634613ca7e1ec1327",
+        "utf8_bytes": 12983
+      },
+      {
+        "path": "20_memory/01_COMPANY/operating-status.md",
+        "sha256": "84797658e97b9bd79ad6266204a45c57326bf8f31f17f51675bb3dc18f8aebd5",
+        "utf8_bytes": 5087
+      },
+      {
+        "path": "20_memory/02_TASKS/README.md",
+        "sha256": "b438dc995d1bc414146bff3d57df2160705a69befcc3dd4e151ed87d8bcec164",
+        "utf8_bytes": 3437
+      },
+      {
+        "path": "20_memory/02_TASKS/active/XKS-2026-0009.yaml",
+        "sha256": "3eca6f6e2241342cdb6748ebf11c844ef5b34b5bb6156bd08bc98279d967bfd6",
+        "utf8_bytes": 5795
+      },
+      {
+        "path": "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md",
+        "sha256": "f3bc5296509dfe8cc1417b2d181cf049c6bead536c38cf85e5fe972441ea01c8",
+        "utf8_bytes": 11303
+      },
+      {
+        "path": "20_memory/04_DAILY_LOG/2026-12-14.md",
+        "sha256": "3405a85b569a117c87dcad0b2888ad7d292292514de2c484f2f0eff1f9a444d0",
+        "utf8_bytes": 2878
+      },
+      {
+        "path": "README.md",
+        "sha256": "a4d3a6108d97cd0367623d7808b19efa3ca1ee2ae1bd71e6102a2cb6c5be0495",
+        "utf8_bytes": 14285
+      }
+    ],
+    "all_changed_paths_documentation_or_dynamic_memory": true,
+    "forbidden_code_workflow_or_package_paths": [],
+    "sensitive_pattern_categories": [
+      "private_key",
+      "github_token",
+      "aws_access_id",
+      "credential_uri",
+      "jwt_value",
+      "secret_assignment",
+      "taiwan_personal_id",
+      "tw_mobile"
+    ],
+    "sensitive_findings": [],
+    "diff_check_exit": 0,
+    "diff_check_output": "",
+    "working_tree_clean": true,
+    "test_build_install_migration_sca_execution": "NOT_RUN_BY_REVIEWER",
+    "remote_mutations_by_reviewer": false
+  },
+  {
+    "repository_path": "/workspace/brain-history",
+    "base": "3aaa89181347a59e90df83c40074af53b1327930",
+    "head": "fd7ea86e02341647a01c6762d50e25440a2cedda",
+    "tree": "3b327f091e43ef622b1381d6bd085871cf0c80e3",
+    "candidate_merge_tree": "3b327f091e43ef622b1381d6bd085871cf0c80e3",
+    "files": 1,
+    "content_manifest": [
+      {
+        "path": "05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md",
+        "sha256": "9dd1f18c81f8db268f1596a50a17a7bb327fab028c5efc8f2825789632360669",
+        "utf8_bytes": 8725
+      }
+    ],
+    "all_changed_paths_documentation_or_dynamic_memory": true,
+    "forbidden_code_workflow_or_package_paths": [],
+    "sensitive_pattern_categories": [
+      "private_key",
+      "github_token",
+      "aws_access_id",
+      "credential_uri",
+      "jwt_value",
+      "secret_assignment",
+      "taiwan_personal_id",
+      "tw_mobile"
+    ],
+    "sensitive_findings": [],
+    "diff_check_exit": 0,
+    "diff_check_output": "",
+    "working_tree_clean": true,
+    "test_build_install_migration_sca_execution": "NOT_RUN_BY_REVIEWER",
+    "remote_mutations_by_reviewer": false
+  }
+]

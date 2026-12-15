@@ -72,4 +72,6 @@
 
 ## 2026-12-15 合約體系階段交付補充
 
-新增通用文件工單[XKS-2026-0010／Issue107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)：[合約與法律合規Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.0，狀態「待董事長拍板／正式覆核及台灣執業律師審閱」。原看板的舊統計僅為其歷史快照，本次不推算全公司現況。八項政策已核准，未決責任、法院、客製權利及服務能力仍待選；不外用、不追溯舊案、不解除SEC104-001、不推腦庫、不合main、不部署、不採購，新增現金支出NT$0。本檔原無公司ID及版本，沿用legacy索引，不假配正式文件號。
+新增通用文件工單[XKS-2026-0010／Issue107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)：[合約與法律合規Master候選](../../11_templates/stage2-ops-mandatory-contract-template.md) v1.1，狀態「商務政策已核准／正式覆核及台灣執業律師審閱待完成」。原看板的舊統計僅為其歷史快照，本次不推算全公司現況。八項政策已核准，D01～D16商務政策已核准；法律效力、特殊責任及個案履約能力待確認；不外用、不追溯舊案、不解除SEC104-001、不推腦庫、不合main、不部署、不採購，新增現金支出NT$0。本檔原無公司ID及版本，沿用legacy索引，不假配正式文件號。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

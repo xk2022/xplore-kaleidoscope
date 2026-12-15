@@ -3,7 +3,7 @@ id: XK-DOC-0060
 kind: document
 title: 公司文件工作索引
 status: pending
-version: "1.2"
+version: "1.3"
 source: "XK-DEC-0007 候選; doc/README.md"
 visibility: internal
 indexable: true
@@ -56,4 +56,6 @@ Shared Capability Catalog資料路由：[DOC0080](../06_engineering/shared-capab
 
 ## 合約及法律合規候選路由
 
-[合約與法律合規體系 V1.0 Master](../11_templates/stage2-ops-mandatory-contract-template.md)（XK-TPL-OPS-STAGE2-CONTRACT／v1.0／pending；保留legacy特殊ID）是通用完整候選唯一條款入口：LEG-001 MSA、002 SOW、003 NDA、004 DPA、005事件、006保存刪除、007 AI第三方、008IP、009SLA、010CR、011UAT交付、012保固、013移轉、014授權、015買斷、016未來SaaS、017隱私、018空白Owner確認書；另含法源、衝突與待決策矩陣。未律師審閱不可對外使用，不追溯舊案；現行正式公司規範與角色限制仍適用。[追蹤 #107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)。
+[合約與法律合規體系 V1.0 Master](../11_templates/stage2-ops-mandatory-contract-template.md)（XK-TPL-OPS-STAGE2-CONTRACT／v1.1／pending；保留legacy特殊ID）是通用完整候選唯一條款入口：LEG-001 MSA、002 SOW、003 NDA、004 DPA、005事件、006保存刪除、007 AI第三方、008IP、009SLA、010CR、011UAT交付、012保固、013移轉、014授權、015買斷、016未來SaaS、017隱私、018空白Owner確認書；另含法源、衝突與已核商務政策／法律待確認矩陣。未律師審閱不可對外使用，不追溯舊案；現行正式公司規範與角色限制仍適用。[追蹤 #107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)。
+
+本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。

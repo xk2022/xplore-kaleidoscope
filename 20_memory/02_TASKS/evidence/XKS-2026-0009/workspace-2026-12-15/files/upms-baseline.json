@@ -1,0 +1,1913 @@
+{
+  "schema_version": 1,
+  "repository": "xk2022/xk-upms",
+  "checked_utc": "2026-12-14T14:26:49.141451+00:00",
+  "mode": "READ_ONLY_NO_BUILD_INSTALL_TEST_OR_REMOTE_WRITES",
+  "metadata": {
+    "id": 1478104996,
+    "visibility": "private",
+    "default_branch": "main",
+    "pr_all_count": 0,
+    "allow_merge_commit": true,
+    "allow_squash_merge": false,
+    "allow_rebase_merge": false,
+    "delete_branch_on_merge": false
+  },
+  "refs": [
+    {
+      "ref": "refs/remotes/origin/ci/SM-005E-upms-workflow-validation",
+      "object": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "object_type": "commit",
+      "commit": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+      "tree": "30e9398474281a0a14d9e00d64d2fc62edc7a795",
+      "file_count": 177,
+      "production_java_count": 27,
+      "test_java_count": 10,
+      "maven_poms": [
+        "backend/pom.xml"
+      ],
+      "ancestor_of_latest_official": true,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/3777a09afcfc3256813506c8b8aaa09b006eef86"
+    },
+    {
+      "ref": "refs/remotes/origin/dev",
+      "object": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+      "object_type": "commit",
+      "commit": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+      "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222",
+      "file_count": 3,
+      "production_java_count": 0,
+      "test_java_count": 0,
+      "maven_poms": [],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+    },
+    {
+      "ref": "refs/remotes/origin/doc/SM-005E-upms-official-check",
+      "object": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+      "object_type": "commit",
+      "commit": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+      "tree": "05c65733c1692684bab2b64db4ffba565fa06fe6",
+      "file_count": 175,
+      "production_java_count": 27,
+      "test_java_count": 10,
+      "maven_poms": [
+        "backend/pom.xml"
+      ],
+      "ancestor_of_latest_official": true,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/b90701649fe022bdf73e9a4e9098e5b994a112e9"
+    },
+    {
+      "ref": "refs/remotes/origin/doc/SM-INFRA-002-dev-initialization",
+      "object": "2b5120c71610afb7a5dde55cb111d20c32eaf316",
+      "object_type": "commit",
+      "commit": "2b5120c71610afb7a5dde55cb111d20c32eaf316",
+      "tree": "f123206a74cbab5b63a05c582bfcb5702c973d4a",
+      "file_count": 2,
+      "production_java_count": 0,
+      "test_java_count": 0,
+      "maven_poms": [],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/2b5120c71610afb7a5dde55cb111d20c32eaf316"
+    },
+    {
+      "ref": "refs/remotes/origin/doc/SM-INFRA-002-upms-branch-version",
+      "object": "5210eae80a56a71b53ff2094ea3dc51cb9947f75",
+      "object_type": "commit",
+      "commit": "5210eae80a56a71b53ff2094ea3dc51cb9947f75",
+      "tree": "73fc59d77cc560dce8f97097b92ad7783b54595a",
+      "file_count": 2,
+      "production_java_count": 0,
+      "test_java_count": 0,
+      "maven_poms": [],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/5210eae80a56a71b53ff2094ea3dc51cb9947f75"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/SM-003-UPMS-scram-poc-preservation",
+      "object": "e8e3d30c24e85296fff146192670d27eab9831ea",
+      "object_type": "commit",
+      "commit": "e8e3d30c24e85296fff146192670d27eab9831ea",
+      "tree": "ecee935996733ae6c97a08628ff5d017d4eeb89c",
+      "file_count": 147,
+      "production_java_count": 27,
+      "test_java_count": 10,
+      "maven_poms": [
+        "backend/pom.xml"
+      ],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/e8e3d30c24e85296fff146192670d27eab9831ea"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/SM-003-UPMS-source-preservation",
+      "object": "e02ff197c28cfc0c674e345f8b36ede862114750",
+      "object_type": "commit",
+      "commit": "e02ff197c28cfc0c674e345f8b36ede862114750",
+      "tree": "673e06439e8b3a8cdfe113368caa1af650af6176",
+      "file_count": 127,
+      "production_java_count": 27,
+      "test_java_count": 10,
+      "maven_poms": [
+        "backend/pom.xml"
+      ],
+      "ancestor_of_latest_official": true,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/e02ff197c28cfc0c674e345f8b36ede862114750"
+    },
+    {
+      "ref": "refs/remotes/origin/fix/SM-004C-upms-security",
+      "object": "91dcb1a8a94c92a36320443705f6ab337af3a128",
+      "object_type": "commit",
+      "commit": "91dcb1a8a94c92a36320443705f6ab337af3a128",
+      "tree": "0f6e5ec3354ddd165e21d483d56cb5b8d67f4d9e",
+      "file_count": 155,
+      "production_java_count": 27,
+      "test_java_count": 10,
+      "maven_poms": [
+        "backend/pom.xml"
+      ],
+      "ancestor_of_latest_official": true,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/91dcb1a8a94c92a36320443705f6ab337af3a128"
+    },
+    {
+      "ref": "refs/remotes/origin/main",
+      "object": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+      "object_type": "commit",
+      "commit": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+      "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88",
+      "file_count": 2,
+      "production_java_count": 0,
+      "test_java_count": 0,
+      "maven_poms": [],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/012c17ae72061b51bc6af3e9dce2df8792db4244"
+    },
+    {
+      "ref": "refs/remotes/origin/release/dev",
+      "object": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+      "object_type": "commit",
+      "commit": "012c17ae72061b51bc6af3e9dce2df8792db4244",
+      "tree": "6429702e1da9557f670d8b7e36691c5bd0dd9c88",
+      "file_count": 2,
+      "production_java_count": 0,
+      "test_java_count": 0,
+      "maven_poms": [],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/012c17ae72061b51bc6af3e9dce2df8792db4244"
+    },
+    {
+      "ref": "refs/tags/archive/legacy-dev-2026-12-13",
+      "object": "78442b593fecdf9b0c087afb7f5bdf82b6c5e12c",
+      "object_type": "tag",
+      "commit": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+      "tree": "262c8e13173595348a108b1c1d05e32ebbcd8222",
+      "file_count": 3,
+      "production_java_count": 0,
+      "test_java_count": 0,
+      "maven_poms": [],
+      "ancestor_of_latest_official": false,
+      "commit_url": "https://github.com/xk2022/xk-upms/commit/87ecc19f200ea1bde366edf3680e0dd42cd63e8a"
+    }
+  ],
+  "missing_target_branches": [
+    "sit",
+    "uat",
+    "release/sit",
+    "release/uat",
+    "release/prod"
+  ],
+  "latest_official_engineering_candidate": {
+    "branch": "ci/SM-005E-upms-workflow-validation",
+    "sha": "3777a09afcfc3256813506c8b8aaa09b006eef86",
+    "tree": "30e9398474281a0a14d9e00d64d2fc62edc7a795",
+    "management_acceptance": "NOT_PROVEN_APPROVED_CANDIDATE; original summary PENDING_MANAGEMENT_ACCEPTANCE",
+    "not_merged_to_dev": true
+  },
+  "capability_retention": [
+    {
+      "capability": "Identity",
+      "observed_status": "IMPLEMENTED_SHARED_DOMAIN",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "Authenticated Principal/live Session/User/Membership/Tenant authority; not a dedicated Identity entity.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+          "blob": "c90f75a30d6fb38890b516f9cb9643943bec1b02",
+          "sha256": "7290a28ecda6198d7dc7fdb1ff696ab4b2419cdf25d040b271df72da9667c68b",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/config/BearerAuthenticationFilter.java",
+          "blob": "f762951070eb769b36b5f9e8e31f236ba50d794d",
+          "sha256": "cd3eff9b7a0742c316c593c07d0a2737d25f949611d8497f553a75b80310ca56",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/BearerAuthenticationFilter.java"
+        }
+      ]
+    },
+    {
+      "capability": "User",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "User entity/repository/CRUD, activation, protected owner and no self escalation.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/entity/UserEntity.java",
+          "blob": "021e9aa9db454f41eec3cbe764516fcd5343423d",
+          "sha256": "90d02988e4e1f8d39a8f64cc155e7e5324b1075f21f4af9acf1ffc0f312854cf",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/entity/UserEntity.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+          "blob": "8806ed9522dc7999417e606c2dc8f3c2c398779a",
+          "sha256": "00e89113f8304fb9cad2eac701191b00d213ca56252783666829e93c43d6d137",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java"
+        }
+      ]
+    },
+    {
+      "capability": "Role",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "Tenant-scoped role CRUD, protected TENANT_OWNER, role assignments and last-owner concurrency.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+          "blob": "8806ed9522dc7999417e606c2dc8f3c2c398779a",
+          "sha256": "00e89113f8304fb9cad2eac701191b00d213ca56252783666829e93c43d6d137",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java"
+        },
+        {
+          "path": "backend/src/test/java/com/xk/upms/domain/identity/service/ManagementConcurrencyTest.java",
+          "blob": "0048754d1c55ffc9d74171cf35e01a8e05b1b815",
+          "sha256": "c9482d0a87a0f2cf31f73d0cab9bc769d8006abe3daa2fb22b6834d0e1e87993",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/test/java/com/xk/upms/domain/identity/service/ManagementConcurrencyTest.java"
+        }
+      ]
+    },
+    {
+      "capability": "Permission",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "23 allowlisted permission codes, live permission resolution, grant subset checks.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/PermissionCatalog.java",
+          "blob": "fa7c4f82199f5068febd7dc9d7661e24b4a497d0",
+          "sha256": "175af53d58de087a5d42985e4b4ae14af280488ec8bf07110b59600216c9fb02",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/PermissionCatalog.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+          "blob": "c90f75a30d6fb38890b516f9cb9643943bec1b02",
+          "sha256": "7290a28ecda6198d7dc7fdb1ff696ab4b2419cdf25d040b271df72da9667c68b",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java"
+        }
+      ]
+    },
+    {
+      "capability": "Session",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "Authentication_sessions, rotating refresh-token family, replay revoke, idle/absolute expiry and explicit revocation.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java",
+          "blob": "ed1ddd7668ca4c139a8adea02739a22dffebc12e",
+          "sha256": "ccd57670f5fea1b0be16c3a46d7734a3fe52aedc2525f50084dcb36f6eec4457",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java",
+          "blob": "cf1a396bd7cd79fc53acd3d7d00a767ed7f0617f",
+          "sha256": "da99930700e08b1ac878f25decd4e5e112de6f2ca93de095c9585b289508b4b6",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/controller/AuthenticationController.java"
+        }
+      ]
+    },
+    {
+      "capability": "Credential",
+      "observed_status": "IMPLEMENTED_EMBEDDED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "Argon2id password_hash plus refresh/StepUp hashes; not a standalone Credential domain/table.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/config/RuntimeConfig.java",
+          "blob": "8c7aa5e2008e3b773034beac6a2c2e0276af4fa8",
+          "sha256": "881f9500b6bd966964fc096d5069c7977fe6ac80593b90f95b3ac1cddfb144f8",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/RuntimeConfig.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java",
+          "blob": "ed1ddd7668ca4c139a8adea02739a22dffebc12e",
+          "sha256": "ccd57670f5fea1b0be16c3a46d7734a3fe52aedc2525f50084dcb36f6eec4457",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuthService.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/StepUpService.java",
+          "blob": "15d71786678fcc8a735e8e2f08e5711a9b5cd148",
+          "sha256": "0ffcb2da5b3d333dc64012a7b57314d372ce4526ab71ecdeac4ab8fefa4cb031",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/StepUpService.java"
+        }
+      ]
+    },
+    {
+      "capability": "Group",
+      "observed_status": "PLAN_ONLY",
+      "proposed_retention": "PRESERVE_PLANNING_NO_NEW_FEATURE",
+      "note": "Listed only in dev README roadmap; no Group class/API/table found in official source, PoC or reachable source-path history.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "commit": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+          "url": "https://github.com/xk2022/xk-upms/blob/87ecc19f200ea1bde366edf3680e0dd42cd63e8a/README.md"
+        }
+      ]
+    },
+    {
+      "capability": "Department",
+      "observed_status": "PLAN_ONLY",
+      "proposed_retention": "PRESERVE_PLANNING_NO_NEW_FEATURE",
+      "note": "Listed only in dev README roadmap; no Department class/API/table found; Organization must not be silently renamed Department.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "commit": "87ecc19f200ea1bde366edf3680e0dd42cd63e8a",
+          "url": "https://github.com/xk2022/xk-upms/blob/87ecc19f200ea1bde366edf3680e0dd42cd63e8a/README.md"
+        }
+      ]
+    },
+    {
+      "capability": "Organization",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "Tenant-scoped parent hierarchy and membership organization association, composite FK isolation.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+          "blob": "8806ed9522dc7999417e606c2dc8f3c2c398779a",
+          "sha256": "00e89113f8304fb9cad2eac701191b00d213ca56252783666829e93c43d6d137",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java"
+        },
+        {
+          "path": "backend/src/main/resources/db/migration/V1__create_identity_foundation.sql",
+          "blob": "7db68857ce4b91b9e4149b9eb4ffff5ef3867f13",
+          "sha256": "d494264bf36c554344d2e36edb3fda89ec73741c2dc868d14ac1704a26828a40",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+        }
+      ]
+    },
+    {
+      "capability": "Tenant",
+      "observed_status": "IMPLEMENTED_APPLICATION_ISOLATION_NO_RLS",
+      "proposed_retention": "MIGRATE_TO_OPTIONAL_TENANT_REQUIRES_DESIGN_AND_TEST",
+      "note": "Existing code always tenant-scoped with memberships/composite FK/live authorization; no ENABLE/FORCE ROW LEVEL SECURITY or SET LOCAL implementation; cannot label stable V2 tenant.",
+      "evidence": [
+        {
+          "path": "backend/src/main/resources/db/migration/V1__create_identity_foundation.sql",
+          "blob": "7db68857ce4b91b9e4149b9eb4ffff5ef3867f13",
+          "sha256": "d494264bf36c554344d2e36edb3fda89ec73741c2dc868d14ac1704a26828a40",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java",
+          "blob": "c90f75a30d6fb38890b516f9cb9643943bec1b02",
+          "sha256": "7290a28ecda6198d7dc7fdb1ff696ab4b2419cdf25d040b271df72da9667c68b",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/IdentityAccessService.java"
+        }
+      ]
+    },
+    {
+      "capability": "Membership",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "User↔Tenant membership, authorization_version, organization and roles; preserve even if not separately listed by new target modules.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java",
+          "blob": "8806ed9522dc7999417e606c2dc8f3c2c398779a",
+          "sha256": "00e89113f8304fb9cad2eac701191b00d213ca56252783666829e93c43d6d137",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/ManagementService.java"
+        },
+        {
+          "path": "backend/src/main/resources/db/migration/V1__create_identity_foundation.sql",
+          "blob": "7db68857ce4b91b9e4149b9eb4ffff5ef3867f13",
+          "sha256": "d494264bf36c554344d2e36edb3fda89ec73741c2dc868d14ac1704a26828a40",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/db/migration/V1__create_identity_foundation.sql"
+        }
+      ]
+    },
+    {
+      "capability": "SecuritySupportingCapabilities",
+      "observed_status": "IMPLEMENTED",
+      "proposed_retention": "MIGRATE_PRESERVE",
+      "note": "DB-persistent account/source throttling, trusted-proxy parsing, CSRF Secure HttpOnly refresh cookie, StepUp single-use grants, append-only transaction-bound audit, controlled offline bootstrap, production TLS fail closed.",
+      "evidence": [
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/LoginThrottleService.java",
+          "blob": "2c3645169dbd86b567f168abdcb28d06c7467e22",
+          "sha256": "c724938b4c937cc35f786645cd013de1e25bbe38580d4bdb6949589e3e55fa92",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/LoginThrottleService.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/config/TrustedSourceResolver.java",
+          "blob": "3eaf58f6368c2403a113a6f1a0b5c8c589e0ac20",
+          "sha256": "4e3f49a9763f53f5929dcc56ce963b3afe03d155ffcaae1aa1079031839bc053",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/config/TrustedSourceResolver.java"
+        },
+        {
+          "path": "backend/src/main/java/com/xk/upms/domain/identity/service/AuditService.java",
+          "blob": "8108eded0c9928d9b98082010e3f76e5cf87ec43",
+          "sha256": "ef94b8c14fb2c5956a039ca453e411d3750f03e398c7fbe99f9e6524e776c8f9",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/java/com/xk/upms/domain/identity/service/AuditService.java"
+        },
+        {
+          "path": "backend/src/main/resources/application-production.yml",
+          "blob": "af61173f1f019086be460786406c67ada1b48de2",
+          "sha256": "1fb1c17bc491d7cf093d207780e60427c0fdaca0ece61c82f31bcd64268264f5",
+          "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/backend/src/main/resources/application-production.yml"
+        }
+      ]
+    }
+  ],
+  "actual_architecture": {
+    "current": "Single Spring Boot executable Maven project",
+    "gav": "com.xk:xk-upms:0.0.0-SNAPSHOT",
+    "java": 21,
+    "spring_boot": "4.2.0",
+    "wrapper_maven": "3.9.11",
+    "postgresql_driver": "42.7.15",
+    "bouncycastle": "1.87",
+    "xk_base": "com.xk:xk-base:0.0.0-SNAPSHOT",
+    "base_source_binding": "594adfc9265717c16900eb9c19ca12b38d9ec62b",
+    "no_xk_upms_core_starter_tenant_artifacts": true,
+    "no_npm_modules": true,
+    "sql_tables": [
+      "tenants",
+      "users",
+      "organizations",
+      "memberships",
+      "roles",
+      "permissions",
+      "user_roles",
+      "role_permissions",
+      "authentication_sessions",
+      "refresh_tokens",
+      "login_failure_states",
+      "login_failures",
+      "step_up_grants",
+      "security_audit_events",
+      "bootstrap_state"
+    ],
+    "sql_v1_sha256": "d494264bf36c554344d2e36edb3fda89ec73741c2dc868d14ac1704a26828a40",
+    "rls_implementation": "NOT_FOUND"
+  },
+  "pom_dependencies": [
+    {
+      "groupId": "com.xk",
+      "artifactId": "xk-base",
+      "version": "0.0.0-SNAPSHOT",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-webmvc",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-validation",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-security",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-oauth2-jose",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-data-jpa",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-flyway",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.flywaydb",
+      "artifactId": "flyway-database-postgresql",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.postgresql",
+      "artifactId": "postgresql",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.bouncycastle",
+      "artifactId": "bcprov-jdk18on",
+      "version": "1.87",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-webmvc-test",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-security-test",
+      "version": "PARENT_MANAGED_NOT_RESOLVED_THIS_SESSION",
+      "scope": "test"
+    }
+  ],
+  "historical_resolved_dependencies": [
+    {
+      "groupId": "com.xk",
+      "artifactId": "xk-base",
+      "version": "0.0.0-SNAPSHOT",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-webmvc",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-logging",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "ch.qos.logback",
+      "artifactId": "logback-classic",
+      "version": "1.6.6",
+      "scope": "compile"
+    },
+    {
+      "groupId": "ch.qos.logback",
+      "artifactId": "logback-core",
+      "version": "1.6.6",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-to-slf4j",
+      "version": "2.26.1",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-api",
+      "version": "2.26.1",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.slf4j",
+      "artifactId": "jul-to-slf4j",
+      "version": "2.0.20",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-autoconfigure",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "jakarta.annotation",
+      "artifactId": "jakarta.annotation-api",
+      "version": "3.0.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.yaml",
+      "artifactId": "snakeyaml",
+      "version": "2.7",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-jackson",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-jackson",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-tomcat",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-tomcat-runtime",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.apache.tomcat.embed",
+      "artifactId": "tomcat-embed-core",
+      "version": "11.0.27",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.apache.tomcat.embed",
+      "artifactId": "tomcat-embed-websocket",
+      "version": "11.0.27",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-tomcat",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-http-converter",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-web",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-webmvc",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-servlet",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-webmvc",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-validation",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-validation",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.apache.tomcat.embed",
+      "artifactId": "tomcat-embed-el",
+      "version": "11.0.27",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.hibernate.validator",
+      "artifactId": "hibernate-validator",
+      "version": "9.1.6.Final",
+      "scope": "compile"
+    },
+    {
+      "groupId": "jakarta.validation",
+      "artifactId": "jakarta.validation-api",
+      "version": "3.1.1",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.jboss.logging",
+      "artifactId": "jboss-logging",
+      "version": "3.6.3.Final",
+      "scope": "compile"
+    },
+    {
+      "groupId": "com.fasterxml",
+      "artifactId": "classmate",
+      "version": "1.8.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-security",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-security",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-config",
+      "version": "7.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-web",
+      "version": "7.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-aop",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-beans",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-oauth2-jose",
+      "version": "7.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-core",
+      "version": "7.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-crypto",
+      "version": "7.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-context",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-expression",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "io.micrometer",
+      "artifactId": "micrometer-observation",
+      "version": "1.18.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "io.micrometer",
+      "artifactId": "micrometer-commons",
+      "version": "1.18.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-oauth2-core",
+      "version": "7.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-core",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "commons-logging",
+      "artifactId": "commons-logging",
+      "version": "1.4.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.jspecify",
+      "artifactId": "jspecify",
+      "version": "1.0.1",
+      "scope": "compile"
+    },
+    {
+      "groupId": "com.nimbusds",
+      "artifactId": "nimbus-jose-jwt",
+      "version": "10.9.1",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-data-jpa",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-jdbc",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "com.zaxxer",
+      "artifactId": "HikariCP",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.slf4j",
+      "artifactId": "slf4j-api",
+      "version": "2.0.20",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-data-jpa",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-data-commons",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-persistence",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.data",
+      "artifactId": "spring-data-commons",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-hibernate",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-jpa",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "jakarta.persistence",
+      "artifactId": "jakarta.persistence-api",
+      "version": "3.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.hibernate.orm",
+      "artifactId": "hibernate-core",
+      "version": "7.4.15.Final",
+      "scope": "compile"
+    },
+    {
+      "groupId": "jakarta.transaction",
+      "artifactId": "jakarta.transaction-api",
+      "version": "2.0.1",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.hibernate.models",
+      "artifactId": "hibernate-models",
+      "version": "1.1.2",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.glassfish.jaxb",
+      "artifactId": "jaxb-runtime",
+      "version": "4.0.9",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.glassfish.jaxb",
+      "artifactId": "jaxb-core",
+      "version": "4.0.9",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.eclipse.angus",
+      "artifactId": "angus-activation",
+      "version": "2.0.3",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.glassfish.jaxb",
+      "artifactId": "txw2",
+      "version": "4.0.9",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "com.sun.istack",
+      "artifactId": "istack-commons-runtime",
+      "version": "4.1.2",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "jakarta.inject",
+      "artifactId": "jakarta.inject-api",
+      "version": "2.0.1",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-orm",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.data",
+      "artifactId": "spring-data-jpa",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-tx",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.antlr",
+      "artifactId": "antlr4-runtime",
+      "version": "4.13.2",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-aspects",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.aspectj",
+      "artifactId": "aspectjweaver",
+      "version": "1.9.27",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-jdbc",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-sql",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-transaction",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-jdbc",
+      "version": "7.1.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-flyway",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-flyway",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.flywaydb",
+      "artifactId": "flyway-database-postgresql",
+      "version": "12.11.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.flywaydb",
+      "artifactId": "flyway-core",
+      "version": "12.11.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "tools.jackson.core",
+      "artifactId": "jackson-databind",
+      "version": "3.1.8",
+      "scope": "compile"
+    },
+    {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-annotations",
+      "version": "2.21",
+      "scope": "compile"
+    },
+    {
+      "groupId": "tools.jackson.core",
+      "artifactId": "jackson-core",
+      "version": "3.1.8",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.postgresql",
+      "artifactId": "postgresql",
+      "version": "42.7.15",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.checkerframework",
+      "artifactId": "checker-qual",
+      "version": "3.55.1",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.bouncycastle",
+      "artifactId": "bcprov-jdk18on",
+      "version": "1.87",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-webmvc-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-jackson-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-test-autoconfigure",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "com.jayway.jsonpath",
+      "artifactId": "json-path",
+      "version": "3.0.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "jakarta.xml.bind",
+      "artifactId": "jakarta.xml.bind-api",
+      "version": "4.0.5",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "jakarta.activation",
+      "artifactId": "jakarta.activation-api",
+      "version": "2.1.4",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "net.minidev",
+      "artifactId": "json-smart",
+      "version": "2.6.1",
+      "scope": "test"
+    },
+    {
+      "groupId": "net.minidev",
+      "artifactId": "accessors-smart",
+      "version": "2.6.1",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.ow2.asm",
+      "artifactId": "asm",
+      "version": "9.11.1",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.assertj",
+      "artifactId": "assertj-core",
+      "version": "3.27.7",
+      "scope": "test"
+    },
+    {
+      "groupId": "net.bytebuddy",
+      "artifactId": "byte-buddy",
+      "version": "1.18.17",
+      "scope": "runtime"
+    },
+    {
+      "groupId": "org.awaitility",
+      "artifactId": "awaitility",
+      "version": "4.3.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.hamcrest",
+      "artifactId": "hamcrest",
+      "version": "3.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.junit.jupiter",
+      "artifactId": "junit-jupiter",
+      "version": "6.1.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.junit.jupiter",
+      "artifactId": "junit-jupiter-api",
+      "version": "6.1.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.opentest4j",
+      "artifactId": "opentest4j",
+      "version": "1.3.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.junit.platform",
+      "artifactId": "junit-platform-commons",
+      "version": "6.1.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.apiguardian",
+      "artifactId": "apiguardian-api",
+      "version": "1.1.2",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.junit.jupiter",
+      "artifactId": "junit-jupiter-params",
+      "version": "6.1.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.junit.jupiter",
+      "artifactId": "junit-jupiter-engine",
+      "version": "6.1.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.junit.platform",
+      "artifactId": "junit-platform-engine",
+      "version": "6.1.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.mockito",
+      "artifactId": "mockito-core",
+      "version": "5.24.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "net.bytebuddy",
+      "artifactId": "byte-buddy-agent",
+      "version": "1.18.17",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.objenesis",
+      "artifactId": "objenesis",
+      "version": "3.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.mockito",
+      "artifactId": "mockito-junit-jupiter",
+      "version": "5.24.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.skyscreamer",
+      "artifactId": "jsonassert",
+      "version": "1.5.3",
+      "scope": "test"
+    },
+    {
+      "groupId": "com.vaadin.external.google",
+      "artifactId": "android-json",
+      "version": "0.0.20131108.vaadin1",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework",
+      "artifactId": "spring-test",
+      "version": "7.1.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.xmlunit",
+      "artifactId": "xmlunit-core",
+      "version": "2.14.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-webmvc-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-web-server",
+      "version": "4.2.0",
+      "scope": "compile"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-resttestclient",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-security-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-security-test",
+      "version": "4.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "org.springframework.security",
+      "artifactId": "spring-security-test",
+      "version": "7.2.0",
+      "scope": "test"
+    },
+    {
+      "groupId": "com.github.stephenc.jcip",
+      "artifactId": "jcip-annotations",
+      "version": "1.0-1",
+      "scope": ""
+    },
+    {
+      "groupId": "com.google.code.gson",
+      "artifactId": "gson",
+      "version": "2.13.1",
+      "scope": ""
+    },
+    {
+      "groupId": "com.ongres.scram",
+      "artifactId": "scram-client",
+      "version": "3.2",
+      "scope": ""
+    },
+    {
+      "groupId": "com.ongres.scram",
+      "artifactId": "scram-common",
+      "version": "3.2",
+      "scope": ""
+    },
+    {
+      "groupId": "com.ongres.stringprep",
+      "artifactId": "saslprep",
+      "version": "2.2",
+      "scope": ""
+    },
+    {
+      "groupId": "com.ongres.stringprep",
+      "artifactId": "stringprep",
+      "version": "2.2",
+      "scope": ""
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-jarmode-tools",
+      "version": "4.2.0",
+      "scope": ""
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-loader",
+      "version": "4.2.0",
+      "scope": ""
+    }
+  ],
+  "historical_resolution_source": {
+    "path": "docs/preservation/historical-evidence/security/candidate-dependency-inventory-augmented.json",
+    "blob": "8c10a26c1fae45eeeea7bd7d7efca634200f7248",
+    "sha256": "8f2b111221dd549b0fbfb2512bede8a8b844c9d66f01b474bdf389b940f11515",
+    "url": "https://github.com/xk2022/xk-upms/blob/3777a09afcfc3256813506c8b8aaa09b006eef86/docs/preservation/historical-evidence/security/candidate-dependency-inventory-augmented.json"
+  },
+  "historical_evidence": {
+    "sm004_summary": {
+      "task": "SM-004C / SM-004D actual assembled contract",
+      "checkedUtc": "2026-12-06T05:55:12.827858+00:00",
+      "status": "FUNCTIONAL_LOCAL_PASS_BLOCKED_SECURITY",
+      "formalAcceptance": "PENDING_MANAGEMENT_ACCEPTANCE",
+      "source": {
+        "officialPreservedBase": "e02ff197c28cfc0c674e345f8b36ede862114750",
+        "original": "2be455955bab60557ea6ed2cc24f278001024779",
+        "runtimeSourceCommit": "7e4fe977b331a78379b5ac1ca28809b405086be2",
+        "runtimeSourceTree": "9d1a4a4ab0d31ee3e7589a2a68c4583d61394106",
+        "branch": "fix/SM-004C-upms-security",
+        "companyMain": "8aff769182f131ea153b61a84ed3aeaeb4a50bde",
+        "policy": "XK-DOC-0046 v1.5 / INFRA-002 V7",
+        "codeFilesChanged": 10,
+        "PoCPromoted": false,
+        "devMerged": false
+      },
+      "artifacts": {
+        "canonicalJarSha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70",
+        "POMSha256": "f2f65e3a3ec883a34583f9531b5114ae399d4ceb436475e06685a40892b270de",
+        "newBASEJarSha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6",
+        "officialJDBCJarSha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+        "onlineOfflineJarBytesEqual": true
+      },
+      "functional": {
+        "uniqueJUnit": 165,
+        "originalRetained": 164,
+        "newProductionTlsNegative": 1,
+        "online": {
+          "pass": 165,
+          "fail": 0,
+          "errors": 0,
+          "skip": 0,
+          "seconds": 51.74,
+          "readback": "online-verify-02/build-readback.json"
+        },
+        "offline": {
+          "pass": 165,
+          "fail": 0,
+          "errors": 0,
+          "skip": 0,
+          "seconds": 45.568,
+          "readback": "offline-verify-01/build-readback.json",
+          "mavenOfflineFlag": true,
+          "differentFreshPostgresql": true
+        },
+        "uniqueLiveJs": 5,
+        "liveJsPerRun": 15,
+        "liveJsRuns": 2,
+        "packagedSmoke": {
+          "pass": 46,
+          "fail": 0,
+          "skip": 0,
+          "seconds": 33.4137,
+          "summary": "packaged-online-18434/summary.json",
+          "ownProcessesRemaining": [],
+          "secondEquivalentSmoke": "NOT_PLANNED: first passed, no unresolved concern; parent requested no unnecessary repeat"
+        },
+        "OpenAPIStatic": {
+          "PASS": 89,
+          "FAIL": 0,
+          "SKIP": 0
+        },
+        "scannerSynthetic": {
+          "PASS": 61,
+          "FAIL": 0,
+          "SKIP": 0,
+          "originalProtocol": 24,
+          "physical": 21,
+          "exactFirstParty": 10,
+          "BCNegative": 6
+        }
+      },
+      "database": {
+        "nativeVersion": "17.12",
+        "freshLoopbackPorts": [
+          18434,
+          18435
+        ],
+        "actualFlywayMigrateValidateDatabases": 10,
+        "domainTablesPerDatabase": 15,
+        "unchangedV1Sha256": "d494264bf36c554344d2e36edb3fda89ec73741c2dc868d14ac1704a26828a40",
+        "runtimeNotOwner": true,
+        "auditAppendOnlyPermissionsVerified": true,
+        "postFunctionalNativeRestartCountsAndContentSha256Persisted": true,
+        "old15432Touched": false
+      },
+      "security": {
+        "status": "FAIL_BLOCKED_SECURITY",
+        "severity": "HIGH",
+        "queriedIdentityCount": 135,
+        "resolvedModelGavs": 127,
+        "actualNestedRuntimeJars": 84,
+        "physicalOnlyIdentities": 8,
+        "findingsComponents": 2,
+        "uniqueGHSA": [
+          "GHSA-p9jg-fcr6-3mhf"
+        ],
+        "CVE": [
+          "CVE-2026-53712"
+        ],
+        "affected": [
+          "com.ongres.scram:scram-client:3.2",
+          "com.ongres.scram:scram-common:3.2"
+        ],
+        "latestOfficialDriver": "42.7.15",
+        "completeOfficialFreeFixTarget": "NOT_AVAILABLE_AT_CHECK",
+        "historical135IdentitySetEqualsCurrent": true,
+        "added": 0,
+        "removed": 0,
+        "coverageLimit": "Physical identities derive from exact model filenames, embedded Maven/license metadata and exact Boot loader/jarmode manifest/class rules. Arbitrarily stripped or unlabelled shaded code is not identified by class fingerprints."
+      },
+      "sbom": {
+        "rawModelPreserved": true,
+        "physicalDerivedPreserved": true,
+        "rawMetadataStatus": "METADATA_FAIL_1_BC_NAME_ONLY",
+        "derivedMetadataStatus": "METADATA_PASS",
+        "completeComponentsIncludingAppRoot": 136,
+        "missing": 0,
+        "licenseIssuesAfterExactNormalization": 0,
+        "normalization": "Only exact BC1.87 vendor JAR+LICENSE SHA; actual explicit MIT header/fulltext; original named metadata and failure retained, no vendor bytes changed",
+        "physicalAndLicenseDerivedFullOfficialCycloneDXSchema": "PASS_0_ERRORS",
+        "customFirstPartyRefs": "Exact root+BASE source/POM/JAR bindings; not SPDX-listed, not OSI-approved, legal pending",
+        "formalLegalReview": "LICENSE_REVIEW_PENDING",
+        "redistributionApproval": "NOT_GRANTED"
+      },
+      "assembledCompatibility": {
+        "actualBASEArtifactLoaded": true,
+        "actualUnchangedADMSourceImported": true,
+        "actualHTTPSPostgreSQL": true,
+        "CurrentUser": true,
+        "TenantIsolation": true,
+        "PageResult": true,
+        "safe401": true,
+        "safe403": true,
+        "realPermissionRevocation": true,
+        "fullGUIAuthUX": "NOT_IMPLEMENTED_OR_VERIFIED_BY_THIS_CONTRACT",
+        "Dictionary": "CONTRACT_PENDING"
+      },
+      "preservedFailures": [
+        "online-verify-01 Spotless before compile/tests; fixed format only",
+        "first Flyway invocation local TCP blocked under default sandbox; explicit additional loopback network invocation succeeded; no database reset",
+        "actual-scan-01 NOT_RUN unknown physical Boot Jarmode; added strict manifest/class/hash identity and regression",
+        "license-results.json METADATA_FAIL BC name-only; raw retained; exact actual MIT metadata derived separately"
+      ],
+      "remote": {
+        "newPrivateBranchPush": "AUTHORIZED_EXECUTED_AND_READ_BACK",
+        "PR": "NOT_CREATED",
+        "CI": "NOT_RUN",
+        "merge": "NOT_RUN",
+        "deploy": "NOT_RUN",
+        "publish": "NOT_RUN",
+        "hooksAndDeploymentsMetadata": "UNVERIFIED_RESOURCE_NOT_ACCESSIBLE_BY_INTEGRATION"
+      },
+      "cost": {
+        "newCashNTD": 0,
+        "remoteCIUsage": 0,
+        "ownerIncrementalHumanHoursEstimate": [
+          5,
+          7
+        ],
+        "estimateBasis": "Existing source/helpers reused; fresh PG/migration/persistence0.8-1.2h, actual physical scanner+61 regression and license metadata2.5-3.5h, evidence/source preservation1.2-1.8h. Excludes separate Gov Maven/native API/runtime lane and BASE/ADM work; includes advisory/scanner child effort. Not a measured invoice."
+      }
+    },
+    "sm005e_summary": {
+      "task": "SM-005E",
+      "checkedUtc": "2026-12-07T01:33:54.507737+00:00",
+      "fixedUPMSSource": "91dcb1a8a94c92a36320443705f6ab337af3a128",
+      "fixedUPMSTree": "0f6e5ec3354ddd165e21d483d56cb5b8d67f4d9e",
+      "latestOfficialDriver": {
+        "latest": "42.7.15",
+        "release": "42.7.15",
+        "lastUpdated": "20261123142047"
+      },
+      "latestStandaloneSCRAM": {
+        "latest": "3.4",
+        "release": "3.4",
+        "lastUpdated": "20260610170914"
+      },
+      "scram": {
+        "advisory": "GHSA-p9jg-fcr6-3mhf",
+        "aliases": [
+          "CVE-2026-53712"
+        ],
+        "published": "2026-07-01T21:51:17Z",
+        "modified": "2026-07-01T22:11:32.861485Z",
+        "severity": "high",
+        "cvss4": {
+          "vector_string": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:L/SA:N",
+          "score": 8.2
+        },
+        "affected": [
+          {
+            "package": {
+              "name": "com.ongres.scram:scram-client",
+              "ecosystem": "Maven",
+              "purl": "pkg:maven/com.ongres.scram/scram-client"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "3.3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "package": {
+              "name": "com.ongres.scram:scram-common",
+              "ecosystem": "Maven",
+              "purl": "pkg:maven/com.ongres.scram/scram-common"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "3.3"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "packagedVersion": "3.2",
+        "officialStandaloneFix": "3.3"
+      },
+      "driverLayer": {
+        "advisory": "GHSA-j92g-9f8w-j867",
+        "aliases": [
+          "BIT-postgresql-jdbc-driver-2026-54291",
+          "CVE-2026-54291"
+        ],
+        "note": "42.7.15 includes the prior driver-level correction; it does not remove affected shaded SCRAM3.2 and is not a waiver for GHSA-p9jg-fcr6-3mhf."
+      },
+      "sourceTag": {
+        "tag": "REL42.7.15",
+        "commit": "5873f9abf7f4ebabf818d8c1beb20ec8f8fc4a9d",
+        "build": "pgjdbc/build.gradle.kts",
+        "line": 138,
+        "declaredShaded": "com.ongres.scram:scram-client:3.2"
+      },
+      "binary": {
+        "canonicalUPMSJarSha256": "c22c0c4724c6c99c0ec8ab28bee7da8226ffc8eadbed553e3fc27ea5fd45ef70",
+        "freshOfficialJDBCJarSha256": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881",
+        "freshOfficialEqualsCanonicalPackagedDriver": true,
+        "embeddedBASEJarSha256": "6a662afc02eab988eb050e9d5b24e9022b91451ec1c6b1144a28737ee18920f6",
+        "actualSCRAMLicensePaths": [
+          "META-INF/licenses/com.ongres.scram/scram-client-3.2/META-INF/LICENSE",
+          "META-INF/licenses/com.ongres.scram/scram-common-3.2/META-INF/LICENSE"
+        ],
+        "actualCriticalClasses": [
+          {
+            "class": "org/postgresql/core/v3/ScramAuthenticator.class",
+            "sha256": "9b777c82b607e778f4e24d066a5dacb852597d4185c6b83620d14e9becfc0e2c"
+          },
+          {
+            "class": "org/postgresql/shaded/com/ongres/scram/client/ScramClient.class",
+            "sha256": "ddc335289bd37104204e59c90bbcedcb08b348197e93835f98a719ef2e05c9a9"
+          },
+          {
+            "class": "org/postgresql/shaded/com/ongres/scram/common/util/TlsServerEndpoint.class",
+            "sha256": "89d7ddc803174bf73c49b38e69b07ddd57d10e0f85b87087a4f9c77106320386"
+          }
+        ],
+        "unmodifiedVendorArtifact": true,
+        "securityStatus": "BLOCKED_SECURITY",
+        "newOfficialFix": "NOT_AVAILABLE_AT_CHECK",
+        "fullSCAOrRegressionReRun": "NOT_RUN; same official artifact and fixed source, fresh advisory/metadata/source/binary readback only; no ineffective same-version remediation"
+      },
+      "status": "BLOCKED_SECURITY",
+      "officialCompleteFix": "NOT_AVAILABLE_AT_CHECK",
+      "engineeringChanges": "NO_DEPENDENCY_OR_APPLICATION_CHANGE; necessary fresh official-status evidence only",
+      "tests": {
+        "freshOfficialLookups": "PASS",
+        "actualJARAndChecksumReadback": "PASS",
+        "full135SCA": "NOT_RUN_UNCHANGED_ARTIFACT",
+        "sameVersion165Regression": "NOT_RUN_NOT_NECESSARY",
+        "PoCAdopted": false
+      },
+      "scope": "No UPMS dev promotion, no new release/tag, no remote CI, no package publication/deployment/settings mutation. Local synthetic contract fixture may use this blocked candidate only within SM-005 authorization.",
+      "legalReview": "LICENSE_REVIEW_PENDING",
+      "newCashNTD": 0,
+      "persistentRawEvidence": [
+        {
+          "file": "pgjdbc-maven-metadata.xml",
+          "sha256": "411ac05dd7c2cb8643ea08cc7072e02d086e729dee5d81693ce83730ab425446",
+          "bytes": 7700
+        },
+        {
+          "file": "pgjdbc-latest.json",
+          "sha256": "8f39cef8ef41ab456a7bcee9d12fdf39365053cb8748943bf1f9d934e8749952",
+          "bytes": 22693
+        },
+        {
+          "file": "scram-advisory.json",
+          "sha256": "265d71e90b67d4804d1523ab7a2e020fafc15c1d98a978c9b0e53e72d0fbb038",
+          "bytes": 4125
+        },
+        {
+          "file": "scram-github-advisory.json",
+          "sha256": "a206fdae35a3d140db696a7ecbd8284d41437dc18769fbfc737d4f4eef661592",
+          "bytes": 6085
+        },
+        {
+          "file": "driver-advisory.json",
+          "sha256": "4b206189544e399e3a6fa088c70d979b304e8dd9fe673a9a41d5af37763d2531",
+          "bytes": 4644
+        },
+        {
+          "file": "scram-client-metadata.xml",
+          "sha256": "c8d57169c22084f72eddc0b072f6b5825a97970223160c47859e96be9b941ca8",
+          "bytes": 445
+        },
+        {
+          "file": "scram-common-metadata.xml",
+          "sha256": "f3ce38dab00474853cc62f989daab32e13e9024f25f2123502dde44ac1b00b41",
+          "bytes": 445
+        },
+        {
+          "file": "pgjdbc-build.gradle.kts",
+          "sha256": "8a7759d64e8ff679c181b9d92023b74f953ec0a52731a2a44fb3bb797208b6ea",
+          "bytes": 18946
+        },
+        {
+          "file": "binary-readback.json",
+          "sha256": "298afcba2f8581e49fabaa64ea39f58ef462896d62ae90e6b7ec20caec6757b2",
+          "bytes": 1395
+        },
+        {
+          "file": "remote-source-preflight.json",
+          "sha256": "174fd189f8b5f906273c3e3006a39a3afe270ef703f9dffbf1f856dd49f7c5da",
+          "bytes": 3648
+        }
+      ]
+    },
+    "archived_sm004_evidence": {
+      "sha256": "bb1fc28a194193bf73835d245f77bb89f8f14cc8c3d6d0d698f99dc3df602c1f",
+      "member_count": 1527,
+      "junit_suites": [
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.PostgresqlDriverSecurityRegressionTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml",
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.config.JwtServiceTest.xml",
+          "tests": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.config.TrustedSourceResolverTest.xml",
+          "tests": 61,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.domain.identity.PostgresSchemaIntegrationTest.xml",
+          "tests": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.domain.identity.service.AuthServiceTest.xml",
+          "tests": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.domain.identity.service.LoginThrottleServiceTest.xml",
+          "tests": 20,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.domain.identity.service.ManagementConcurrencyTest.xml",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/offline-verify-01/surefire-reports/TEST-com.xk.upms.domain.identity.service.StepUpServiceTest.xml",
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.PostgresqlDriverSecurityRegressionTest.xml",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.UpmsApiLifecycleIntegrationTest.xml",
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.config.JwtServiceTest.xml",
+          "tests": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.config.TrustedSourceResolverTest.xml",
+          "tests": 61,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.domain.identity.PostgresSchemaIntegrationTest.xml",
+          "tests": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.domain.identity.service.AuthServiceTest.xml",
+          "tests": 15,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.domain.identity.service.LoginThrottleServiceTest.xml",
+          "tests": 20,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.domain.identity.service.ManagementConcurrencyTest.xml",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "path": "upms/runtime/online-verify-02/surefire-reports/TEST-com.xk.upms.domain.identity.service.StepUpServiceTest.xml",
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      ]
+    }
+  },
+  "blockers": [
+    {
+      "id": "SECURITY_HIGH_SCRAM",
+      "status": "BLOCKED_SECURITY_RETAINED",
+      "severity": "HIGH",
+      "advisory": "GHSA-p9jg-fcr6-3mhf",
+      "cve": "CVE-2026-53712",
+      "affected": [
+        "com.ongres.scram:scram-client:3.2",
+        "com.ongres.scram:scram-common:3.2"
+      ],
+      "current_read_only_check": "2026-12-14 latest pgjdbc release still REL42.7.15; source still shaded SCRAM3.2; global advisory remains high, <=3.2, fixed3.3, not withdrawn",
+      "no_fresh_sca_or_artifact_scan": true
+    },
+    {
+      "id": "LEGAL_DISTRIBUTION",
+      "status": "LICENSE_REVIEW_PENDING; REDISTRIBUTION_NOT_GRANTED"
+    },
+    {
+      "id": "MFA_NAT_PRODUCTION",
+      "status": "NOT_VERIFIED_RETAIN_GATES"
+    },
+    {
+      "id": "DICTIONARY_AND_FULL_GUI",
+      "status": "CONTRACT_PENDING; FULL_GUI_NOT_IMPLEMENTED_OR_VERIFIED_BY_EXISTING_CONTRACT"
+    },
+    {
+      "id": "RLS_STABLE",
+      "status": "NOT_IMPLEMENTED_OR_TESTED; no stable tenant label"
+    },
+    {
+      "id": "EXTERNAL_INTEGRATIONS",
+      "status": "hooks403 UNKNOWN; installed apps/deploy/DB/billing not established"
+    }
+  ],
+  "remote_baseline": {
+    "branches_protected": false,
+    "rulesets": "403 Upgrade to GitHub Pro or make public; not protection PASS",
+    "workflow_registry": {
+      "id": 443563563,
+      "state": "active"
+    },
+    "workflow_latest_run": {
+      "id": 47729959663,
+      "head": "b90701649fe022bdf73e9a4e9098e5b994a112e9",
+      "event": "push",
+      "conclusion": "failure"
+    },
+    "workflow_source": "latest3777 release PR only dev/prod; inherited older syntax failure preserved; no release action authorized",
+    "webhooks": "403 UNVERIFIED"
+  },
+  "new_validation": "NOT_RUN_BY_INSTRUCTION",
+  "new_cash_ntd": 0,
+  "historical_resolved_dependency_count": 135,
+  "fresh_upstream_readback": {
+    "checked_date_utc": "2026-12-14",
+    "pgjdbc_latest_release": {
+      "url": "https://github.com/pgjdbc/pgjdbc/releases/tag/REL42.7.15",
+      "tag": "REL42.7.15",
+      "published_at": "2026-11-23T14:01:25Z"
+    },
+    "pgjdbc_source": {
+      "url": "https://github.com/pgjdbc/pgjdbc/blob/REL42.7.15/pgjdbc/build.gradle.kts#L138",
+      "blob_sha": "82de1d459d94d5490459dc26d911f5491ef875fe",
+      "declaration": "shaded(\"com.ongres.scram:scram-client:3.2\")"
+    },
+    "scram_advisory": {
+      "url": "https://github.com/advisories/GHSA-p9jg-fcr6-3mhf",
+      "severity": "high",
+      "withdrawn_at": null,
+      "affected_packages": [
+        "com.ongres.scram:scram-client",
+        "com.ongres.scram:scram-common"
+      ],
+      "range": "<= 3.2",
+      "first_patched_version": "3.3"
+    },
+    "limitations": "Metadata/source GET only. No fresh binary download/resolution/SCA/build/test. No blocker解除."
+  }
+}

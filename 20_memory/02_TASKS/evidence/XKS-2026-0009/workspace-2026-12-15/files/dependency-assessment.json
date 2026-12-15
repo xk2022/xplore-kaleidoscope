@@ -1,0 +1,1829 @@
+{
+  "schema_version": "1.0",
+  "record_type": "PHASE1B_READONLY_EVIDENCE_NOT_POLICY",
+  "task_id": "XKS-2026-0009",
+  "observed_at": "2026-12-14T14:31:07.435124+00:00",
+  "authority": "Original Master continuation; no new engineering or dependency authorization",
+  "sources": {
+    "base": {
+      "commit": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "tree": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+      "path": "backend/pom.xml + backend/xk-bom/pom.xml"
+    },
+    "upms_candidate": {
+      "commit": "91dcb1a8a94c92a36320443705f6ab337af3a128",
+      "tree": "0f6e5ec3354ddd165e21d483d56cb5b8d67f4d9e",
+      "path": "backend/pom.xml"
+    },
+    "adm": {
+      "commit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+      "package_sha256": "021db8383956a145ea23930dda1a924d9cceee41e477c7cccd865a112b663546",
+      "lock_sha256": "0e8aaa48f839b628554f32a34c2b49eddf221049d0824080a49912566d84cc46"
+    }
+  },
+  "verification_scope": "Read-only Git object and POM/package/lock parsing; official Central/npm metadata/POM/docs GET; five OSV exact-package queries. No install, Maven/npm build, containers, remote workflow, repo edits, purchase or service activation.",
+  "findings": [
+    {
+      "id": "DEP-F01",
+      "severity": "HIGH",
+      "scope": "BASE BOM version management; actual consumers require resolved dependency analysis",
+      "finding": "org.postgresql:postgresql42.7.10 exact OSV returns GHSA-98qh-xjc8-98pq/CVE-2026-42198 HIGH fixed42.7.11 and GHSA-j92g-9f8w-j867/CVE-2026-54291 HIGH fixed42.7.12",
+      "action": "Retain applicable security/release hold; no engineering edit under readonly scope; audit actual driver artifacts including shaded SCRAM before any解除"
+    },
+    {
+      "id": "DEP-F02",
+      "severity": "COMPATIBILITY_REVIEW",
+      "finding": "BASE explicitly JUnit5.14.5 vs Boot4.2 BOM6.1.3; property/managed only not proof dependency resolution",
+      "action": "preserve tests, execute clean convergence/consumer tests only in authorized engineering phase"
+    },
+    {
+      "id": "DEP-F03",
+      "severity": "GOVERNANCE_CONFLICT",
+      "finding": "BASE BOM manages UPMS artifact versions as ${project.version}, conflicting with cross-repo independent versions",
+      "action": "future explicit compatibility-version mapping; no reverse dependency from BASE to UPMS; no automatic coordinated version bump"
+    },
+    {
+      "id": "DEP-F04",
+      "severity": "MAINTENANCE",
+      "finding": "ADM lock eslint9.39.5 official npm metadata deprecated: This version is no longer supported",
+      "action": "controlled upgrade assessment and regression; no automatic dependency update"
+    },
+    {
+      "id": "DEP-F05",
+      "severity": "LEGAL_REVIEW",
+      "finding": "JUnit EPL-2.0; axe MPL-2.0; ArchUnit POM Apache+BSD; source/third-party notices and test bundle distribution need individual review",
+      "action": "no blanket all-MIT/Apache or test-scope exemption; licenses do not release existing proprietary/customer distribution hold"
+    },
+    {
+      "id": "DEP-F06",
+      "severity": "EVIDENCE_LIMIT",
+      "finding": "Boot4.2.0 Central and official requirements verified; OSS support-end company assertion not independently confirmed due403. PostgreSQL17.12/EOL2029-11-08 verified",
+      "action": "do not amend support policy dates as verified without official schedule evidence; no downgrade assumption"
+    },
+    {
+      "id": "DEP-F07",
+      "severity": "EVIDENCE_LIMIT",
+      "finding": "WireMock metadata release is beta; Jakarta Validation release is milestone. Separate stable3.13.2/managed3.1.1 exactPOMs verified",
+      "action": "metadata release/latest not default production adoption; full graph/build/advisories await selected candidate"
+    },
+    {
+      "id": "DEP-F08",
+      "severity": "EVIDENCE_LIMIT",
+      "finding": "pgJDBC42.7.15 direct OSV query empty, but old DEC0011 shaded SCRAM HIGH/security exception not covered or released",
+      "action": "keep original hold and analyze actual shaded JAR/SBOM with exact advisory and fixed source evidence"
+    }
+  ],
+  "entries": [
+    {
+      "dependency_id": "DEP-001",
+      "name": "Java JDK / Time / Clock / NIO / JCA",
+      "actual_declared_or_lock": "BASE maven.compiler.release=21；UPMS java.version=21",
+      "candidate_or_priority": "JDK優先；Clock注入、NIO本機檔案、JCA標準provider",
+      "adoption_reason": "減少依賴，Time可測試、Crypto不自創算法",
+      "alternative": "既有已核准JDK分發；不用新包重複包裝無價值工具",
+      "license_distribution": "API內建不代表二進位分發同一授權；選定JDK vendor及GPL+Classpath/商用條款須另核",
+      "transitive_review": "無新增Maven依賴；provider及native影響依實際JDK",
+      "security_test_compatibility_gate": "Clock時區/DST；NIO路徑/符號連結/容量；Crypto金鑰生命週期與已准演算法；vendor安全修補",
+      "removal_plan": "公開API用JDK型別，移除無價值adapter；金鑰遷移不可直接改算法",
+      "official_source_keys": [
+        "boot-system",
+        "jdk21"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "L",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-002",
+      "name": "Spring Boot / Spring Framework",
+      "actual_declared_or_lock": "BASE property4.2.0；UPMS parent4.2.0",
+      "candidate_or_priority": "沿現行標準，Central實際4.2.0與官方系統要求可讀",
+      "adoption_reason": "依既有生態組裝，不另添平行框架",
+      "alternative": "JDK可滿足者先JDK；選定Boot管理值",
+      "license_distribution": "Boot/Framework POM Apache-2.0；保留LICENSE/NOTICE",
+      "transitive_review": "Boot BOM管理不等於全依賴已載入；dependency:tree/SBOM待執行",
+      "security_test_compatibility_gate": "Java21在官方>=17至27範圍；Framework7.1.0；乾淨解析/完整Build未跑；公司OSS EOL2027/12/31本輪403未證實",
+      "removal_plan": "依公開SPI/auto-config邊界移除特定starter，不反向侵入Contract",
+      "official_source_keys": [
+        "boot",
+        "springframework",
+        "boot-system",
+        "boot-support"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-003",
+      "name": "PostgreSQL server / pgJDBC",
+      "actual_declared_or_lock": "BASE BOM42.7.10；UPMS42.7.15；公司PG17.x",
+      "candidate_or_priority": "保留PG17與verify-full/channelBinding=require，精確修補依SCA/公告驗收",
+      "adoption_reason": "既有資料庫原生約束、鎖、RLS優先",
+      "alternative": "不預設新資料庫/Redis；不因換版宣稱舊HIGH解除",
+      "license_distribution": "pgJDBC42.7.15 POM BSD-2-Clause；server分發條款需按官方/映像清單",
+      "transitive_review": "應查內嵌SCRAM與實際JAR，直接座標查詢不能涵蓋shaded libs",
+      "security_test_compatibility_gate": "42.7.10 OSV兩HIGH；42.7.15直查0僅部分結果；舊CVE-2026-53712仍按原hold查證；PG17.12 EOL2029-11-08官方確認",
+      "removal_plan": "新增Migration/受控驅動替換、TLS正反例、回滾支援版本，不刪舊證據",
+      "official_source_keys": [
+        "pg",
+        "postgresql-support",
+        "pg-security"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-004",
+      "name": "JUnit",
+      "actual_declared_or_lock": "BASE test依賴/BOM5.14.5",
+      "candidate_or_priority": "Test Support先沿實際測試；Boot4.2 BOM預設6.1.3",
+      "adoption_reason": "現有測試保留，不為測試支援新增空artifact",
+      "alternative": "test classifier/test fixtures/現有test source；不另建平行runner",
+      "license_distribution": "5.14.5與6.1.3 POM EPL-2.0；test scope不自動免分發/修改義務",
+      "transitive_review": "JUnit Platform/Jupiter版本對齊；Surefire provider與混用引擎需解析",
+      "security_test_compatibility_gate": "5與Boot6預設不同，必須完整舊測試及consumer fixtures重測；不可單看metadata200",
+      "removal_plan": "測試adapter/fixture不把JUnit runtime公開進Contract API",
+      "official_source_keys": [
+        "junit"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-005",
+      "name": "Testcontainers",
+      "actual_declared_or_lock": "BASE BOM2.0.5（管理非使用證明）",
+      "candidate_or_priority": "PostgreSQL實例整合測試候選，2.0.5 Central存在且Boot同版",
+      "adoption_reason": "驗證真實PG/TLS/RLS/Migration，而非僅mock",
+      "alternative": "既有授權隔離PG fixture；禁止藉此開雲資源",
+      "license_distribution": "POM MIT；容器映像及Docker服務另有授權/費用限制",
+      "transitive_review": "Docker client/native transports/映像digest與授權須列SBOM",
+      "security_test_compatibility_gate": "需可用隔離容器runtime、PG17固定映像、無特權洩漏、測試帳號非owner；本輪未啟動容器",
+      "removal_plan": "隔離test scope，替換fixture provider/實體PG，不侵入正式artifact",
+      "official_source_keys": [
+        "testcontainers"
+      ],
+      "engineering_authorization": "EXISTING_BOM_ONLY_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-006",
+      "name": "ArchUnit",
+      "actual_declared_or_lock": "BASE若干test依賴1.4.1",
+      "candidate_or_priority": "沿現有1.4.1；官方metadata已有1.5.1但未授權升版",
+      "adoption_reason": "實際驗證純JavaContract、單向依賴及無循環",
+      "alternative": "先現有測試/Java編譯邊界，不另造框架",
+      "license_distribution": "POM同時列Apache-2.0與BSD（ASM），不得只填Apache",
+      "transitive_review": "內含ASM/Guava等以解析SBOM及NOTICE為準",
+      "security_test_compatibility_gate": "Java21 bytecode支援、規則反例失敗、測試來源收集正確",
+      "removal_plan": "集中架構測試規則與test scope，可更換scanner",
+      "official_source_keys": [
+        "archunit"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "L",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-007",
+      "name": "WireMock",
+      "actual_declared_or_lock": "三庫主要POM/package未見直接宣告",
+      "candidate_or_priority": "HTTP Integration測試候選；穩定3.13.2 POM200，metadata release4.0.0-beta.44不得自選",
+      "adoption_reason": "可重現timeout/429/5xx/非冪等重試與stub契約",
+      "alternative": "JDK HttpServer/既有mock fixture先評；非必需不加",
+      "license_distribution": "POM Apache-2.0；HTTP server傳遞依賴需review",
+      "transitive_review": "Jetty/JSONPath等完整圖未解析；不可只看本體license",
+      "security_test_compatibility_gate": "Port隔離、stub與live證據區分、壓力/時序可重現；版本與Boot衝突先驗",
+      "removal_plan": "test-only transport SPI，必要時改JDK fixture",
+      "official_source_keys": [
+        "wiremock"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-008",
+      "name": "Actuator / Micrometer",
+      "actual_declared_or_lock": "UPMS主POM未直接宣告Actuator；BASE非選用證明",
+      "candidate_or_priority": "Spring官方可選觀測，Boot管理Micrometer1.18.0",
+      "adoption_reason": "Observability先整合既有安全邊界，非為觀測啟動新服務",
+      "alternative": "應用結構化metrics/log；不用新外部collector也可驗",
+      "license_distribution": "Boot/Micrometer Apache-2.0",
+      "transitive_review": "metric registry/transport exporter選用需縮限，不能全部帶入",
+      "security_test_compatibility_gate": "僅公開health按正式規範；遮罩Token/PII、低cardinality、效能、預設不啟export",
+      "removal_plan": "對外SPI不綁特定registry，移除exporter不影響核心行為",
+      "official_source_keys": [
+        "micrometer",
+        "boot-observability"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-009",
+      "name": "OpenTelemetry",
+      "actual_declared_or_lock": "未見直接採用",
+      "candidate_or_priority": "Boot管理1.68.0已GET POM200；metadata1.69.0不是自動升版",
+      "adoption_reason": "必要跨邊界trace，與Micrometer整合避免雙重instrumentation",
+      "alternative": "先Micrometer Observation/trace context或本機記錄",
+      "license_distribution": "POM Apache-2.0；agent/sdk/exporter各自SBOM",
+      "transitive_review": "OTLP client/gRPC/agent可能大增依賴，未選exporter不加入",
+      "security_test_compatibility_gate": "敏感資料、baggage、重複span、sample成本、exporter失效與no-network消費測試",
+      "removal_plan": "bridge SPI，可關特定exporter但不降安全稽核要求",
+      "official_source_keys": [
+        "otel",
+        "boot-observability"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-010",
+      "name": "Spring RestClient / HTTP Interface",
+      "actual_declared_or_lock": "UPMS已有Spring webmvc生態，非client能力完成",
+      "candidate_or_priority": "Framework7.1.0官方REST clients；JDK HttpClient先評",
+      "adoption_reason": "HTTP契約/timeout/錯誤映射，避免新HTTP框架重複",
+      "alternative": "JDK HttpClient；不用多套Feign/OkHttp/Apache client無理由並存",
+      "license_distribution": "Framework Apache-2.0；實際底層HTTP引擎另列license",
+      "transitive_review": "可選client engine不自動全載入；TLS/redirect/proxy設計需固定",
+      "security_test_compatibility_gate": "非冪等操作不無條件retry；冪等鍵/重試budget/SSRF目的地/credentials邊界",
+      "removal_plan": "transport SPI與宿主注入，移除adapter不改通用契約",
+      "official_source_keys": [
+        "spring-http",
+        "springframework"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-011",
+      "name": "Spring Cache / Caffeine",
+      "actual_declared_or_lock": "BASE BOM Caffeine3.3.1，未見cache實作證據",
+      "candidate_or_priority": "先Spring Cache契約/本機Caffeine（Boot同版）",
+      "adoption_reason": "降低重複查詢但不作授權/交易唯一真相",
+      "alternative": "產品局部cache/無cache；不預設Redis服務",
+      "license_distribution": "Caffeine POM Apache-2.0",
+      "transitive_review": "checker annotations等實依賴圖未解；只管理版本非必載",
+      "security_test_compatibility_gate": "租戶key隔離、失效、TTL、併發stampede、容量/記憶體、權限變更即時生效",
+      "removal_plan": "cache可回源關閉，無cache回歸必須通過",
+      "official_source_keys": [
+        "caffeine"
+      ],
+      "engineering_authorization": "EXISTING_BOM_ONLY_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-012",
+      "name": "Jakarta Validation / Spring Validation",
+      "actual_declared_or_lock": "UPMS starter-validation既有宣告",
+      "candidate_or_priority": "沿Boot管理jakarta.validation-api3.1.1，精確POM200；4.0.0-M1不可自選",
+      "adoption_reason": "DTO校驗重用，但資料庫約束仍必要",
+      "alternative": "純Java基本不變量/產品驗證器；不將客戶規則放BASE",
+      "license_distribution": "API POM Apache-2.0；Hibernate Validator實作授權另查",
+      "transitive_review": "EL/provider等依賴未完整解析；Contract純Java不得引入Spring",
+      "security_test_compatibility_gate": "既有錯誤四欄位/欄位明細/語意碼、群組校驗、locale/效能與邊界值",
+      "removal_plan": "產品注入validator或adapter，通用Contract避免annotation provider耦合",
+      "official_source_keys": [
+        "validation"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-013",
+      "name": "JCA / Spring Security Crypto / BouncyCastle",
+      "actual_declared_or_lock": "UPMS bcprov-jdk18on1.87；BASE BOM1.87",
+      "candidate_or_priority": "先JCA/既有Spring Security，不自創演算法；BC僅已有必要算法時",
+      "adoption_reason": "避免與Security/PII重複，保留密碼雜湊既有相容",
+      "alternative": "JDK provider及Spring PasswordEncoder，BC不是新共用Crypto artifact理由",
+      "license_distribution": "BC POM未列license，官方licence頁200（自訂MIT類條款，需全文法律review）；Security Apache-2.0",
+      "transitive_review": "provider、bcrypt/argon2等實際算法與native依賴應固定，不能直接座標0當全安全",
+      "security_test_compatibility_gate": "密碼遷移/金鑰輪換/nonce/AEAD/常數時間與禁用算法；PGTLS獨立驗收",
+      "removal_plan": "SPI固定業務中立型別，格式版號/舊密文重讀期/輪換與移除計畫",
+      "official_source_keys": [
+        "bc",
+        "bc-license",
+        "security"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-014",
+      "name": "Apache POI",
+      "actual_declared_or_lock": "未見直接宣告",
+      "candidate_or_priority": "Import/Excel候選；官方Central6.0.1存在，非採用核准",
+      "adoption_reason": "有實證Excel需求才評估，格式解析不放客戶業務轉換",
+      "alternative": "CSV/既有產品上傳/有限模板；不預設全Office支援",
+      "license_distribution": "POM Apache-2.0；XMLBeans/Commons/壓縮/XML實作授權與NOTICE逐一審",
+      "transitive_review": "zip/xml/codec解析鏈成本高，完整圖/SBOM待跑",
+      "security_test_compatibility_gate": "zip bomb/XXE/公式/容量/巨量檔、錯誤回報、交易分批與rollback、固定版本安全公告",
+      "removal_plan": "Import SPI只暴露中立資料列/錯誤，不外洩POI型別",
+      "official_source_keys": [
+        "poi",
+        "poi-security"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-015",
+      "name": "Apache Commons CSV",
+      "actual_declared_or_lock": "未見直接宣告",
+      "candidate_or_priority": "CSV Import/Export候選；Central1.14.1 POM200",
+      "adoption_reason": "避免不正確手切quoted CSV，但無需求不加",
+      "alternative": "產品既有parser/有限輸入；輸出streaming可先JDK",
+      "license_distribution": "child未列license；commons-parent88 POM已GET（需繼承判定），Apache條款頁200",
+      "transitive_review": "Commons IO/Codec等實際鏈待解析",
+      "security_test_compatibility_gate": "BOM/encoding/escape、CSV公式注入、容量、列號錯誤與授權範圍",
+      "removal_plan": "中立row reader/writer SPI，格式遷移有golden fixtures",
+      "official_source_keys": [
+        "csv",
+        "csv-parent",
+        "commons-csv-license"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-016",
+      "name": "Apache PDFBox",
+      "actual_declared_or_lock": "未見直接宣告",
+      "candidate_or_priority": "Report/PDF/Document候選；Central3.0.8 POM200",
+      "adoption_reason": "無需付費引擎的PDF基本工作，並非報表設計器授權",
+      "alternative": "瀏覽器print/CSS、產品既有PDF流程",
+      "license_distribution": "child未列license；PDFBox parent3.0.8已GET，法律分發需核字型/圖片及NOTICE",
+      "transitive_review": "fontbox/pdfbox-io等及字型權利完整鏈待檢",
+      "security_test_compatibility_gate": "巨大/損毀PDF、嵌入檔/腳本、不可信模板、tenant範圍、內容遮罩、容量",
+      "removal_plan": "Report SPI不暴露PDFBox型別，保留可重建模板與字型授權",
+      "official_source_keys": [
+        "pdfbox",
+        "pdfbox-parent",
+        "pdfbox-security"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-017",
+      "name": "Spring Mail",
+      "actual_declared_or_lock": "未見直接宣告",
+      "candidate_or_priority": "Notify需求成立才選Spring Mail；不是開SMTP服務核准",
+      "adoption_reason": "沿官方整合且需明確重試/去重與隱私",
+      "alternative": "產品現有provider或log-only測試；不預設第三方寄送付費",
+      "license_distribution": "Spring Apache-2.0；Jakarta Mail/Angus實際版本/授權未固定需review",
+      "transitive_review": "mail provider、activation及TLS鏈待解析",
+      "security_test_compatibility_gate": "收件範圍/退訂/憑證隔離、重複寄送、timeout/重試、模板注入；測試不能真寄客戶",
+      "removal_plan": "Provider SPI可替換/停用，保留未送/失敗ledger與回復",
+      "official_source_keys": [
+        "springframework"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-018",
+      "name": "Spring Scheduling / Quartz",
+      "actual_declared_or_lock": "未見直接Quartz宣告",
+      "candidate_or_priority": "先Spring Scheduling/受控手動task；有持久lease需求才Quartz2.5.2（Boot同版）",
+      "adoption_reason": "滿足排程非單純加scheduler artifact",
+      "alternative": "PostgreSQL task/lease設計；不用Redis或新排程服務預設",
+      "license_distribution": "Quartz POM Apache-2.0；Scheduler官方功能隨Framework Apache-2.0",
+      "transitive_review": "Quartz JDBCJobStore/DB driver、threadpool及序列化風險需圖查",
+      "security_test_compatibility_gate": "時區/DST、並行重複、失敗重試、lease到期、checkpoint、transaction、停機恢復",
+      "removal_plan": "Task/Clock SPI與資料版本；移除Quartz需遷移job store、不可漏執行",
+      "official_source_keys": [
+        "spring-scheduling",
+        "quartz"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-019",
+      "name": "Java NIO / S3-compatible SDK",
+      "actual_declared_or_lock": "未見S3 SDK直接宣告",
+      "candidate_or_priority": "先NIO隔離本機；確需OSS遠端才評AWS SDK v2 S3（metadata2.60.4存在非選定）",
+      "adoption_reason": "不把OSS全責任塞BASE；新Repo/責任擴張另決策",
+      "alternative": "產品既有存放provider與明確本機fixture；不開bucket/遠端服務",
+      "license_distribution": "S3 child未列license；services parent已GET，完整license繼承/NOTICE/服務條款未完成",
+      "transitive_review": "AWS auth/http/netty/crt等可選鏈須最小化，不能為SDK帶多HTTP框架",
+      "security_test_compatibility_gate": "檔案type/大小/內容檢查、存取授權、tenant隔離、path traversal、URL簽章期限、容量/費用",
+      "removal_plan": "Storage SPI、不公開供應商型別，manifest/雜湊可匯出與資料遷移計畫",
+      "official_source_keys": [
+        "s3",
+        "s3-parent"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-020",
+      "name": "PostgreSQL / JPA Lock",
+      "actual_declared_or_lock": "UPMS starter-data-jpa既有宣告",
+      "candidate_or_priority": "原生唯一鍵/約束、交易與行鎖優先，Lock不取代完整性約束",
+      "adoption_reason": "跨執行緒/節點競爭需明確一致性與逾時",
+      "alternative": "產品內DB鎖/optimistic version；無證據不加分散鎖庫",
+      "license_distribution": "JPA API/provider及PG driver授權須由實際解析清單審",
+      "transitive_review": "Hibernate/transactions/driver完整依賴待解，不加Redis鎖server",
+      "security_test_compatibility_gate": "死鎖/重入/失效/rollback/連線池/timeout；多租戶不越權；衝突轉語意碼",
+      "removal_plan": "中立lock/transaction SPI，移除app鎖仍以DB約束維持正確",
+      "official_source_keys": [
+        "springframework",
+        "postgresql-support"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-021",
+      "name": "Spring Events / Spring Modulith",
+      "actual_declared_or_lock": "未見Modulith直接宣告",
+      "candidate_or_priority": "先Spring Events；Modulith metadata2.2.0 POM200，但官方compat表本輪未列4.2，不能推定匹配",
+      "adoption_reason": "Event明確交易前後與同步/異步交付，僅需時才選publication registry",
+      "alternative": "產品局部event/outbox/inbox；不預設Kafka/RabbitMQ",
+      "license_distribution": "Modulith POM Apache-2.0；新增持久event modules各自傳遞鏈待驗",
+      "transitive_review": "可選event registry/DB/scheduling依賴與BOM匹配未乾淨Build",
+      "security_test_compatibility_gate": "交易rollback、after-commit失敗、重送/去重/順序/死信、outbox原子性及敏感負載",
+      "removal_plan": "Event SPI與schema版本；移除registry先drain/migrate，保留重送冪等",
+      "official_source_keys": [
+        "spring-events",
+        "modulith",
+        "modulith-compat"
+      ],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-022",
+      "name": "Retry / Resilience / State Machine / Workflow",
+      "actual_declared_or_lock": "未見由本輪確認的獨立框架採用",
+      "candidate_or_priority": "先已核准Spring/JDK/PG能力；新增框架待三案證據及工程授權",
+      "adoption_reason": "防重複框架，業務state/compensation留產品",
+      "alternative": "既有產品流程、明確有限狀態/重試策略；不採付費引擎",
+      "license_distribution": "未選定新框架，license/support/advisory UNKNOWN，不填Apache統一通過",
+      "transitive_review": "尚無座標無法宣稱完整傳遞圖；禁止預建空模組",
+      "security_test_compatibility_gate": "Retry非冪等禁止無條件；Workflow不硬編客戶規則；Transaction/Compensation分明",
+      "removal_plan": "策略/SPI中立，產品可移除，不輸出新框架型別",
+      "official_source_keys": [],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-023",
+      "name": "RAG / Search / Geo / Billing / Taiwan integrations",
+      "actual_declared_or_lock": "依既有公司待驗技術基準，未在三庫主要POM確認新採用",
+      "candidate_or_priority": "能力目錄設計；依需求選現有PG/JDK/官方能力，不預設外部服務",
+      "adoption_reason": "能力清單不等於dependency/artifact/Repo核准",
+      "alternative": "PG原生搜尋/現有產品provider；無證據不採新RAG/geo/billing SDK",
+      "license_distribution": "未選定座標或服務，license/分發/資料出境/費用UNKNOWN",
+      "transitive_review": "須逐SDK列graph/遠端資料流，不能以空矩陣冒稱PASS",
+      "security_test_compatibility_gate": "個資/tenant授權、計費/稅務/在地化版本、資料範圍與回滾",
+      "removal_plan": "Provider adapter與資料可匯出，退出服務/移除依賴路線先設計",
+      "official_source_keys": [],
+      "engineering_authorization": "DESIGN_ONLY",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-024",
+      "name": "React / React DOM / TypeScript / Vite",
+      "actual_declared_or_lock": "ADM lock React/DOM19.3.1、TS5.9.3、Vite7.3.8，package仍private單體且無workspaces",
+      "candidate_or_priority": "沿已驗證鎖檔基線，再候選分成9packages；React等宿主依賴peer化需受控遷移",
+      "adoption_reason": "保留既有UI/Session/CRUD；不是直接把app全部打包為library",
+      "alternative": "既有app消費Fixture與本機pack；不預設pnpm/Turborepo",
+      "license_distribution": "React/DOM/Vite MIT、TS Apache-2.0；保留第三方notice",
+      "transitive_review": "369 lock entries非全部runtime；peer/optional/native套件拆scope後重算SBOM",
+      "security_test_compatibility_gate": "server-safe/browser-only、exports/型別、單React、Vite7/8實際消費、Node24乾淨安裝，均本輪NOT_RUN",
+      "removal_plan": "public peer及宿主注入；保留lock/舊consumer regression，不自動全庫升版",
+      "official_source_keys": [
+        "npm"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-025",
+      "name": "Vitest / Playwright / Testing Library / axe / ESLint",
+      "actual_declared_or_lock": "ADM鎖Vitest4.1.12、Playwright1.65.2、ESLint9.39.5、axe4.14.1",
+      "candidate_or_priority": "保留有效測試；ESLint官方deprecated需升版評估但不擅改",
+      "adoption_reason": "Test Utils優先既有測試封裝，無新artifact/package核准",
+      "alternative": "JDK後端既有test fixtures；前端沿原runner不重複",
+      "license_distribution": "Vitest/TestingLibrary/ESLint MIT；Playwright Apache-2.0；axe MPL-2.0（官方metadata確認）",
+      "transitive_review": "browser/native/optional工具依賴及測試用license仍須SBOM/分發判定",
+      "security_test_compatibility_gate": "ESLint9.39.5不再支援；Node24 engines/peer需乾淨Build；測試fixture與真實UAT分開",
+      "removal_plan": "test-only工具隔離，規則遷移golden fixtures；保留原失敗/有效重測",
+      "official_source_keys": [
+        "npm"
+      ],
+      "engineering_authorization": "EXISTING_DECLARATION_REVERIFY",
+      "maintenance_cost": "M",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    },
+    {
+      "dependency_id": "DEP-026",
+      "name": "Redis / Kafka / RabbitMQ / Elasticsearch / paid workflow engines",
+      "actual_declared_or_lock": "未以本輪授權採用",
+      "candidate_or_priority": "不作預設依賴或外部服務；僅有需求/成本/安全及新授權才再評",
+      "adoption_reason": "避免新維運/計費/分散式一致性負擔",
+      "alternative": "PG原生、JDK、Spring現有能力與局部provider",
+      "license_distribution": "未選型不填license已通過；各服務/客戶端/託管條款須各查",
+      "transitive_review": "無授權不拉傳遞依賴；避免不必要framework重複",
+      "security_test_compatibility_gate": "不得啟服務、改整合、採購；必要三振證據/運維成本/回復設計",
+      "removal_plan": "未採用保持零遷移；若未來核准先定退出/資料匯出方案",
+      "official_source_keys": [],
+      "engineering_authorization": "APPROVAL_REQUIRED",
+      "maintenance_cost": "H",
+      "clean_build": "NOT_RUN",
+      "full_resolved_sca": "NOT_RUN"
+    }
+  ],
+  "official_references": {
+    "boot": {
+      "url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.0/spring-boot-dependencies-4.2.0.pom",
+      "status": 200,
+      "version": "4.2.0",
+      "sha256": "804e5814943891a723f74537ac9b5d5ce710ccce7a76dc643b231a1e4c62fd91",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/maven-metadata.xml",
+      "metadata_sha256": "7ff58d8a6b721c0fc8486a5419d7c28d853150167af94a9d4b2596e912039015",
+      "latest_metadata_release": "4.2.0",
+      "metadata_last_updated": "20261119183502",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": null
+        }
+      ]
+    },
+    "junit": {
+      "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.5/junit-bom-5.14.5.pom",
+      "status": 200,
+      "version": "5.14.5",
+      "sha256": "9b23bf6b08a974ee294ffa6b47f9acc66c8676d1265e6c46039958894c2038c1",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/maven-metadata.xml",
+      "metadata_sha256": "b6756dded26150a476ccd3bbd8a9d79773d6e14b3087973745dc5e3a1cfc3fac",
+      "latest_metadata_release": "6.2.0-M1",
+      "metadata_last_updated": "20261127112440",
+      "license_declared": [
+        {
+          "name": "Eclipse Public License v2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html",
+          "distribution": null
+        }
+      ]
+    },
+    "testcontainers": {
+      "url": "https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-bom/2.0.5/testcontainers-bom-2.0.5.pom",
+      "status": 200,
+      "version": "2.0.5",
+      "sha256": "bbba1376021fbf4e14663a61f10cd1aff14a5d74fb55f1a14be6fd6de83d7eef",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-bom/maven-metadata.xml",
+      "metadata_sha256": "198ed591dc2219fc0cf41c2fa28de255ad256a829e53fdccc4911ca38c4a5af3",
+      "latest_metadata_release": "2.0.5",
+      "metadata_last_updated": "20260420182011",
+      "license_declared": [
+        {
+          "name": "MIT",
+          "url": "http://opensource.org/licenses/MIT",
+          "distribution": null
+        }
+      ]
+    },
+    "archunit": {
+      "url": "https://repo.maven.apache.org/maven2/com/tngtech/archunit/archunit/1.4.1/archunit-1.4.1.pom",
+      "status": 200,
+      "version": "1.4.1",
+      "sha256": "3c4304859697fa04a0ae7bd0af855e5e23c8daa26f622cbc3eabaa3b56f82834",
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/tngtech/archunit/archunit/maven-metadata.xml",
+      "metadata_sha256": "93200ebaa8085272b2615b1e1ae7578727553867a5a5c3c869dc7f9037e4ef1b",
+      "latest_metadata_release": "1.5.1",
+      "metadata_last_updated": "20260925070754",
+      "license_declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        },
+        {
+          "name": "BSD",
+          "url": "http://asm.ow2.io/license.html",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "wiremock": {
+      "url": "https://repo.maven.apache.org/maven2/org/wiremock/wiremock/4.0.0-beta.44/wiremock-4.0.0-beta.44.pom",
+      "status": 200,
+      "version": "4.0.0-beta.44",
+      "sha256": "eec02290c3235a620ae1312ad3a066880ed618537175e82bef82e2cd69c5afe6",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/wiremock/wiremock/maven-metadata.xml",
+      "metadata_sha256": "2dd163c06eb928ecb5926047e2f77880802eccd622ccb01e277a52c98a3c2466",
+      "latest_metadata_release": "4.0.0-beta.44",
+      "metadata_last_updated": "20261117162309",
+      "license_declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "micrometer": {
+      "url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.18.0/micrometer-core-1.18.0.pom",
+      "status": 200,
+      "version": "1.18.0",
+      "sha256": "65ac1214eba3f94f8ecb3648818d0451c5352ac21387b0e0859338e56cbd1084",
+      "metadata_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/maven-metadata.xml",
+      "metadata_sha256": "881e6e2a06d6de70d0591041c4f5b7cce03b35a26dd8056cb193bd183e4b8e35",
+      "latest_metadata_release": "1.18.0",
+      "metadata_last_updated": "20261119132927",
+      "license_declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "otel": {
+      "url": "https://repo.maven.apache.org/maven2/io/opentelemetry/opentelemetry-bom/1.69.0/opentelemetry-bom-1.69.0.pom",
+      "status": 200,
+      "version": "1.69.0",
+      "sha256": "ff7aec18d2d859d2a8ee8dd8dc3ae8321840aa5e89f9e5c9d58616d54fe8a98f",
+      "metadata_url": "https://repo.maven.apache.org/maven2/io/opentelemetry/opentelemetry-bom/maven-metadata.xml",
+      "metadata_sha256": "ce91541e4ea08539dd185e3db3545ad36ec22aefc65d25d08c89fd41d58f2f0d",
+      "latest_metadata_release": "1.69.0",
+      "metadata_last_updated": "20261211164933",
+      "license_declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": null
+        }
+      ]
+    },
+    "caffeine": {
+      "url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.1/caffeine-3.3.1.pom",
+      "status": 200,
+      "version": "3.3.1",
+      "sha256": "b511f0cbd2971826561342268f25f7a68b7899a3a77202a36c998e55e166d3e7",
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/maven-metadata.xml",
+      "metadata_sha256": "1a71f87b0e34a433020784fb20c2223768c6ce4c35a5c20df2bd2fd39231a900",
+      "latest_metadata_release": "3.3.1",
+      "metadata_last_updated": "20261013031251",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "validation": {
+      "url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/4.0.0-M1/jakarta.validation-api-4.0.0-M1.pom",
+      "status": 200,
+      "version": "4.0.0-M1",
+      "sha256": "026e0fcca2463cb44958161b5fa4b818ae05124154d455b95551ccea5ed45d52",
+      "metadata_url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/maven-metadata.xml",
+      "metadata_sha256": "3b3d74197cbe888590f32da9f07e9e5e1ef365b212ca8c83e2e18456f1964196",
+      "latest_metadata_release": "4.0.0-M1",
+      "metadata_last_updated": "20251022203002",
+      "license_declared": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": null
+        }
+      ]
+    },
+    "poi": {
+      "url": "https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml/6.0.1/poi-ooxml-6.0.1.pom",
+      "status": 200,
+      "version": "6.0.1",
+      "sha256": "0e247133bbdeea4956ece53337e0a4558d73b841e04821ef26d1647ad795de8d",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/poi/poi-ooxml/maven-metadata.xml",
+      "metadata_sha256": "ddacd6fe1cee0b6e5bab2243ce63af5112ba932f6cce8fd06c79c0d06b5e5212",
+      "latest_metadata_release": "6.0.1",
+      "metadata_last_updated": "20261213210843",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "csv": {
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-csv/1.14.1/commons-csv-1.14.1.pom",
+      "status": 200,
+      "version": "1.14.1",
+      "sha256": "95df735302c0ab92cec05a2b51e2270758e15f0a64186de65662eb148ebd97fd",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-csv/maven-metadata.xml",
+      "metadata_sha256": "a6b8caa69321600d9f20effcb72209f377c6628651f30be7ccaf7950bb35dfd2",
+      "latest_metadata_release": "1.14.1",
+      "metadata_last_updated": "20250730144600",
+      "license_declared": []
+    },
+    "pdfbox": {
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox/3.0.8/pdfbox-3.0.8.pom",
+      "status": 200,
+      "version": "3.0.8",
+      "sha256": "1acfce718edc900dff75b17afd44272b022a4f0e914adbe76531df56862403dd",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox/maven-metadata.xml",
+      "metadata_sha256": "c831e57fe2834b85bce2b23cfca1ba1733fe899fe145ad745416f7183b2f2c0f",
+      "latest_metadata_release": "3.0.8",
+      "metadata_last_updated": "20260715095645",
+      "license_declared": []
+    },
+    "quartz": {
+      "url": "https://repo.maven.apache.org/maven2/org/quartz-scheduler/quartz/2.5.2/quartz-2.5.2.pom",
+      "status": 200,
+      "version": "2.5.2",
+      "sha256": "79a1a0edd3792158668e3ba3cb9fc89655340e703253444a297d9321ef08aa14",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/quartz-scheduler/quartz/maven-metadata.xml",
+      "metadata_sha256": "d1efb84b19f735fa300f4f3b09e9d00b89a019ec9effda18a384a8919815e642",
+      "latest_metadata_release": "2.5.2",
+      "metadata_last_updated": "20251201172916",
+      "license_declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": null
+        }
+      ]
+    },
+    "s3": {
+      "url": "https://repo.maven.apache.org/maven2/software/amazon/awssdk/s3/2.60.4/s3-2.60.4.pom",
+      "status": 200,
+      "version": "2.60.4",
+      "sha256": "7a94f0ae36c31e359bfa09649c20635aba40eb67641a39170a271cee3df06ef0",
+      "metadata_url": "https://repo.maven.apache.org/maven2/software/amazon/awssdk/s3/maven-metadata.xml",
+      "metadata_sha256": "8f58db05426be8105bf98d3f674aefbc15884b1ef476dadb34d48d227d022ea5",
+      "latest_metadata_release": "2.60.4",
+      "metadata_last_updated": "20261211023118",
+      "license_declared": []
+    },
+    "modulith": {
+      "url": "https://repo.maven.apache.org/maven2/org/springframework/modulith/spring-modulith-bom/2.2.0/spring-modulith-bom-2.2.0.pom",
+      "status": 200,
+      "version": "2.2.0",
+      "sha256": "09d8412d32bb3ac115110db7b6b771d79a1b39b9c14c3a03fb65dc144cf31052",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/springframework/modulith/spring-modulith-bom/maven-metadata.xml",
+      "metadata_sha256": "73cd72e7c12e1578906638a3d867682fabfe9577f53cecc798f20934cd0f68a1",
+      "latest_metadata_release": "2.2.0",
+      "metadata_last_updated": "20261119192330",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": null
+        }
+      ]
+    },
+    "pg": {
+      "url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.15/postgresql-42.7.15.pom",
+      "status": 200,
+      "version": "42.7.15",
+      "sha256": "51824eaf893473e6f28997874c816ebd7701b5affb156b33e98d9a8d1da0eabd",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/maven-metadata.xml",
+      "metadata_sha256": "0471f9ed58537ef47cb3497f210ade65183894384b30d9a1e0f9b2bd87958fed",
+      "latest_metadata_release": "42.7.15",
+      "metadata_last_updated": "20261214131317",
+      "license_declared": [
+        {
+          "name": "BSD-2-Clause",
+          "url": "https://jdbc.postgresql.org/about/license.html",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "jackson": {
+      "url": "https://repo.maven.apache.org/maven2/tools/jackson/jackson-bom/3.1.8/jackson-bom-3.1.8.pom",
+      "status": 200,
+      "version": "3.1.8",
+      "sha256": "7d30fd957d415689e8684c887a742d11236d5166813ac87302dffa4787ea81c8",
+      "metadata_url": "https://repo.maven.apache.org/maven2/tools/jackson/jackson-bom/maven-metadata.xml",
+      "metadata_sha256": "b37472007a4a26d01f6802e333822b9867fcbc89cedc3da6a552605f4bce9631",
+      "latest_metadata_release": "3.3.1",
+      "metadata_last_updated": "20261213230751",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "bc": {
+      "url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87/bcprov-jdk18on-1.87.pom",
+      "status": 200,
+      "version": "1.87",
+      "sha256": "5f47acac9808ce09227323c51fb0d2301b1a985bfb8fb8eefdfd3c0dd9825a0c",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/maven-metadata.xml",
+      "metadata_sha256": "e85af70b98eea0437bf65864c80022514a61966679337f63adaa2100cb5f9c27",
+      "latest_metadata_release": "1.87",
+      "metadata_last_updated": "20261111102806",
+      "license_declared": []
+    },
+    "bucket4j": {
+      "url": "https://repo.maven.apache.org/maven2/com/bucket4j/bucket4j_jdk17-core/8.23.0/bucket4j_jdk17-core-8.23.0.pom",
+      "status": 200,
+      "version": "8.23.0",
+      "sha256": "af6f9ae6ce4ddcd55c5d86498a78b77f697ae0d89607bd68eee451bf57c2163a",
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/bucket4j/bucket4j_jdk17-core/maven-metadata.xml",
+      "metadata_sha256": "783b65d49b338398a90ab06bbc92e05eb9090ce78f298ba74fedfd2913cfee18",
+      "latest_metadata_release": "8.23.0",
+      "metadata_last_updated": "20261122180518",
+      "license_declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "springframework": {
+      "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-framework-bom/7.1.0/spring-framework-bom-7.1.0.pom",
+      "status": 200,
+      "version": "7.1.0",
+      "sha256": "8f2a2c585e72bf2c8ed4c6609c3e4022f5e88428345e3ba71abc0819db4256db",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-framework-bom/maven-metadata.xml",
+      "metadata_sha256": "c5a8df0360b02383df200d8d926ca5a3a0e50c044618d47e65a991703fb6f796",
+      "latest_metadata_release": "7.1.0",
+      "metadata_last_updated": "20261119135821",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": "repo"
+        }
+      ]
+    },
+    "security": {
+      "url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-bom/7.2.0/spring-security-bom-7.2.0.pom",
+      "status": 200,
+      "version": "7.2.0",
+      "sha256": "0599e0ef2a74b4c81289722766dd1c40cc99eeb3b0cba8e24d2a13a67087b9c5",
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-bom/maven-metadata.xml",
+      "metadata_sha256": "360d843c47e20a76304f740930f20621a6e277e04143c332699e235a87c94295",
+      "latest_metadata_release": "7.2.0",
+      "metadata_last_updated": "20261119152851",
+      "license_declared": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": null
+        }
+      ]
+    },
+    "boot-system": {
+      "url": "https://docs.spring.io/spring-boot/system-requirements.html",
+      "status": 200,
+      "error": null,
+      "sha256": "7f9bf806c2bb67448eae5cb021d7b5aa142fd5c1e5e77544c07ea13a42ea9c5b"
+    },
+    "boot-support": {
+      "url": "https://spring.io/projects/spring-boot#support",
+      "status": null,
+      "error": "HTTP Error 403: Forbidden",
+      "sha256": null
+    },
+    "postgresql-support": {
+      "url": "https://www.postgresql.org/support/versioning/",
+      "status": 200,
+      "error": null,
+      "sha256": "c21f014c207f84a65390f484ebdd728b084b647a6228221f313ab6346c11bbc5"
+    },
+    "jdk21": {
+      "url": "https://openjdk.org/projects/jdk/21/",
+      "status": null,
+      "error": "HTTP Error 403: Forbidden",
+      "sha256": null
+    },
+    "modulith-compat": {
+      "url": "https://docs.spring.io/spring-modulith/reference/appendix.html",
+      "status": 200,
+      "error": null,
+      "sha256": "c6e248a4bee5818a9b4f1e24d353b6419299f1d7114d9f8cb565d2fb20a598a9"
+    },
+    "boot-observability": {
+      "url": "https://docs.spring.io/spring-boot/reference/actuator/observability.html",
+      "status": 200,
+      "error": null,
+      "sha256": "14afc1ac581c877cb88593367c487b157ce7117ef980a544c8f6b408286fa8c5"
+    },
+    "spring-http": {
+      "url": "https://docs.spring.io/spring-framework/reference/integration/rest-clients.html",
+      "status": 200,
+      "error": null,
+      "sha256": "c942d47c6ebd0cee3f08c568e6a7e12f5e9ba05d7371db2271375bc28f69e598"
+    },
+    "spring-scheduling": {
+      "url": "https://docs.spring.io/spring-framework/reference/integration/scheduling.html",
+      "status": 200,
+      "error": null,
+      "sha256": "50cb89172e56f6596b2ce2174026f0ff8f1bf13369e785448b68a3f66d495b69"
+    },
+    "spring-events": {
+      "url": "https://docs.spring.io/spring-framework/reference/core/beans/context-introduction.html",
+      "status": 200,
+      "error": null,
+      "sha256": "2d27d10ab8492fb3965a990c66835575c4fdf031c6726f70e283c0a22efe56f5"
+    },
+    "bc-license": {
+      "url": "https://www.bouncycastle.org/licence.html",
+      "status": 200,
+      "error": null,
+      "sha256": "2831d401b398e73b37c336336cc798b50263cb4855026d5cda6c4d6ad8117927"
+    },
+    "poi-security": {
+      "url": "https://poi.apache.org/security.html",
+      "status": 200,
+      "error": null,
+      "sha256": "cd7d6312fe08dd3e47470f17814a78dc73a0630f8d6e1c1153e235572982fcd2"
+    },
+    "pdfbox-security": {
+      "url": "https://pdfbox.apache.org/security.html",
+      "status": 200,
+      "error": null,
+      "sha256": "b6146fdfec48ba41bdfa3cd07e486bec7ad4509b8b35e01318d3494924ce7a64"
+    },
+    "pg-security": {
+      "url": "https://jdbc.postgresql.org/security/",
+      "status": 200,
+      "error": null,
+      "sha256": "103578414959d575c40d7f0bccf4738d91bd03c66597e2d42d31f4fd1771eee0"
+    },
+    "commons-csv-license": {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "status": 200,
+      "error": null,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "s3-parent": {
+      "url": "https://repo.maven.apache.org/maven2/software/amazon/awssdk/services/2.60.4/services-2.60.4.pom",
+      "status": 200,
+      "error": null,
+      "sha256": "6212f99dbcbf597950f32df784915d7e3c1ed07a078524233797559d531ed626"
+    },
+    "pdfbox-parent": {
+      "url": "https://repo.maven.apache.org/maven2/org/apache/pdfbox/pdfbox-parent/3.0.8/pdfbox-parent-3.0.8.pom",
+      "status": 200,
+      "error": null,
+      "sha256": "f031373f03c0f92fb4e49210645cd53e40e9579219655363ce19644ff779283e"
+    },
+    "csv-parent": {
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/88/commons-parent-88.pom",
+      "status": 200,
+      "error": null,
+      "sha256": "8bf726150d1d6a43ba0aa92060e552933caf2873aa193952d9d496470fa9fbd8"
+    },
+    "npm": {
+      "url": "https://registry.npmjs.org/",
+      "verification": "25 direct locked-version metadata GET; 25 status200 and integrity matches; exact per-package URLs/hashes in npm_direct_entries",
+      "lock_entry_count": 369
+    }
+  },
+  "extra_bom_aligned_probes": [
+    {
+      "id": "validation",
+      "version": "3.1.1",
+      "url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.pom",
+      "status": 200,
+      "sha256": "ab19e900abf9030a37f8323e5aceba58d40af88e3b52a058b8e03de48235ca77",
+      "licenses": [
+        {
+          "name": "Apache License 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "id": "otel",
+      "version": "1.68.0",
+      "url": "https://repo.maven.apache.org/maven2/io/opentelemetry/opentelemetry-bom/1.68.0/opentelemetry-bom-1.68.0.pom",
+      "status": 200,
+      "sha256": "fa47929386d676b94d3a315465cd026c643b0123d48cdf6c2f70cba09819a4d9",
+      "licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "id": "junit",
+      "version": "6.1.3",
+      "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/6.1.3/junit-bom-6.1.3.pom",
+      "status": 200,
+      "sha256": "a9000043610a3e90c852e779a6b1a8eb724a9f312cf5f7ddd57862b010c65dc8",
+      "licenses": [
+        {
+          "name": "Eclipse Public License v2.0",
+          "url": "https://www.eclipse.org/legal/epl-v20.html"
+        }
+      ]
+    },
+    {
+      "id": "wiremock-stable",
+      "version": "3.13.2",
+      "url": "https://repo.maven.apache.org/maven2/org/wiremock/wiremock/3.13.2/wiremock-3.13.2.pom",
+      "status": 200,
+      "sha256": "f7213462d87dcc5eae0dd0f622887a355bab236244af047f7b0ac638a8c1ef84",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/license/LICENSE-2.0.txt"
+        }
+      ]
+    }
+  ],
+  "npm_direct_entries": [
+    {
+      "name": "react",
+      "kind": "dependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+      "integrity": "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/react/19.3.1",
+      "status": 200,
+      "metadata_sha256": "ecf8c02b9096a7813842d87fae50a707a8809c5c3d0ec6b359ac51d40188ff6f",
+      "official_version": "19.3.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=0.10.0"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "react-dom",
+      "kind": "dependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+      "integrity": "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "react": "^19.3.1"
+      },
+      "registry_url": "https://registry.npmjs.org/react-dom/19.3.1",
+      "status": 200,
+      "metadata_sha256": "2d72d7d33a8b0fea5614e1b415d06470877efa8eebbdf638cee04e5b83c2c7a5",
+      "official_version": "19.3.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "react": "^19.3.1"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "lucide-react",
+      "kind": "dependencies",
+      "declared_range": "^0.577.0",
+      "locked_version": "0.577.0",
+      "lock_license": "ISC",
+      "resolved": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.577.0.tgz",
+      "integrity": "sha512-4LjoFv2eEPwYDPg/CUdBJQSDfPyzXCRrVW1X7jrx/trgxnxkHFjnVZINbzvzxjN70dxychOfg+FTYwBiS3pQ5A==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/lucide-react/0.577.0",
+      "status": 200,
+      "metadata_sha256": "82a4d13080d22e9fe61c1dc17f01a10b93aa29ec8bb0dd73ab190db11b897330",
+      "official_version": "0.577.0",
+      "official_license": "ISC",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@axe-core/playwright",
+      "kind": "devDependencies",
+      "declared_range": "^4.11.0",
+      "locked_version": "4.14.1",
+      "lock_license": "MPL-2.0",
+      "resolved": "https://registry.npmjs.org/@axe-core/playwright/-/playwright-4.14.1.tgz",
+      "integrity": "sha512-cSN1ijrWLnlOof22sPN4RtWGSoPpt7GzOVyOKomyhnPsy1fPNoRdBiJAUziuCRs8KoK50kKufiMUFt7itAuwOg==",
+      "engines": {
+        "node": ">=22.12.0"
+      },
+      "lock_peer_dependencies": {
+        "playwright-core": ">= 1.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40axe-core%2Fplaywright/4.14.1",
+      "status": 200,
+      "metadata_sha256": "13700c97080beacad92ae3601a70e899ccc24a2cfa92242224486a26df2321b7",
+      "official_version": "4.14.1",
+      "official_license": "MPL-2.0",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=22.12.0"
+      },
+      "official_peer_dependencies": {
+        "playwright-core": ">= 1.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@eslint/js",
+      "kind": "devDependencies",
+      "declared_range": "^9.39.0",
+      "locked_version": "9.39.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.39.5.tgz",
+      "integrity": "sha512-QywQuszQh77pIXCsq998c8hbhSTI/azTty1Z6N53dmAudKHhy573j3yvRLsX2BSp8YpLtoCEG8E9DJe+8zUh4A==",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40eslint%2Fjs/9.39.5",
+      "status": 200,
+      "metadata_sha256": "9c2a3d31270ea3a634385a60a7e551c330fc2ad5f8b66579c7a1d8cb0825e5cf",
+      "official_version": "9.39.5",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@playwright/test",
+      "kind": "devDependencies",
+      "declared_range": "^1.58.0",
+      "locked_version": "1.65.2",
+      "lock_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/@playwright/test/-/test-1.65.2.tgz",
+      "integrity": "sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==",
+      "engines": {
+        "node": ">=20"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40playwright%2Ftest/1.65.2",
+      "status": 200,
+      "metadata_sha256": "05e3793c166696acc443816eedf8686350cd6d7b6e0f0c4715c815636b5b835c",
+      "official_version": "1.65.2",
+      "official_license": "Apache-2.0",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=20"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@tailwindcss/vite",
+      "kind": "devDependencies",
+      "declared_range": "^4.2.0",
+      "locked_version": "4.3.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.3.5.tgz",
+      "integrity": "sha512-BCNiY0a1ZjdOHVqw7kyb7U72BwfMF3dfUuN+tQsLWky/J5JOI/r7abibglXfygrZhVO/3u3V+E25kkKTeMkXaQ==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "vite": "^5.2.0 || ^6 || ^7 || ^8"
+      },
+      "registry_url": "https://registry.npmjs.org/%40tailwindcss%2Fvite/4.3.5",
+      "status": 200,
+      "metadata_sha256": "7da5be882589e33ebcd409ddd6e9dfc825638a5bc4b1da4aa5095e40338358ed",
+      "official_version": "4.3.5",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "vite": "^5.2.0 || ^6 || ^7 || ^8"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@testing-library/jest-dom",
+      "kind": "devDependencies",
+      "declared_range": "^6.9.0",
+      "locked_version": "6.9.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-6.9.1.tgz",
+      "integrity": "sha512-zIcONa+hVtVSSep9UT3jZ5rizo2BsxgyDYU7WFD5eICBE7no3881HGeb/QkGfsJs6JTkY1aQhT7rIPC7e+0nnA==",
+      "engines": {
+        "node": ">=14",
+        "npm": ">=6",
+        "yarn": ">=1"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40testing-library%2Fjest-dom/6.9.1",
+      "status": 200,
+      "metadata_sha256": "31406765938f40340801de7331a4ff5097bf1b76cc90fdf4fc9f2eead064023c",
+      "official_version": "6.9.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "npm": ">=6",
+        "node": ">=14",
+        "yarn": ">=1"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@testing-library/react",
+      "kind": "devDependencies",
+      "declared_range": "^16.3.0",
+      "locked_version": "16.3.3",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@testing-library/react/-/react-16.3.3.tgz",
+      "integrity": "sha512-Uo193NgQbPMz6lrrhtRQQFcMC6Re/ELLFbbuVL30WDlZxlpZf9/lMHTAVxPRLw1q1iu9OJmR1c2BLiENRstdBg==",
+      "engines": {
+        "node": ">=18"
+      },
+      "lock_peer_dependencies": {
+        "@testing-library/dom": "^10.0.0",
+        "@types/react": "^18.0.0 || ^19.0.0",
+        "@types/react-dom": "^18.0.0 || ^19.0.0",
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40testing-library%2Freact/16.3.3",
+      "status": 200,
+      "metadata_sha256": "3c081a8f413f80e430e18979f08e4728369d11066da34a70a1362db0a3dedfba",
+      "official_version": "16.3.3",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=18"
+      },
+      "official_peer_dependencies": {
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0",
+        "@types/react": "^18.0.0 || ^19.0.0",
+        "@types/react-dom": "^18.0.0 || ^19.0.0",
+        "@testing-library/dom": "^10.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@testing-library/user-event",
+      "kind": "devDependencies",
+      "declared_range": "^14.6.0",
+      "locked_version": "14.6.14",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@testing-library/user-event/-/user-event-14.6.14.tgz",
+      "integrity": "sha512-N2IuJHrFLa4uEpVzOqMjwoFJ26PLjbEZnX+8ogaDKRcKyKGb5WviZW4IZ1zOQZJzIZGpB0ESkG4QTjJ4ViiYtA==",
+      "engines": {
+        "node": ">=12",
+        "npm": ">=6"
+      },
+      "lock_peer_dependencies": {
+        "@testing-library/dom": ">=7.21.4"
+      },
+      "registry_url": "https://registry.npmjs.org/%40testing-library%2Fuser-event/14.6.14",
+      "status": 200,
+      "metadata_sha256": "9551268afa47387849a10d1b7654b80a249427c70031877975d037cafb2350d7",
+      "official_version": "14.6.14",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "npm": ">=6",
+        "node": ">=12"
+      },
+      "official_peer_dependencies": {
+        "@testing-library/dom": ">=7.21.4"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@types/node",
+      "kind": "devDependencies",
+      "declared_range": "^24.0.0",
+      "locked_version": "24.19.4",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-24.19.4.tgz",
+      "integrity": "sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==",
+      "engines": null,
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40types%2Fnode/24.19.4",
+      "status": 200,
+      "metadata_sha256": "582d146e875f8127f18ab6311c3a42403a54e3cd183d6a0ef3b03945765a63e7",
+      "official_version": "24.19.4",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {},
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@types/react",
+      "kind": "devDependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.3",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+      "integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==",
+      "engines": null,
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40types%2Freact/19.3.3",
+      "status": 200,
+      "metadata_sha256": "fd255226b250022a8b5909526c21fa08f64a21b85dee7f271b5584624de13e7c",
+      "official_version": "19.3.3",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {},
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@types/react-dom",
+      "kind": "devDependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
+      "integrity": "sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "@types/react": "^19.3.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40types%2Freact-dom/19.3.0",
+      "status": 200,
+      "metadata_sha256": "4d8ed45d8ca1673b9e27017726cc0f97f65a177cb1499efd9d09f484d4e81f5c",
+      "official_version": "19.3.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "@types/react": "^19.3.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "kind": "devDependencies",
+      "declared_range": "^5.1.0",
+      "locked_version": "5.2.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-5.2.0.tgz",
+      "integrity": "sha512-YmKkfhOAi3wsB1PhJq5Scj3GXMn3WvtQ/JC0xoopuHoXSdmtdStOpFrYaT1kie2YgFBcIe64ROzMYRjCrYOdYw==",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "lock_peer_dependencies": {
+        "vite": "^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40vitejs%2Fplugin-react/5.2.0",
+      "status": 200,
+      "metadata_sha256": "c86580740c6edd05ab234d4632bf7c085b863458e697c1a300a9187480ee3c3b",
+      "official_version": "5.2.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "official_peer_dependencies": {
+        "vite": "^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "eslint",
+      "kind": "devDependencies",
+      "declared_range": "^9.39.0",
+      "locked_version": "9.39.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz",
+      "integrity": "sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "lock_peer_dependencies": {
+        "jiti": "*"
+      },
+      "registry_url": "https://registry.npmjs.org/eslint/9.39.5",
+      "status": 200,
+      "metadata_sha256": "5e0a09f5b9e4b5c6f35b69127ae0f8beeba9f80e5875d7225130a8c907efb86c",
+      "official_version": "9.39.5",
+      "official_license": "MIT",
+      "deprecated": "This version is no longer supported. Please see https://eslint.org/version-support for other options.",
+      "official_engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "official_peer_dependencies": {
+        "jiti": "*"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "eslint-plugin-react-hooks",
+      "kind": "devDependencies",
+      "declared_range": "^7.0.0",
+      "locked_version": "7.1.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-7.1.1.tgz",
+      "integrity": "sha512-f2I7Gw6JbvCexzIInuSbZpfdQ44D7iqdWX01FKLvrPgqxoE7oMj8clOfto8U6vYiz4yd5oKu39rRSVOe1zRu0g==",
+      "engines": {
+        "node": ">=18"
+      },
+      "lock_peer_dependencies": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/eslint-plugin-react-hooks/7.1.1",
+      "status": 200,
+      "metadata_sha256": "7ccb572d85841dc9e54fdd98886f5a7c4235392ef4fd1743542ce3aede252bda",
+      "official_version": "7.1.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=18"
+      },
+      "official_peer_dependencies": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "eslint-plugin-react-refresh",
+      "kind": "devDependencies",
+      "declared_range": "^0.4.26",
+      "locked_version": "0.4.26",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/eslint-plugin-react-refresh/-/eslint-plugin-react-refresh-0.4.26.tgz",
+      "integrity": "sha512-1RETEylht2O6FM/MvgnyvT+8K21wLqDNg4qD51Zj3guhjt433XbnnkVttHMyaVyAFD03QSV4LPS5iE3VQmO7XQ==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "eslint": ">=8.40"
+      },
+      "registry_url": "https://registry.npmjs.org/eslint-plugin-react-refresh/0.4.26",
+      "status": 200,
+      "metadata_sha256": "4c9b59814ccf79f089c3cb6c50970f49a054d082fcbd3c64c6fe6f7cd0d4974f",
+      "official_version": "0.4.26",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "eslint": ">=8.40"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "globals",
+      "kind": "devDependencies",
+      "declared_range": "^17.0.0",
+      "locked_version": "17.15.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/globals/-/globals-17.15.0.tgz",
+      "integrity": "sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==",
+      "engines": {
+        "node": ">=18"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/globals/17.15.0",
+      "status": 200,
+      "metadata_sha256": "f3b4d96b569bf62d4053b63b2b39fd3c0b1a7154ad812b301974099e78413fc8",
+      "official_version": "17.15.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=18"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "jsdom",
+      "kind": "devDependencies",
+      "declared_range": "^28.0.0",
+      "locked_version": "28.1.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/jsdom/-/jsdom-28.1.0.tgz",
+      "integrity": "sha512-0+MoQNYyr2rBHqO1xilltfDjV9G7ymYGlAUazgcDLQaUf8JDHbuGwsxN6U9qWaElZ4w1B2r7yEGIL3GdeW3Rug==",
+      "engines": {
+        "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+      },
+      "lock_peer_dependencies": {
+        "canvas": "^3.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/jsdom/28.1.0",
+      "status": 200,
+      "metadata_sha256": "8776e57820f56a12a3656e81fa300c898bc3070929d4c52b2c01253d292be711",
+      "official_version": "28.1.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+      },
+      "official_peer_dependencies": {
+        "canvas": "^3.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "prettier",
+      "kind": "devDependencies",
+      "declared_range": "^3.8.0",
+      "locked_version": "3.10.2",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/prettier/-/prettier-3.10.2.tgz",
+      "integrity": "sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==",
+      "engines": {
+        "node": ">=14"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/prettier/3.10.2",
+      "status": 200,
+      "metadata_sha256": "8c909534e3beb10edbb31257bffc0ae3c37893074b67e82d3a58e16239cd55a7",
+      "official_version": "3.10.2",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=14"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "tailwindcss",
+      "kind": "devDependencies",
+      "declared_range": "^4.2.0",
+      "locked_version": "4.3.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.5.tgz",
+      "integrity": "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==",
+      "engines": null,
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/tailwindcss/4.3.5",
+      "status": 200,
+      "metadata_sha256": "7ae9a23d9bbd2e7a7b1fb22a05283670a575b69694ea70bd8813b17e60e1de44",
+      "official_version": "4.3.5",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "typescript",
+      "kind": "devDependencies",
+      "declared_range": "~5.9.3",
+      "locked_version": "5.9.3",
+      "lock_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+      "engines": {
+        "node": ">=14.17"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/typescript/5.9.3",
+      "status": 200,
+      "metadata_sha256": "80f0d5d237c08c433b4cee823d75c4f54469beee86cc2fad5e1800f86b6243d8",
+      "official_version": "5.9.3",
+      "official_license": "Apache-2.0",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=14.17"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "typescript-eslint",
+      "kind": "devDependencies",
+      "declared_range": "^8.56.0",
+      "locked_version": "8.74.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.74.0.tgz",
+      "integrity": "sha512-OsWQlsedt1ZpZXfZZMNK3m4SoQONFFcy4h/uRznsCeRfVuEic3gh4KGUs2pJJ5o0Jj0Jr7keUHQGN1Ns9aDw7Q==",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "lock_peer_dependencies": {
+        "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      },
+      "registry_url": "https://registry.npmjs.org/typescript-eslint/8.74.0",
+      "status": 200,
+      "metadata_sha256": "83255c6e876ba2fa6b093a3953229534697c6fe71cd0b2844f15192d136f8618",
+      "official_version": "8.74.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "official_peer_dependencies": {
+        "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "vite",
+      "kind": "devDependencies",
+      "declared_range": "^7.3.0",
+      "locked_version": "7.3.8",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz",
+      "integrity": "sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "lock_peer_dependencies": {
+        "@types/node": "^20.19.0 || >=22.12.0",
+        "jiti": ">=1.21.0",
+        "less": "^4.0.0",
+        "lightningcss": "^1.21.0",
+        "sass": "^1.70.0",
+        "sass-embedded": "^1.70.0",
+        "stylus": ">=0.54.8",
+        "sugarss": "^5.0.0",
+        "terser": "^5.16.0",
+        "tsx": "^4.8.1",
+        "yaml": "^2.4.2"
+      },
+      "registry_url": "https://registry.npmjs.org/vite/7.3.8",
+      "status": 200,
+      "metadata_sha256": "c797ecb600d68eccb7742e66783d8fd474aa696e1d45a24815cffbb5ab66bfd8",
+      "official_version": "7.3.8",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "official_peer_dependencies": {
+        "tsx": "^4.8.1",
+        "jiti": ">=1.21.0",
+        "less": "^4.0.0",
+        "sass": "^1.70.0",
+        "yaml": "^2.4.2",
+        "stylus": ">=0.54.8",
+        "terser": "^5.16.0",
+        "sugarss": "^5.0.0",
+        "@types/node": "^20.19.0 || >=22.12.0",
+        "lightningcss": "^1.21.0",
+        "sass-embedded": "^1.70.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "vitest",
+      "kind": "devDependencies",
+      "declared_range": "^4.0.0",
+      "locked_version": "4.1.12",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/vitest/-/vitest-4.1.12.tgz",
+      "integrity": "sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==",
+      "engines": {
+        "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+      },
+      "lock_peer_dependencies": {
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@types/node": "^20.0.0 || ^22.0.0 || >=24.0.0",
+        "@vitest/browser-playwright": "4.1.12",
+        "@vitest/browser-preview": "4.1.12",
+        "@vitest/browser-webdriverio": "^4.1.11",
+        "@vitest/coverage-istanbul": "4.1.12",
+        "@vitest/coverage-v8": "4.1.12",
+        "@vitest/ui": "4.1.12",
+        "happy-dom": "*",
+        "jsdom": "*",
+        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/vitest/4.1.12",
+      "status": 200,
+      "metadata_sha256": "6f6dd06b4b6f0611d655c76981a318a5f2ddf6e5ec032056876751c754fdbcc0",
+      "official_version": "4.1.12",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+      },
+      "official_peer_dependencies": {
+        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0",
+        "jsdom": "*",
+        "happy-dom": "*",
+        "@vitest/ui": "4.1.12",
+        "@types/node": "^20.0.0 || ^22.0.0 || >=24.0.0",
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@vitest/coverage-v8": "4.1.12",
+        "@vitest/browser-preview": "4.1.12",
+        "@vitest/coverage-istanbul": "4.1.12",
+        "@vitest/browser-playwright": "4.1.12",
+        "@vitest/browser-webdriverio": "^4.1.11"
+      },
+      "dist_integrity_matches_lock": true
+    }
+  ],
+  "osv_partial_results": [
+    {
+      "ecosystem": "Maven",
+      "name": "org.postgresql:postgresql",
+      "version": "42.7.15",
+      "query_status": 200,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "ids": []
+    },
+    {
+      "ecosystem": "Maven",
+      "name": "org.postgresql:postgresql",
+      "version": "42.7.10",
+      "query_status": 200,
+      "sha256": "77bf4045d345568749aafb8d644f607e82d83dcc033f595f596ceb686fec2274",
+      "ids": [
+        "GHSA-98qh-xjc8-98pq",
+        "GHSA-j92g-9f8w-j867"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "name": "org.bouncycastle:bcprov-jdk18on",
+      "version": "1.87",
+      "query_status": 200,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "ids": []
+    },
+    {
+      "ecosystem": "Maven",
+      "name": "com.bucket4j:bucket4j_jdk17-core",
+      "version": "8.23.0",
+      "query_status": 200,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "ids": []
+    },
+    {
+      "ecosystem": "Maven",
+      "name": "tools.jackson.core:jackson-databind",
+      "version": "3.1.8",
+      "query_status": 200,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "ids": []
+    }
+  ],
+  "clean_environment_build": "NOT_RUN",
+  "resolved_dependency_graph": "NOT_RUN",
+  "full_sca_and_sbom": "NOT_RUN",
+  "new_dependency_adoption_authorized": false,
+  "new_cash_spend_twd": 0,
+  "actual_token_cost": "UNKNOWN",
+  "observed_effort": "Readonly collection started after parent delegation 2026-12-14T14:23Z; exact labor not metered"
+}
