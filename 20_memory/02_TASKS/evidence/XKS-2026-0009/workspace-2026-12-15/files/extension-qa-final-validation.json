@@ -1,0 +1,53 @@
+{
+  "documents": [
+    {
+      "repo": "xplore-history",
+      "base": "63c8584a6e0133a313a72ffe245a948fad693b01",
+      "head": "70b580090ef21a49b9b569c19afd51f67e3cc9a0",
+      "tree": "6d45975f25bd50ee263400480c0904a368eec416",
+      "merge_tree": "6d45975f25bd50ee263400480c0904a368eec416",
+      "files": 24,
+      "frontmatter": 20,
+      "yaml": 1,
+      "relative_links": 291,
+      "headings": 381,
+      "errors": []
+    },
+    {
+      "repo": "brain-history",
+      "base": "3aaa89181347a59e90df83c40074af53b1327930",
+      "head": "fd7ea86e02341647a01c6762d50e25440a2cedda",
+      "tree": "3b327f091e43ef622b1381d6bd085871cf0c80e3",
+      "merge_tree": "3b327f091e43ef622b1381d6bd085871cf0c80e3",
+      "files": 1,
+      "frontmatter": 0,
+      "yaml": 0,
+      "relative_links": 0,
+      "headings": 5,
+      "errors": []
+    }
+  ],
+  "catalog": {
+    "canonical_count": 138,
+    "input_mappings": 148,
+    "original_category_occurrences": 136,
+    "original_missing": [],
+    "default_fields": 43,
+    "expanded_required_fields_complete": true,
+    "priority_count": 16,
+    "priority_project_slots": 48,
+    "logical_edges": 326,
+    "cycles": [],
+    "classifications": {
+      "REFACTOR_EXISTING": 29,
+      "DESIGN_ONLY": 102,
+      "REJECTED_DUPLICATE": 5,
+      "APPROVAL_REQUIRED": 2
+    },
+    "shared_source_existence_or_partial": 29,
+    "source_presence_denominator": 138,
+    "source_presence_percent": 21.01,
+    "quality_score_not_catalog_percentage": true,
+    "errors": []
+  }
+}

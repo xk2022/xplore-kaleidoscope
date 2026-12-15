@@ -1,0 +1,702 @@
+{
+  "observed_at": "2026-12-14T14:27:01.769739+00:00",
+  "repo": "xk2022/xk-adm",
+  "ref": "origin/dev",
+  "commit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+  "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+  "package_sha256": "021db8383956a145ea23930dda1a924d9cceee41e477c7cccd865a112b663546",
+  "lock_sha256": "0e8aaa48f839b628554f32a34c2b49eddf221049d0824080a49912566d84cc46",
+  "lock_entry_count": 369,
+  "has_workspaces": false,
+  "current_peer_dependencies": {},
+  "entries": [
+    {
+      "name": "react",
+      "kind": "dependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+      "integrity": "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/react/19.3.1",
+      "status": 200,
+      "metadata_sha256": "ecf8c02b9096a7813842d87fae50a707a8809c5c3d0ec6b359ac51d40188ff6f",
+      "official_version": "19.3.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=0.10.0"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "react-dom",
+      "kind": "dependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+      "integrity": "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "react": "^19.3.1"
+      },
+      "registry_url": "https://registry.npmjs.org/react-dom/19.3.1",
+      "status": 200,
+      "metadata_sha256": "2d72d7d33a8b0fea5614e1b415d06470877efa8eebbdf638cee04e5b83c2c7a5",
+      "official_version": "19.3.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "react": "^19.3.1"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "lucide-react",
+      "kind": "dependencies",
+      "declared_range": "^0.577.0",
+      "locked_version": "0.577.0",
+      "lock_license": "ISC",
+      "resolved": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.577.0.tgz",
+      "integrity": "sha512-4LjoFv2eEPwYDPg/CUdBJQSDfPyzXCRrVW1X7jrx/trgxnxkHFjnVZINbzvzxjN70dxychOfg+FTYwBiS3pQ5A==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/lucide-react/0.577.0",
+      "status": 200,
+      "metadata_sha256": "82a4d13080d22e9fe61c1dc17f01a10b93aa29ec8bb0dd73ab190db11b897330",
+      "official_version": "0.577.0",
+      "official_license": "ISC",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@axe-core/playwright",
+      "kind": "devDependencies",
+      "declared_range": "^4.11.0",
+      "locked_version": "4.14.1",
+      "lock_license": "MPL-2.0",
+      "resolved": "https://registry.npmjs.org/@axe-core/playwright/-/playwright-4.14.1.tgz",
+      "integrity": "sha512-cSN1ijrWLnlOof22sPN4RtWGSoPpt7GzOVyOKomyhnPsy1fPNoRdBiJAUziuCRs8KoK50kKufiMUFt7itAuwOg==",
+      "engines": {
+        "node": ">=22.12.0"
+      },
+      "lock_peer_dependencies": {
+        "playwright-core": ">= 1.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40axe-core%2Fplaywright/4.14.1",
+      "status": 200,
+      "metadata_sha256": "13700c97080beacad92ae3601a70e899ccc24a2cfa92242224486a26df2321b7",
+      "official_version": "4.14.1",
+      "official_license": "MPL-2.0",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=22.12.0"
+      },
+      "official_peer_dependencies": {
+        "playwright-core": ">= 1.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@eslint/js",
+      "kind": "devDependencies",
+      "declared_range": "^9.39.0",
+      "locked_version": "9.39.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.39.5.tgz",
+      "integrity": "sha512-QywQuszQh77pIXCsq998c8hbhSTI/azTty1Z6N53dmAudKHhy573j3yvRLsX2BSp8YpLtoCEG8E9DJe+8zUh4A==",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40eslint%2Fjs/9.39.5",
+      "status": 200,
+      "metadata_sha256": "9c2a3d31270ea3a634385a60a7e551c330fc2ad5f8b66579c7a1d8cb0825e5cf",
+      "official_version": "9.39.5",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@playwright/test",
+      "kind": "devDependencies",
+      "declared_range": "^1.58.0",
+      "locked_version": "1.65.2",
+      "lock_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/@playwright/test/-/test-1.65.2.tgz",
+      "integrity": "sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==",
+      "engines": {
+        "node": ">=20"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40playwright%2Ftest/1.65.2",
+      "status": 200,
+      "metadata_sha256": "05e3793c166696acc443816eedf8686350cd6d7b6e0f0c4715c815636b5b835c",
+      "official_version": "1.65.2",
+      "official_license": "Apache-2.0",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=20"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@tailwindcss/vite",
+      "kind": "devDependencies",
+      "declared_range": "^4.2.0",
+      "locked_version": "4.3.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.3.5.tgz",
+      "integrity": "sha512-BCNiY0a1ZjdOHVqw7kyb7U72BwfMF3dfUuN+tQsLWky/J5JOI/r7abibglXfygrZhVO/3u3V+E25kkKTeMkXaQ==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "vite": "^5.2.0 || ^6 || ^7 || ^8"
+      },
+      "registry_url": "https://registry.npmjs.org/%40tailwindcss%2Fvite/4.3.5",
+      "status": 200,
+      "metadata_sha256": "7da5be882589e33ebcd409ddd6e9dfc825638a5bc4b1da4aa5095e40338358ed",
+      "official_version": "4.3.5",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "vite": "^5.2.0 || ^6 || ^7 || ^8"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@testing-library/jest-dom",
+      "kind": "devDependencies",
+      "declared_range": "^6.9.0",
+      "locked_version": "6.9.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-6.9.1.tgz",
+      "integrity": "sha512-zIcONa+hVtVSSep9UT3jZ5rizo2BsxgyDYU7WFD5eICBE7no3881HGeb/QkGfsJs6JTkY1aQhT7rIPC7e+0nnA==",
+      "engines": {
+        "node": ">=14",
+        "npm": ">=6",
+        "yarn": ">=1"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40testing-library%2Fjest-dom/6.9.1",
+      "status": 200,
+      "metadata_sha256": "31406765938f40340801de7331a4ff5097bf1b76cc90fdf4fc9f2eead064023c",
+      "official_version": "6.9.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "npm": ">=6",
+        "node": ">=14",
+        "yarn": ">=1"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@testing-library/react",
+      "kind": "devDependencies",
+      "declared_range": "^16.3.0",
+      "locked_version": "16.3.3",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@testing-library/react/-/react-16.3.3.tgz",
+      "integrity": "sha512-Uo193NgQbPMz6lrrhtRQQFcMC6Re/ELLFbbuVL30WDlZxlpZf9/lMHTAVxPRLw1q1iu9OJmR1c2BLiENRstdBg==",
+      "engines": {
+        "node": ">=18"
+      },
+      "lock_peer_dependencies": {
+        "@testing-library/dom": "^10.0.0",
+        "@types/react": "^18.0.0 || ^19.0.0",
+        "@types/react-dom": "^18.0.0 || ^19.0.0",
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40testing-library%2Freact/16.3.3",
+      "status": 200,
+      "metadata_sha256": "3c081a8f413f80e430e18979f08e4728369d11066da34a70a1362db0a3dedfba",
+      "official_version": "16.3.3",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=18"
+      },
+      "official_peer_dependencies": {
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0",
+        "@types/react": "^18.0.0 || ^19.0.0",
+        "@types/react-dom": "^18.0.0 || ^19.0.0",
+        "@testing-library/dom": "^10.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@testing-library/user-event",
+      "kind": "devDependencies",
+      "declared_range": "^14.6.0",
+      "locked_version": "14.6.14",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@testing-library/user-event/-/user-event-14.6.14.tgz",
+      "integrity": "sha512-N2IuJHrFLa4uEpVzOqMjwoFJ26PLjbEZnX+8ogaDKRcKyKGb5WviZW4IZ1zOQZJzIZGpB0ESkG4QTjJ4ViiYtA==",
+      "engines": {
+        "node": ">=12",
+        "npm": ">=6"
+      },
+      "lock_peer_dependencies": {
+        "@testing-library/dom": ">=7.21.4"
+      },
+      "registry_url": "https://registry.npmjs.org/%40testing-library%2Fuser-event/14.6.14",
+      "status": 200,
+      "metadata_sha256": "9551268afa47387849a10d1b7654b80a249427c70031877975d037cafb2350d7",
+      "official_version": "14.6.14",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "npm": ">=6",
+        "node": ">=12"
+      },
+      "official_peer_dependencies": {
+        "@testing-library/dom": ">=7.21.4"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@types/node",
+      "kind": "devDependencies",
+      "declared_range": "^24.0.0",
+      "locked_version": "24.19.4",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-24.19.4.tgz",
+      "integrity": "sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==",
+      "engines": null,
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40types%2Fnode/24.19.4",
+      "status": 200,
+      "metadata_sha256": "582d146e875f8127f18ab6311c3a42403a54e3cd183d6a0ef3b03945765a63e7",
+      "official_version": "24.19.4",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {},
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@types/react",
+      "kind": "devDependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.3",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+      "integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==",
+      "engines": null,
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/%40types%2Freact/19.3.3",
+      "status": 200,
+      "metadata_sha256": "fd255226b250022a8b5909526c21fa08f64a21b85dee7f271b5584624de13e7c",
+      "official_version": "19.3.3",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {},
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@types/react-dom",
+      "kind": "devDependencies",
+      "declared_range": "^19.2.0",
+      "locked_version": "19.3.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
+      "integrity": "sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "@types/react": "^19.3.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40types%2Freact-dom/19.3.0",
+      "status": 200,
+      "metadata_sha256": "4d8ed45d8ca1673b9e27017726cc0f97f65a177cb1499efd9d09f484d4e81f5c",
+      "official_version": "19.3.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "@types/react": "^19.3.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "kind": "devDependencies",
+      "declared_range": "^5.1.0",
+      "locked_version": "5.2.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-5.2.0.tgz",
+      "integrity": "sha512-YmKkfhOAi3wsB1PhJq5Scj3GXMn3WvtQ/JC0xoopuHoXSdmtdStOpFrYaT1kie2YgFBcIe64ROzMYRjCrYOdYw==",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "lock_peer_dependencies": {
+        "vite": "^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/%40vitejs%2Fplugin-react/5.2.0",
+      "status": 200,
+      "metadata_sha256": "c86580740c6edd05ab234d4632bf7c085b863458e697c1a300a9187480ee3c3b",
+      "official_version": "5.2.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "official_peer_dependencies": {
+        "vite": "^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "eslint",
+      "kind": "devDependencies",
+      "declared_range": "^9.39.0",
+      "locked_version": "9.39.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz",
+      "integrity": "sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "lock_peer_dependencies": {
+        "jiti": "*"
+      },
+      "registry_url": "https://registry.npmjs.org/eslint/9.39.5",
+      "status": 200,
+      "metadata_sha256": "5e0a09f5b9e4b5c6f35b69127ae0f8beeba9f80e5875d7225130a8c907efb86c",
+      "official_version": "9.39.5",
+      "official_license": "MIT",
+      "deprecated": "This version is no longer supported. Please see https://eslint.org/version-support for other options.",
+      "official_engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "official_peer_dependencies": {
+        "jiti": "*"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "eslint-plugin-react-hooks",
+      "kind": "devDependencies",
+      "declared_range": "^7.0.0",
+      "locked_version": "7.1.1",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-7.1.1.tgz",
+      "integrity": "sha512-f2I7Gw6JbvCexzIInuSbZpfdQ44D7iqdWX01FKLvrPgqxoE7oMj8clOfto8U6vYiz4yd5oKu39rRSVOe1zRu0g==",
+      "engines": {
+        "node": ">=18"
+      },
+      "lock_peer_dependencies": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/eslint-plugin-react-hooks/7.1.1",
+      "status": 200,
+      "metadata_sha256": "7ccb572d85841dc9e54fdd98886f5a7c4235392ef4fd1743542ce3aede252bda",
+      "official_version": "7.1.1",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=18"
+      },
+      "official_peer_dependencies": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "eslint-plugin-react-refresh",
+      "kind": "devDependencies",
+      "declared_range": "^0.4.26",
+      "locked_version": "0.4.26",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/eslint-plugin-react-refresh/-/eslint-plugin-react-refresh-0.4.26.tgz",
+      "integrity": "sha512-1RETEylht2O6FM/MvgnyvT+8K21wLqDNg4qD51Zj3guhjt433XbnnkVttHMyaVyAFD03QSV4LPS5iE3VQmO7XQ==",
+      "engines": null,
+      "lock_peer_dependencies": {
+        "eslint": ">=8.40"
+      },
+      "registry_url": "https://registry.npmjs.org/eslint-plugin-react-refresh/0.4.26",
+      "status": 200,
+      "metadata_sha256": "4c9b59814ccf79f089c3cb6c50970f49a054d082fcbd3c64c6fe6f7cd0d4974f",
+      "official_version": "0.4.26",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": {
+        "eslint": ">=8.40"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "globals",
+      "kind": "devDependencies",
+      "declared_range": "^17.0.0",
+      "locked_version": "17.15.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/globals/-/globals-17.15.0.tgz",
+      "integrity": "sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==",
+      "engines": {
+        "node": ">=18"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/globals/17.15.0",
+      "status": 200,
+      "metadata_sha256": "f3b4d96b569bf62d4053b63b2b39fd3c0b1a7154ad812b301974099e78413fc8",
+      "official_version": "17.15.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=18"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "jsdom",
+      "kind": "devDependencies",
+      "declared_range": "^28.0.0",
+      "locked_version": "28.1.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/jsdom/-/jsdom-28.1.0.tgz",
+      "integrity": "sha512-0+MoQNYyr2rBHqO1xilltfDjV9G7ymYGlAUazgcDLQaUf8JDHbuGwsxN6U9qWaElZ4w1B2r7yEGIL3GdeW3Rug==",
+      "engines": {
+        "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+      },
+      "lock_peer_dependencies": {
+        "canvas": "^3.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/jsdom/28.1.0",
+      "status": 200,
+      "metadata_sha256": "8776e57820f56a12a3656e81fa300c898bc3070929d4c52b2c01253d292be711",
+      "official_version": "28.1.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+      },
+      "official_peer_dependencies": {
+        "canvas": "^3.0.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "prettier",
+      "kind": "devDependencies",
+      "declared_range": "^3.8.0",
+      "locked_version": "3.10.2",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/prettier/-/prettier-3.10.2.tgz",
+      "integrity": "sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==",
+      "engines": {
+        "node": ">=14"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/prettier/3.10.2",
+      "status": 200,
+      "metadata_sha256": "8c909534e3beb10edbb31257bffc0ae3c37893074b67e82d3a58e16239cd55a7",
+      "official_version": "3.10.2",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=14"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "tailwindcss",
+      "kind": "devDependencies",
+      "declared_range": "^4.2.0",
+      "locked_version": "4.3.5",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.5.tgz",
+      "integrity": "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==",
+      "engines": null,
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/tailwindcss/4.3.5",
+      "status": 200,
+      "metadata_sha256": "7ae9a23d9bbd2e7a7b1fb22a05283670a575b69694ea70bd8813b17e60e1de44",
+      "official_version": "4.3.5",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": null,
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "typescript",
+      "kind": "devDependencies",
+      "declared_range": "~5.9.3",
+      "locked_version": "5.9.3",
+      "lock_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+      "engines": {
+        "node": ">=14.17"
+      },
+      "lock_peer_dependencies": null,
+      "registry_url": "https://registry.npmjs.org/typescript/5.9.3",
+      "status": 200,
+      "metadata_sha256": "80f0d5d237c08c433b4cee823d75c4f54469beee86cc2fad5e1800f86b6243d8",
+      "official_version": "5.9.3",
+      "official_license": "Apache-2.0",
+      "deprecated": null,
+      "official_engines": {
+        "node": ">=14.17"
+      },
+      "official_peer_dependencies": null,
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "typescript-eslint",
+      "kind": "devDependencies",
+      "declared_range": "^8.56.0",
+      "locked_version": "8.74.0",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.74.0.tgz",
+      "integrity": "sha512-OsWQlsedt1ZpZXfZZMNK3m4SoQONFFcy4h/uRznsCeRfVuEic3gh4KGUs2pJJ5o0Jj0Jr7keUHQGN1Ns9aDw7Q==",
+      "engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "lock_peer_dependencies": {
+        "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      },
+      "registry_url": "https://registry.npmjs.org/typescript-eslint/8.74.0",
+      "status": 200,
+      "metadata_sha256": "83255c6e876ba2fa6b093a3953229534697c6fe71cd0b2844f15192d136f8618",
+      "official_version": "8.74.0",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+      },
+      "official_peer_dependencies": {
+        "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+        "typescript": ">=4.8.4 <6.1.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "vite",
+      "kind": "devDependencies",
+      "declared_range": "^7.3.0",
+      "locked_version": "7.3.8",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz",
+      "integrity": "sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "lock_peer_dependencies": {
+        "@types/node": "^20.19.0 || >=22.12.0",
+        "jiti": ">=1.21.0",
+        "less": "^4.0.0",
+        "lightningcss": "^1.21.0",
+        "sass": "^1.70.0",
+        "sass-embedded": "^1.70.0",
+        "stylus": ">=0.54.8",
+        "sugarss": "^5.0.0",
+        "terser": "^5.16.0",
+        "tsx": "^4.8.1",
+        "yaml": "^2.4.2"
+      },
+      "registry_url": "https://registry.npmjs.org/vite/7.3.8",
+      "status": 200,
+      "metadata_sha256": "c797ecb600d68eccb7742e66783d8fd474aa696e1d45a24815cffbb5ab66bfd8",
+      "official_version": "7.3.8",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "official_peer_dependencies": {
+        "tsx": "^4.8.1",
+        "jiti": ">=1.21.0",
+        "less": "^4.0.0",
+        "sass": "^1.70.0",
+        "yaml": "^2.4.2",
+        "stylus": ">=0.54.8",
+        "terser": "^5.16.0",
+        "sugarss": "^5.0.0",
+        "@types/node": "^20.19.0 || >=22.12.0",
+        "lightningcss": "^1.21.0",
+        "sass-embedded": "^1.70.0"
+      },
+      "dist_integrity_matches_lock": true
+    },
+    {
+      "name": "vitest",
+      "kind": "devDependencies",
+      "declared_range": "^4.0.0",
+      "locked_version": "4.1.12",
+      "lock_license": "MIT",
+      "resolved": "https://registry.npmjs.org/vitest/-/vitest-4.1.12.tgz",
+      "integrity": "sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==",
+      "engines": {
+        "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+      },
+      "lock_peer_dependencies": {
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@types/node": "^20.0.0 || ^22.0.0 || >=24.0.0",
+        "@vitest/browser-playwright": "4.1.12",
+        "@vitest/browser-preview": "4.1.12",
+        "@vitest/browser-webdriverio": "^4.1.11",
+        "@vitest/coverage-istanbul": "4.1.12",
+        "@vitest/coverage-v8": "4.1.12",
+        "@vitest/ui": "4.1.12",
+        "happy-dom": "*",
+        "jsdom": "*",
+        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"
+      },
+      "registry_url": "https://registry.npmjs.org/vitest/4.1.12",
+      "status": 200,
+      "metadata_sha256": "6f6dd06b4b6f0611d655c76981a318a5f2ddf6e5ec032056876751c754fdbcc0",
+      "official_version": "4.1.12",
+      "official_license": "MIT",
+      "deprecated": null,
+      "official_engines": {
+        "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+      },
+      "official_peer_dependencies": {
+        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0",
+        "jsdom": "*",
+        "happy-dom": "*",
+        "@vitest/ui": "4.1.12",
+        "@types/node": "^20.0.0 || ^22.0.0 || >=24.0.0",
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@vitest/coverage-v8": "4.1.12",
+        "@vitest/browser-preview": "4.1.12",
+        "@vitest/coverage-istanbul": "4.1.12",
+        "@vitest/browser-playwright": "4.1.12",
+        "@vitest/browser-webdriverio": "^4.1.11"
+      },
+      "dist_integrity_matches_lock": true
+    }
+  ],
+  "clean_build": "NOT_RUN",
+  "transitive_security_scan": "NOT_RUN"
+}

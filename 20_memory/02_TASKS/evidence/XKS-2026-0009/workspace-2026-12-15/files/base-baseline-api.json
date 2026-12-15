@@ -1,0 +1,692 @@
+{
+  "repo": {
+    "id": 1478104529,
+    "node_id": "R_kgDOWBoV0Q",
+    "name": "xk-base",
+    "full_name": "xk2022/xk-base",
+    "private": true,
+    "owner": {
+      "login": "xk2022",
+      "id": 90815560,
+      "node_id": "MDQ6VXNlcjkwODE1NTYw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90815560?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xk2022",
+      "html_url": "https://github.com/xk2022",
+      "followers_url": "https://api.github.com/users/xk2022/followers",
+      "following_url": "https://api.github.com/users/xk2022/following{/other_user}",
+      "gists_url": "https://api.github.com/users/xk2022/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/xk2022/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/xk2022/subscriptions",
+      "organizations_url": "https://api.github.com/users/xk2022/orgs",
+      "repos_url": "https://api.github.com/users/xk2022/repos",
+      "events_url": "https://api.github.com/users/xk2022/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/xk2022/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "html_url": "https://github.com/xk2022/xk-base",
+    "description": null,
+    "fork": false,
+    "url": "https://api.github.com/repos/xk2022/xk-base",
+    "forks_url": "https://api.github.com/repos/xk2022/xk-base/forks",
+    "keys_url": "https://api.github.com/repos/xk2022/xk-base/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/xk2022/xk-base/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/xk2022/xk-base/teams",
+    "hooks_url": "https://api.github.com/repos/xk2022/xk-base/hooks",
+    "issue_events_url": "https://api.github.com/repos/xk2022/xk-base/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/xk2022/xk-base/events",
+    "assignees_url": "https://api.github.com/repos/xk2022/xk-base/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/xk2022/xk-base/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/xk2022/xk-base/tags",
+    "blobs_url": "https://api.github.com/repos/xk2022/xk-base/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/xk2022/xk-base/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/xk2022/xk-base/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/xk2022/xk-base/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/xk2022/xk-base/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/xk2022/xk-base/languages",
+    "stargazers_url": "https://api.github.com/repos/xk2022/xk-base/stargazers",
+    "contributors_url": "https://api.github.com/repos/xk2022/xk-base/contributors",
+    "subscribers_url": "https://api.github.com/repos/xk2022/xk-base/subscribers",
+    "subscription_url": "https://api.github.com/repos/xk2022/xk-base/subscription",
+    "commits_url": "https://api.github.com/repos/xk2022/xk-base/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/xk2022/xk-base/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/xk2022/xk-base/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/xk2022/xk-base/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/xk2022/xk-base/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/xk2022/xk-base/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/xk2022/xk-base/merges",
+    "archive_url": "https://api.github.com/repos/xk2022/xk-base/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/xk2022/xk-base/downloads",
+    "issues_url": "https://api.github.com/repos/xk2022/xk-base/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/xk2022/xk-base/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/xk2022/xk-base/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/xk2022/xk-base/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/xk2022/xk-base/labels{/name}",
+    "releases_url": "https://api.github.com/repos/xk2022/xk-base/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/xk2022/xk-base/deployments",
+    "created_at": "2026-11-30T16:13:09Z",
+    "updated_at": "2026-11-30T16:13:12Z",
+    "pushed_at": "2026-12-13T14:35:45Z",
+    "git_url": "git://github.com/xk2022/xk-base.git",
+    "ssh_url": "git@github.com:xk2022/xk-base.git",
+    "clone_url": "https://github.com/xk2022/xk-base.git",
+    "svn_url": "https://github.com/xk2022/xk-base",
+    "homepage": null,
+    "size": 6565,
+    "stargazers_count": 0,
+    "watchers_count": 0,
+    "language": null,
+    "has_issues": true,
+    "has_projects": true,
+    "has_downloads": false,
+    "has_wiki": false,
+    "has_pages": false,
+    "has_discussions": false,
+    "forks_count": 0,
+    "mirror_url": null,
+    "archived": false,
+    "disabled": false,
+    "open_issues_count": 0,
+    "license": null,
+    "allow_forking": true,
+    "is_template": false,
+    "web_commit_signoff_required": false,
+    "has_pull_requests": true,
+    "pull_request_creation_policy": "all",
+    "topics": [],
+    "visibility": "private",
+    "forks": 0,
+    "open_issues": 0,
+    "watchers": 0,
+    "default_branch": "main",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    },
+    "allow_squash_merge": false,
+    "allow_merge_commit": true,
+    "allow_rebase_merge": false,
+    "allow_auto_merge": false,
+    "delete_branch_on_merge": false,
+    "allow_update_branch": false,
+    "use_squash_pr_title_as_default": false,
+    "squash_merge_commit_message": "COMMIT_MESSAGES",
+    "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+    "merge_commit_message": "PR_TITLE",
+    "merge_commit_title": "MERGE_MESSAGE",
+    "network_count": 0,
+    "subscribers_count": 0
+  },
+  "branches": [
+    {
+      "name": "chore/remove-legacy-dev-tree",
+      "commit": {
+        "sha": "64bf2dcbd4c85f0f66f590be062d1c400084534a",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/64bf2dcbd4c85f0f66f590be062d1c400084534a"
+      },
+      "protected": false
+    },
+    {
+      "name": "dev",
+      "commit": {
+        "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa"
+      },
+      "protected": false
+    },
+    {
+      "name": "doc/SM-INFRA-002-base-branch-version",
+      "commit": {
+        "sha": "51eef23a151680a0633e7749f2d470f7fe13943e",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/51eef23a151680a0633e7749f2d470f7fe13943e"
+      },
+      "protected": false
+    },
+    {
+      "name": "doc/SM-INFRA-002-dev-initialization",
+      "commit": {
+        "sha": "00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/00c9b4c3c552c1dc22e4ea5f7c151cc61c59e231"
+      },
+      "protected": false
+    },
+    {
+      "name": "doc/xk-base-readme-v2",
+      "commit": {
+        "sha": "0b8d7897be21133c377322e121095802c6df3f17",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/0b8d7897be21133c377322e121095802c6df3f17"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/SM-003-BASE-source-preservation",
+      "commit": {
+        "sha": "d390d233474c438bd20d1d919adc2f6dcc1e8074",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/d390d233474c438bd20d1d919adc2f6dcc1e8074"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/SM-005A-base-dev-integration",
+      "commit": {
+        "sha": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/31f4efabd25ceff67abe6043a2dd34faf1e33dbb"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/XK-BASE-OPT-002-boundary-validation",
+      "commit": {
+        "sha": "0758bcc7059609cc8731522a317459d99fa46793",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/0758bcc7059609cc8731522a317459d99fa46793"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/XK-BASE-OPT-003-contract-compatibility",
+      "commit": {
+        "sha": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/8c10169c347c3fd81fc5b8f4e62f8607a31b16d9"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/XK-BASE-OPT-004-engineering-quality",
+      "commit": {
+        "sha": "3ba2923b561361a4458b13a086977b658f679746",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/3ba2923b561361a4458b13a086977b658f679746"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/xk-base-g0-adr-skeleton",
+      "commit": {
+        "sha": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/f86bc3de5e6b8eae11f47ece9452c71d7bda0eba"
+      },
+      "protected": false
+    },
+    {
+      "name": "feat/xk-base-w1-a-bom-contract",
+      "commit": {
+        "sha": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/a6fdc32b3be2210f127f7f11a9e401b23d60be2b"
+      },
+      "protected": false
+    },
+    {
+      "name": "fix/SM-004A-base-validation",
+      "commit": {
+        "sha": "b5681ba51c5afe1694bb27fbd273256af89311c8",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/b5681ba51c5afe1694bb27fbd273256af89311c8"
+      },
+      "protected": false
+    },
+    {
+      "name": "fix/SM-005C-base-binary-sca",
+      "commit": {
+        "sha": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/5908901616b39f9e41bb5c8085d147a1a776ade1"
+      },
+      "protected": false
+    },
+    {
+      "name": "main",
+      "commit": {
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092"
+      },
+      "protected": false
+    },
+    {
+      "name": "release/dev",
+      "commit": {
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092"
+      },
+      "protected": false
+    }
+  ],
+  "prs": [
+    {
+      "number": 8,
+      "url": "https://github.com/xk2022/xk-base/pull/8",
+      "title": "feat(base): W1-A 補齊 L1 BOM 與純 Java 契約型別",
+      "body": "## 範圍\n\n- B0 管理 Boot 4.2.0、pgJDBC 42.7.10、L1 所需版本及本倉八項與 UPMS 三項座標。\n- B1 新增成功信封、分頁、游標、Problem、13 碼、ServiceLoader SPI 與隱私拒絕，tests classifier 提供 C01～C04 合成 JSON 斷言。\n- R4 核對 B1 自身輸出與 java..，R9 區分 BOM 版本宣告與實際依賴。其他六模組未變。無鎖檔、發佈、部署或消費端回放。\n\n## GATE 1 通過\n\n| 檢查 | 結果 |\n|---|---|\n| mvn -f backend/pom.xml clean verify | BUILD SUCCESS，65 案，失敗／錯誤／跳過 0／0／0 |\n| ArchUnit R1～R6、R9 | 7 案，零違規。主 JAR 只依賴 java.base |\n| LOW-6 對 archive/legacy-dev-2026-12-13 | jscpd 0／1332 行（0%），Git ≥50% 共 0 檔，無例外 |\n| Gitleaks --redact | dev 基準至 Head 及 git archive 全追蹤快照各 0 命中 |\n\n[證據與版本依據](https://github.com/xk2022/xk-base/blob/a6fdc32b3be2210f127f7f11a9e401b23d60be2b/docs/evidence/xk-base-w1-a-bom-contract-gate1.md)\n\n- dev 基準 `3452e51c884e6d75eaf39c21080736a4181ae110`\n- 程式受測 Head `6e059ebf355b499fb92b5302532d73b938d28b8f`，Tree `e47b2345429f4710b0cb5234c136642e0a1833f0`\n- 含證據最終 Head `a6fdc32b3be2210f127f7f11a9e401b23d60be2b`，Tree `c610ac442bd86af1993129a26ac56dfd69f985c6`。已複驗快照建置與兩項掃描，LOW-6 範圍無變更。\n\n待架構及 QA／SECURITY 覆核。僅 W1-A，尚未完成整體 G1。限總經理以標準雙父節點 --merge 合併，保留工作分支。",
+      "base": "3452e51c884e6d75eaf39c21080736a4181ae110",
+      "base_ref": "dev",
+      "head": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+      "head_ref": "feat/xk-base-w1-a-bom-contract",
+      "merged_at": "2026-12-13T14:35:46Z",
+      "merge": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "state": "closed"
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/xk2022/xk-base/pull/7",
+      "title": "feat(base): Wave 1 G0 ADR 與八模組骨架（LOW-6／LOW-7）",
+      "body": "## 覆核範圍\n五份 Proposed ADR、八模組 Maven 骨架、契約草案及本機驗證。待架構部與 QA／SECURITY 獨立覆核及必要核准，請勿合併。無部署、套件發佈、鎖檔或 CI 變更。\n\n- Base dev `fb0245e197182f3fa04fa5f45493649b7081ae06`\n- Head `f86bc3de5e6b8eae11f47ece9452c71d7bda0eba`\n- Head Tree `27947a383036a8b0d880823fad0e951eacef339f`\n\n## GATE 1 通過\n- 最終 Head 重跑 `cd backend && mvn clean verify`，BUILD SUCCESS。Surefire 15 例（8 煙霧、7 架構），失敗／錯誤／跳過均 0。頂層八項與 backend 九項符合。\n- R1～R6、R9 違規 0。R3 與 R5 相關類別尚未實作，W1-A 至 W1-F 及完整 G1 另案驗收。\n- 封存標籤 a4942a2 對新骨架，jscpd 跨樹 0／497 行（0%），Git ≥50% 相似檔 0，無例外。與受測 f987dd8 的 backend、frontend、tests 完全一致。\n- 最終 Head 以 Gitleaks --redact 重掃 release/dev..HEAD 四個提交與完整 git archive，均 exit 0、0 命中。\n- [GATE 1 證據及報告索引](https://github.com/xk2022/xk-base/blob/f86bc3de5e6b8eae11f47ece9452c71d7bda0eba/docs/evidence/xk-base-g0-adr-skeleton-gate1.md)\n\n## D-1 交底與最新狀態\n交底時「舊碼移除方式待總經理裁示」。舊 dev@a4942a2 與 release/dev 的 merge-base 為 0ad3599，dev...release/dev 為 behind（ahead 0、behind 8）。交底的 --no-ff 模擬顯示 236 檔全數保留、新檔疊加。乾淨分支無法 git rm 祖先不存在的舊檔，故 §6.4 方案 A 無法由本分支完成。\n\n工作期間另案 #6 已清理 dev，最新 dev@fb0245e 僅含基線 README、AGENTS 與清理證據。共同祖先不變，behind 改為 10。原模擬只適用於清理前的 dev，本卡未執行清理或合併。",
+      "base": "fb0245e197182f3fa04fa5f45493649b7081ae06",
+      "base_ref": "dev",
+      "head": "f86bc3de5e6b8eae11f47ece9452c71d7bda0eba",
+      "head_ref": "feat/xk-base-g0-adr-skeleton",
+      "merged_at": "2026-12-13T14:22:29Z",
+      "merge": "3452e51c884e6d75eaf39c21080736a4181ae110",
+      "state": "closed"
+    },
+    {
+      "number": 6,
+      "url": "https://github.com/xk2022/xk-base/pull/6",
+      "title": "chore: 清除 xk-base 舊 dev 樹（Wave 1 前置作業，§6.4 D-1）",
+      "body": "依 XK-DOC-0076@73c5368 §6.4 D-1 方案 A，僅移除舊樹並留存 [GATE 1 證據](docs/evidence/xk-base-remove-legacy-dev-gate1.md)。無新模組或 ADR。\n\n- 遠端及本機封存標籤均解析至 dev 基線 `a4942a25de418eab2689efae58026302089deac2`。\n- git rm 移除 236 個舊版本，從 release/dev@0ad3599 還原 AGENTS.md、README.md。淨刪 234 檔，與骨架相比僅新增證據檔。\n- Head `64bf2dcbd4c85f0f66f590be062d1c400084534a`，Tree／預期合併樹 `25619abe209c9b55da971da0b0ddb6e3462eeb79`（dev 未變時）。\n- Gitleaks 8.30.0 --redact 提交差異與完整追蹤檔掃描皆 exit 0、0 命中。額外原始 patch 檢查含刪除行，4 筆告警均為已移除的舊 manifest 檔案雜湊，詳見證據。\n\n待 QA／資安覆核及核准後，由總經理以標準雙父 `--merge` 合入 dev，再合入 `feat/xk-base-g0-adr-skeleton`。禁用 Squash、Rebase、Force Push，保留遠端分支及封存標籤。",
+      "base": "a4942a25de418eab2689efae58026302089deac2",
+      "base_ref": "dev",
+      "head": "64bf2dcbd4c85f0f66f590be062d1c400084534a",
+      "head_ref": "chore/remove-legacy-dev-tree",
+      "merged_at": "2026-12-13T14:17:52Z",
+      "merge": "fb0245e197182f3fa04fa5f45493649b7081ae06",
+      "state": "closed"
+    },
+    {
+      "number": 5,
+      "url": "https://github.com/xk2022/xk-base/pull/5",
+      "title": "fix(base): harden validation and preserve engineering evidence",
+      "body": "**Phase4本輪工程交付完成：PR #5已於2026-12-08T02:29:30Z Squash Merge至dev；ENGINEERING_PERSISTENCE／DEV_INTEGRATION PASS。** dev [`4edcd65f49825e51481954a74d5d0202f952e8c5`](https://github.com/xk2022/xk-base/commit/4edcd65f49825e51481954a74d5d0202f952e8c5)，Tree `863fcd3c3c222552d5ce2d6bc96787fce67bd416` 與核定preview／交付同。Coverage仍NOT_MEASURED、成熟度65增量0，安全／法律／Dictionary／UPMS／發布hold保留。以下PR建立前與premerge pending是歷史時點，最終實際驗收見文末。\n\n修復三類實際驗證缺口：缺非認證必填Cookie原回500，改以具體private bridge回400/E0400及安全欄位Map；Candidate Runner改核實際JUnit cases／非負計數／唯一身分／terminal狀態，啟動及證據I/O失敗仍作trusted postflight並保存LOCAL_FAIL；封存工具改用明確hash-pinned allowlist、全新目錄與exclusive寫入，拒絕symlink／hardlink覆寫與path／JSON／hash異常。\n\nCore production不變，只在原2個Core測試方法補4個公開建構子guard assertions。公開API／泛型／JVM descriptors、9Core bytecode、POM／版本／座標／依賴／Workflow不變；Java21／Boot4.2.0維持候選。未新增產品功能、正式Dictionary Provider或其他Repository修改。\n\n本輪實際驗證：\n\n- 標準Wrapper clean verify／Enforcer／Spotless、30stage全exit0；BASE108（原106完整保留＋Cookie2）／9suites及JAR4／1suite，均0fail/error/skip。\n- 最新ADM f15abbc…的strict／11runtime／9新fixture；UPMS3777a09…165／9suites、strict／3component／PG17四DB／migration、5unique×3roles=15live全PASS。UPMS nested JAR及三CodeSource全為新84c4…artifact，來源乾淨、PG停止。\n- 既有額外Dictionary1正＋10負及Error12真MVC／AOP回應bytes經latestADM全PASS；Error為in-memory fetch消費，非browser／WAF／網路傳輸驗收。Runner另有舊af642固定snapshot11，未混稱latest f15。\n- Source Integrity229＋reference6、Architecture Boundary／PureJava、Source59／Comparator20／scanner24／license15及新Runner10／packager10各normal／-O全PASS。模式／子命令不重複算unique。\n- 兩隔離標準建置108全PASS，完整JAR31,988B SHA256 `84c4b65f59aa176e91ce551721e01dcaf003be7a9c3093c9076aae2f4e6667a1` 逐bytes一致；2650B canonical fixture SHA256 `c656f8cb1e1db4f3c2fc68398c2971dde51e46daf3be207885f4ac728b5ee947` 亦一致。固定source0644／processumask022、JDK21.0.2／Maven3.9.11／既有依賴，不宣稱跨平台。\n- 原99d2JAR編譯的classes不重編換新JAR執行，及同source fresh compile均PASS；17class公共API投影與javap同，9Corebytecode同，限明列9Core／6Web／wire範圍，不泛化reflection／任意Consumer。\n- 87resolved OSV零命中；實體88JAR／9vendor occurrences／533class entries，原87與補充96 SBOM schema零錯誤，但實際物理exit3／SCAN_PARTIAL保留。未變binary23僅REVIEWED。\n\nLine／Branch／Mutation均 **NOT_MEASURED**。95／90／90是建議目標，沒有JaCoCo／PIT或新依賴，不虛構率值。原Phase1評分模型仍 **65/100，增量0**；數量、模式或新工具不加分，分數不是發布授權。\n\n原始失敗保留：Cookie targeted12修前1FAIL；Runner假XML／缺exe／獨立重複ID與隱藏terminal／postcopy EACCES及修前10中9PASS＋1ERROR；舊封裝三缺陷均只合成隔離重現。Consumer attempt01因port15434不符既有UPMS15432安全要求，schema1／165與live NOT_RUN；保原件後fresh15432 attempt02全通過，不改產品guard或加總重測案例。Cloud斷線部分按原receipt核證，未將未執行標PASS。\n\n固定來源與交付：\n\n- Base dev `b011f0f7217e8c28b3de62b376befa04c839f4f6`／Tree `87dfe90537b36f78c716168c58d16ef33b964246`，Phase3已由管理者正式結案。\n- 公司main `e0c6c6fadedf897463291f8dc8cf82a515de15e1`，INFRA-002 V8／0046 v1.8／0068 v1.1及適用confirmed規範。\n- M1 `322e0e52c1910aec66c03d64c0d3b502770d0e71`、M2正式受驗 `8a8d6fb6b1873ed2b5ea205748ec1fb665dff7be`／Tree `c48e2d0efd2ea4d1666deea7b1073b2c79328f1c` 已普通Push及遠端讀回。\n- Manifest SHA256 `64cdc34fd0c37a1aaf363ed9d09d1cf1199d3941bbc99c7864920771fae53c56`，229＋6獨立逐path／mode／blob／size／hash比對。\n- 最後文件交付延續M2，僅4報告＋必要證據；225個其餘既有輸入bytes/modes不變，不冒稱對文件Head重跑Runner。\n- 封存2,822成員（含pinned allowlist index），1,386,206B SHA256 `803a0ef05ff0d61d4e93fe6d908c5b0f814cf5c26ed178d9fb09116cfa2c6a74`；逐member讀回，精確清單與獨立驗收在`docs/evidence/phase4/`。完整品質／風險矩陣、Actual Metrics與唯讀Phase5 P5-00～08 owner／evidence／decision見`docs/engineering-quality.md`。\n\nFUNCTIONAL／CONTRACT限定範圍／BUILD／SOURCE_INTEGRITY／SOURCE-BINARY-WIRE／TOOLS／REPRO各自判定；**SECURITY／LICENSE／RELEASE_AUTHORIZATION仍BLOCKED**，Dictionary正式CONTRACT_PENDING、UPMS既有弱點及全部實際發布hold保留。DEV整合不解除它們。未知外部整合仍INTEGRATION_NOT_VERIFIED，不以403補認不存在或全基線PASS。\n\n本輪沿V8已授權工作分支保存與合格DEV PR／Squash，不直接Push dev、不Force Push、不刪工作分支、不改Settings／Workflow／公司規範／其他Repo，不觸發遠端CI/CD／release晉升／Maven發布／部署／採購。Actions0不是CI_PASS；新增現金NT$0，人類等效12–12.75h估算在13h控制內。Phase5 NOT_STARTED。回復基準為上述Base，若需回復走新revert PR，未執行回滾。\n\n最終Head／Tree、GitHub實際候選Merge Tree、獨立premerge與postmerge及dev讀回，以本PR下方實際收尾紀錄補入，不預填未發生結果。\n\nV8 實際交付紀錄（PR建立前）：\n\n- 最後工作分支Head [`3ba2923b561361a4458b13a086977b658f679746`](https://github.com/xk2022/xk-base/commit/3ba2923b561361a4458b13a086977b658f679746)，Tree `863fcd3c3c222552d5ce2d6bc96787fce67bd416`，parent=M2；普通Push及GitHub ref／commit／232個blob的path/mode/size/SHA逐項讀回全同。\n- ENGINEERING_PERSISTENCE **PASS**，含最後文件與必要證據；獨立驗收SHA256 `6702dfbe07ae8cc98d3b7b8c462fc0055dd8dc5eb09a8a581f12e0643c306e3b`，無剩餘must-fix，主報告SHA `9c8760ba08d16eb7af22ccee5cf459c3c91fde91d796935dca4bc66f24d44568`。\n- 固定Base仍b011f0f…；local merge-tree為`863fcd3c3c222552d5ce2d6bc96787fce67bd416`。GitHub實際preview及獨立premerge核對後才Squash，DEV_INTEGRATION此時PENDING。\n- private/admin/push/squash有效、delete_branch_on_merge=false；dev按V8可不強制平台保護、required contexts/checks空。Actions total_count=0，不是CI_PASS；未改Settings／Workflow或補認未知外部整合。\n\n\n獨立整合覆核（合併前）：receipt SHA256 `7e305920242f0489b0d7de857891e3fcf9df9b8a2e5652a591f030796a959564`，下列為實際只讀驗收，不是CI_PASS或預支DEV完成。\n\n```json\n{\n  \"taskId\": \"XK-BASE-OPT-004\",\n  \"reviewer\": \"/root/persistence_audit\",\n  \"reviewedUtc\": \"2026-12-08T02:28:25.984124+00:00\",\n  \"outcome\": \"PASS_FOR_AUTHORIZED_PINNED_SQUASH_MERGE_ONLY\",\n  \"mustFixFindings\": [],\n  \"pr\": {\n    \"number\": 5,\n    \"url\": \"https://github.com/xk2022/xk-base/pull/5\",\n    \"base\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n    \"head\": \"3ba2923b561361a4458b13a086977b658f679746\",\n    \"actualGitHubPreviewCommit\": \"893a1360438bba6c3ce55d1d69928d467637f755\",\n    \"previewParents\": [\n      \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n      \"3ba2923b561361a4458b13a086977b658f679746\"\n    ],\n    \"headAndPreviewTree\": \"863fcd3c3c222552d5ce2d6bc96787fce67bd416\",\n    \"state\": \"open\",\n    \"draft\": false,\n    \"mergeable\": true,\n    \"mergeableState\": \"clean\",\n    \"samePrivateRepository\": true\n  },\n  \"independentFreshGetReadback\": {\n    \"path\": \"independent-premerge-get-readback.json\",\n    \"sha256\": \"4aa4051a733d9ed9122735005e97384f2d16449d1ff9b4297e182d3f3772b101\",\n    \"actualGitHubTreeAll232BlobMetadataMatchesLocalGit\": true,\n    \"pathModeObjectIdSizeChecked\": true,\n    \"actualHeadParent\": \"8a8d6fb6b1873ed2b5ea205748ec1fb665dff7be\",\n    \"actualPreviewParentsAndTreeVerified\": true\n  },\n  \"scope\": {\n    \"baseAncestorOfHead\": true,\n    \"prPaths\": [\n      \"AGENTS.md\",\n      \"README.md\",\n      \"backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java\",\n      \"backend/src/test/java/com/xk/base/contract/CoreContractTest.java\",\n      \"backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java\",\n      \"docs/architecture-assessment.md\",\n      \"docs/engineering-quality.md\",\n      \"docs/evidence/phase4/archive-manifest.json\",\n      \"docs/evidence/phase4/independent-review.json\",\n      \"docs/evidence/phase4/validation-evidence.tar.gz\",\n      \"docs/usage.md\",\n      \"scripts/package-evidence.py\",\n      \"scripts/run-candidate-gate.py\",\n      \"scripts/test-candidate-runner.py\",\n      \"scripts/test-evidence-package.py\"\n    ],\n    \"pathCount\": 15,\n    \"finalCommitChangesOnly\": [\n      \"README.md\",\n      \"docs/architecture-assessment.md\",\n      \"docs/engineering-quality.md\",\n      \"docs/evidence/phase4/archive-manifest.json\",\n      \"docs/evidence/phase4/independent-review.json\",\n      \"docs/evidence/phase4/validation-evidence.tar.gz\",\n      \"docs/usage.md\"\n    ],\n    \"testedCandidate\": \"8a8d6fb6b1873ed2b5ea205748ec1fb665dff7be\",\n    \"sourceSevenAnd225OtherCandidateInputsUnchangedExcept4Docs\": \"Previously independently verified225 bytes/modes; fresh final Git objects agree exact bound review hashes. Final document tree is not claimed as a new Runner execution.\",\n    \"finalDocumentsArchiveAndReviewBytesBound\": true,\n    \"independentReviewSha256\": \"6702dfbe07ae8cc98d3b7b8c462fc0055dd8dc5eb09a8a581f12e0643c306e3b\",\n    \"archiveSha256\": \"803a0ef05ff0d61d4e93fe6d908c5b0f814cf5c26ed178d9fb09116cfa2c6a74\",\n    \"archiveManifestSha256\": \"e8b5786fa0db6ad7f7d228a97d559b7cc397c0c81c40d0b458626794d136a220\",\n    \"sourceCodePOMWorkflowScope\": \"Only seven reviewed sources plus AGENTS/four final docs/three necessary evidence files across phase; POM/dependencies/runtime version/Workflow unchanged.\"\n  },\n  \"governance\": {\n    \"repositoryPrivate\": true,\n    \"adminPushSquash\": true,\n    \"deleteBranchOnMerge\": false,\n    \"workBranchExistsAtHead\": true,\n    \"workBranchMustBeRetained\": true,\n    \"devProtected\": false,\n    \"devRequiredContexts\": [],\n    \"devRequiredChecks\": [],\n    \"combinedState\": \"pending\",\n    \"statusCount\": 0,\n    \"checkRunCount\": 0,\n    \"actionsRunCount\": 0,\n    \"ciVerdict\": \"NOT_RUN; empty checks/runs are not CI_PASS\",\n    \"integrationUnknown\": \"Unchanged valid V8 governance reused; external integration unknowns remain INTEGRATION_NOT_VERIFIED, not reclassified absent/PASS and no historical403/401 repeat.\",\n    \"authorization\": \"Current specific Phase4/V8 authorization permits ordinary safe branch persistence and qualified expected-head DEV PR/Squash. No additional generic authorization requested.\"\n  },\n  \"retainedGates\": {\n    \"functionalBuildSourceIntegrityCompatibilityToolQualityReproducibility\": \"PASS only within independent-review bounded scopes\",\n    \"coverage\": \"LINE_BRANCH_MUTATION_NOT_MEASURED\",\n    \"security\": \"BLOCKED_SCAN_PARTIAL_ACTUAL_EXIT3\",\n    \"license\": \"BLOCKED_LICENSE_REVIEW_PENDING\",\n    \"formalDictionaryFullSchema\": \"CONTRACT_PENDING\",\n    \"upmsAndProductReleaseHolds\": \"RETAINED\",\n    \"releaseAuthorization\": \"BLOCKED\",\n    \"phase5\": \"NOT_STARTED\"\n  },\n  \"decision\": \"No independent must-fix remains for fixed head. Root may Squash PR5 only with expectedHead3ba2923b561361a4458b13a086977b658f679746 under existing authorization; any head/base/tree changes require re-evaluation. DEV integration is pending at this receipt and must be independently read back after actual merge.\",\n  \"actions\": {\n    \"repositoryWrites\": false,\n    \"testReruns\": false,\n    \"sourceChanges\": false,\n    \"pushPrMerge\": false,\n    \"settingsChanges\": false,\n    \"ciCd\": false,\n    \"newCashExpenseNtd\": 0\n  }\n}\n```\n\n\nV8 最終實際交付與獨立合併後驗收（承接封存／文件內的final delivery pending）：\n\n```json\n{\n  \"task_id\": \"XK-BASE-OPT-004A-E-V\",\n  \"status\": \"PHASE4_ENGINEERING_DELIVERED_TO_DEV_WITH_RETAINED_RELEASE_HOLDS\",\n  \"pr\": \"https://github.com/xk2022/xk-base/pull/5\",\n  \"mergedAt\": \"2026-12-08T02:29:30Z\",\n  \"baseCommit\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n  \"testedCandidateCommit\": \"8a8d6fb6b1873ed2b5ea205748ec1fb665dff7be\",\n  \"testedCandidateTree\": \"c48e2d0efd2ea4d1666deea7b1073b2c79328f1c\",\n  \"sourceManifestSha256\": \"64cdc34fd0c37a1aaf363ed9d09d1cf1199d3941bbc99c7864920771fae53c56\",\n  \"workBranch\": \"feat/XK-BASE-OPT-004-engineering-quality\",\n  \"workCommit\": \"3ba2923b561361a4458b13a086977b658f679746\",\n  \"devCommit\": \"4edcd65f49825e51481954a74d5d0202f952e8c5\",\n  \"devTree\": \"863fcd3c3c222552d5ce2d6bc96787fce67bd416\",\n  \"approvedPreviewTreeEqualsDev\": true,\n  \"remoteBlobsReadback\": 232,\n  \"artifactBytes\": 31988,\n  \"artifactSha256\": \"84c4b65f59aa176e91ce551721e01dcaf003be7a9c3093c9076aae2f4e6667a1\",\n  \"canonicalFixtureBytes\": 2650,\n  \"canonicalFixtureSha256\": \"c656f8cb1e1db4f3c2fc68398c2971dde51e46daf3be207885f4ac728b5ee947\",\n  \"archiveBytes\": 1386206,\n  \"archiveMembersReadback\": 2822,\n  \"archiveSha256\": \"803a0ef05ff0d61d4e93fe6d908c5b0f814cf5c26ed178d9fb09116cfa2c6a74\",\n  \"independentAcceptanceSha256\": \"6702dfbe07ae8cc98d3b7b8c462fc0055dd8dc5eb09a8a581f12e0643c306e3b\",\n  \"independentPostmergeSha256\": \"44b4b4815fa7e77db83f10e3333773f1ed246498de62989ebd94b4d945446309\",\n  \"qualityMetrics\": {\n    \"BASE\": {\n      \"tests\": 108,\n      \"original106Preserved\": true,\n      \"newCookieCases\": 2,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    \"core\": {\n      \"original22IdsPreserved\": true,\n      \"newGuardAssertionsWithinOriginalMethods\": 4,\n      \"productionUnchanged\": true\n    },\n    \"jarConsumer\": 4,\n    \"latestAdmRuntime\": 11,\n    \"upmsTests\": 165,\n    \"upmsLiveUnique\": 5,\n    \"upmsLiveExecutions\": 15,\n    \"dictionaryExtra\": {\n      \"positive\": 1,\n      \"negative\": 10\n    },\n    \"mvcAopErrorWireCases\": 12,\n    \"standardStages\": 30,\n    \"newRunnerRegressionsUnique\": 10,\n    \"newPackagingRegressionsUnique\": 10,\n    \"bothPythonModesPass\": true,\n    \"coreLineCoverage\": \"NOT_MEASURED\",\n    \"coreBranchCoverage\": \"NOT_MEASURED\",\n    \"overallLineCoverage\": \"NOT_MEASURED\",\n    \"mutationScore\": \"NOT_MEASURED\",\n    \"recommendedCoverageTargets\": {\n      \"coreLinePercent\": 95,\n      \"coreBranchPercent\": 90,\n      \"overallLinePercent\": 90,\n      \"measuredOrAchieved\": false\n    }\n  },\n  \"gates\": {\n    \"FUNCTIONAL_GATE\": \"PASS_AT_PINNED_CANDIDATE\",\n    \"CONTRACT_GATE\": \"PASS_LIMITED_SCOPE;Dictionary CONTRACT_PENDING retained\",\n    \"BUILD_GATE\": \"PASS\",\n    \"SOURCE_INTEGRITY_GATE\": \"PASS229+6_AT_TESTED_M2;225nonreport input continuity reviewed at delivery\",\n    \"SOURCE_COMPATIBILITY_GATE\": \"PASS_WITHIN_EXPLICIT_COVERAGE\",\n    \"BINARY_COMPATIBILITY_GATE\": \"PASS_WITHIN_EXPLICIT_COVERAGE\",\n    \"WIRE_COMPATIBILITY_GATE\": \"PASS_WITHIN_EXPLICIT_COVERAGE;MVC/AOPbytes via in-memory fetch not browser/WAF/network transport\",\n    \"TOOL_QUALITY_GATE\": \"PASS_WITHIN_REVIEWED_FAIL_CLOSED_SCOPE\",\n    \"REPRODUCIBLE_BUILD_GATE\": \"PASS_CONTROLLED_SOURCE0644_UMASK022_SDK_DEPS\",\n    \"COVERAGE_METRICS\": \"NOT_MEASURED\",\n    \"SECURITY_GATE\": \"BLOCKED/SCAN_PARTIAL actualphysicalexit3\",\n    \"LICENSE_GATE\": \"BLOCKED/LICENSE_REVIEW_PENDING\",\n    \"ENGINEERING_PERSISTENCE\": \"PASS\",\n    \"DEV_INTEGRATION\": \"PASS\",\n    \"RELEASE_AUTHORIZATION\": \"BLOCKED\"\n  },\n  \"maturity\": {\n    \"score\": 65,\n    \"deltaFromPhase3\": 0,\n    \"originalWeights\": [\n      15,\n      20,\n      15,\n      15,\n      15,\n      10,\n      5,\n      5\n    ],\n    \"scores\": [\n      4,\n      4,\n      3,\n      4,\n      2,\n      1,\n      4,\n      4\n    ],\n    \"releasePermission\": false\n  },\n  \"preservedFailures\": \"Cookie1FAIL;XML wrongaccept;OSError incomplete evidence;independent3findings;packager overwrite/symlink;Consumer01 schema1/165NOT_RUN thenfresh02PASS;environment interruption receipts\",\n  \"unknownExternalIntegrations\": \"INTEGRATION_NOT_VERIFIED, not absent/fullbaselinePASS;valid unchanged V8 records reused\",\n  \"remoteCI\": \"NOT_RUN;Actions total_count0, notCI_PASS\",\n  \"workBranchRetained\": true,\n  \"newCashExpenseNtd\": 0,\n  \"humanEquivalentHoursEstimate\": [\n    12,\n    12.75\n  ],\n  \"estimateNotTimesheet\": true,\n  \"phase5\": \"NOT_STARTED\",\n  \"releaseHolds\": \"SCAN_PARTIAL/LICENSE_REVIEW_PENDING/Dictionary/UPMS/all actual holds remain\",\n  \"sourceAttribution\": \"Tests executed atM2; documentation-only delivery verified then native squash readback, no suite rerun claimed at squashCommit\"\n}\n```\n\n獨立合併後只讀驗收完整回執（SHA256 `44b4b4815fa7e77db83f10e3333773f1ed246498de62989ebd94b4d945446309`）：\n\n```json\n{\n  \"taskId\": \"XK-BASE-OPT-004\",\n  \"reviewer\": \"/root/persistence_audit\",\n  \"reviewedUtc\": \"2026-12-08T02:31:31.621840+00:00\",\n  \"outcome\": \"ENGINEERING_PERSISTENCE_PASS_AND_DEV_INTEGRATION_PASS\",\n  \"mustFixFindings\": [],\n  \"pr\": {\n    \"number\": 5,\n    \"url\": \"https://github.com/xk2022/xk-base/pull/5\",\n    \"state\": \"closed\",\n    \"merged\": true,\n    \"mergedAt\": \"2026-12-08T02:29:30Z\",\n    \"mergeMethod\": \"Squash evidenced by unique prior-DEV parent and matching final tree\",\n    \"mergeCommitSha\": \"4edcd65f49825e51481954a74d5d0202f952e8c5\"\n  },\n  \"actualDev\": {\n    \"commit\": \"4edcd65f49825e51481954a74d5d0202f952e8c5\",\n    \"tree\": \"863fcd3c3c222552d5ce2d6bc96787fce67bd416\",\n    \"uniqueParent\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n    \"matchesPinnedPremergePreviewAndDeliveryTree\": true,\n    \"remoteBlobCount\": 232,\n    \"allPathModeObjectIdSizeRowsEqualPremerge\": true\n  },\n  \"workBranch\": {\n    \"name\": \"feat/XK-BASE-OPT-004-engineering-quality\",\n    \"retained\": true,\n    \"commit\": \"3ba2923b561361a4458b13a086977b658f679746\",\n    \"deleteBranchOnMerge\": false\n  },\n  \"evidenceReadback\": {\n    \"freshIndependentGitHubGetReceipt\": \"independent-postmerge-get-readback.json\",\n    \"freshIndependentGitHubGetReceiptSha256\": \"2379689a7687fe6c0358bd6ffbc65774536905f6c170990fdf60055f1e97a233\",\n    \"gitFetchedOriginDevMatchesAPI\": true,\n    \"gitFetchedWorkBranchMatchesAPI\": true,\n    \"workingTreeClean\": true,\n    \"headContentEqualsOriginDev\": true,\n    \"archiveBytes\": 1386206,\n    \"archiveSha256\": \"803a0ef05ff0d61d4e93fe6d908c5b0f814cf5c26ed178d9fb09116cfa2c6a74\",\n    \"archiveManifestSha256\": \"e8b5786fa0db6ad7f7d228a97d559b7cc397c0c81c40d0b458626794d136a220\",\n    \"archiveRegularMembersIndependentlyReadAndRehashedFromOriginDev\": 2822,\n    \"independentReviewSha256\": \"6702dfbe07ae8cc98d3b7b8c462fc0055dd8dc5eb09a8a581f12e0643c306e3b\",\n    \"fourFinalDocumentsAGENTSSevenReviewedSourcesMatchBoundSha256\": true,\n    \"rootGitFetchReceipt\": {\n      \"path\": \"git-fetch-and-evidence-readback.json\",\n      \"sha256\": \"55fefad778272e98854ce546d28dfb8dc2a801bf142f6b62bba38e7c81920530\"\n    },\n    \"classification\": \"Actual remote GET and git-fetch immutable-object/contents/tar readback only; no test or build rerun.\"\n  },\n  \"gates\": {\n    \"ENGINEERING_PERSISTENCE\": \"PASS_ACTUAL_FINAL_BRANCH_PUSH_AND_REMOTE_READBACK\",\n    \"DEV_INTEGRATION\": \"PASS_ACTUAL_PR5_SQUASH_MERGE_AND_INDEPENDENT_DEV_READBACK\",\n    \"FUNCTIONAL_BUILD_SOURCE_INTEGRITY_COMPATIBILITY_TOOLS_REPRO\": \"PASS only within exact tested M2 and final independent-review scope; final documentation or squash commits do not imply new Runner execution.\",\n    \"COVERAGE_METRICS\": \"LINE_BRANCH_MUTATION_NOT_MEASURED\",\n    \"SECURITY\": \"BLOCKED_SCAN_PARTIAL_ACTUAL_EXIT3\",\n    \"LICENSE\": \"BLOCKED_LICENSE_REVIEW_PENDING\",\n    \"FORMAL_DICTIONARY_FULL_SCHEMA\": \"CONTRACT_PENDING\",\n    \"UPMS_PRODUCT_RELEASE_HOLDS\": \"RETAINED\",\n    \"RELEASE_AUTHORIZATION\": \"BLOCKED_NOT_GRANTED\",\n    \"REMOTE_CI\": \"NOT_RUN; actual Actions total_count0 is not CI_PASS\",\n    \"PHASE5\": \"NOT_STARTED\"\n  },\n  \"maturity\": {\n    \"originalModelScore\": 65,\n    \"delta\": 0,\n    \"weights\": [\n      15,\n      20,\n      15,\n      15,\n      15,\n      10,\n      5,\n      5\n    ],\n    \"vector\": [\n      4,\n      4,\n      3,\n      4,\n      2,\n      1,\n      4,\n      4\n    ],\n    \"limits\": \"No credit solely for counts/modes/subcommands/assertions, unmeasured percentages or this DEV merge; not release authorization.\"\n  },\n  \"governance\": {\n    \"currentV8AuthorizationApplied\": true,\n    \"unknownExternalIntegrations\": \"INTEGRATION_NOT_VERIFIED remains; valid unchanged prior evidence reused, no unknowns invented absent/PASS and no historical403/401 repeated.\",\n    \"protectedSharedBranchDirectPush\": false,\n    \"forcePush\": false,\n    \"settingsChanges\": false,\n    \"workflowChanges\": false,\n    \"workBranchDeletion\": false,\n    \"remoteCiCdTriggered\": false,\n    \"packagePublicationDeploymentProcurement\": false,\n    \"phaseBoundary\": \"Stop after Phase4 actual delivery. No Phase5 work, hold removal or release authority inferred.\"\n  },\n  \"persistencePlan\": \"Parent will attach this complete immutable receipt and its hash plus final actual Gate/Git readback to PR5 body and read it back. That subsequent PR-body persistence is not claimed complete in this receipt; no new repository commit is needed.\",\n  \"actions\": {\n    \"repositoryWrites\": false,\n    \"sourceChanges\": false,\n    \"suiteReruns\": false,\n    \"pushPrMerge\": false,\n    \"settingsOrExternalMessages\": false,\n    \"newCashExpenseNtd\": 0\n  }\n}\n```\n\nGit fetch與必要原始證據讀回（非測試重跑）：\n\n```json\n{\n  \"status\": \"PASS\",\n  \"devCommit\": \"4edcd65f49825e51481954a74d5d0202f952e8c5\",\n  \"devTree\": \"863fcd3c3c222552d5ce2d6bc96787fce67bd416\",\n  \"workBranchCommit\": \"3ba2923b561361a4458b13a086977b658f679746\",\n  \"workingTreeClean\": true,\n  \"devTreeEqualsDeliveryTree\": true,\n  \"archiveBytes\": 1386206,\n  \"archiveSha256\": \"803a0ef05ff0d61d4e93fe6d908c5b0f814cf5c26ed178d9fb09116cfa2c6a74\",\n  \"archiveMembersReadBackAndRehashed\": 2822,\n  \"independentReviewSha256\": \"6702dfbe07ae8cc98d3b7b8c462fc0055dd8dc5eb09a8a581f12e0643c306e3b\",\n  \"classification\": \"Git fetch/read immutable remote tracking object contents and tar member integrity; not a test suite rerun\"\n}\n```\n",
+      "base": "b011f0f7217e8c28b3de62b376befa04c839f4f6",
+      "base_ref": "dev",
+      "head": "3ba2923b561361a4458b13a086977b658f679746",
+      "head_ref": "feat/XK-BASE-OPT-004-engineering-quality",
+      "merged_at": "2026-12-08T02:29:30Z",
+      "merge": "4edcd65f49825e51481954a74d5d0202f952e8c5",
+      "state": "closed"
+    },
+    {
+      "number": 4,
+      "url": "https://github.com/xk2022/xk-base/pull/4",
+      "title": "fix(base): repair request error contracts and deterministic fixtures",
+      "body": "**Phase3已完成本輪工程交付：PR #4於2026-12-08T00:19:55Z Squash Merge至dev，ENGINEERING_PERSISTENCE／DEV_INTEGRATION PASS。** dev [`b011f0f7217e8c28b3de62b376befa04c839f4f6`](https://github.com/xk2022/xk-base/commit/b011f0f7217e8c28b3de62b376befa04c839f4f6)，Tree `87dfe90537b36f78c716168c58d16ef33b964246`，與核定preview／工作分支Tree一致。技術Gate仍限已列來源及覆蓋；SCAN_PARTIAL、LICENSE_REVIEW_PENDING、正式Dictionary CONTRACT_PENDING及全部發布hold保留。以下PR建立前／premerge pending屬歷史時點，最終實際讀回見文末。\n\n修正已重現的請求驗證錯誤：缺必填 query/header 原回500，現在回400/E0400及安全欄位Map；MVC／AOP輸入驗證保留明細，return-value違規維持500/E0500。既有public helper簽章、Core bytecode、POM、版本、座標及Workflow不變。分頁與Dictionary DTO不需要production修改，未新增正式Dictionary Provider。\n\nFixture專用mapper改為確定性Map排序／LF；比較工具明確fail-closed並防止output hardlink覆寫input，新增20項正反向工具回歸並接入既有Runner。公司0040明文、建議與未定政策有40項責任矩陣，沒有升格測試profile為公司Schema。\n\n驗證與獨立覆核：\n\n- 本輪REPRODUCED標準Wrapper clean verify／Spotless：BASE106（原96完整保留＋10）、JAR Consumer4，均0fail/error/skip。\n- 最新ADM11 runtime／9fixtures、UPMS165／9suites、strict／3component／fresh PG17／15次live皆PASS；UPMS nested及三份live CodeSource確認實際引用本輪新JAR。\n- 額外Dictionary parser 1正向＋10負向、12真MVC／AOP wire回應經最新ADM client皆PASS；與原11情境分開記錄。\n- Candidate Runner26stages、來源222＋reference6、Source Integrity59正反向normal／-O、Architecture Boundary／Pure Core及Comparator20 normal／-O皆PASS。原失敗與有效重測保留。\n- 同Consumer source fresh compile、old compiled classes換新JAR，以及17 public API投影皆PASS，僅限明列9Core／6Web覆蓋。\n- 兩隔離標準建置完整JAR31,920B SHA256 `99d2f9654353c36f50c2200af4d8ed7fe29affcf80321334d0b4f3d6a92e74c0` 相同；2650B canonical fixture SHA256 `c656f8cb1e1db4f3c2fc68398c2971dde51e46daf3be207885f4ac728b5ee947` 相同。固定0644／umask022及SDK／dependencies，不宣稱跨平台保證。\n- OSV87零命中，原87及補充96 SBOM schema零錯誤；實體88JAR／9vendor／533entries仍exit3／SCAN_PARTIAL。未變binary23工具回歸為REVIEWED，不是本輪重跑。\n- 非實作者獨立code review、Manifest／原96／raw commands／source-binary／Consumer／安全／最終封存覆核，見`docs/evidence/phase3/independent-review.json`；必要1169份原始證據封存SHA256 `baced22a739b145f2dc08d4e9e0b39e27aa18ad402a8ce8edede2adf9e435618`，751664B，逐項hash讀回。\n\n來源與V8交付：\n\n- 公司main `e0c6c6fadedf897463291f8dc8cf82a515de15e1`，0040 v1.1／0046 v1.8 INFRA-002 V8／0068 v1.1。\n- Base dev `7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02`／Tree `b1706bfd19b2ba287573903fc3e05f93e9c69ad1`。\n- 正式受驗M2 `d2fcc83938590ca5ccd1331952781a8dbee4c1c8`／Tree `659fbb61445ab4142b0290603f3f06e83e4e86d1`；Manifest SHA256 `8069263c14ca877a2cd47258a0301bf31aea600fb0e298d4652123d78d892517`。\n- M1 `494e3058e1429686e3abe7198df767f9e4eac340`、M2均已安全Push工作分支並讀回。最後文件Head是M2的僅文件／證據後續，受驗執行inputs未變；不冒稱曾對最終文件Tree重新跑Runner。\n- 最終Head、候選Merge Tree、獨立整合覆核與dev讀回由下方實際交付紀錄補入；未預支未來SHA。\n\n保留 `SCAN_PARTIAL`、`LICENSE_REVIEW_PENDING`、正式Dictionary `CONTRACT_PENDING`、UPMS既有SCRAM弱點及所有實際發布hold。FUNCTIONAL／CONTRACT限定範圍／BUILD／SOURCE_INTEGRITY／SOURCE-BINARY／WIRE／REPRODUCIBLE各自判定；SECURITY／LICENSE／RELEASE_AUTHORIZATION仍BLOCKED，不以部分PASS宣稱發布完成。\n\n原始模型成熟度65/100（向量4/4/3/4/2/1/4/4），納入已發生PR #3／M1／M2工程保存效益；分數不是發布授權。沿用有效private／權限／release-only Workflow與V8保存證據；未知外部整合仍INTEGRATION_NOT_VERIFIED，沒有將403或未知當不存在，也沒有虛報全基線PASS。\n\n本輪不觸發遠端CI/CD、不晉升release/dev、不發布套件、不部署／採購／改Settings／改其他Repository。Actions0僅表示沒有remote CI run，不是CI_PASS。新增現金NT$0，人類等效14.5–16.75h估算在17h控制內；Phase4 NOT_STARTED。工作分支保留，回復採新revert PR至Base，無Force Push／直接Push dev／刪分支。\n\nV8 實際交付紀錄（PR建立前）：\n\n- 最終工作分支Head [`8c10169c347c3fd81fc5b8f4e62f8607a31b16d9`](https://github.com/xk2022/xk-base/commit/8c10169c347c3fd81fc5b8f4e62f8607a31b16d9)，Tree `87dfe90537b36f78c716168c58d16ef33b964246`，parent為M2；普通Push已成功。\n- GitHub ref／commit／完整225 blobs的path/mode/Gitblob/size逐項讀回一致；ENGINEERING_PERSISTENCE **PASS**（包含最終文件及必要證據）。工作分支保留。\n- 最終獨立覆核SHA256 `cbe40db718b28d32026756db2a44c15c010492337bfd8681f587ed82ae84a3ae`；無剩餘must-fix。218個其他既有輸入與M2 bytes／mode相同，4份報告更新＋3份證據新增，沒有新執行碼變動。\n- 固定Base仍7af9b73…；local merge-tree為`87dfe90537b36f78c716168c58d16ef33b964246`。GitHub實際preview與獨立premerge覆核完成後才Squash；DEV_INTEGRATION此時PENDING，未宣稱已合併。\n- Push後Actions total_count=0；未修改Settings／Workflow，未知外部基線保持INTEGRATION_NOT_VERIFIED，無新增具體事件阻擋。\n\n\n獨立整合覆核（合併前，已完成）：\n\nReceipt SHA256 `8b7a05583c20986ee4ea8983205508199285fc18926eb1aae9ffb477c1b6dd63`。下列為實際獨立只讀驗收紀錄，未宣稱已合併或CI_PASS。\n\n```json\n{\n  \"task_id\": \"XK-BASE-OPT-003V-premerge\",\n  \"reviewer\": \"/root/persistence_audit\",\n  \"reviewedUtc\": \"2026-12-08T00:15:59.453274+00:00\",\n  \"outcome\": \"READY_FOR_EXACT_HEAD_SQUASH_TO_DEV\",\n  \"remainingMustFix\": [],\n  \"pr\": {\n    \"number\": 4,\n    \"url\": \"https://github.com/xk2022/xk-base/pull/4\",\n    \"state\": \"open\",\n    \"draft\": false,\n    \"merged\": false,\n    \"mergeable\": true,\n    \"mergeableState\": \"clean\"\n  },\n  \"pins\": {\n    \"baseCommit\": \"7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02\",\n    \"headCommit\": \"8c10169c347c3fd81fc5b8f4e62f8607a31b16d9\",\n    \"headTree\": \"87dfe90537b36f78c716168c58d16ef33b964246\",\n    \"actualGitHubPreviewCommit\": \"54b554232697e12a1dd9bf6ecdc647feb69be808\",\n    \"actualGitHubPreviewParents\": [\n      \"7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02\",\n      \"8c10169c347c3fd81fc5b8f4e62f8607a31b16d9\"\n    ],\n    \"actualGitHubPreviewTree\": \"87dfe90537b36f78c716168c58d16ef33b964246\",\n    \"testedCandidateCommit\": \"d2fcc83938590ca5ccd1331952781a8dbee4c1c8\",\n    \"testedCandidateTree\": \"659fbb61445ab4142b0290603f3f06e83e4e86d1\",\n    \"expectedPostSquashTree\": \"87dfe90537b36f78c716168c58d16ef33b964246\"\n  },\n  \"independentRemoteGets\": {\n    \"source\": \"independent-premerge-readback.json\",\n    \"sha256\": \"d1d927dbf81de5dda465e64b7901777c1a9cd979ef2d300fc48ebc58fce54f12\",\n    \"items\": [\n      \"PR4\",\n      \"devref\",\n      \"workbranchref\",\n      \"PR15files\",\n      \"repoidentity/private/permissions/squash/branchretention\",\n      \"Actionsruns\",\n      \"combinedstatus\",\n      \"checkruns\",\n      \"previewCommit\",\n      \"HeadCommit\",\n      \"actual225filetree\",\n      \"devbranch/currentrequiredcontexts\"\n    ]\n  },\n  \"verification\": {\n    \"samePrivateRepository\": true,\n    \"adminPushSquashPermissionsPresent\": true,\n    \"workBranchExistsAndAutoDeleteFalse\": true,\n    \"remote225PathsModeBlobSizeEqualLocalContentAddressedTree\": true,\n    \"baseAncestorHead\": true,\n    \"actualPreviewParentsAndTreeExact\": true,\n    \"pr15PathsAndBlobsAllowlisted\": true,\n    \"localWorktreeClean\": true,\n    \"finalDeltaFromTestedCandidateExactly7DocsEvidence\": true,\n    \"sixReviewedExecutionFilesM2HeadEqual\": true,\n    \"boundFinalReviewAndAllReportArchiveHashesEqualCommittedHead\": true,\n    \"fullSuiteRerunRequiredForDocumentationOnlyDelta\": false\n  },\n  \"changedPaths\": [\n    \"AGENTS.md\",\n    \"README.md\",\n    \"backend/src/main/java/com/xk/base/web/GlobalApiExceptionHandler.java\",\n    \"backend/src/test/java/com/xk/base/contract/ContractFixtureTest.java\",\n    \"backend/src/test/java/com/xk/base/web/ErrorContractRegressionTest.java\",\n    \"docs/architecture-assessment.md\",\n    \"docs/contract-matrix.md\",\n    \"docs/evidence/phase3/archive-manifest.json\",\n    \"docs/evidence/phase3/independent-review.json\",\n    \"docs/evidence/phase3/milestone-validation.json\",\n    \"docs/evidence/phase3/validation-evidence.tar.gz\",\n    \"docs/usage.md\",\n    \"scripts/compare-contract-fixtures.py\",\n    \"scripts/run-candidate-gate.py\",\n    \"scripts/test-contract-fixtures.py\"\n  ],\n  \"finalDocOnlyPaths\": [\n    \"README.md\",\n    \"docs/architecture-assessment.md\",\n    \"docs/contract-matrix.md\",\n    \"docs/evidence/phase3/archive-manifest.json\",\n    \"docs/evidence/phase3/independent-review.json\",\n    \"docs/evidence/phase3/validation-evidence.tar.gz\",\n    \"docs/usage.md\"\n  ],\n  \"checks\": {\n    \"devProtected\": false,\n    \"requiredContexts\": [],\n    \"requiredChecks\": [],\n    \"combinedStatus\": \"pending\",\n    \"combinedStatusTotal\": 0,\n    \"checkRunTotal\": 0,\n    \"actionsTotal\": 0,\n    \"interpretation\": \"No applicable required context is pending/failed because none configured; empty statuses/checkruns andActions0 are NOT CI_PASS. RemoteCI/CD NOT_RUN.\"\n  },\n  \"governance\": {\n    \"authorization\": \"Current explicit management Phase3 instruction plusconfirmedINFRA002V8 /DOC0046v1.8 /DOC0068v1.1 atcompanye0c6c6f\",\n    \"noRepeatedGeneralPermissionNeeded\": true,\n    \"unknownExternalIntegrations\": \"INTEGRATION_NOT_VERIFIED retained; no old403/fullinventory reprobe orabsence attestation\",\n    \"scope\": \"Squash PR4 into dev only at theseexactpins; no directpush,force,historyrewrite,branchdelete,CI/CD,release/dev,publish,deploy,Settings orcashspend.\"\n  },\n  \"boundedEvidenceStillApplies\": {\n    \"formalReviewSha256\": \"cbe40db718b28d32026756db2a44c15c010492337bfd8681f587ed82ae84a3ae\",\n    \"artifactSha256\": \"99d2f9654353c36f50c2200af4d8ed7fe29affcf80321334d0b4f3d6a92e74c0\",\n    \"archiveSha256\": \"baced22a739b145f2dc08d4e9e0b39e27aa18ad402a8ce8edede2adf9e435618\",\n    \"sourceBinaryScope\": \"Known9Core/6Web oldcompiledswap/samesourcefreshcompile; not arbitraryreflection/allConsumers.\",\n    \"secretsSafety\": \"Reviewed15pathdiff and bound1169entryarchive remain same; no secretvalue ornewunreviewedartifact introduced.\",\n    \"preservedHolds\": [\n      \"SCAN_PARTIAL\",\n      \"LICENSE_REVIEW_PENDING\",\n      \"Dictionary CONTRACT_PENDING/SchemaPending\",\n      \"UPMS BLOCKED_SECURITY\",\n      \"all actual release holds\"\n    ],\n    \"maturity\": 65,\n    \"scoreNotMergeOrReleaseAuthorization\": true\n  },\n  \"executorConditions\": [\n    \"Use Squash only with exactexpectedHead8c10169c347c3fd81fc5b8f4e62f8607a31b16d9\",\n    \"If Base/Head/actualpreviewTree/checks/permissions orscope changes, stop and revalidate affectedfacts beforemerge\",\n    \"Retainworkbranch andsharedhistory\",\n    \"Afteractualmerge re-readPR/dev/branch/Actions; requireactualdevTree87dfe90537b36f78c716168c58d16ef33b964246 andrecordactualSquashSHA/parents/URLs\",\n    \"No mergeresultorCI_PASS is preclaimed bythisreview\"\n  ],\n  \"actions\": {\n    \"repositoryWrites\": false,\n    \"testReruns\": false,\n    \"mergePushPrEdit\": false,\n    \"settingsChanges\": false,\n    \"fullExternalInventoryOrHistorical403Rechecks\": false,\n    \"newCashExpenseNtd\": 0\n  }\n}\n```\n\n\nV8 最終實際交付與合併後驗收（本節承接文件／archive packaging時的pending）：\n\n```json\n{\n  \"task_id\": \"XK-BASE-OPT-003\",\n  \"status\": \"PHASE3_ENGINEERING_DELIVERED_TO_DEV_WITH_RETAINED_RELEASE_HOLDS\",\n  \"pr\": \"https://github.com/xk2022/xk-base/pull/4\",\n  \"workBranch\": \"feat/XK-BASE-OPT-003-contract-compatibility\",\n  \"workCommit\": \"8c10169c347c3fd81fc5b8f4e62f8607a31b16d9\",\n  \"testedCandidateCommit\": \"d2fcc83938590ca5ccd1331952781a8dbee4c1c8\",\n  \"testedCandidateTree\": \"659fbb61445ab4142b0290603f3f06e83e4e86d1\",\n  \"devCommit\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n  \"devTree\": \"87dfe90537b36f78c716168c58d16ef33b964246\",\n  \"mergedAt\": \"2026-12-08T00:19:55Z\",\n  \"approvedPreviewTreeMatchesDev\": true,\n  \"remoteBlobsReadback\": 225,\n  \"necessaryArchiveMemberReadback\": 1169,\n  \"archiveSha256\": \"baced22a739b145f2dc08d4e9e0b39e27aa18ad402a8ce8edede2adf9e435618\",\n  \"artifactSha256\": \"99d2f9654353c36f50c2200af4d8ed7fe29affcf80321334d0b4f3d6a92e74c0\",\n  \"independentPostmergeReceiptSha256\": \"71cc48431fd566cc854e64fdf8bbadd340a047c1ac804dee72df0388d4d7dc84\",\n  \"gates\": {\n    \"FUNCTIONAL_GATE\": \"PASS\",\n    \"CONTRACT_GATE\": \"PASS_LIMITED_SCOPE; formal Dictionary CONTRACT_PENDING\",\n    \"SOURCE_COMPATIBILITY_GATE\": \"PASS_WITHIN_EXPLICIT_COVERAGE\",\n    \"BINARY_COMPATIBILITY_GATE\": \"PASS_WITHIN_EXPLICIT_COVERAGE\",\n    \"WIRE_COMPATIBILITY_GATE\": \"PASS_LIMITED_SCOPE; MVC/AOP bytes via ADM in-memory fetch, not browser/WAF transport\",\n    \"CANONICAL_FIXTURES_GATE\": \"PASS_REPOSITORY_TEST_PROFILE; not company Schema/RFC8785\",\n    \"BUILD_GATE\": \"PASS\",\n    \"SOURCE_INTEGRITY_GATE\": \"PASS_AT_TESTED_CANDIDATE; delivery/runtime byte continuity reviewed\",\n    \"REPRODUCIBLE_BUILD_GATE\": \"PASS_CONTROLLED_ENVIRONMENT\",\n    \"SECURITY_GATE\": \"BLOCKED/SCAN_PARTIAL\",\n    \"LICENSE_GATE\": \"BLOCKED/LICENSE_REVIEW_PENDING\",\n    \"ENGINEERING_PERSISTENCE\": \"PASS\",\n    \"DEV_INTEGRATION\": \"PASS\",\n    \"RELEASE_AUTHORIZATION\": \"BLOCKED\"\n  },\n  \"maturityScore\": 65,\n  \"maturityScale\": \"Original Phase1 weights and 0-5 anchors; not release permission\",\n  \"remoteCI\": \"NOT_RUN; Actions total_count0, not CI_PASS\",\n  \"unknownIntegrations\": \"INTEGRATION_NOT_VERIFIED; not assumed absent or full baseline PASS\",\n  \"allExistingReleaseHoldsRetained\": true,\n  \"workBranchRetained\": true,\n  \"newCashExpenseNtd\": 0,\n  \"humanEquivalentEstimateHours\": [\n    14.5,\n    16.75\n  ],\n  \"phase4\": \"NOT_STARTED\",\n  \"classification\": \"Technical acceptance on pinned d2fcc candidate; document-only delivery then actual native GitHub squash with identical approved tree. No test rerun claimed at squash commit.\"\n}\n```\n\n獨立合併後只讀驗收（receipt SHA256 `71cc48431fd566cc854e64fdf8bbadd340a047c1ac804dee72df0388d4d7dc84`；保留各Gate及未知項限制）：\n\n```json\n{\n  \"task_id\": \"XK-BASE-OPT-003V-postmerge\",\n  \"reviewer\": \"/root/persistence_audit\",\n  \"reviewedUtc\": \"2026-12-08T00:22:59.134971+00:00\",\n  \"outcome\": \"POSTMERGE_READBACK_PASS\",\n  \"remainingMustFix\": [],\n  \"actualResult\": {\n    \"pr\": 4,\n    \"prUrl\": \"https://github.com/xk2022/xk-base/pull/4\",\n    \"state\": \"closed\",\n    \"merged\": true,\n    \"mergedAt\": \"2026-12-08T00:19:55Z\",\n    \"squashCommit\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n    \"squashCommitUrl\": \"https://github.com/xk2022/xk-base/commit/b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n    \"devCommit\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n    \"devTree\": \"87dfe90537b36f78c716168c58d16ef33b964246\",\n    \"uniqueParent\": \"7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02\",\n    \"retainedWorkBranch\": \"feat/XK-BASE-OPT-003-contract-compatibility\",\n    \"retainedWorkBranchHead\": \"8c10169c347c3fd81fc5b8f4e62f8607a31b16d9\",\n    \"branchUrl\": \"https://github.com/xk2022/xk-base/tree/feat/XK-BASE-OPT-003-contract-compatibility\"\n  },\n  \"independentVerification\": {\n    \"newReadonlyGitHubGets\": [\n      \"PR4\",\n      \"devref\",\n      \"workbranchref\",\n      \"actualSquashCommit\",\n      \"actual225blobtree\",\n      \"Actionsruns\"\n    ],\n    \"readbackReceipt\": {\n      \"path\": \"/tmp/xk-phase3/delivery/independent-postmerge-readback.json\",\n      \"sha256\": \"0280a92e15f8b8e2a0368b49340b4698dc82d9b8c41d44f62c8f68f650b398cd\"\n    },\n    \"premergeReviewSha256\": \"8b7a05583c20986ee4ea8983205508199285fc18926eb1aae9ffb477c1b6dd63\",\n    \"actualTreeEqualsIndependentlyReviewedPreviewTree\": true,\n    \"all225PathModeBlobSizeRowsEqualPremerge\": true,\n    \"actualSourceDeltaFromTestedCandidateOnlyReviewed7DocEvidencePaths\": true,\n    \"fetchedOriginRefsEqualFreshGitHubRefs\": true,\n    \"localHeadTreeEqualsDevTreeAndWorktreeClean\": true,\n    \"persistedReportDocumentHashesEqualFormalReviewBindings\": true\n  },\n  \"persistedNecessaryEvidence\": {\n    \"archive\": {\n      \"path\": \"docs/evidence/phase3/validation-evidence.tar.gz\",\n      \"bytes\": 751664,\n      \"sha256\": \"baced22a739b145f2dc08d4e9e0b39e27aa18ad402a8ce8edede2adf9e435618\",\n      \"url\": \"https://github.com/xk2022/xk-base/blob/b011f0f7217e8c28b3de62b376befa04c839f4f6/docs/evidence/phase3/validation-evidence.tar.gz\"\n    },\n    \"outerManifest\": {\n      \"path\": \"docs/evidence/phase3/archive-manifest.json\",\n      \"sha256\": \"884903257e46bd8239590c79bad2119cedd201e2ae909e640d45d8a9624871ea\",\n      \"entries\": 1169\n    },\n    \"independentReview\": {\n      \"path\": \"docs/evidence/phase3/independent-review.json\",\n      \"sha256\": \"cbe40db718b28d32026756db2a44c15c010492337bfd8681f587ed82ae84a3ae\"\n    },\n    \"readMethod\": \"Fresh GitHub devref/commit/tree identifies fetched origin/dev; gitshow origin/dev reads actual persistedbytes. WholearchiveSHA identical to prior independent1169/1169entry safety/readback result; that unchanged entryreview remainsREVIEWED,not a functional test rerun.\",\n    \"rootFreshGitFetchEntryReceipt\": {\n      \"path\": \"/tmp/xk-phase3/delivery/git-fetch-and-evidence-readback.json\",\n      \"sha256\": \"fb40399e073f9d0c7b67f4005bc8748347c878760116afd8d1c1b5f64f357661\",\n      \"classification\": \"REVIEWED root freshgitfetch and1169-entry readback; independently repeated only whole persistedarchive/manifest/review hashes,not functional suites\"\n    }\n  },\n  \"gates\": {\n    \"ENGINEERING_PERSISTENCE\": \"PASS: Phase3source/finaldocuments/requiredarchive andindependentreview nowactuallysavedandreadback atworkbranch anddev\",\n    \"DEV_INTEGRATION\": \"PASS: actualPR4Squash atfixedreviewedHead andexactexpectedTree\",\n    \"technicalGates\": \"Prior9 bounded technicalPASS results remain applicable atfixedM2d2fcc/659f plusdocumentation-onlydelivery; no testsrerun atfinaldocument/squashSHA falselyclaimed\",\n    \"SECURITY_GATE\": \"BLOCKED_SCAN_PARTIAL\",\n    \"LICENSE_GATE\": \"BLOCKED_LICENSE_REVIEW_PENDING\",\n    \"formalDictionarySchema\": \"CONTRACT_PENDING/SchemaPending; noformalProvider\",\n    \"UPMS\": \"ExistingBLOCKED_SECURITY remains\",\n    \"RELEASE_AUTHORIZATION\": \"BLOCKED_NOT_AUTHORIZED\",\n    \"remoteCI\": \"NOT_RUN; Actions0 doesnotmeanCI_PASS\",\n    \"actionsRuns\": 0,\n    \"maturity\": 65,\n    \"scoreDoesNotAuthorizeRelease\": true\n  },\n  \"snapshotInterpretation\": \"Archive/finalreview were fixedbeforemerge andtruthfully markDEV/finaldeliveryreadback pending atthat time. Thisactualpostmergereceipt andGitHubPRacceptancerecord update those2statesonly; originalarchive/historyremainunchanged.\",\n  \"scopeLimits\": [\n    \"No directpushdev/main/release,ForcePush,sharedhistoryrewrite orworkbranchdeletion\",\n    \"NoCI/CD,release/devpromotion,packagepublication,deployment,procurement,Settingschange ornewcashspend\",\n    \"Unknownexternalintegrations remainINTEGRATION_NOT_VERIFIED; noold403/fullinventoryrecheck\",\n    \"NoformalDictionary/completeSchema/allproductadoption/ultimateSecurityorLicenseclearance\",\n    \"Phase4 NOT_STARTED; stopafterPhase3delivery\"\n  ],\n  \"nextPersistenceStep\": \"Root records thiscomplete actualreceipt plus its externalSHA inPR4body andreadsbackexactbody. No newGitcommit orselfreferentialhashcycle required.\",\n  \"actions\": {\n    \"repositoryWrites\": false,\n    \"testReruns\": false,\n    \"pushPrMergeOrExternalMessages\": false,\n    \"settingsChanges\": false,\n    \"newCashExpenseNtd\": 0\n  }\n}\n```\n\nGit fetch及必要原始證據實際讀回（不代表重新執行測試）：\n\n```json\n{\n  \"status\": \"PASS\",\n  \"devCommit\": \"b011f0f7217e8c28b3de62b376befa04c839f4f6\",\n  \"devTree\": \"87dfe90537b36f78c716168c58d16ef33b964246\",\n  \"workingBranchCommit\": \"8c10169c347c3fd81fc5b8f4e62f8607a31b16d9\",\n  \"workingTreeClean\": true,\n  \"devTreeEqualsDeliveryTree\": true,\n  \"archiveSha256\": \"baced22a739b145f2dc08d4e9e0b39e27aa18ad402a8ce8edede2adf9e435618\",\n  \"archiveMembersReadBackAndRehashed\": 1169,\n  \"independentReviewSha256\": \"cbe40db718b28d32026756db2a44c15c010492337bfd8681f587ed82ae84a3ae\",\n  \"mode\": \"Git fetch remote tracking refs then object-content readback; immutable Git object identity agrees with independent GitHub API tree\"\n}\n```\n",
+      "base": "7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02",
+      "base_ref": "dev",
+      "head": "8c10169c347c3fd81fc5b8f4e62f8607a31b16d9",
+      "head_ref": "feat/XK-BASE-OPT-003-contract-compatibility",
+      "merged_at": "2026-12-08T00:19:55Z",
+      "merge": "b011f0f7217e8c28b3de62b376befa04c839f4f6",
+      "state": "closed"
+    },
+    {
+      "number": 3,
+      "url": "https://github.com/xk2022/xk-base/pull/3",
+      "title": "fix(base): 整合工程基線修復與可選 Web 邊界防護",
+      "body": "遠端 dev 仍缺少已完成的 Phase 1～Phase 2 工程成果。本 PR 整合既有格式修復、明確 Commit／Tree／Manifest 的 Candidate Runner、可選 Web 必要型別啟用防護，以及完整架構與驗收證據。維持 Java21／Boot4.2.0 候選、單 Maven Library、既有 API／wire／座標；不啟動 Phase3。\n\n授權來源：本輪管理者明確要求安全 Push、PR／Squash Merge dev；公司 [INFRA-002 V8／XK-DEC-0006](https://github.com/xk2022/xplore-kaleidoscope/blob/e0c6c6fadedf897463291f8dc8cf82a515de15e1/10_decisions/2026-12-08-infra-002-v8.md)、DOC0046 v1.8／DOC0068 v1.1。公司 [PR #42](https://github.com/xk2022/xplore-kaleidoscope/pull/42) 已於 2026-12-07T17:03:42Z 合併生效（Asia/Taipei 2026-12-08T01:03:42+08:00）。\n\n固定來源：\n- Base dev `0b8d7897be21133c377322e121095802c6df3f17`／Tree `6ce27bc448cf7c0b5b0c84454a37f84271241204`。\n- Head `0758bcc7059609cc8731522a317459d99fa46793`／Tree `b1706bfd19b2ba287573903fc3e05f93e9c69ad1`。\n- 本機實際候選 Squash/Merge Tree `b1706bfd19b2ba287573903fc3e05f93e9c69ad1`，Base 是 Head 祖先，無衝突。5個本機工作枝均為此Head祖先或自身，無較新遺漏成果。\n- 已普通 Push 原工作枝 `feat/XK-BASE-OPT-002-boundary-validation`，遠端 ref／Commit Tree／219個檔案 path、mode、blob全部讀回與本機一致。8筆新增原提交及原失敗全部保留，合併後不刪枝。\n\n驗證與證據（區分本輪 REPRODUCED／REVIEWED）：\n- 本輪實際執行 CI event 靜態檢查22/22、執行輸入範圍 git diff --check PASS、候選 Tree 模擬及遠端讀回；沒有遠端 CI。\n- Producer／test／tool／POM 相對受驗候選 `2edb1d007eb0fa9f9c595dc9f1b7d149160453e1`／Tree `c119afa6ae7d8b8a57c66b843479361e8f3dfaf6` 完全未變；文件交付僅更新報告並加3份證據。因此本輪沿用已核證同來源完整標準驗證，標 REVIEWED，沒有冒稱重新執行 Maven／Consumer。\n- 同來源有效結果：標準 Wrapper clean verify／Spotless，BASE96=原89+新增7（原案例逐ID保留）、JAR Consumer4、最新ADM11runtime／9fixtures、UPMS165／9suites，0failure/error/skip；Core／boundary／optional／Runner59正反向normal/-O、Spring9獨立對照及SBOM。\n- 兩次隔離標準建置完整 JAR SHA256 `eb1e2267163a4cf12ddc9b9aa98ce64a0c0c97536bd99bcb47c4ba6229ab047f`，30386bytes；限定同工具鏈／source0644／processumask022，不稱跨Unix-mode保證。UPMS nested與實際live CodeSource都核同此JAR。\n- [Phase1～2整合報告](https://github.com/xk2022/xk-base/blob/0758bcc7059609cc8731522a317459d99fa46793/docs/architecture-assessment.md)、[Phase2獨立驗收](https://github.com/xk2022/xk-base/blob/0758bcc7059609cc8731522a317459d99fa46793/docs/evidence/phase2/independent-review.json)。必要命令／UTC／exit／XML／失敗重測／manifest在同分支3份既有archive內，無新造歷史PASS。\n- Phase2 archive SHA256 `8c34f11446669818af395ea970ed735ec8ecb9594111f3031c504ba34501057f`／1643395bytes／2869 entries。三個archive共4590 entries本輪逐size/hash核對；8 commits／47 unique blobs全版本敏感檢查，4634文字payload強憑證pattern零命中。\n- 整體 git diff --check exit2的10條只屬原始 `docs/baseline-recovery-readme.diff` unified-diff空行context前綴，為保留原證據不改寫；執行碼／README／AGENTS／Workflow範圍檢查乾淨，未將exit2記PASS或降低Spotless標準。\n\n安全／治理分判：\n- Repository private、目前admin/push權限、allow_squash_merge=true、delete_branch_on_merge=false；dev protected=false、required contexts=[]。不借用main／release補償控制，不繞過required checks。\n- 既有Workflow僅非Draft PR到release/dev及release/prod，無Push／schedule／dispatch；本PR目標dev不觸發CI/CD。Push前後Actions runs均0，合併前後再次讀回。未改Workflow或GitHub Settings。\n- 獨立V8治理覆核與敏感保存覆核均支持本次受控操作；舊PC02/03/05/06/07仍 `UNKNOWN／INTEGRATION_NOT_VERIFIED`，不將403/401或未知改成無整合／全基線PASS。V8要求針對具體事件阻擋，本輪未識別相反的實際觸發證據；未知清單本身不重新阻擋已授權保存及符合條件DEV整合。\n- `SCAN_PARTIAL`（實體工具原exit3）、`LICENSE_REVIEW_PENDING`、正式Dictionary `CONTRACT_PENDING`、UPMS既有安全與全部發布hold維持。DEV整合不等於Release、安全或法律核准；成熟度仍58/100。\n- 工作分支工程持久化已讀回完成；舊文件中的 ENGINEERING_PERSISTENCE_BLOCKED 保留原批次歷史，本輪狀態由此PR及合併讀回記錄接續。\n\n合併前再核固定Base／Head、實際PR候選Tree、必要checks及獨立覆核；如來源漂移先停止並重核。依授權 Squash Merge 後，把遠端dev SHA／Tree與核定Tree、唯一Parent及保留工作枝逐項讀回記在本PR。回復採新revert PR，來源為固定Base，不reset／Force Push／刪歷史。\n\n本輪不晉升release/dev、不部署、不發布套件、不採購；新增現金NT$0。Phase3未啟動。\n\n## 合併前獨立驗收（本輪已完成）\n\n- `/root/independent_checks` 逐項核對本機最新完整來源、60份受驗執行／建置／測試／工具輸入、3份既有archive與必要原始結果；技術預審全部成立。另獨立GET實際PR #3、Head與GitHub原生testmerge，Base／Head未漂移、無衝突。技術預審JSON SHA256 `fc0cad73b0514ca6e27bebcfd454017c1c68644d83faa14739c1149a233d98b6`，PR原生讀回JSON SHA256 `e308c219f8db7bce5f3d66f879d70d80808c01d24a0704af893d1af63bc4592e`，原生候選Commit讀回JSON SHA256 `97ec96b89bb07a350bd5c54864191a049b4e3cfa00f9009eabdfd04f1249928f`。\n- `/root/evidence_security` 保存敏感覆核 PASS，actualBlockers=[]；8筆提交／47blob全版本、4590 archive entries、4634文字payload全部核對，無憑證或客戶內容。覆核JSON SHA256 `659874f75fc76ade172a6742c00c0f59e1b9f8593880942c3f5ba337e8b715ff`。\n- `/root/persistence_audit` 獨立核對最新V8與DEV／發布分權，支持保存及符合條件DEV合併；原UNKNOWN維持、沒有將缺完整清單補成PASS。覆核JSON SHA256 `5677e454d200a6efcf056a986b9c0f5804dabedc567cdfea0b1e61ac5fca44c2`。\n- GitHub原生testmerge `5bd80361aa736677fda4b3b2fbc2df9f590510aa` 的Tree精確為 `b1706bfd19b2ba287573903fc3e05f93e9c69ad1`，parents為固定Base `0b8d7897be21133c377322e121095802c6df3f17` 與Head `0758bcc7059609cc8731522a317459d99fa46793`；與獨立index套用完整binarypatch及root merge-tree三方一致。\n- PR目前mergeable=true／state=clean；dev無required contexts。Combined status的pending伴隨statuses=[]／total_count=0，只代表沒有配置status，不是失敗或CI_PASS。PR建立後Actions runs仍0。沒有偽造檢查或繞過保護。\n- 以上是本輪獨立Agent程式／來源／證據覆核，非冒稱同帳號GitHub原生Approve或產品正式發布核准。由本輪管理明確授權及V8 §2.1執行Squash；合併結果另在下方讀回。\n\n\n## V8 工作分支保存與 DEV 整合驗收（已完成）\n\n- **ENGINEERING_PERSISTENCE_PASS／DEV_INTEGRATION_PASS**，限本PR的完整Phase1～2成果；不宣稱Phase1系列正式結案、CI_PASS或Release通過。\n- 實際 Squash Merge 時間 `2026-12-07T17:29:05Z`（Asia/Taipei 2026-12-08T01:29:05+08:00）。[dev Commit](https://github.com/xk2022/xk-base/commit/7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02)：`7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02`。\n- 遠端 dev Tree `b1706bfd19b2ba287573903fc3e05f93e9c69ad1` 與核定候選完全一致；唯一Parent仍為 `0b8d7897be21133c377322e121095802c6df3f17`。本輪GitHub API讀回與另一次Git fetch的Commit／Tree相符。\n- [來源工作分支](https://github.com/xk2022/xk-base/tree/feat/XK-BASE-OPT-002-boundary-validation) 仍為 `0758bcc7059609cc8731522a317459d99fa46793`，Tree同b1706；219個file path／mode／blob在Push後逐項讀回完全相同，原8筆提交與失敗／驗收歷史永久由來源枝保留，沒有刪枝或改寫。\n- `/root/independent_checks` 另行唯讀GET PR／dev／Merge Commit／來源枝／Actions，獨立確認 merged=true、正確唯一parent與Tree、來源枝保留及Actions total_count=0；合併後讀回 **PASS**。此檢查沒有重跑產品suite或聲稱CI成功。最終技術預審JSON SHA256 `a6fd01504da212b17aa08b207507e16d3a5e942d7708685704ec976deb24ebdb`。\n- 本輪新執行項為來源／候選／敏感／靜態event與遠端讀回；96／4／ADM11／UPMS165仍是同來源有效驗證的 **REVIEWED**，不是新執行結果。\n- 合併前後Actions runs讀回皆0；CI/CD **NOT_RUN**。未晉升release/dev或其他release、未部署／發布套件／採購，未改Workflow／GitHub Settings，新增現金 **NT$0**。\n- `SCAN_PARTIAL`、`LICENSE_REVIEW_PENDING`、正式Dictionary `CONTRACT_PENDING`、UPMS安全及全部Release阻擋維持。未知外部整合仍INTEGRATION_NOT_VERIFIED，不回溯補安全PASS；舊工程保存BLOCKED是當時歷史，本PR已讀回的成果保存阻擋現已解除。\n- 回復錨點為原dev `0b8d7897be21133c377322e121095802c6df3f17`／Tree `6ce27bc448cf7c0b5b0c84454a37f84271241204`；若需要回復，另建新revert PR經驗收回dev，禁止reset／Force Push／刪分支。本輪未執行回滾，未啟動Phase3。\n\n本PR及保留來源枝已持久保存需求範圍、固定來源、驗收分類、原始證據索引、獨立覆核、實際PR／Squash讀回、阻擋與回滾方式，完成後停止。\n",
+      "base": "0b8d7897be21133c377322e121095802c6df3f17",
+      "base_ref": "dev",
+      "head": "0758bcc7059609cc8731522a317459d99fa46793",
+      "head_ref": "feat/XK-BASE-OPT-002-boundary-validation",
+      "merged_at": "2026-12-07T17:29:05Z",
+      "merge": "7af9b73bafdb4ab7460a6a9670b3d77c3c9cfc02",
+      "state": "closed"
+    },
+    {
+      "number": 2,
+      "url": "https://github.com/xk2022/xk-base/pull/2",
+      "title": "fix(base): complete hash-bound embedded component inventory",
+      "body": "修正 Jackson FastDoubleParser 實體盤點遺漏 6 個 multi-release classes，新增可重現的 JAR／nested／relocated 組成與來源綁定工具、回歸測試及物理補充 SBOM。Java、POM、原功能測試與執行期相依皆未變；本 PR 僅整合已核證的 SM-005C 工程至內部 dev。\n\n固定 Base：de8d3245025c27db480e5a9462a9a7383879bcf5\n固定 Head：5908901616b39f9e41bb5c8085d147a1a776ade1\n隔離 Squash 候選 Tree：7912ea432f29b658d8ce1a5f631cfc45e8eba6f2\n\n驗證：49 檔完整差異已獨立覆核；43 份必要證據雜湊、42 個既有 runtime/build/test/license 輸入與原受驗版本一致，沿用有效證據，未把本輪未重跑項目記為新 PASS。原 23 個工具案例、24 個 OSV 協定案例與 22 個 CI 靜態 checks 通過；88 JAR／9 vendor payload／533 classes，SBOM 96 components schema 通過。\n\nSCAN_PARTIAL、fork 公告適用性待核證、LICENSE_REVIEW_PENDING 及正式發布限制全部保留。87 個 Maven 套件零命中不代表完整 Binary SCA PASS。SM-006 明確授權經獨立審查後 Squash Merge dev；不直接 Push dev，不觸發 Runner／遠端 CI，不發布或部署，來源分支永久保留。",
+      "base": "de8d3245025c27db480e5a9462a9a7383879bcf5",
+      "base_ref": "dev",
+      "head": "5908901616b39f9e41bb5c8085d147a1a776ade1",
+      "head_ref": "fix/SM-005C-base-binary-sca",
+      "merged_at": "2026-12-07T06:09:06Z",
+      "merge": "fc84b081a8010ad45319f705ad7956df47d7af42",
+      "state": "closed"
+    },
+    {
+      "number": 1,
+      "url": "https://github.com/xk2022/xk-base/pull/1",
+      "title": "feat: integrate verified BASE foundation into dev (SM-005A)",
+      "body": "## Internal development integration\n\nIntegrate the verified SM-004 BASE source into dev under the explicit SM-005A management authorization. This is not security closure, legal approval, a package release, or deployment.\n\n- Fixed dev base: `0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092`.\n- Preserved source: `b5681ba51c5afe1694bb27fbd273256af89311c8`.\n- PR head: `31f4efabd25ceff67abe6043a2dd34faf1e33dbb`.\n- Simulated Squash result tree: `2531145ac3835f5c4e051de4915d14265e547dc1`.\n- Shared ancestor with original source: `50878ed0acb457ad1d97bf83f85097a8381c8e1f`.\n\nThe new integration branch was prepared from dev in isolation. The AGENTS add/add conflict was resolved by retaining dev's existing governance/one-time alignment block and all source engineering instructions. Only README and AGENTS differ from the preserved source; all 54 reviewed execution/build/test/security/licensing inputs match byte-for-byte. No implementation was regenerated and no original branch was reused or changed.\n\n## Validation and constraints\n\nSM-004's 89 JUnit, 4 independent JAR consumer, 11 ADM consumer tests and 9 JSON fixtures remain applicable to the identical input set; these are verified reused evidence, not tests newly rerun in this PR. An independent review must inspect the complete dev-to-head diff and candidate tree before the authorized Squash Merge.\n\nRetain binary SCA SCAN_PARTIAL and LICENSE_REVIEW_PENDING. INFRA-002-ALIGN remains IN_PROGRESS. Source and integration work branches must be retained; automatic deletion is disabled. The workflow accepts only release/dev and release/prod PRs, so this dev PR must not start remote CI/CD. No settings changes, release branch, tag, package publication or deployment are authorized.\n\nReversion, if required, uses a separate reviewed revert PR; never reset/force-push dev. Main remains unchanged and document-only. Current policy is XK-DOC-0046 v1.7 and XK-DOC-0068 v1.0 at company main `336cbbf96c944ba82ab070a02676326e0c7ef66b`.",
+      "base": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+      "base_ref": "dev",
+      "head": "31f4efabd25ceff67abe6043a2dd34faf1e33dbb",
+      "head_ref": "feat/SM-005A-base-dev-integration",
+      "merged_at": "2026-12-07T01:37:41Z",
+      "merge": "de8d3245025c27db480e5a9462a9a7383879bcf5",
+      "state": "closed"
+    }
+  ],
+  "reads": {
+    "/rulesets?per_page=100": {
+      "content": [
+        {
+          "type": "text",
+          "text": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}"
+        }
+      ],
+      "structuredContent": {
+        "error": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}",
+        "error_code": "FORBIDDEN",
+        "error_data": {
+          "message": "Upgrade to GitHub Pro or make this repository public to enable this feature.",
+          "documentation_url": "https://docs.github.com/rest/repos/rules#get-all-repository-rulesets",
+          "status": "403"
+        }
+      },
+      "isError": true
+    },
+    "/branches/main": {
+      "name": "main",
+      "commit": {
+        "sha": "0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "node_id": "C_kwDOWBoV0doAKDBhZDM1OTlkYWVhMjliYmEyZGNjMWEyYmZiM2VmMWU5OTNmZjkwOTI",
+        "commit": {
+          "author": {
+            "name": "xk2022",
+            "email": "90815560+xk2022@users.noreply.github.com",
+            "date": "2026-12-05T18:01:41Z"
+          },
+          "committer": {
+            "name": "xk2022",
+            "email": "90815560+xk2022@users.noreply.github.com",
+            "date": "2026-12-05T18:01:41Z"
+          },
+          "message": "docs: add deferred INFRA-002 alignment",
+          "tree": {
+            "sha": "066d731d51b3da66b23a3a080d71c50103090cc1",
+            "url": "https://api.github.com/repos/xk2022/xk-base/git/trees/066d731d51b3da66b23a3a080d71c50103090cc1"
+          },
+          "url": "https://api.github.com/repos/xk2022/xk-base/git/commits/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+          "comment_count": 0,
+          "verification": {
+            "verified": false,
+            "reason": "unsigned",
+            "signature": null,
+            "payload": null,
+            "verified_at": null
+          }
+        },
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "html_url": "https://github.com/xk2022/xk-base/commit/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092",
+        "comments_url": "https://api.github.com/repos/xk2022/xk-base/commits/0ad3599daea29bba2dcc1a2bfb3ef1e993ff9092/comments",
+        "author": {
+          "login": "xk2022",
+          "id": 90815560,
+          "node_id": "MDQ6VXNlcjkwODE1NTYw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/90815560?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xk2022",
+          "html_url": "https://github.com/xk2022",
+          "followers_url": "https://api.github.com/users/xk2022/followers",
+          "following_url": "https://api.github.com/users/xk2022/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xk2022/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xk2022/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xk2022/subscriptions",
+          "organizations_url": "https://api.github.com/users/xk2022/orgs",
+          "repos_url": "https://api.github.com/users/xk2022/repos",
+          "events_url": "https://api.github.com/users/xk2022/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xk2022/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "committer": {
+          "login": "xk2022",
+          "id": 90815560,
+          "node_id": "MDQ6VXNlcjkwODE1NTYw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/90815560?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xk2022",
+          "html_url": "https://github.com/xk2022",
+          "followers_url": "https://api.github.com/users/xk2022/followers",
+          "following_url": "https://api.github.com/users/xk2022/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xk2022/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xk2022/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xk2022/subscriptions",
+          "organizations_url": "https://api.github.com/users/xk2022/orgs",
+          "repos_url": "https://api.github.com/users/xk2022/repos",
+          "events_url": "https://api.github.com/users/xk2022/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xk2022/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "parents": [
+          {
+            "sha": "50878ed0acb457ad1d97bf83f85097a8381c8e1f",
+            "url": "https://api.github.com/repos/xk2022/xk-base/commits/50878ed0acb457ad1d97bf83f85097a8381c8e1f",
+            "html_url": "https://github.com/xk2022/xk-base/commit/50878ed0acb457ad1d97bf83f85097a8381c8e1f"
+          }
+        ]
+      },
+      "_links": {
+        "self": "https://api.github.com/repos/xk2022/xk-base/branches/main",
+        "html": "https://github.com/xk2022/xk-base/tree/main"
+      },
+      "protected": false,
+      "protection": {
+        "enabled": false,
+        "required_status_checks": {
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
+        }
+      },
+      "protection_url": "https://api.github.com/repos/xk2022/xk-base/branches/main/protection"
+    },
+    "/branches/dev": {
+      "name": "dev",
+      "commit": {
+        "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "node_id": "C_kwDOWBoV0doAKGZhZTA5MDM3MzJhMzliNzI3NWIxYWQ0YjM5Y2VhNjM4MGFjNzMyYWE",
+        "commit": {
+          "author": {
+            "name": "xk2022",
+            "email": "90815560+xk2022@users.noreply.github.com",
+            "date": "2026-12-13T14:35:45Z"
+          },
+          "committer": {
+            "name": "GitHub",
+            "email": "noreply@github.com",
+            "date": "2026-12-13T14:35:45Z"
+          },
+          "message": "Merge pull request #8 from xk2022/feat/xk-base-w1-a-bom-contract\n\nfeat(base): W1-A 補齊 L1 BOM 與純 Java 契約型別",
+          "tree": {
+            "sha": "c610ac442bd86af1993129a26ac56dfd69f985c6",
+            "url": "https://api.github.com/repos/xk2022/xk-base/git/trees/c610ac442bd86af1993129a26ac56dfd69f985c6"
+          },
+          "url": "https://api.github.com/repos/xk2022/xk-base/git/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa",
+          "comment_count": 0,
+          "verification": {
+            "verified": true,
+            "reason": "valid",
+            "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrHq1BCRC1aQ7uu5UhlAAAxsIQAJBgLkhyYgS9JzQn4X/aqxhO\nFxNnp1Oh9N8CaOk8dIzGfS5z9fKNHkgOWlqENxqd8j0UDf56jLX7gytjqUClD6Jf\nhXG+VEYn5q/zt38sOTJWzP7uFLGVBTuIlENcYBL6QdJ7djZh+1myHZ2eHDpnvoIu\nS9FsbodH/Z7nNB8+Q62HZ51hN+2ErfGUnS76w+CS9yx33Sn75eRyGez+qhJO1c+q\ngshKWYQgRQmid0fYE/oC6mYBqUIr65+9wrUF39XD6yrMlP2XHb0KDz0eLJEj/P23\nvFhG3VgnjyGz1LuDf/4tF5SpAHBYN5DjtAqv+udIWhXWm+1Pmubsfo7OT5MO0dQD\nmAqS9HX2kCg96+0fpgd/tgohOjxxFgE1pbwzWrSv4pOqEHFUoZpJ58R5sSNTfiDJ\nIehkxesumAxjKfkdVV8EYkhalBiGK77F41PCWVSbx1u8xTcd6hx5GX53KJIUcjFx\nUgw8AcTd9cgj9Tnvq7kAjLu4TGq0SY2H5Cq2mXZWiHGoIAFJdfWYVt4rCtKPernL\nn5iTqXU58p3quCmQOZPNtLiSpYvqmLfcq4gEn1ppOGEV5HXLz3jb6OF9J8g98D5x\n538OYMOkPLHHyW0+0xtIy2q8SR/50v/zmT4wkpFgM1n8dDigeB8uBzliNhKiwrRG\nx/cEtMpo80cqwslg36qw\n=q//d\n-----END PGP SIGNATURE-----\n",
+            "payload": "tree c610ac442bd86af1993129a26ac56dfd69f985c6\nparent 3452e51c884e6d75eaf39c21080736a4181ae110\nparent a6fdc32b3be2210f127f7f11a9e401b23d60be2b\nauthor xk2022 <90815560+xk2022@users.noreply.github.com> 1797172545 +0800\ncommitter GitHub <noreply@github.com> 1797172545 +0800\n\nMerge pull request #8 from xk2022/feat/xk-base-w1-a-bom-contract\n\nfeat(base): W1-A 補齊 L1 BOM 與純 Java 契約型別",
+            "verified_at": "2026-12-13T14:35:46Z"
+          }
+        },
+        "url": "https://api.github.com/repos/xk2022/xk-base/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "html_url": "https://github.com/xk2022/xk-base/commit/fae0903732a39b7275b1ad4b39cea6380ac732aa",
+        "comments_url": "https://api.github.com/repos/xk2022/xk-base/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa/comments",
+        "author": {
+          "login": "xk2022",
+          "id": 90815560,
+          "node_id": "MDQ6VXNlcjkwODE1NTYw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/90815560?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xk2022",
+          "html_url": "https://github.com/xk2022",
+          "followers_url": "https://api.github.com/users/xk2022/followers",
+          "following_url": "https://api.github.com/users/xk2022/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xk2022/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xk2022/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xk2022/subscriptions",
+          "organizations_url": "https://api.github.com/users/xk2022/orgs",
+          "repos_url": "https://api.github.com/users/xk2022/repos",
+          "events_url": "https://api.github.com/users/xk2022/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xk2022/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "committer": {
+          "login": "web-flow",
+          "id": 19864447,
+          "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/web-flow",
+          "html_url": "https://github.com/web-flow",
+          "followers_url": "https://api.github.com/users/web-flow/followers",
+          "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+          "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+          "organizations_url": "https://api.github.com/users/web-flow/orgs",
+          "repos_url": "https://api.github.com/users/web-flow/repos",
+          "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/web-flow/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "parents": [
+          {
+            "sha": "3452e51c884e6d75eaf39c21080736a4181ae110",
+            "url": "https://api.github.com/repos/xk2022/xk-base/commits/3452e51c884e6d75eaf39c21080736a4181ae110",
+            "html_url": "https://github.com/xk2022/xk-base/commit/3452e51c884e6d75eaf39c21080736a4181ae110"
+          },
+          {
+            "sha": "a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+            "url": "https://api.github.com/repos/xk2022/xk-base/commits/a6fdc32b3be2210f127f7f11a9e401b23d60be2b",
+            "html_url": "https://github.com/xk2022/xk-base/commit/a6fdc32b3be2210f127f7f11a9e401b23d60be2b"
+          }
+        ]
+      },
+      "_links": {
+        "self": "https://api.github.com/repos/xk2022/xk-base/branches/dev",
+        "html": "https://github.com/xk2022/xk-base/tree/dev"
+      },
+      "protected": false,
+      "protection": {
+        "enabled": false,
+        "required_status_checks": {
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
+        }
+      },
+      "protection_url": "https://api.github.com/repos/xk2022/xk-base/branches/dev/protection"
+    },
+    "/branches/main/protection": {
+      "error": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}",
+      "error_code": "FORBIDDEN",
+      "error_data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/branches/branch-protection#get-branch-protection",
+        "status": "403"
+      }
+    },
+    "/branches/dev/protection": {
+      "error": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}",
+      "error_code": "FORBIDDEN",
+      "error_data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/branches/branch-protection#get-branch-protection",
+        "status": "403"
+      }
+    },
+    "/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa/status": {
+      "state": "pending",
+      "statuses": [],
+      "sha": "fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "total_count": 0,
+      "repository": {
+        "id": 1478104529,
+        "node_id": "R_kgDOWBoV0Q",
+        "name": "xk-base",
+        "full_name": "xk2022/xk-base",
+        "private": true,
+        "owner": {
+          "login": "xk2022",
+          "id": 90815560,
+          "node_id": "MDQ6VXNlcjkwODE1NTYw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/90815560?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xk2022",
+          "html_url": "https://github.com/xk2022",
+          "followers_url": "https://api.github.com/users/xk2022/followers",
+          "following_url": "https://api.github.com/users/xk2022/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xk2022/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xk2022/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xk2022/subscriptions",
+          "organizations_url": "https://api.github.com/users/xk2022/orgs",
+          "repos_url": "https://api.github.com/users/xk2022/repos",
+          "events_url": "https://api.github.com/users/xk2022/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xk2022/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/xk2022/xk-base",
+        "description": null,
+        "fork": false,
+        "url": "https://api.github.com/repos/xk2022/xk-base",
+        "forks_url": "https://api.github.com/repos/xk2022/xk-base/forks",
+        "keys_url": "https://api.github.com/repos/xk2022/xk-base/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/xk2022/xk-base/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/xk2022/xk-base/teams",
+        "hooks_url": "https://api.github.com/repos/xk2022/xk-base/hooks",
+        "issue_events_url": "https://api.github.com/repos/xk2022/xk-base/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/xk2022/xk-base/events",
+        "assignees_url": "https://api.github.com/repos/xk2022/xk-base/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/xk2022/xk-base/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/xk2022/xk-base/tags",
+        "blobs_url": "https://api.github.com/repos/xk2022/xk-base/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/xk2022/xk-base/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/xk2022/xk-base/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/xk2022/xk-base/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/xk2022/xk-base/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/xk2022/xk-base/languages",
+        "stargazers_url": "https://api.github.com/repos/xk2022/xk-base/stargazers",
+        "contributors_url": "https://api.github.com/repos/xk2022/xk-base/contributors",
+        "subscribers_url": "https://api.github.com/repos/xk2022/xk-base/subscribers",
+        "subscription_url": "https://api.github.com/repos/xk2022/xk-base/subscription",
+        "commits_url": "https://api.github.com/repos/xk2022/xk-base/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/xk2022/xk-base/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/xk2022/xk-base/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/xk2022/xk-base/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/xk2022/xk-base/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/xk2022/xk-base/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/xk2022/xk-base/merges",
+        "archive_url": "https://api.github.com/repos/xk2022/xk-base/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/xk2022/xk-base/downloads",
+        "issues_url": "https://api.github.com/repos/xk2022/xk-base/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/xk2022/xk-base/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/xk2022/xk-base/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/xk2022/xk-base/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/xk2022/xk-base/labels{/name}",
+        "releases_url": "https://api.github.com/repos/xk2022/xk-base/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/xk2022/xk-base/deployments"
+      },
+      "commit_url": "https://api.github.com/repos/xk2022/xk-base/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa",
+      "url": "https://api.github.com/repos/xk2022/xk-base/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa/status"
+    },
+    "/commits/fae0903732a39b7275b1ad4b39cea6380ac732aa/check-runs": {
+      "total_count": 0,
+      "check_runs": []
+    },
+    "/actions/runs?per_page=100": {
+      "total_count": 0,
+      "workflow_runs": []
+    },
+    "/pulls/6/reviews": [],
+    "/pulls/7/reviews": [],
+    "/pulls/8/reviews": [],
+    "/issues/6/comments": [],
+    "/issues/7/comments": [],
+    "/issues/8/comments": []
+  }
+}
