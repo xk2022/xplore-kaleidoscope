@@ -34,7 +34,7 @@
     "status": "LOCAL_CANDIDATE_NOT_PUSHED_NOT_EFFECTIVE",
     "remote_head": null,
     "pr": null,
-    "patch": "../cb-scope.patch",
+    "patch": "cb-scope.patch",
     "patch_bytes": 9751,
     "patch_sha256": "e7467b8e31750de405df6ee64a0ea3b58ceb7c4515b6e7c7ea48b571dcbe41b7",
     "source_copy_boundary": "Full CB base/candidate retained locally; only generic zero-context delta and this manifest for pending handoff",
