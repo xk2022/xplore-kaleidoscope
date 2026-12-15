@@ -1,0 +1,151 @@
+{
+  "observedAt": "2026-12-14T14:25:29.820Z",
+  "repository": {
+    "id": 1478105432,
+    "full_name": "xk2022/xk-adm",
+    "visibility": "private",
+    "default_branch": "main",
+    "license": null,
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    },
+    "allow_merge_commit": true,
+    "allow_squash_merge": false,
+    "allow_rebase_merge": false,
+    "delete_branch_on_merge": false
+  },
+  "branches": [
+    {
+      "name": "dev",
+      "sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "protected": false
+    },
+    {
+      "name": "doc/SM-INFRA-002-adm-branch-version",
+      "sha": "505b3fcd6d97825d70b35bc917c97eb795ab08f1",
+      "protected": false
+    },
+    {
+      "name": "doc/SM-INFRA-002-dev-initialization",
+      "sha": "efd345893b58c228e7d4f2902d50ed4f72f4ba51",
+      "protected": false
+    },
+    {
+      "name": "feat/SM-003-ADM-source-preservation",
+      "sha": "92b92c8319f886b38b4b169f863b7139910bc4d9",
+      "protected": false
+    },
+    {
+      "name": "feat/SM-004B-adm-integration",
+      "sha": "d4dc4d06e4922621331d846cbab0d244cb43a0cc",
+      "protected": false
+    },
+    {
+      "name": "feat/SM-005B-adm-dev-integration",
+      "sha": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+      "protected": false
+    },
+    {
+      "name": "feat/SM-005D-adm-auth-dictionary",
+      "sha": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+      "protected": false
+    },
+    {
+      "name": "main",
+      "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "protected": false
+    },
+    {
+      "name": "release/dev",
+      "sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "protected": false
+    }
+  ],
+  "prs": [
+    {
+      "number": 2,
+      "url": "https://github.com/xk2022/xk-adm/pull/2",
+      "title": "feat(adm): integrate verified authentication and user management",
+      "state": "closed",
+      "draft": false,
+      "base": "dev",
+      "base_sha": "cb64824ada05e182a7c61060745cf337fd1d1b68",
+      "head": "feat/SM-005D-adm-auth-dictionary",
+      "head_sha": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+      "merged_at": "2026-12-07T06:12:25Z",
+      "merge_commit_sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "body": "整合已驗證的共用登入／Session／CurrentUser、記憶體 Access Token、HttpOnly Refresh 輪替、Logout、CSRF、Tenant、401／403 與撤權 UI，以及既有 UPMS Users 查詢／建立／更新／Step-up 軟停用 Adapter。Production 預設拒絕，Token 不存 Local／Session Storage；後端持續負責 Tenant／RBAC。字典保留可替換 Adapter 與 CONTRACT_PENDING。\n\n固定 Base：cb64824ada05e182a7c61060745cf337fd1d1b68\n固定 Head：a50cf5de963149e2dea90ef3d46baaffd532b1b3\n隔離 Squash 候選 Tree：45239c22f47b72acd2e58743f83047f75ada7689\n\n完整32檔差異、38個受測輸入與既有治理已核對，合併模擬沒有額外變更。沿用原98單元案例（含24新增）、11Browser（8既有、1隔離TLS、2真HTTPS／PostgreSQL GUI）、3個原契約元件、Typecheck／Lint與兩種Production Build的原始有效證據；本輪未重跑或重計案例。實測包括真CSRF403、同路徑跨Tenant資源拒絕、Refresh雙分頁、撤權403與UI隱藏、Session撤銷401、Step-up與登出確認。受控本機真整合使用固定安全阻擋 UPMS 與合成資料，沒有正式產品導入。\n\nSM-006C 明確授權經獨立審查後 Squash Merge 內部 dev；不直接 Push dev，來源分支永久保留。正式Dictionary、其他業務CRUD、UPMS HIGH、MFA／NAT正式上線Gate、法律／分發及發布限制繼續有效；使用者停用不等於所有產品CRUD已完成。不執行Runner／遠端CI、release、Tag、套件發布或部署，版本維持0.0.0。"
+    },
+    {
+      "number": 1,
+      "url": "https://github.com/xk2022/xk-adm/pull/1",
+      "title": "feat: integrate validated ADM starter into dev (SM-005B)",
+      "state": "closed",
+      "draft": false,
+      "base": "dev",
+      "base_sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "head": "feat/SM-005B-adm-dev-integration",
+      "head_sha": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+      "merged_at": "2026-12-07T01:42:31Z",
+      "merge_commit_sha": "cb64824ada05e182a7c61060745cf337fd1d1b68",
+      "body": "## Internal development integration\n\nImport the validated SM-004 ADM starter into dev under SM-005B management authorization. This does not include the newly authorized SM-005D auth/dictionary feature work, which will stay on a separate new branch.\n\n- Fixed dev base: `5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a`.\n- Preserved source: `d4dc4d06e4922621331d846cbab0d244cb43a0cc`.\n- Integration head: `eed88fb33a0e92db1ecd68ecf173df6ed27b0593`.\n- Isolated Squash candidate tree: `95fb7ad02195caeb41c56e73e42c13437ed6971c`.\n- Common ancestor: `abffd890f1faebf858cea4f41529eb000c37971c`.\n\nAll 150 preserved source paths and modes were checked; only AGENTS/README differ for governance reconciliation. All 37 tested inputs are byte-identical. The dev one-time alignment block and source engineering instructions are retained; INFRA-002-ALIGN is IN_PROGRESS. There is no implementation regeneration, history rewrite or reused original work branch.\n\n## Review and evidence\n\nIndependent technical review inspected the entire dev-to-candidate import, production/default-deny boundaries, HTTP/RBAC/dictionary/layout/CRUD code, configuration, workflow, tests and necessary evidence. SM-004 raw 74 distinct Vitest cases, 8 E2E cases and 5 real consumer cases are verified applicable evidence, not tests rerun by this documentation-only reconciliation.\n\nProduction remains default-deny. Full GUI authentication/dictionary work and CONTRACT_PENDING, security, legal, management and release holds remain. Version stays0.0.0. No package publication or deployment is authorized.\n\nThe work/source branches are retained and automatic deletion is disabled. Only release/dev and release/prod PRs qualify for the existing workflow; dev PR/push must not run CI/CD. Root must verify GitHub's actual merge-preview tree and exact base/head immediately before the authorized Squash Merge, then reread dev SHA/tree/retained refs and no CI side effects. Main remains unchanged. Rollback uses a reviewed revert PR, never reset/force-push. Current policy: company336cbbf96c944ba82ab070a02676326e0c7ef66b, XK-DOC-0046v1.7 and0068v1.0."
+    }
+  ],
+  "readOnlyChecks": {
+    "runs": {
+      "total_count": 0,
+      "workflow_runs": []
+    },
+    "main": {
+      "name": "main",
+      "protected": false,
+      "commit": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529"
+    },
+    "dev": {
+      "name": "dev",
+      "protected": false,
+      "commit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "tree": "45239c22f47b72acd2e58743f83047f75ada7689"
+    },
+    "rulesets": {
+      "error": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}",
+      "error_code": "FORBIDDEN",
+      "error_data": {
+        "message": "Upgrade to GitHub Pro or make this repository public to enable this feature.",
+        "documentation_url": "https://docs.github.com/rest/repos/rules#get-all-repository-rulesets",
+        "status": "403"
+      }
+    },
+    "mainProtection": {
+      "error": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}",
+      "error_code": "FORBIDDEN",
+      "error_data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/branches/branch-protection#get-branch-protection",
+        "status": "403"
+      }
+    },
+    "workflows": {
+      "error": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)",
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "tags": {
+      "error": "HTTPError: 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint. (Response: None)",
+      "error_code": "INVALID_ARGUMENT"
+    }
+  },
+  "pr2reviews": [
+    {
+      "state": "COMMENTED",
+      "commit_id": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+      "submitted_at": "2026-12-07T06:11:58Z",
+      "url": "https://github.com/xk2022/xk-adm/pull/2#pullrequestreview-6216443262",
+      "body": "SM-006C 獨立技術覆核通過：Base cb64824ada05e182a7c61060745cf337fd1d1b68 → Head a50cf5de963149e2dea90ef3d46baaffd532b1b3，隔離Squash Tree45239c22f47b72acd2e58743f83047f75ada7689完全一致。32檔完整差異、12個原獨立安全覆核source/config/test及38個受測輸入雜湊全部一致；AGENTS／Workflow／package／lock沒有改變。原98單元、11browser（8既有＋1TLS＋2真HTTPS/PG GUI）、3原consumer及兩種Production digest／無DEV marker的原始證據已獨立核證沿用，本輪未重跑或重計案例。\n\n真實流程與邊界已核對：記憶體Token、Cookie輪替／CSRF、CurrentUser與Tenant比對、預設拒絕、401／403與後端撤權後UI同步、登出因果順序、同Tenant Users新增更新／Step-up軟停用及跨Tenant existingPUT拒絕。必要新blob／解壓raw檢查未發現機密；限定loopback測試leafpin不作正式browserPKI驗收。\n\nBASE已先經PR#2整合devfc84b081a8010ad45319f705ad7956df47d7af42。正式Dictionary／其他業務CRUD、UPMS HIGH、MFA／NAT、法律／分發及發布Gate保留。獨立agent技術審查與本共用帳號COMMENT分開，不冒稱第二GitHub身分APPROVE。管理已明確核准必要條件全通過後Squash Merge內部dev；等待root原生PR／候選Tree／Runner核對與合併後SHA／Tree讀回。"
+    }
+  ]
+}

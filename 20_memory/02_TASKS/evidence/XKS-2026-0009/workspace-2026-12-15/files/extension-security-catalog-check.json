@@ -1,0 +1,29 @@
+{
+  "embedded_json_matches_normalized_source": true,
+  "normalization_roundtrip_matches_full_source": true,
+  "field_defaults": 43,
+  "canonical_capabilities": 138,
+  "unique_ids": 138,
+  "unique_keys": 138,
+  "input_mappings": 148,
+  "categories": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "EXISTING_RETENTION",
+    "F",
+    "G",
+    "H",
+    "原Master既有能力保留"
+  ],
+  "priority_count": 16,
+  "shared_source_reference_checks": 125,
+  "shared_evidence_capabilities": 29,
+  "shared_existence_percent": 21.01,
+  "new_approval_flags_true": [],
+  "missing_security_profile": [],
+  "unfixed_source_blob_urls": [],
+  "findings": []
+}

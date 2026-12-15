@@ -1,0 +1,951 @@
+{
+  "scope": "READ_ONLY_PHASE1_BASELINE_NO_ENGINEERING_WORK",
+  "observedAt": "2026-12-14T14:26:47.028705+00:00",
+  "repository": {
+    "id": 1478105432,
+    "full_name": "xk2022/xk-adm",
+    "visibility": "private",
+    "default_branch": "main",
+    "license": null,
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    },
+    "allow_merge_commit": true,
+    "allow_squash_merge": false,
+    "allow_rebase_merge": false,
+    "delete_branch_on_merge": false
+  },
+  "main": {
+    "commit": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+    "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529",
+    "files": [
+      "AGENTS.md",
+      "README.md"
+    ]
+  },
+  "dev": {
+    "commit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+    "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+    "fileCount": 175,
+    "sourceUrl": "https://github.com/xk2022/xk-adm/tree/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+  },
+  "branchesAndTags": [
+    {
+      "ref": "refs/remotes/origin/dev",
+      "commit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+      "fileCount": 175,
+      "sameTreeAsDev": true,
+      "ancestorOfDev": true,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+    },
+    {
+      "ref": "refs/remotes/origin/doc/SM-INFRA-002-adm-branch-version",
+      "commit": "505b3fcd6d97825d70b35bc917c97eb795ab08f1",
+      "tree": "c769c20a7c3635208637f688baacd2f617ed9821",
+      "fileCount": 2,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": false,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "175 files changed, 44 insertions(+), 20380 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/505b3fcd6d97825d70b35bc917c97eb795ab08f1",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/505b3fcd6d97825d70b35bc917c97eb795ab08f1"
+    },
+    {
+      "ref": "refs/remotes/origin/doc/SM-INFRA-002-dev-initialization",
+      "commit": "efd345893b58c228e7d4f2902d50ed4f72f4ba51",
+      "tree": "7cb59e06363364b64eaf5997fa850cfcf17b2945",
+      "fileCount": 2,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": false,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "175 files changed, 54 insertions(+), 20377 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/efd345893b58c228e7d4f2902d50ed4f72f4ba51",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/efd345893b58c228e7d4f2902d50ed4f72f4ba51"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/SM-003-ADM-source-preservation",
+      "commit": "92b92c8319f886b38b4b169f863b7139910bc4d9",
+      "tree": "81c85de7aa7d9d8929dd47c6f0a6e4238936b6e9",
+      "fileCount": 87,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": false,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "100 files changed, 45 insertions(+), 5982 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/92b92c8319f886b38b4b169f863b7139910bc4d9",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/92b92c8319f886b38b4b169f863b7139910bc4d9"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/SM-004B-adm-integration",
+      "commit": "d4dc4d06e4922621331d846cbab0d244cb43a0cc",
+      "tree": "454c3945bace6422562538e58f570cb5cdcd9778",
+      "fileCount": 150,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": false,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "33 files changed, 28 insertions(+), 2809 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/d4dc4d06e4922621331d846cbab0d244cb43a0cc",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/d4dc4d06e4922621331d846cbab0d244cb43a0cc"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/SM-005B-adm-dev-integration",
+      "commit": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+      "tree": "95fb7ad02195caeb41c56e73e42c13437ed6971c",
+      "fileCount": 150,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": false,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "32 files changed, 29 insertions(+), 2780 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/eed88fb33a0e92db1ecd68ecf173df6ed27b0593"
+    },
+    {
+      "ref": "refs/remotes/origin/feat/SM-005D-adm-auth-dictionary",
+      "commit": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+      "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+      "fileCount": 175,
+      "sameTreeAsDev": true,
+      "ancestorOfDev": false,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/a50cf5de963149e2dea90ef3d46baaffd532b1b3"
+    },
+    {
+      "ref": "refs/remotes/origin/main",
+      "commit": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529",
+      "fileCount": 2,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": true,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "175 files changed, 3 insertions(+), 20410 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a"
+    },
+    {
+      "ref": "refs/remotes/origin/release/dev",
+      "commit": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "tree": "fd6e8b8e280b0526cf7f0bf1100b39c1399e9529",
+      "fileCount": 2,
+      "sameTreeAsDev": false,
+      "ancestorOfDev": true,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "175 files changed, 3 insertions(+), 20410 deletions(-)",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a"
+    },
+    {
+      "ref": "refs/tags/archive/legacy-dev-2026-12-13",
+      "commit": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "tree": "45239c22f47b72acd2e58743f83047f75ada7689",
+      "fileCount": 175,
+      "sameTreeAsDev": true,
+      "ancestorOfDev": true,
+      "uniquePathsAbsentFromDev": [],
+      "uniqueFrontendPathsAbsentFromDev": [],
+      "diffStat": "",
+      "commitUrl": "https://github.com/xk2022/xk-adm/commit/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "treeUrl": "https://github.com/xk2022/xk-adm/tree/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded"
+    }
+  ],
+  "remoteApiEvidenceFile": "adm-remote-evidence.json",
+  "pullRequests": [
+    {
+      "number": 2,
+      "url": "https://github.com/xk2022/xk-adm/pull/2",
+      "title": "feat(adm): integrate verified authentication and user management",
+      "state": "closed",
+      "draft": false,
+      "base": "dev",
+      "base_sha": "cb64824ada05e182a7c61060745cf337fd1d1b68",
+      "head": "feat/SM-005D-adm-auth-dictionary",
+      "head_sha": "a50cf5de963149e2dea90ef3d46baaffd532b1b3",
+      "merged_at": "2026-12-07T06:12:25Z",
+      "merge_commit_sha": "f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded",
+      "body": "整合已驗證的共用登入／Session／CurrentUser、記憶體 Access Token、HttpOnly Refresh 輪替、Logout、CSRF、Tenant、401／403 與撤權 UI，以及既有 UPMS Users 查詢／建立／更新／Step-up 軟停用 Adapter。Production 預設拒絕，Token 不存 Local／Session Storage；後端持續負責 Tenant／RBAC。字典保留可替換 Adapter 與 CONTRACT_PENDING。\n\n固定 Base：cb64824ada05e182a7c61060745cf337fd1d1b68\n固定 Head：a50cf5de963149e2dea90ef3d46baaffd532b1b3\n隔離 Squash 候選 Tree：45239c22f47b72acd2e58743f83047f75ada7689\n\n完整32檔差異、38個受測輸入與既有治理已核對，合併模擬沒有額外變更。沿用原98單元案例（含24新增）、11Browser（8既有、1隔離TLS、2真HTTPS／PostgreSQL GUI）、3個原契約元件、Typecheck／Lint與兩種Production Build的原始有效證據；本輪未重跑或重計案例。實測包括真CSRF403、同路徑跨Tenant資源拒絕、Refresh雙分頁、撤權403與UI隱藏、Session撤銷401、Step-up與登出確認。受控本機真整合使用固定安全阻擋 UPMS 與合成資料，沒有正式產品導入。\n\nSM-006C 明確授權經獨立審查後 Squash Merge 內部 dev；不直接 Push dev，來源分支永久保留。正式Dictionary、其他業務CRUD、UPMS HIGH、MFA／NAT正式上線Gate、法律／分發及發布限制繼續有效；使用者停用不等於所有產品CRUD已完成。不執行Runner／遠端CI、release、Tag、套件發布或部署，版本維持0.0.0。"
+    },
+    {
+      "number": 1,
+      "url": "https://github.com/xk2022/xk-adm/pull/1",
+      "title": "feat: integrate validated ADM starter into dev (SM-005B)",
+      "state": "closed",
+      "draft": false,
+      "base": "dev",
+      "base_sha": "5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a",
+      "head": "feat/SM-005B-adm-dev-integration",
+      "head_sha": "eed88fb33a0e92db1ecd68ecf173df6ed27b0593",
+      "merged_at": "2026-12-07T01:42:31Z",
+      "merge_commit_sha": "cb64824ada05e182a7c61060745cf337fd1d1b68",
+      "body": "## Internal development integration\n\nImport the validated SM-004 ADM starter into dev under SM-005B management authorization. This does not include the newly authorized SM-005D auth/dictionary feature work, which will stay on a separate new branch.\n\n- Fixed dev base: `5ff44662ba9f12ac2cfd12f179d71fd1a40b0c2a`.\n- Preserved source: `d4dc4d06e4922621331d846cbab0d244cb43a0cc`.\n- Integration head: `eed88fb33a0e92db1ecd68ecf173df6ed27b0593`.\n- Isolated Squash candidate tree: `95fb7ad02195caeb41c56e73e42c13437ed6971c`.\n- Common ancestor: `abffd890f1faebf858cea4f41529eb000c37971c`.\n\nAll 150 preserved source paths and modes were checked; only AGENTS/README differ for governance reconciliation. All 37 tested inputs are byte-identical. The dev one-time alignment block and source engineering instructions are retained; INFRA-002-ALIGN is IN_PROGRESS. There is no implementation regeneration, history rewrite or reused original work branch.\n\n## Review and evidence\n\nIndependent technical review inspected the entire dev-to-candidate import, production/default-deny boundaries, HTTP/RBAC/dictionary/layout/CRUD code, configuration, workflow, tests and necessary evidence. SM-004 raw 74 distinct Vitest cases, 8 E2E cases and 5 real consumer cases are verified applicable evidence, not tests rerun by this documentation-only reconciliation.\n\nProduction remains default-deny. Full GUI authentication/dictionary work and CONTRACT_PENDING, security, legal, management and release holds remain. Version stays0.0.0. No package publication or deployment is authorized.\n\nThe work/source branches are retained and automatic deletion is disabled. Only release/dev and release/prod PRs qualify for the existing workflow; dev PR/push must not run CI/CD. Root must verify GitHub's actual merge-preview tree and exact base/head immediately before the authorized Squash Merge, then reread dev SHA/tree/retained refs and no CI side effects. Main remains unchanged. Rollback uses a reviewed revert PR, never reset/force-push. Current policy: company336cbbf96c944ba82ab070a02676326e0c7ef66b, XK-DOC-0046v1.7 and0068v1.0."
+    }
+  ],
+  "currentRun": {
+    "clone": "PASS_REQUIRE_ESCALATED_NETWORK_AFTER_SANDBOX_PROXY_FAILURE",
+    "gitFsckFullStrict": "PASS_EXIT0",
+    "workingTree": "CLEAN_MAIN_UNCHANGED",
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "pnpm": "executable available; not executed or repository-selected",
+    "tests": "NOT_RUN",
+    "build": "NOT_RUN",
+    "install": "NOT_RUN",
+    "audit": "NOT_RUN",
+    "pack": "NOT_RUN",
+    "remoteMutation": "NONE"
+  },
+  "package": {
+    "metadata": {
+      "name": "@xk-system/admin-starter",
+      "version": "0.0.0",
+      "private": true,
+      "type": "module",
+      "engines": {
+        "node": "24.x"
+      },
+      "scripts": {
+        "dev": "vite --host 0.0.0.0 --port 3000",
+        "typecheck": "tsc --noEmit",
+        "lint": "eslint . && prettier --check .",
+        "format": "prettier --write .",
+        "test": "vitest run",
+        "test:e2e": "playwright test",
+        "build": "vite build",
+        "preview": "vite preview --host 0.0.0.0 --port 3001"
+      },
+      "dependencies": {
+        "react": "^19.2.0",
+        "react-dom": "^19.2.0",
+        "lucide-react": "^0.577.0"
+      },
+      "devDependencies": {
+        "@axe-core/playwright": "^4.11.0",
+        "@eslint/js": "^9.39.0",
+        "@playwright/test": "^1.58.0",
+        "@tailwindcss/vite": "^4.2.0",
+        "@testing-library/jest-dom": "^6.9.0",
+        "@testing-library/react": "^16.3.0",
+        "@testing-library/user-event": "^14.6.0",
+        "@types/node": "^24.0.0",
+        "@types/react": "^19.2.0",
+        "@types/react-dom": "^19.2.0",
+        "@vitejs/plugin-react": "^5.1.0",
+        "eslint": "^9.39.0",
+        "eslint-plugin-react-hooks": "^7.0.0",
+        "eslint-plugin-react-refresh": "^0.4.26",
+        "globals": "^17.0.0",
+        "jsdom": "^28.0.0",
+        "prettier": "^3.8.0",
+        "tailwindcss": "^4.2.0",
+        "typescript": "~5.9.3",
+        "typescript-eslint": "^8.56.0",
+        "vite": "^7.3.0",
+        "vitest": "^4.0.0"
+      }
+    },
+    "lockfileVersion": 3,
+    "lockPackageCount": 370,
+    "lockedDirect": {
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "lucide-react": "0.577.0",
+      "@axe-core/playwright": "4.14.1",
+      "@eslint/js": "9.39.5",
+      "@playwright/test": "1.65.2",
+      "@tailwindcss/vite": "4.3.5",
+      "@testing-library/jest-dom": "6.9.1",
+      "@testing-library/react": "16.3.3",
+      "@testing-library/user-event": "14.6.14",
+      "@types/node": "24.19.4",
+      "@types/react": "19.3.3",
+      "@types/react-dom": "19.3.0",
+      "@vitejs/plugin-react": "5.2.0",
+      "eslint": "9.39.5",
+      "eslint-plugin-react-hooks": "7.1.1",
+      "eslint-plugin-react-refresh": "0.4.26",
+      "globals": "17.15.0",
+      "jsdom": "28.1.0",
+      "prettier": "3.10.2",
+      "tailwindcss": "4.3.5",
+      "typescript": "5.9.3",
+      "typescript-eslint": "8.74.0",
+      "vite": "7.3.8",
+      "vitest": "4.1.12"
+    },
+    "hashes": {
+      "frontend/package.json": "021db8383956a145ea23930dda1a924d9cceee41e477c7cccd865a112b663546",
+      "frontend/package-lock.json": "0e8aaa48f839b628554f32a34c2b49eddf221049d0824080a49912566d84cc46"
+    },
+    "workspace": false,
+    "pnpmLock": false,
+    "exports": false,
+    "typeOutput": false,
+    "license": null
+  },
+  "capabilityRetention": [
+    {
+      "capability": "API與HTTP契約",
+      "status": "IMPLEMENTED_LEGACY_CONTRACT",
+      "evidence": [
+        {
+          "path": "frontend/src/types/api.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/types/api.ts"
+        },
+        {
+          "path": "frontend/src/lib/http-client.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/lib/http-client.ts"
+        }
+      ],
+      "observed": "四欄回應、runtime validator、分頁、型別守衛、GET/POST/PUT/DELETE、Abort及安全錯誤訊息",
+      "retentionOrPlan": "移至api-client；保留嚴格驗證，另設語意錯誤碼相容遷移",
+      "limit": "只接受0000/E數字碼與+08:00 timestamp，拒絕語意錯誤碼；存在import.meta.env耦合"
+    },
+    {
+      "capability": "登入與Session",
+      "status": "IMPLEMENTED_WITH_HOLDS",
+      "evidence": [
+        {
+          "path": "frontend/src/features/auth/auth-session.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/auth-session.ts"
+        },
+        {
+          "path": "frontend/src/features/auth/AuthProvider.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/AuthProvider.tsx"
+        },
+        {
+          "path": "frontend/src/pages/LoginPage.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/LoginPage.tsx"
+        }
+      ],
+      "observed": "Login/CurrentUser/記憶體Bearer/HttpOnlyRefresh/CSRF/401一次重試/403權限重載/登出確認/跨分頁WebLocks",
+      "retentionOrPlan": "移至auth-session；保留因果順序、撤權、租戶一致性與瀏覽器安全限制",
+      "limit": "預設未啟用；依賴既有UPMS API；Secure Context WebLocks不支援時拒絕；非SSO服務"
+    },
+    {
+      "capability": "RBAC",
+      "status": "IMPLEMENTED_UI_ONLY",
+      "evidence": [
+        {
+          "path": "frontend/src/features/auth/PermissionProvider.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/PermissionProvider.tsx"
+        },
+        {
+          "path": "frontend/src/features/auth/PermissionGuard.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/PermissionGuard.tsx"
+        },
+        {
+          "path": "frontend/src/features/auth/use-permission.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/use-permission.ts"
+        }
+      ],
+      "observed": "hasPermission/Any/All、未載入與未知權限預設拒絕、精確p_action_resource比對",
+      "retentionOrPlan": "移至rbac；保留後端權威及撤權時受保護內容移除",
+      "limit": "前端Guard不替代後端授權；語意與UPMS契約需相容驗證"
+    },
+    {
+      "capability": "CRUD框架",
+      "status": "IMPLEMENTED_COMPONENT_AND_NARROW_USER_ADAPTER",
+      "evidence": [
+        {
+          "path": "frontend/src/components/crud/StandardCrudPage.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/crud/StandardCrudPage.tsx"
+        },
+        {
+          "path": "frontend/src/features/auth/auth-session.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/auth/auth-session.ts"
+        },
+        {
+          "path": "frontend/src/pages/UserManagementPage.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/UserManagementPage.tsx"
+        }
+      ],
+      "observed": "查詢/分頁/排序/載入/空/錯誤/重試/權限按鈕；Users查詢建立名稱更新與密碼Step-up軟停用",
+      "retentionOrPlan": "保留泛型介面與回呼，按ui/admin-shell/api adapter責任遷移",
+      "limit": "匯出/刪除等通用按鈕不代表後端API存在；Users無啟用、硬刪除或匯出API"
+    },
+    {
+      "capability": "Layout與導覽",
+      "status": "IMPLEMENTED_COMPONENT_STATIC_NAV",
+      "evidence": [
+        {
+          "path": "frontend/src/components/layout/AdminLayout.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/layout/AdminLayout.tsx"
+        },
+        {
+          "path": "frontend/src/pages/IdentityConsole.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/IdentityConsole.tsx"
+        }
+      ],
+      "observed": "可收合sidebar、行動drawer、focus trap/Escape、breadcrumb/header actions/navItems注入",
+      "retentionOrPlan": "遷移admin-shell/ui；品牌與宿主導覽以可配置介面處理",
+      "limit": "沒有router套件、動態選單API、menu管理CRUD或後端menu服務"
+    },
+    {
+      "capability": "Dictionary",
+      "status": "IMPLEMENTED_CACHE_ADAPTER_CONTRACT_PENDING",
+      "evidence": [
+        {
+          "path": "frontend/src/features/dictionary/DictionaryProvider.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/dictionary/DictionaryProvider.tsx"
+        },
+        {
+          "path": "frontend/src/features/dictionary/dictionary-cache.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/dictionary/dictionary-cache.ts"
+        },
+        {
+          "path": "frontend/src/features/dictionary/dictionary-adapter.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/features/dictionary/dictionary-adapter.ts"
+        },
+        {
+          "path": "frontend/src/pages/IdentityConsole.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/IdentityConsole.tsx"
+        }
+      ],
+      "observed": "批次字典Adapter、30分鐘TTL、併發合併、失效重載、依User/Tenant/Membership/Org/Permissions隔離",
+      "retentionOrPlan": "保留正式可替換契約及快取；不憑空補後端API",
+      "limit": "舊預設POST dictionaries/batch adapter存在；IdentityConsole明確注入pendingAdapter，正式service未確認"
+    },
+    {
+      "capability": "設計tokens與基礎UI",
+      "status": "IMPLEMENTED_APPLICATION_CSS",
+      "evidence": [
+        {
+          "path": "frontend/src/styles/index.css",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/styles/index.css"
+        },
+        {
+          "path": "frontend/src/components/crud/StandardCrudPage.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/components/crud/StandardCrudPage.tsx"
+        }
+      ],
+      "observed": "集中theme色彩與字體、btn/field/card等共用類",
+      "retentionOrPlan": "遷移design-tokens/ui並允許宿主品牌配置",
+      "limit": "非獨立design-tokens包；元件及App仍含XK品牌字樣，需分類可配置"
+    },
+    {
+      "capability": "DEV展示",
+      "status": "IMPLEMENTED_DEV_ONLY",
+      "evidence": [
+        {
+          "path": "frontend/src/pages/DevelopmentDemo.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/DevelopmentDemo.tsx"
+        },
+        {
+          "path": "frontend/src/pages/demo-data.ts",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/pages/demo-data.ts"
+        },
+        {
+          "path": "frontend/src/app/App.tsx",
+          "url": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/frontend/src/app/App.tsx"
+        }
+      ],
+      "observed": "合成商品記憶體CRUD/CSV/角色與狀態展示、DEV條件式動態載入",
+      "retentionOrPlan": "遷移隔離playground與fixtures，保留Production排除測試",
+      "limit": "展示功能不能視為產品實作或產品UAT"
+    },
+    {
+      "capability": "i18n",
+      "status": "NOT_IMPLEMENTED",
+      "evidence": [],
+      "observed": "未見i18n資源/包/locale provider",
+      "retentionOrPlan": "規劃集中既有中文文案與翻譯API；不得宣稱已多語",
+      "limit": "需明確i18n最小契約與驗收，沒有現成實作"
+    },
+    {
+      "capability": "Menu管理",
+      "status": "NOT_IMPLEMENTED_BEYOND_STATIC_NAV",
+      "evidence": [],
+      "observed": "僅NavigationItem[]與手機menu按鈕",
+      "retentionOrPlan": "規劃可選宿主導覽契約；不授權自建menu後端",
+      "limit": "dynamic menu、menu CRUD、權限樹服務未實作"
+    },
+    {
+      "capability": "Job／排程管理",
+      "status": "NOT_IMPLEMENTED",
+      "evidence": [],
+      "observed": "字典TTL scheduler僅為快取timer，非Job引擎",
+      "retentionOrPlan": "只列未來能力選項，另案確認需求及授權",
+      "limit": "沒有Job backend/frontend console，不能列保留已實作能力"
+    }
+  ],
+  "planningOptions": [
+    {
+      "option": "tsconfig",
+      "sourceStatus": "現有frontend/tsconfig.json",
+      "boundary": "共享編譯設定；現有noEmit不輸出型別",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "eslint-config",
+      "sourceStatus": "現有frontend/eslint.config.js與prettier設定",
+      "boundary": "共享lint設定；與runtime包分離",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "design-tokens",
+      "sourceStatus": "現有styles/index.css",
+      "boundary": "從應用CSS抽離且允許宿主品牌",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "api-client",
+      "sourceStatus": "現有types/api.ts與http-client.ts",
+      "boundary": "API型別/驗證/transport；須分server-safe與Vite/browser耦合",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "auth-session",
+      "sourceStatus": "現有AuthSession/AuthProvider/LoginPage",
+      "boundary": "Browser-only生命週期，UI可組合",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "rbac",
+      "sourceStatus": "現有PermissionProvider/Guard/hook",
+      "boundary": "UI授權消費；後端權威",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "ui",
+      "sourceStatus": "現有CRUD/基礎樣式/表單/對話框組合",
+      "boundary": "React peerDependencies與可存取性",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "admin-shell",
+      "sourceStatus": "現有AdminLayout/IdentityConsole組合",
+      "boundary": "宿主注入路由/導覽/品牌；非動態menu服務",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "i18n",
+      "sourceStatus": "未實作",
+      "boundary": "語言資源/provider待明確設計",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "playground",
+      "sourceStatus": "現有DevelopmentDemo可遷移",
+      "boundary": "隔離DEV驗收應用，非對外部署",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "dictionary契約與快取",
+      "sourceStatus": "現有features/dictionary",
+      "boundary": "保留能力；歸屬api-client/ui或未來獨立包需設計確認，未授權新增第十包",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    },
+    {
+      "option": "menu／job／系統參數／通知／檔案／設定／audit UI",
+      "sourceStatus": "本盤點未證實實作",
+      "boundary": "只列規劃選項；不得新增未確認業務或假造API",
+      "artifactAuthorization": "NO_NEW_ARTIFACT_AUTHORIZATION_FROM_THIS_INVENTORY"
+    }
+  ],
+  "historicalEvidence": {
+    "status": "READ_BACK_NOT_CURRENT_TEST_PASS",
+    "unitRaw": {
+      "numTotalTests": 98,
+      "numPassedTests": 98,
+      "numFailedTests": 0,
+      "success": true,
+      "startTime": 1796608978618
+    },
+    "realGuiRawStats": {
+      "startTime": "2026-12-07T02:03:19.789Z",
+      "duration": 11549.966,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "existingGuiRawStats": {
+      "startTime": "2026-12-07T02:01:49.638Z",
+      "duration": 21838.997,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "checksSummary": {
+      "typecheck": {
+        "exitCode": 0
+      },
+      "lint": {
+        "exitCode": 0
+      },
+      "unit": {
+        "unique": 98,
+        "old": 74,
+        "new": 24,
+        "pass": 98,
+        "fail": 0,
+        "skip": 0,
+        "exitCode": 0
+      },
+      "originalBrowser": {
+        "cases": 8,
+        "pass": 8,
+        "fail": 0,
+        "exitCode": 0,
+        "scope": "DEV demo + unconfigured Production; current reachable default build bytes identical"
+      },
+      "actualBrowser": {
+        "cases": 3,
+        "pass": 3,
+        "fail": 0,
+        "exitCode": 0,
+        "scope": "1 isolated leaf-pin TLS negative/positive case;2 actual production-enabled HTTPS+PostgreSQL GUI cases",
+        "flows": [
+          "wrong login once per completed run",
+          "CurrentUser",
+          "HttpOnly Secure Strict Cookie",
+          "actual CSRF403",
+          "existing PUT cross-Tenant resource rejected; same-Tenant update succeeds",
+          "user create/edit/password step-up softdisable",
+          "Refresh Cookie rotation",
+          "two-tab serialized initialization and rotation",
+          "real owner API role revoke ->403 -> protected table/buttons removed",
+          "restore permissions",
+          "real owner API forced session revocation ->401/failedrefresh -> login",
+          "zero permissions defaultdeny",
+          "TenantB distinct session",
+          "1440/768/390 no document overflow; native modal focus + mobile Escape",
+          "confirmed logout + reload remains anonymous"
+        ]
+      },
+      "originalContractComponent": {
+        "cases": 3,
+        "pass": 3,
+        "strictTypecheckExit": 0,
+        "scope": "original unmodified validator actual CurrentUser/PermissionProvider/Guard against new ADM source; no transport claim"
+      },
+      "npmAudit": {
+        "exitCode": 0,
+        "advisories": 0,
+        "scope": "npm Registry locked dependencies, not full OSV/platform scan"
+      },
+      "sourceScan": {
+        "checks": 7,
+        "pass": 7,
+        "exitCode": 0
+      },
+      "actionlint": {
+        "version": "1.7.12",
+        "command": "actionlint .github/workflows/ci.yml",
+        "exitCode": 0,
+        "remoteCiClaim": false
+      },
+      "build": {
+        "defaultExit": 0,
+        "authConfiguredProductionExit": 0,
+        "manifests": "build-manifests.json"
+      }
+    },
+    "retainedHolds": [
+      "CONTRACT_PENDING formal Dictionary service and other product resources",
+      "full three-module product/UI integration",
+      "UPMS BLOCKED_SECURITY",
+      "LICENSE_REVIEW_PENDING / no distribution approval",
+      "management acceptance / release gates"
+    ],
+    "evidenceBaseUrl": "https://github.com/xk2022/xk-adm/blob/f15abbc60e2f8aeeb5e0b8385232ba13f4c6bded/docs/evidence/sm005d/",
+    "currentSourceHashContinuity": {
+      "count": 38,
+      "allMatch": true,
+      "checks": [
+        {
+          "path": "frontend/e2e/admin.spec.ts",
+          "expected": "f6d538814ee3643b9069e242bdd58a9b3884a8a73e8d17a5eedb2993dbcccad7",
+          "actual": "f6d538814ee3643b9069e242bdd58a9b3884a8a73e8d17a5eedb2993dbcccad7",
+          "matches": true
+        },
+        {
+          "path": "frontend/e2e/auth.spec.ts",
+          "expected": "6b7d3beb53ae8d9c4326421f044a787cddd5403893174349b7ef21f7a2096acb",
+          "actual": "6b7d3beb53ae8d9c4326421f044a787cddd5403893174349b7ef21f7a2096acb",
+          "matches": true
+        },
+        {
+          "path": "frontend/eslint.config.js",
+          "expected": "a6ce64b5282b971af219e40f1fafc62d98d0a68a2161fd1f6b3756d96fed35cc",
+          "actual": "a6ce64b5282b971af219e40f1fafc62d98d0a68a2161fd1f6b3756d96fed35cc",
+          "matches": true
+        },
+        {
+          "path": "frontend/package-lock.json",
+          "expected": "0e8aaa48f839b628554f32a34c2b49eddf221049d0824080a49912566d84cc46",
+          "actual": "0e8aaa48f839b628554f32a34c2b49eddf221049d0824080a49912566d84cc46",
+          "matches": true
+        },
+        {
+          "path": "frontend/package.json",
+          "expected": "021db8383956a145ea23930dda1a924d9cceee41e477c7cccd865a112b663546",
+          "actual": "021db8383956a145ea23930dda1a924d9cceee41e477c7cccd865a112b663546",
+          "matches": true
+        },
+        {
+          "path": "frontend/playwright.config.ts",
+          "expected": "290a5c09bcb1a9c688e6584eb4a0de40f0d7d788515788362913dbb5f998f2ea",
+          "actual": "290a5c09bcb1a9c688e6584eb4a0de40f0d7d788515788362913dbb5f998f2ea",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/auth-session.test.tsx",
+          "expected": "20c3ce651a661fd2344bc4ecd01827b7c56ef6ceb22f612169d346317a76cfc4",
+          "actual": "20c3ce651a661fd2344bc4ecd01827b7c56ef6ceb22f612169d346317a76cfc4",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/demo-data.test.ts",
+          "expected": "efac858ac2b7e8357d2decbab22413fccb24123f908fb2ed34a8ea04a12d5c16",
+          "actual": "efac858ac2b7e8357d2decbab22413fccb24123f908fb2ed34a8ea04a12d5c16",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/dictionary.test.tsx",
+          "expected": "813ec0d4707a414ef703f3e590b59f29cbb6e4130e1a18463687fe16b21d1da9",
+          "actual": "813ec0d4707a414ef703f3e590b59f29cbb6e4130e1a18463687fe16b21d1da9",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/http-client.test.ts",
+          "expected": "a23717acd8cb736d13c1391c479eead45aa1cae04afca0f8063b855f269d517e",
+          "actual": "a23717acd8cb736d13c1391c479eead45aa1cae04afca0f8063b855f269d517e",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/layout-crud.test.tsx",
+          "expected": "b983e819281375cde9e21ab99d5a8b2c267105da2fc7164130f45662cabed538",
+          "actual": "b983e819281375cde9e21ab99d5a8b2c267105da2fc7164130f45662cabed538",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/permission.test.tsx",
+          "expected": "1e61f81cb2d18e7e184a9381b40e4623b537144a7b0389baa9d7f814a382755d",
+          "actual": "1e61f81cb2d18e7e184a9381b40e4623b537144a7b0389baa9d7f814a382755d",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/__tests__/setup.ts",
+          "expected": "ae4b6b92c8c0f06526032b2dedeb4fb0e93b85af2a138a423386f2e36894a685",
+          "actual": "ae4b6b92c8c0f06526032b2dedeb4fb0e93b85af2a138a423386f2e36894a685",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/app/App.tsx",
+          "expected": "af955eda992e50c040e174d675bdf8017f4f265860e23f5b78183f66f47d5de6",
+          "actual": "af955eda992e50c040e174d675bdf8017f4f265860e23f5b78183f66f47d5de6",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/components/crud/StandardCrudPage.tsx",
+          "expected": "983efe7c28773185b8d295d6d3167269bd1a7672c169158a70b991f9f631d79b",
+          "actual": "983efe7c28773185b8d295d6d3167269bd1a7672c169158a70b991f9f631d79b",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/components/layout/AdminLayout.tsx",
+          "expected": "7d04900e89cb6b24c2f16da5f476706e7c104ccaab9fecd051e02f2aefb17f38",
+          "actual": "7d04900e89cb6b24c2f16da5f476706e7c104ccaab9fecd051e02f2aefb17f38",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/auth/AuthProvider.tsx",
+          "expected": "6ec75d1036a9b0b917229d71fadbfcc94f34a2af0eb10684478bb7df9d1dac3f",
+          "actual": "6ec75d1036a9b0b917229d71fadbfcc94f34a2af0eb10684478bb7df9d1dac3f",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/auth/PermissionGuard.tsx",
+          "expected": "a4b4482009e07d6164efe021e500c8ae0c2ac23d219b463d0768eae122c517ab",
+          "actual": "a4b4482009e07d6164efe021e500c8ae0c2ac23d219b463d0768eae122c517ab",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/auth/PermissionProvider.tsx",
+          "expected": "953c7ac8c246b765065c0140237e87adf94cc3512fd70b760cf2705c71b57eae",
+          "actual": "953c7ac8c246b765065c0140237e87adf94cc3512fd70b760cf2705c71b57eae",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/auth/auth-session.ts",
+          "expected": "fa399531047998517eb3d8b3d196fea01d2fc40c68dae563ab9785cff8b98551",
+          "actual": "fa399531047998517eb3d8b3d196fea01d2fc40c68dae563ab9785cff8b98551",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/auth/permission-context.ts",
+          "expected": "04b2610a1fd47fda6a68ad05dc69caf0f9ad704e1e1d42f46273270c6070e473",
+          "actual": "04b2610a1fd47fda6a68ad05dc69caf0f9ad704e1e1d42f46273270c6070e473",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/auth/use-permission.ts",
+          "expected": "cc4e7e79633371baa9b507ecab147958071228c4fd17c6c9ad41f089ba53e67b",
+          "actual": "cc4e7e79633371baa9b507ecab147958071228c4fd17c6c9ad41f089ba53e67b",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/dictionary/DictionaryProvider.tsx",
+          "expected": "6492ea4ba9b1c9718b7eedb9d01763a022f66f84f106374dc605b6e68e88dbe2",
+          "actual": "6492ea4ba9b1c9718b7eedb9d01763a022f66f84f106374dc605b6e68e88dbe2",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/dictionary/dictionary-adapter.ts",
+          "expected": "03449e9ed21ce18aa8ba74fc699723874a0d8d16b8f15c178c6b21d6660591cd",
+          "actual": "03449e9ed21ce18aa8ba74fc699723874a0d8d16b8f15c178c6b21d6660591cd",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/dictionary/dictionary-cache.ts",
+          "expected": "c461c65463f143100813ecd16c39a13927f5860b1b1c90f8e92fc0174bc0573f",
+          "actual": "c461c65463f143100813ecd16c39a13927f5860b1b1c90f8e92fc0174bc0573f",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/dictionary/dictionary-context.ts",
+          "expected": "c500775cf2b922c09ecf97f271ca211424d32c656c3f915f90d1281e7c8a8828",
+          "actual": "c500775cf2b922c09ecf97f271ca211424d32c656c3f915f90d1281e7c8a8828",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/features/dictionary/use-dictionaries.ts",
+          "expected": "98b18cd235a44a33cb3daf3af7768c3c7a8d99a4e87c406a5331f54e97203369",
+          "actual": "98b18cd235a44a33cb3daf3af7768c3c7a8d99a4e87c406a5331f54e97203369",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/lib/http-client.ts",
+          "expected": "502ba13fc1f7431a8f3038ede7a6a840e1f0ccf8f0fd5f52602d4701fbeb96ea",
+          "actual": "502ba13fc1f7431a8f3038ede7a6a840e1f0ccf8f0fd5f52602d4701fbeb96ea",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "expected": "6fe273b9344bef51dcf61b6c2c01fd043ffeefa35377fb4915e146f4cff98f18",
+          "actual": "6fe273b9344bef51dcf61b6c2c01fd043ffeefa35377fb4915e146f4cff98f18",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/pages/DevelopmentDemo.tsx",
+          "expected": "9eb84715586d78934de1816a6496588d86b5a5a184cc1aa727b1da9e1eed7267",
+          "actual": "9eb84715586d78934de1816a6496588d86b5a5a184cc1aa727b1da9e1eed7267",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/pages/IdentityConsole.tsx",
+          "expected": "378634c1d6909ada8ce961a59227dea20bca6192234b067498a3ff87957fc274",
+          "actual": "378634c1d6909ada8ce961a59227dea20bca6192234b067498a3ff87957fc274",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/pages/LoginPage.tsx",
+          "expected": "8100b39f072141e21cfef27a09f788b81dd27b8451e858d7a6b41896f9a6cfc7",
+          "actual": "8100b39f072141e21cfef27a09f788b81dd27b8451e858d7a6b41896f9a6cfc7",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/pages/UserManagementPage.tsx",
+          "expected": "54cd886d4c59ccac82fa6d3eecd638db1b82a43027665c23d00ce7a886a07642",
+          "actual": "54cd886d4c59ccac82fa6d3eecd638db1b82a43027665c23d00ce7a886a07642",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/pages/demo-data.ts",
+          "expected": "e96b524ad5e8da88f764271d9adb64633f75318ea8a566d36d838b61f974c4f5",
+          "actual": "e96b524ad5e8da88f764271d9adb64633f75318ea8a566d36d838b61f974c4f5",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/styles/index.css",
+          "expected": "02ae01825b092841d1e488b89fa7f0e2e5c60512afae51fc878d0593278600eb",
+          "actual": "02ae01825b092841d1e488b89fa7f0e2e5c60512afae51fc878d0593278600eb",
+          "matches": true
+        },
+        {
+          "path": "frontend/src/types/api.ts",
+          "expected": "fc641301d0c054c4c7e00561ec18a150eaf2efcc109b20b420641a2457876b22",
+          "actual": "fc641301d0c054c4c7e00561ec18a150eaf2efcc109b20b420641a2457876b22",
+          "matches": true
+        },
+        {
+          "path": "frontend/tsconfig.json",
+          "expected": "18d25a8f304fbc3719887d2005952008180bd13f0ee5511344e5166602994b6c",
+          "actual": "18d25a8f304fbc3719887d2005952008180bd13f0ee5511344e5166602994b6c",
+          "matches": true
+        },
+        {
+          "path": "frontend/vite.config.ts",
+          "expected": "473ff3b16a423e91eaf67c6478b436131290bdcbc565483e0f2c9a1e5c2aaf37",
+          "actual": "473ff3b16a423e91eaf67c6478b436131290bdcbc565483e0f2c9a1e5c2aaf37",
+          "matches": true
+        }
+      ]
+    }
+  },
+  "blockersAndGaps": [
+    {
+      "type": "CONTRACT",
+      "status": "BLOCKED_FOR_STABLE_DICTIONARY_AND_UNDEFINED_APIS",
+      "detail": "正式Dictionary/其他業務CRUD/API缺值；不要將Adapter與DEV展示當已實作後端"
+    },
+    {
+      "type": "CONTRACT_COMPATIBILITY",
+      "status": "MIGRATION_REQUIRED",
+      "detail": "existing isApiResponse regex and HTTP success code are legacy0000/Edddd; semantic errors currently rejected"
+    },
+    {
+      "type": "SECURITY",
+      "status": "UPMS_REVALIDATION_REQUIRED",
+      "detail": "歷史UPMS pgJDBC HIGH與MFA/NAT gates保留；ADM npm audit歷史0命中不解除，也非本次新掃描"
+    },
+    {
+      "type": "LEGAL_DISTRIBUTION",
+      "status": "LICENSE_REVIEW_PENDING",
+      "detail": "root LICENSE與package license未配置；private保存不等於對外分發授權"
+    },
+    {
+      "type": "PACKAGING",
+      "status": "NOT_READY",
+      "detail": "單一Vite應用；缺workspaces/packages/playground/exports/types/peerDependencies/npm-pack clean-consumer證據"
+    },
+    {
+      "type": "GIT_GOVERNANCE",
+      "status": "OLD_TEXT_UNSYNCHRONIZED",
+      "detail": "main只有README/AGENTS，AGENTS V7 pending；dev歷史四分支/Squash/NO_REMOTE文字與最新SSOT不同，舊紀錄保留但不可再執行"
+    },
+    {
+      "type": "PLATFORM",
+      "status": "INTEGRATION_NOT_VERIFIED",
+      "detail": "main/dev protected=false；rulesets403方案限制，protection403 integration權限；外部hooks/apps/deployment/billing完整現行管理確認缺，不能推定全部停用"
+    },
+    {
+      "type": "RELEASE",
+      "status": "NOT_AUTHORIZED_NOT_READY",
+      "detail": "無正式release/tag/package/deploy；archive tag只是歷史基線，非正式版本"
+    }
+  ],
+  "recovery": {
+    "sourcePreservation": "Keep all original branches and annotated archive tag; dev tree identical to auth candidate, Squash historical source refs not ancestors",
+    "futureRollback": "未修改工程，無本輪工程回復必要；未來用經覆核revert PR恢復固定Tree，禁止reset/force/history deletion",
+    "notArtifactRecoveryProof": "歷史dist僅manifest與digest，未確認完整產物bytes現存，本輪未rebuild"
+  }
+}

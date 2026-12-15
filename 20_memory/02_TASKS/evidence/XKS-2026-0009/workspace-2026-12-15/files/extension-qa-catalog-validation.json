@@ -1,0 +1,17 @@
+{
+  "caps": 138,
+  "ids": 138,
+  "keys": 138,
+  "logical_edges": 326,
+  "defaultFields": 43,
+  "namedMappings": 148,
+  "priority": 16,
+  "sharedEvidencePresenceCount": 29,
+  "classifications": {
+    "REFACTOR_EXISTING": 29,
+    "DESIGN_ONLY": 102,
+    "REJECTED_DUPLICATE": 5,
+    "APPROVAL_REQUIRED": 2
+  },
+  "errors": []
+}

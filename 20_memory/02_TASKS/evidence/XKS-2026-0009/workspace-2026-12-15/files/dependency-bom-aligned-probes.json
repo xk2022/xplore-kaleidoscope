@@ -1,0 +1,54 @@
+[
+  {
+    "id": "validation",
+    "version": "3.1.1",
+    "url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.pom",
+    "status": 200,
+    "sha256": "ab19e900abf9030a37f8323e5aceba58d40af88e3b52a058b8e03de48235ca77",
+    "licenses": [
+      {
+        "name": "Apache License 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ]
+  },
+  {
+    "id": "otel",
+    "version": "1.68.0",
+    "url": "https://repo.maven.apache.org/maven2/io/opentelemetry/opentelemetry-bom/1.68.0/opentelemetry-bom-1.68.0.pom",
+    "status": 200,
+    "sha256": "fa47929386d676b94d3a315465cd026c643b0123d48cdf6c2f70cba09819a4d9",
+    "licenses": [
+      {
+        "name": "The Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ]
+  },
+  {
+    "id": "junit",
+    "version": "6.1.3",
+    "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/6.1.3/junit-bom-6.1.3.pom",
+    "status": 200,
+    "sha256": "a9000043610a3e90c852e779a6b1a8eb724a9f312cf5f7ddd57862b010c65dc8",
+    "licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ]
+  },
+  {
+    "id": "wiremock-stable",
+    "version": "3.13.2",
+    "url": "https://repo.maven.apache.org/maven2/org/wiremock/wiremock/3.13.2/wiremock-3.13.2.pom",
+    "status": 200,
+    "sha256": "f7213462d87dcc5eae0dd0f622887a355bab236244af047f7b0ac638a8c1ef84",
+    "licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/license/LICENSE-2.0.txt"
+      }
+    ]
+  }
+]
