@@ -32,6 +32,24 @@ indexable: true
 | **系統上線與維運（R05）**  | [APP 維運規範](../07_operations/app-operations-standard.md) · [APP 部署規範](../06_engineering/app-deployment-standard.md)          | 核對健康檢查、日誌無憑證規範、每日加密備份與上線前還原演練。             |
 | **查正式決議及歷史版本**   | [決議總覽](../10_decisions/README.md) · [歷史快照](../doc/99_archive/README.md)                                                   | 從現行採用方案回查原始決議依據與歷史版本紀錄。                           |
 
-## 品質驗收候選路由
+## 品質驗收與共用模組路由
 
-[DOC0046 §4.1 L3 證據契約](../06_engineering/development-workflow.md#41-l3-正式發布證據驗收)／[§4.2 狀態](../06_engineering/development-workflow.md#42-狀態契約與發布判定)與[DEC0007 精確部分取代](../10_decisions/2026-12-08-infra-002-v9.md)為本 V9 候選；另行公司 main 合併核准、實際合併及讀回前維持 V8。GitHub 證據、實際 Required Checks、產品安全、環境及發布授權分開核對，歷史 AQG／CI／403 結果不可改寫。
+[DOC0046 §4.1](../06_engineering/development-workflow.md#41-l3-正式發布證據驗收)與[V9決議](../10_decisions/2026-12-08-infra-002-v9.md)已依PR #43正式合併讀回；實際Required Checks、安全、環境及發布授權逐項核對，不改歷史AQG／CI／403結果。共用模組V2.0見[DOC0071](../06_engineering/shared-module-development-standard.md)及[DEC0013候選](../10_decisions/XK-DEC-0013-shared-modules-v2.md)；本次B級候選未生效前不得工程重構。發布查核及缺證見[DOC0072](../06_engineering/shared-module-inventory.md)。
+
+Shared Capability Catalog資料路由：[DOC0080](../06_engineering/shared-capability-catalog.md)，治理見DOC0066／0071、只讀實證見DOC0072；同一Master，不新建平行目錄或任務。
+
+## 技術資產與產業產品化候選工作索引
+
+| 工作問題 | 唯一正文／狀態 |
+| --- | --- |
+| 公司長期方向、投資、商業模式與KPI | [DOC0078 主戰略](../04_products/product-development-strategy.md)，pending |
+| 五產業客群、功能與客製界線 | [DOC0079 產業路線](../04_products/industry-product-roadmap.md)，pending |
+| 六Foundation、Repo／Artifact／Java／npm映射與遷移 | [DOC0074 候選追加](../06_engineering/shared-modules-product-plan.md#三階段戰略技術設計候選2026-12-14) |
+| 逐項能力責任、重用證據與成熟度 | [DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，pending |
+| 原V2 Master／Enterprise／Golden Path與工程停止點 | [DOC0069 整合路線](../06_engineering/shared-module-roadmap.md) |
+| 真實merge／生效缺證、規範與腦庫差異 | [DOC0072 衝突矩陣](../06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) |
+| 管理確認／戰略候選／工程另授權 | [ADR0014 候選](../10_decisions/XK-DEC-0014-three-stage-product-strategy.md)；不取代原Master ADR0013 |
+
+本案索引只路由，不轉正 pending，也不以候選 PR、技術評閱或規劃數字取代正式生效、營運成果或工程授權。
+
+> **本輪發布前驗收狀態（2026-12-14）**：戰略Q1～Q4 A/A/A/A已核准，非最終Head合併令；PR104為主庫整合入口，吸收103有效規範／實證，能力資料唯一[DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，原103／brain32分支不改不關不合。正式QA／Security待適用隔離角色，publication仍candidate；brain純引用更新外部基線UNKNOWN為獨立待辦，不繞過正式角色或實際必要依賴。

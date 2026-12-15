@@ -31,7 +31,7 @@ visibility: internal
 
 | 儲存庫 | 存放內容 | 代表文件（現行） |
 | :-- | :-- | :-- |
-| **[xk2022/company-brain-docs](https://github.com/xk2022/company-brain-docs)** | AI 部門團隊派工路由、員工名冊與角色職責、日常作業 SOP、部門子手冊與工作範本（含合約範本樣板） | `CONSTITUTION.md`、`GM_ROUTING_MANUAL.md`、`AGENTS.md`（IT 開發鐵律）、`STAFF_ROSTER.md`、`AI_TEAM_STRUCTURE.md`、`sales-dept/`、`marketing-dept/`、`ops-dept/` |
+| **[xk2022/company-brain-docs](https://github.com/xk2022/company-brain-docs)** | AI 部門團隊派工路由、員工名冊與角色職責、日常作業 SOP、部門子手冊與工作範本（含合約範本樣板） | `00_CHARTER/`、`01_EXECUTIVE/GM_ROUTING_MANUAL.md`、`05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md`（工程SSOT指標）、`02_ORGANIZATION/`、`03_SKILLS/` |
 | **xk2022/xplore-kaleidoscope（本庫）** | 工程準則、發布規範、定價決策、資料保護、AI 使用規範，及其他正式公司規範與決議 | [AGENTS.md](../AGENTS.md)、[任務、分支與合併](../06_engineering/development-workflow.md)、[測試、交付與發布](../06_engineering/testing-and-release.md)、[定價策略](../03_services/pricing.md)、[資料保護](security-policy.md)、[AI 使用](ai-usage-policy.md)、[決議紀錄](../10_decisions/README.md) |
 
 ## 3. 衝突時的優先順序
@@ -49,4 +49,4 @@ visibility: internal
 
 ## 5. 對應連結
 
-- `company-brain-docs` 於 `GM_ROUTING_MANUAL.md` 與 `AGENTS.md` 同步加註本分工及本文件連結。
+- `company-brain-docs` 現行入口為 `01_EXECUTIVE/GM_ROUTING_MANUAL.md`、`05_DELIVERY_AND_QUALITY/ENGINEERING_STANDARDS.md`；前輪brain PR32僅對後者提出共用模組引用候選，未合併。本輪主庫PR104整合全文，brain外部基線仍UNKNOWN且未推送；必要引用patch留主庫待有效基線後另案對齊，不複製正文、不改角色權限。

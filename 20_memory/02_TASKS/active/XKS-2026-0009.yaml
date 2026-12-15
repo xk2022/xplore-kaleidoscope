@@ -1,0 +1,195 @@
+# 同一Master延續工單；非正式規範或董事長SHA核准。
+task_id: XKS-2026-0009
+project_id: N/A — 關聯既有L1主追蹤Issue99，不新建專案
+created_at: '2026-12-14'
+updated_at: '2026-12-14'
+alias: XK-SM-V2-MASTER
+source:
+  channel: direct
+  requester: chairman
+  inbox_ref: ''
+  intake_note: 董事長直接交辦B/A/A/B；本次先Phase0及0A，治理生效後才接續1～6。
+task:
+  title: Shared Foundation V2 Master與Enterprise Capability治理／只讀實證
+  objective: 延續原Master、同ADR／PR，完整去重Catalog與16項三案證據、第三方依賴、三庫固定來源／能力保留、架構／工時風險候選；治理生效前不改工程。
+  level: T4
+  priority: high
+assignment:
+  owner_role: ARCHITECT_AGENT — 本次董事長指定Codex兼工程執行負責人
+  reviewer_role: QA_AGENT / SECURITY_AGENT — 現行授權且與作者隔離；Codex子技評不替代正式角色
+  loaded_skills:
+  - cloud-environment-runtime
+budget_and_cost:
+  token_budget_usd: null
+  actual_cost_usd: null
+  new_cash_spend_twd: 0
+  rework_count: 0
+  observation_notes:
+  - Token成本上限未指定，實際帳務不可見，UNKNOWN；無新增付費服務或現金支出。
+  - 總研發／監督工時未精確量測，UNKNOWN；首個顯式UTC時間取樣2026-12-14T14:12:23Z，不能冒充任務起始。
+  - 候選審查修正另記PR，不將一般文字修正當產品Gate退回。
+governance:
+  approval_required: true
+  status: REVIEW
+  acceptance_criteria:
+  - Phase0逐條衝突矩陣及V9、DEC0012實際核准／merge／Tree／publication狀態分列。
+  - Phase0A正式ADR0013及既有規範修訂；brain僅必要引用；獨立QA及Security綁定精確Head。
+  - B級doc/XKS-2026-0009-shared-modules-v2 PR，提供Base/Head/MergeTree及完整diff；AI不合併。
+  - 治理生效前僅允本輪已核准必要唯讀1／1A／1B，不開始2～6工程、改碼或Build；產品碼、Registry、Tag、release、部署及付費均不動。
+  - 完整Catalog A-H逐項去重及全欄位、16優先三案證據、26依賴矩陣、三庫架構與成本／風險候選。
+  - 本擴充不擴DEC0012例外，Catalog/EXTRACTION_ELIGIBLE不自動授權工程或獨立封裝。
+  hard_evidence:
+    test_report_path: 06_engineering/shared-module-inventory.md#phase-0規範衝突與生效證據2026-12-14
+    review_report: 以兩治理候選PR與既有Issue99持續留證；本工單不預填PASS。
+    source_base: 63c8584a6e0133a313a72ffe245a948fad693b01
+    source_tree: 8d327b561c58bb87210d9d1f8fa956ee73987de4
+    brain_base: 3aaa89181347a59e90df83c40074af53b1327930
+    brain_tree: d687fac9b3dd083fdce524ab958453b0819f9028
+working_memory_summary:
+  current_state_desc: Phase0再查及0A擴充候選、0B Catalog、1/1A/1B必要唯讀盤點已整合既有文件；正式QA/Security工具政策待決，未合併／未生效，不進2～6工程。
+  completed_items:
+  - 最新兩庫main、AGENTS／brain現行指標、索引、open PR查核。
+  - 388個可達GitCommit完整歷史配號及去重；正式ADR0013、工單0009關聯既有Issue99。
+  - 既有DOC0040/0045/0046/0048/0066/0069/0070/0071/0072/0074/0075、決議索引候選與必要路由同步。
+  - V9與DEC0012實際merge／核准／Tree、歷史缺證分列，未追認PASS。
+  - 本輪三庫完整可讀refs/Tag/PR固定SHA與Tree、能力保留矩陣；dev文件或package-info不當實作。
+  - 16項×三個獨立產品共48實證條目；RMP draft/不同責任不補認三振或工程授權。
+  - 26組第三方技評與25個ADM鎖定直接依賴，官方可取得性／公告與Build NOT_RUN分開。
+  - BASE契約與BOM跨庫耦合、UPMS未合併能力與HIGH、ADM數字碼／app封裝差異已列阻擋。
+  - 前輪Catalog資料在DOC0074；本輪依Q3遷至DOC0080唯一管理，原固定Head保留歷史，不擴工程授權。
+  pending_items:
+  - 本輪新Head獨立技術覆核與正式QA/Security工具角色裁定或另派授權覆核；舊Head評論不適用新Head。
+  - 兩B級PR精確Head董事長核准、實際Required Checks與保護／有限補償、標準Merge及遠端讀回生效。
+  - 重大契約相容取捨、合法來源／分發權、JDBC與既有安全hold、LeadFlow/RMP先後等必要管理證據；新增能力工程另外核准。
+  - 工程Build/測試/乾淨封裝/全傳遞SCA/Consumer/產品UAT與2～6實作均NOT_RUN；未取得新能力工程授權不得擴張。
+  key_decisions:
+  - Q1 B
+  - Q2 A
+  - Q3 A
+  - Q4 B
+  - 治理先行，既有三庫能力保留
+  next_step: 完成本輪固定候選技術覆核與安全保存、同PR呈核；正式生效後依原核准8/3/9三庫重構，新增能力逐項另核。
+  related_files:
+  - 10_decisions/XK-DEC-0013-shared-modules-v2.md
+  - 06_engineering/shared-module-development-standard.md
+  - 06_engineering/shared-module-inventory.md
+  - https://github.com/xk2022/xplore-kaleidoscope/issues/99
+review_tool_policy: QA/SECURITY禁Codex仍未有任務例外；獨立子代理技術評閱不能冒充正式雙PASS。原72.5屬前輪Head，不能沿用新Head；新分數／覆蓋率以新PR實證為準。
+extension:
+  title: Shared Foundation V2.0 Master＋Enterprise Capability Extension
+  management_decisions:
+    original:
+    - Q1 B
+    - Q2 A
+    - Q3 A
+    - Q4 B
+    extension:
+    - Q1 C：完整候選能力規劃
+    - Q2：16項優先能力只讀實證
+  same_master: true
+  same_adr: XK-DEC-0013
+  same_pull_requests:
+  - https://github.com/xk2022/xplore-kaleidoscope/pull/103
+  - https://github.com/xk2022/company-brain-docs/pull/32
+  scope: 0/0A/0B及1/1A/1B必要唯讀，不進工程或新能力實作
+  observed_start_utc: '2026-12-14T14:23:03Z'
+  phase1a_items: 16
+  phase1a_project_evidence_entries: 48
+  dependency_groups_assessed: 26
+  new_artifact_authorization: false
+  rule_of_three_exception_expanded: false
+
+
+current_publication_acceptance:
+  date: '2026-12-14'
+  primary_pr: https://github.com/xk2022/xplore-kaleidoscope/pull/104
+  same_master: true
+  management_decisions:
+    Q1: A — Foundation→Module→Product三階段戰略核准
+    Q2: A — 六大Foundation長期方向，現階段三庫，全面改名另案
+    Q3: A — 139項能力唯一DOC0080 Catalog
+    Q4: A — 協調104/103/32，保留有效成果不重複建設
+  final_head_approval: NOT_GRANTED
+  main_merge_executed: false
+  scope: 正式文件發布前驗收、候選協調與文件修訂；非戰略重啟或工程
+  coordination: PR104吸收103有效主庫規範與實證；103/32不改不關不合，非三PR一律先合
+  catalog_authority: 06_engineering/shared-capability-catalog.md
+  qa_status: PENDING_APPLICABLE_INDEPENDENT_ROLE
+  security_status: PENDING_APPLICABLE_INDEPENDENT_ROLE
+  brain_baseline: UNKNOWN_BLOCKED
+  brain_dependency: 純引用更新非主庫戰略必要依賴；工具角色政策仍是正式覆核必要前置
+  engineering_status: NOT_RUN
+  golden_path_card: 06_engineering/shared-module-roadmap.md#golden-path-engineering-initiation-candidate
+  acceptance_report: 06_engineering/shared-module-inventory.md#publication-acceptance-2026-12-14
+  status_sync: 既有L1主狀態列與Issue99同步，不新增平行專案
+  next_step: 補適用正式QA/Security、平台必要證據及最終Head董事長核准；不自行合併
+
+final_review_round:
+  date: '2026-12-14'
+  primary_pr: https://github.com/xk2022/xplore-kaleidoscope/pull/104
+  source_head: 2c9d0211379acb1006605ef3f5dddad0e0a26c2b
+  management_decisions:
+    FR_Q1: AB — 先現行合規隔離角色；無法執行時本工單Codex限縮例外，真正環境及角色隔離仍必要
+    FR_Q2: A — 104正式發布與成果完整性確認後另處理103關閉，本輪不關閉
+    FR_Q3: A — 32非必要純引用則獨立追蹤，UNKNOWN保留且不推腦庫
+  exception_authorized: true
+  exception_activated: false
+  exception_scope: 僅XKS-2026-0009 PR104固定Head與必要重測的文件QA／文件架構Security
+  exception_expiry: 本工單本輪正式覆核結束或撤銷時失效，不自動續期
+  dispatch_status: BLOCKED_NO_PROVEN_ISOLATED_EXECUTION_CARRIER
+  qa_status: BLOCKED_NOT_EXECUTED_BY_APPLICABLE_ISOLATED_ROLE
+  security_status: BLOCKED_NOT_EXECUTED_BY_APPLICABLE_ISOLATED_ROLE
+  qualified_role_priority: 現有工具無可派遣之合規非Codex遠端執行載體，非宣稱公司角色不存在
+  isolation_requirement: 共享workspace子代理僅查核支援，不當正式覆核；無真正隔離能力不啟用例外
+  final_sha_approval: NOT_GRANTED
+  main_merge_executed: false
+  report: 06_engineering/shared-module-inventory.md#final-review-2026-12-14
+  pr103_handling: 來源完整性確認後報告描述SUPERSEDED_CANDIDATE_PENDING_PUBLICATION，非狀態機；不關閉／合併／刪分支
+  pr32_handling: 非必要純引用獨立待辦；外部UNKNOWN，本輪不推送／合併／改權限
+  engineering_status: NOT_RUN
+  new_cash_spend_twd: 0
+
+  pr103_source_audit: 24檔全部對應，70份固定全文blob一致；無必要獨立規範或實證缺口
+  pr103_report_description: SUPERSEDED_CANDIDATE_PENDING_PUBLICATION — 僅報告描述，待104正式發布及遠端完整性確認後另決關閉
+  catalog_change_this_round: false
+
+bc_document_review_control:
+  management_source: https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387
+  authorization: 董事長直接BC／C，沿既有AB工具例外；非pending B、非最終SHA合併核准
+  owner: /root 協調執行者，沿既有GM派工權限
+  starts_at: '2026-12-14T16:30:15Z'
+  expires_at: '2026-12-21T16:30:15Z'
+  timestamp_basis: 本輪首UTC取樣作登記起點，非董事長訊息精確時間
+  scope: 僅本工單PR104固定最新Head及必要重測之文件QA／文件架構Security
+  carrier: 新fork-none獨立QA／Security任務，只讀GitHub完整SHA，無本地可變受測workspace及起草上下文
+  carrier_proof: 實際任務識別、起訖、固定Base/Head/Tree、讀取blob／Finding／各自COMMENT保存PR104
+  transparent_limit: 工具與filesystem能力存在，未宣稱不同OS或物理切除寫權；以實際唯讀來源及執行紀錄證明
+  no_self_review: 起草者不任Reviewer，覆核者不修改候選，各自獨立判定與留言
+  qa_at_freeze: NOT_RUN — 固定新Head後由實際獨立角色判定
+  security_at_freeze: NOT_RUN — 固定新Head後由實際獨立角色判定
+  revocation: 覆核結束、撤銷、到期、超範圍或隔離失效即停止；不自動續期；Head變更重審
+  long_term_B: 獨立B級治理PR，pending，不以新規驗收自身；C不涵蓋B本身
+  report: 06_engineering/shared-module-inventory.md#bc-document-review-2026-12-14
+  platform_controls: §1.1十三項與V9不變；不填COMPENSATING_CONTROL_PASS，保護／Required Checks缺證待補
+  brain: 32非必要純引用待辦，UNKNOWN保留；不推送腦庫
+  pr103: SUPERSEDED_CANDIDATE_PENDING_PUBLICATION，報告描述；本輪不關不合
+  main_merge_executed: false
+  engineering_status: NOT_RUN
+  new_cash_spend_twd: 0
+
+bc_independent_findings_and_rework:
+  tested_head: 7bebfab79afb459d6a3f6ccae7ceb32d0f2da276
+  qa_role: /root/bc_qa_independent
+  security_role: /root/bc_security_independent
+  isolation: 新fork-none、未起草、只讀GitHub完整SHA；未使用filesystem/shell/可變受測workspace，各自取證判定與本人COMMENT
+  qa_initial: FAIL — QA104-001 Medium，confirmed source必填缺口
+  qa_evidence: https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706662953
+  security_initial: FAIL — SEC104-001 Medium，受限客戶識別欄位，Base亦存
+  security_evidence: https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706691761
+  author_rework: 補DOC0066真實source及效力界線；移除本候選索引受限欄位
+  retest_at_freeze: 待安全保存新Head後由原獨立角色重測並親自留言；不預填PASS
+  historical_data: main/Base/歷史殘留未改，SEC104-001整體OPEN；需Owner資料事件評估與明確處置授權，不以C解除
+  long_term_B: https://github.com/xk2022/xplore-kaleidoscope/pull/105
+  long_term_B_review: NOT_RUN／待現行合規角色或明確適用授權；C不涵蓋
+  publication: BLOCKED — 未完成資料事件處置、適用最新Head覆核、平台必要證據與最終SHA核准
+  final_result_location: PR104各實際覆核者最新固定Head COMMENT與Issue99，同工單不新增平行任務

@@ -3,7 +3,7 @@ id: XK-DOC-0045
 kind: document
 title: 架構選擇與系統分工
 status: confirmed
-version: "1.3"
+version: "1.4"
 source: "doc/04_engineering/architecture.md"
 decision:
   - "2026-11-20.md"
@@ -16,6 +16,8 @@ related:
   - XK-DOC-0071
 visibility: internal
 indexable: true
+publication_status: candidate
+effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # 架構選擇與系統分工
@@ -75,3 +77,9 @@ indexable: true
 - [ ] 資料庫是否採 PostgreSQL 17.x，且生產／測試託管連線為 `sslmode=verify-full`＋`channelBinding=require`、DB 伺服器 TLS 憑證為 RSA／ECDSA（非 Ed25519）？
 - [ ] 後端是否對每一次 API 請求獨立驗證操作權限與資料讀取範圍（零信任原則）？
 - [ ] 單純產生前端摘要的表單，是否已確認未發送無效網路請求且重新整理後草稿清空？
+
+## 共用模組 V2.0 適用補充（候選）
+
+> **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
+
+BASE／UPMS／ADM 為可嵌入 Library／Starter 與前端套件，使用既有三庫，依 DOC-0071 完整工程基線與相容契約；不推定集中認證服務、SSO、微服務部署或新增業務能力。選配 tenant 的工程設計已在本次範圍內；實際產品採用仍依多租戶評估與產品授權，未通過 FORCE ROW LEVEL SECURITY 及完整跨租戶測試不得標穩定。現行 Java／Spring Boot／PostgreSQL 與 TLS 基線保留，實際版本可取得性與漏洞修補須工程重驗。

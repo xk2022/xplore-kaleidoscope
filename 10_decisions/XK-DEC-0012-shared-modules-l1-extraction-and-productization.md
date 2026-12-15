@@ -128,3 +128,7 @@ XK-DOC-0066 三振法則：第三個專案出現相同需求才可抽離。本�
 - **合併方式**：標準雙父節點 `--merge`，禁 Squash／Rebase，保留分支；AI 不得自行合併 B 級 PR。
 - **覆核**：撰寫者 ARCHITECT 不自審、不自留 PASS；由品保與資安部獨立覆核，董事長核准以 `CHAIRMAN-APPROVED <SHA>` 留存。
 - **不授權範圍**：本決議不授權開立新倉、部署、採購、付費 Registry、修改既有專案程式碼或發版；各項仍依各自授權流程辦理（開立 `xk-app-rmp` 須董事長另行核准，由總經理控制）。
+
+## V2.0 後續修訂候選（2026-12-14）
+
+[DEC-0013](XK-DEC-0013-shared-modules-v2.md) 僅於其B級PR正式生效後，對BASE／UPMS／ADM調整為先全面工程重整、完整八分支Library語意、庫內統一／跨庫獨立版本。歷史正文及原始核准完整保留；LeadFlow／RMP實戰門檻與未決順序、Registry條件、舊案回填、安全與法律阻擋不撤銷。DEC0012的實際合併與缺證詳 [DOC0072 Phase0](../06_engineering/shared-module-inventory.md#phase-0規範衝突與生效證據2026-12-14)，不以本次新覆核補認歷史PASS。
