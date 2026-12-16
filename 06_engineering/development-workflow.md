@@ -183,7 +183,7 @@ Stage 3 以後依序：**① 先開專案倉**（既有倉沿用；Little Me 新
 
 分支路徑是版本模型，不是 Release 授權。一般 DEV 整合只涵蓋工作分支到 dev，合併權依 §2.1（工程開發部合併 dev）；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
 
-正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。各段合併者依 §2.1：feat/* → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部合併 sit → 總經理合併 release/sit →（董事長核准）工程開發部合併 uat／總經理合併 release/uat → 維運商務部部署。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
+正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。各段合併者依 §2.1：feat/* → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部將 release/dev（品保審過的版本）合併進 sit → 總經理合併 release/sit →（董事長核准）工程開發部將 release/sit 合併進 uat／總經理合併 release/uat → 維運商務部部署。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
 
 ### 2.1 XK SYSTEM 分支合併權限規範（董事長 2026-12-16 15:51 裁示）
 
@@ -222,7 +222,11 @@ release/dev、release/sit、release/uat、release/prod 及 main 的合併權唯�
 
 在 GitHub 原生分支保護尚未啟用前，依 PR 替代紀錄制度執行，並定期核對實際帳號權限與制度是否一致。
 
-> **整合與發布流程（依上述規範整理）**：feat/* 開 PR → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部合併 sit → 總經理合併 release/sit →（董事長核准）工程開發部合併 uat／總經理合併 release/uat → 維運商務部部署。
+> **整合與發布流程（依上述規範整理）**：feat/* 開 PR → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部將 release/dev（品保審過的版本）合併進 sit → 總經理合併 release/sit →（董事長核准）工程開發部將 release/sit 合併進 uat／總經理合併 release/uat → 維運商務部部署。
+
+> **補充說明（董事長 2026-12-16 15:55 裁示）**：
+> 1. 來源分支：sit 從 release/dev 合進來；uat 從 release/sit 合進來，讓品保與資安部審過的版本往下走。
+> 2. 總部庫 `doc/*` 合進 `main`：依上述規範，main 的合併權唯一授予總經理；規範類文件合進 main 仍須董事長核准，並在 PR 留下 `CHAIRMAN-APPROVED <SHA>`。
 
 工作分支的安全 Commit／Push 仍為持續授權，不逐案請示；工作分支 Push、開 PR 不等於合併授權。合併權依本節 2026-12-16 規範。原 V8「一般 DEV PR／Merge 預先授權、自動合併」已由董事長 2026-12-12 裁示取代。執行條件與順序：
 
