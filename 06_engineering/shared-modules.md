@@ -2,7 +2,9 @@
 id: XK-DOC-0066
 kind: document
 title: 共用技術資產與底座規範
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "2.0"
 source:
   - "XK-DEC-0008：既有已確認底座責任與 Library／資料隔離方向"
@@ -23,7 +25,7 @@ decision:
 
 # 共用技術資產與底座規範
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 > **指標**：技術公版以 [architecture.md](architecture.md) 為準，本檔不另定規則。
 
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。

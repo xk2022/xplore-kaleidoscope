@@ -41,8 +41,8 @@ authority_for: ["品牌／頁尾／產品命名（產品線命名）"]
 
 ## 長期產品化候選（不代表已開發／可售）
 
-- [公司技術資產與產業產品化戰略 V1.0](product-development-strategy.md)（XK-DOC-0078，pending）：三階段方向、投資與 KPI；與現有產品進度分開。
-- [五大產業產品線規劃](industry-product-roadmap.md)（XK-DOC-0079，pending）：Retail／Restaurant／Logistics／Sales／Membership；不授權新庫或立即開發。
+- [公司技術資產與產業產品化戰略 V1.0](product-development-strategy.md)（XK-DOC-0078，已生效）：三階段方向、投資與 KPI；與現有產品進度分開。
+- [五大產業產品線規劃](industry-product-roadmap.md)（XK-DOC-0079，已生效）：Retail／Restaurant／Logistics／Sales／Membership；不授權新庫或立即開發。
 
 原 AI Assistant 與衣序 SELECT 的既有實證狀態保留，不因新戰略升格商業上線；正式交付參考庫與歷史原型依候選產業路線分列。
 

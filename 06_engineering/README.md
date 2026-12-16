@@ -2,7 +2,9 @@
 id: XK-DOC-0008
 kind: document
 title: 工程規範
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.11"
 source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; XK-DEC-0005 未取代部分; doc/99_archive/04_engineering/README.md"
 decision:
@@ -16,7 +18,7 @@ decision:
 
 # 工程規範
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 > **指標**：分支與合併治理以 [development-workflow.md](development-workflow.md) 為準，本檔不另定規則。
 
 V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。

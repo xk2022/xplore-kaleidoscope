@@ -2,7 +2,9 @@
 id: XK-DOC-0075
 kind: document
 title: XK SYSTEM L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "0.2"
 source: "XK 系統架構部（兼首席軟體架構師）2026-12-13 撰寫；依據 XK-DEC-0012、XK-DOC-0074 定案版，以及 xk2022/xk-app-rmp release/dev@05cbf0b（S4-01）唯讀實地檢視"
 decision:
@@ -26,7 +28,7 @@ indexable: true
 
 # XK SYSTEM L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 

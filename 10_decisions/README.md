@@ -2,7 +2,9 @@
 id: XK-DOC-0012
 kind: document
 title: 決議紀錄
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.10"
 source: "XK-DEC-0009; XK-DEC-0007 候選; doc/99_archive/98_decisions/README.md; XK-DEC-0015 長期 B 候選（未生效）"
 related:
@@ -20,7 +22,7 @@ related:
 
 # 決議紀錄
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 ## 2026-12-15治理修訂索引（XK-DEC-0016 已於 2026-12-15 17:36 生效）
 
@@ -56,7 +58,7 @@ related:
 | **`XK-DEC-0011`** | [PostgreSQL 17.x 鎖版與資料庫 TLS 標準（2026-12-12）](XK-DEC-0011-postgresql-17-and-db-tls-standard.md) | 技術公版正式鎖定 PostgreSQL 17.x（支援至 2029/11/08，小版本隨官方修補；2027 下半年新案評估 18.x；19.0 不採用）、對齊 Spring Boot 4.2.x（Java 21）、DB 連線強制 `sslmode=verify-full`＋`channelBinding=require`、DB TLS 憑證限 RSA／ECDSA 禁用 Ed25519；候選，待 PR 合併生效 |
 | **`XK-DEC-0012`** | [共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回填與多租戶預設（2026-12-13）](XK-DEC-0012-shared-modules-l1-extraction-and-productization.md) | 董事長 2026-12-13 對 Stage 4 共用模組規劃之 5/5 拍板：L1 以扶青 RMP 為第 3 案同步抽離（L2 待同業第 3 案）、先快照鎖 SHA 後升 GitHub Packages＋BOM、全公司採語意字串錯誤碼、舊案漸進替換、`xk-upms` 預設單租戶並以選配 `xk-upms-tenant` 啟用 `FORCE ROW LEVEL SECURITY`；規劃書見 [XK-DOC-0074](../06_engineering/shared-modules-product-plan.md)；PR #90已核准合併，publication_status仍candidate／QA及Security歷史缺證，不補認生效 |
 | **`XK-DEC-0013`** | [Shared Foundation V2 Master與Enterprise Capability治理（2026-12-14）](XK-DEC-0013-shared-modules-v2.md) | XKS-2026-0009；B／A／A／B，既有三庫完整八分支、庫內統一跨庫獨立版本、完整能力Catalog與16優先、1/1A/1B必要唯讀先行，工程仍待正式治理，三振例外不擴大；本主庫整合候選待適用QA／Security、最終精確Head董事長核准、標準Merge與遠端讀回；brain純引用另待有效基線，現行角色與實際必要依賴保留，未生效 |
-| **`XK-DEC-0015`** | [純文件獨立覆核載體與實質隔離（2026-12-14）](2026-12-14-independent-document-review-carriers.md) | 長期 B 候選，`status: pending`／`publication_status: pending`；僅增補 DOC0046 §1.3 與 AGENTS 最小索引，不一律要求 Docker／namespace／獨立 OS，保留實質獨立性、固定候選、唯讀與證據；不適用 PR #104 單次 C 例外，不自我驗收，不降低 §1.1 或 V9 L3／L4 |
+| **`XK-DEC-0015`** | [純文件獨立覆核載體與實質隔離（2026-12-14）](2026-12-14-independent-document-review-carriers.md) | 已封存（2026-12-16，改以 XK-DEC-0016 為準）；原記：長期 B 候選，`status: pending`／`publication_status: pending`；僅增補 DOC0046 §1.3 與 AGENTS 最小索引，不一律要求 Docker／namespace／獨立 OS，保留實質獨立性、固定候選、唯讀與證據；不適用 PR #104 單次 C 例外，不自我驗收，不降低 §1.1 或 V9 L3／L4 |
 
 ## 2026-12-06 INFRA-002 V7 管理核准
 

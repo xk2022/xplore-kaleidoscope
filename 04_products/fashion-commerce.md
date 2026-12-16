@@ -2,7 +2,9 @@
 id: XK-PRJ-0003
 kind: project
 title: 服飾電商核心｜產品規劃
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.0"
 source: "doc/99_archive/05_projects/products/fashion-commerce.md"
 project_source: "https://github.com/xk2022/codex-xk-apparel-store"
@@ -12,7 +14,7 @@ indexable: true
 
 # 服飾電商核心｜產品規劃
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 [原始文件](../doc/99_archive/05_projects/products/fashion-commerce.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 

@@ -2,7 +2,9 @@
 id: XK-DOC-0067
 kind: document
 title: 雲端主機與部署平台規範候選
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "0.1"
 source: "INFRA-002 文件專屬例外與 Cloud First 規劃方向"
 related:
@@ -16,7 +18,7 @@ indexable: true
 
 # INFRA-002｜雲端主機與部署平台規範候選
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 本文件記錄負責人核准的 **Cloud First、免費優先規劃方向**及待驗證候選，不是平台商用合規、免費額度或部署許可的證明。既有 [APP 部署規範](app-deployment-standard.md) 與 [APP 決議](../10_decisions/2026-11-25.md) 繼續有效；APP PROD 仍以 VPS + Docker Compose 為既定方向，任何取代或例外須另依治理核准。公司官網及其他產品既有決議不受改變。INFRA-002 V7 方案 C 解除通用 NO_REMOTE；既有 BLOCKED_CI、產品安全、驗收與發布限制維持。平台候選不構成部署或採購授權。
 
