@@ -78,7 +78,7 @@ related:
 | DEC0012 PR90核准與QA／Security | 精確董事長Head核准存在，兩角色結果未查得 | 證據不足 | 不補認歷史Gate；本次新條文完整新QA／Security及董事長流程。 |
 | brain ARCHITECT_AGENT §8／ARCHITECTURE部門工具限制 | 架構職務原不使用Codex | 本次管理決策已授權修訂 | 本次董事長明示架構及執行負責人之任務例外，非全公司工具權限變更。 |
 | brain QA_AGENT §5／SECURITY_AGENT §8；DEC-2026-1211-04 §一4 | QA及Security禁用Codex，以維持角色分離 | 需額外管理決策 | 本次指定架構與執行負責人不自動擴為覆核工具豁免；獨立Codex子代理的技術評閱可保存，但正式雙PASS待董事長明示此案例外或另派授權角色。不得在未確認前合併。 |
-| brain DEVELOPER_AGENT §4 vs SSOT0046 §2.1 | 仍說逐案董事長核准所有Merge | 歷史文字未同步 | 以SSOT一般DEV持續授權為準，本輪僅B級不影響；不趁本案全面改派工制度。 |
+| brain DEVELOPER_AGENT §4 vs SSOT0046 §2.1 | 仍說逐案董事長核准所有Merge | 歷史文字未同步 | 以SSOT「只有總經理可以合併 dev」為準（董事長 2026-12-12），本輪僅B級不影響；不趁本案全面改派工制度。 |
 
 ### 獨立查核實證摘要
 

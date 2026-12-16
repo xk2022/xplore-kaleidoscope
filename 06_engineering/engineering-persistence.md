@@ -2,8 +2,8 @@
 id: XK-DOC-0068
 kind: document
 title: INFRA-002 工程持久化與證據保存
-status: pending
-publication_status: pending
+status: confirmed
+publication_status: effective
 version: "1.4"
 source: "XK-DEC-0007 INFRA-002 V9；XK-DEC-0005 工程持久化簡化補充核准；XK-DEC-0006 INFRA-002 V8 強制 GitHub 持久化與 DEV 持續整合核准"
 decision: [XK-DEC-0006, XK-DEC-0007, XK-DEC-0016]
@@ -22,15 +22,15 @@ related:
 
 # INFRA-002｜工程持久化與證據保存
 
-> v1.4為[DEC0016](../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)最小引用候選，未正式生效；原v1.3／V9已生效部分保留。新增部分不先用來驗收自身。
+> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
 
-V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。既有 GitHub 強制保存、一般 DEV 持續授權、安全、品質、合約與發布限制保留；本案不是產品發布許可或歷史證據補認。
+V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。既有 GitHub 強制保存、一般 DEV 整合（合併只由總經理執行）、安全、品質、合約與發布限制保留；本案不是產品發布許可或歷史證據補認。
 
 ## 一、修正目的及範圍
 
 修正前基線 [XK-DOC-0046 v1.6](https://github.com/xk2022/xplore-kaleidoscope/blob/2ce2aa497bc9b5eb75b113dd0f98afb67ecdada4/06_engineering/development-workflow.md) 已以 GitHub 為工程持久化來源，並有一般 CI 報告／Build Artifact 1 日、PR／失敗 trace 3 日的短期保存設定。本案不是取消一項既有通用 Drive 強制規定，而是限縮「完整原始工程」「重大交付」「原始證據持久封存」及遠端保存失敗替代方案的適用範圍，避免其被擴張成日常全部歷史檔案雙重備份。
 
-V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為強制義務，並預先授權符合條件的一般 DEV PR／Merge Commit；取代先前將其一律解讀為逐案核准的條文。八分支治理、main 純文件、release-only CI/CD、分支保護／已核准補償控制、必要證據與額外保全範圍及產品驗收門檻保留；所有 release 晉升、CI/CD、套件發布與部署仍須取得對應環境的獨立管理授權。
+V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為強制義務，並曾預先授權符合條件的一般 DEV PR／Merge Commit（該合併授權已由董事長 2026-12-12 裁示取代：只有總經理可以合併 dev）；取代先前將其一律解讀為逐案核准的條文。八分支治理、main 純文件、release-only CI/CD、分支保護／已核准補償控制、必要證據與額外保全範圍及產品驗收門檻保留；所有 release 晉升、CI/CD、套件發布與部署仍須取得對應環境的獨立管理授權。
 
 ## 二、正式統一條文
 
@@ -83,7 +83,7 @@ V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為�
 
 同一問題可能同時涉及保存、整合及發布，必須分別列明原因。例如，必要回滾映像或正式 DB 備份缺失，同時構成相應保存與發布阻擋；真實憑證、未釐清安全 finding 或客戶資料問題仍按 [資料保護](../00_governance/security-policy.md) 處理，不能改列「可選歷史封存」後解除。產品安全、法律、合約與發布限制須獨立判定，不因一般 DEV 整合解除，也不一律等同所有 DEV 整合禁令；明確禁止整合或影響適用整合驗收的成果不得合併。
 
-一般 DEV 成果完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，依 V8 持續授權自動 PR／Merge Commit 至 dev，讀回遠端 dev SHA／Tree；不得直接 Push dev、改寫共享歷史或刪除工作分支。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過者保存於工作分支；DEV 整合不授權晉升 release/dev 或其他 release 環境。
+一般 DEV 成果完成適用本機 L0～L2、獨立覆核，固定 Base／Head／候選 Merge Tree 且無適用整合阻擋後，由工程開發部開 PR 至 dev，經 GATE 1 後由總經理以標準 Merge Commit 合併至 dev，讀回遠端 dev SHA／Tree；不得直接 Push dev、改寫共享歷史或刪除工作分支。Base 或 Head 變更須重新確認候選合併結果及適用驗收。未通過者保存於工作分支；DEV 整合不授權晉升 release/dev 或其他 release 環境。
 
 歷史來源無法回收仍誠實記為 `SOURCE_RECOVERY_BLOCKED`／NOT ATTESTED；新實作不得冒充舊原件。只有當目前工作或必要驗收確實依賴該缺失來源時，才阻擋相應工作；不擴大為所有產品或所有工程的通用停止條件。
 
@@ -97,7 +97,7 @@ V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為�
 
 ## 三、一次性生效及全產品適用
 
-1. V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 V8 強制保存及一般 DEV 持續授權保留；管理核准、文件同步、DEV 整合及產品發布為不同狀態。
+1. V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 V8 強制保存保留；一般 DEV 合併依董事長 2026-12-12 裁示只由總經理執行；管理核准、文件同步、DEV 整合及產品發布為不同狀態。
 2. 生效後統一適用各產品的日常工程，不再逐產品申請「不做一般 Drive／Mirror／全量歷史 Artifact 封存」的相同例外；額外保全四類仍按其必要性及既有權責執行。
 3. 對現有保存待辦做一次分類：可選歷史封存退回待辦；當前必要成果、合約／遷移／營運備份及實際安全／發布阻擋繼續追蹤，不批次清除或偽造完成。
 4. 不回溯刪除既有原件、分支、Tag、失敗紀錄或改寫既有狀態；本案不自動授權資料清理。
@@ -112,7 +112,7 @@ V8 依 [XK-DOC-0046](development-workflow.md) 將安全 GitHub 保存明定為�
 | [APP 測試](app-testing-standard.md)／XK-DOC-0044 | 區分完整適用測試的執行義務與必要結果／失敗／版本證據的保存義務。 |
 | [測試發布](testing-and-release.md)／XK-DOC-0047 | 保留發布可追溯性及必要產物，引用分級保存規則，移除全量原始輸出永久封存的歧義。 |
 | [現行決議](../10_decisions/2026-12-06.md)／XK-DEC-0005 | 保留歷史，追加本案核准及精確取代範圍；不取代其他分支／安全／部署決議。 |
-| [V8 決議](../10_decisions/2026-12-08-infra-002-v8.md)／XK-DEC-0006 | 保留強制保存、一般DEV持續授權、逐環境release授權與有效外部基線；歷史正文不改。 |
+| [V8 決議](../10_decisions/2026-12-08-infra-002-v8.md)／XK-DEC-0006 | 保留強制保存、一般DEV整合（合併只由總經理執行）、逐環境release授權與有效外部基線；歷史正文不改。 |
 | [V9決議](../10_decisions/2026-12-08-infra-002-v9.md)／XK-DEC-0007 | 精確取代獨立AQG及Publisher／外部寫入強制依賴，保留其歷史結果，登記L3證據與狀態契約及正式生效邊界。 |
 
 工程入口與必要版本引用一併最小同步，不全面整理無關文件，不恢復舊全庫自動化，不建立新的 Archive／Drive 作業前置條件。

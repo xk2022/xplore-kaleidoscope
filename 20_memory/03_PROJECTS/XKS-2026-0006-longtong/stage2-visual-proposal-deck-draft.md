@@ -15,7 +15,7 @@ visibility: internal
 # Stage 2 視覺提案簡報草稿 v2.0（全配三期版）— 隆通（XKS-2026-0006）
 
 > **狀態：草稿（DRAFT）｜【草稿】待董事長核准後執行｜內部文件，嚴禁對外寄送**
-> - **適用角色**：`DESIGN_AGENT`（覆核：`GROK GM`；**對外寄出前須經董事長核准**）
+> - **適用角色**：`DESIGN_AGENT`（覆核：`策衡 Marcus｜XK SYSTEM 總經理`；**對外寄出前須經董事長核准**）
 > - **依據規範**：`company-brain-docs` 之 `02_ORGANIZATION/prompts/DESIGNER_AGENT.md`、`03_SKILLS/design/proposal_deck.md`；`XK-DOC-0023`（方案 B）；標準模板 `11_templates/stage2-design-mandatory-proposal-deck-template.md`。
 > - **v2.0 唯一需求依據**：xplore-kaleidoscope 分支 `docs/xks-2026-0006-stage1-full-scope-v2` @ `7120f00`（PR #81）之 S1-3 `stage1-audit-and-prd-draft.md`（v2.0）與 S1-1 `stage1-intake-6plus3-form.md`（v2.0）；官網線健檢數據沿用 `main` 之 S1-2 `stage1-website-audit-report.md`。**撰寫時 PR #81 尚未合入 `main`，若 Stage 1 v2.0 再修訂，本簡報須同步更新。**
 > - **資料誠實**：Stage 1 v2.0 仍為 `DRAFT`、未凍結，架構部 §5.5 v2.0 簽核欄位尚未填寫；尚未取得客戶親填 6+3、未正式訪談。本簡報**不新增任何數據、案例或功能**，無實據者一律標 `[待客戶提供]`／`[待董事長確認]`。
@@ -309,7 +309,7 @@ flowchart LR
 - [x] 五大核心價值、23 項模組、三階段藍圖、每期有感效益均已呈現，名稱與編號對齊 S1-3 §3.0。
 - [x] 報價頁僅留結構佔位，標註「【草稿】待董事長核准後執行」與「金額待維運商務部第 3 波補齊並呈董事長核定」，**零金額**。
 - [x] 生圖提示詞含「無文字浮水印、高解析商業攝影質感」規範；**本次未實際生圖**。
-- [x] 尚未對外寄出；交由 `GROK GM` 彙整後呈報董事長核准。
+- [x] 尚未對外寄出；交由 `策衡 Marcus｜XK SYSTEM 總經理` 彙整後呈報董事長核准。
 - [ ] 董事長核准【待董事長核准後執行】。
 
 ---

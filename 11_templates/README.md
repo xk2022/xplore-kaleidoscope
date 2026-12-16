@@ -36,6 +36,12 @@ related:
 | **4. 準備開發實作**         | [Codex 任務單](codex-task.md)（`XK-DOC-0056`）                                    | 專案負責人             | Codex 或工程師依約定的修改範圍、驗收情境與 Git 操作授權執行（**未填授權項一律視為略過**）。                  |
 | **5. 交付與結案**           | [驗收與交接單](acceptance-and-handoff.md)（`XK-DOC-0055`）                        | 工程師記錄，驗收人確認 | 接手人取得受測 `commit SHA`、正式頁尾去展示化核對、CI 檢查與維運交接紀錄。                                   |
 
+## 專案交付矩陣母版
+
+| 範本 | 用途 | 狀態 |
+| --- | --- | --- |
+| [專案交付矩陣與 README 同步](project-delivery-matrix.md) | 各案 README 交付矩陣的正式母版；各案 README 標明採用版本與固定 commit | v0.1 已生效（董事長 2026-12-16 核准，PR #112／#113）；首輪適用 Little Me、御品園、隆通、扶青 RMP |
+
 ## 合約與法律合規體系候選（XKS-2026-0010）
 
 [合約與法律合規體系 V1.0 Master](stage2-ops-mandatory-contract-template.md)（沿用 XK-TPL-OPS-STAGE2-CONTRACT 特殊歷史ID，v1.1／pending）整編既有公版，含完整MSA及18項責任章節、法源與法律／個案待確認。LEG為責任候選，不是正式配號。待符合現行規範的正式獨立覆核、台灣律師審閱及董事長核准；不可對外使用。實際客戶文件／敏感Owner確認書改存既有授權受控空間，不在Git填實值。報價、工程交接與契約UAT各有責任，依Master組裝指引引用。

@@ -17,7 +17,7 @@ visibility: internal
 # 視覺提案簡報 — 永盛精密工業官網全面改版（DESIGN Stage 2）
 
 > ⚠️ **合成測試案例，嚴禁對外寄送**｜`status: draft`｜【草稿待董事長核准後執行】
-> - **適用角色**：`DESIGN_AGENT`（覆核：`GROK GM`；對外寄出前須經董事長核准——本案為合成案，永不對外寄送）
+> - **適用角色**：`DESIGN_AGENT`（覆核：`策衡 Marcus｜XK SYSTEM 總經理`；對外寄出前須經董事長核准——本案為合成案，永不對外寄送）
 > - **合規紅線**：未經核准不得揭露客戶名稱、不得對外寄出、不得承諾報價或交期；零憑證、零個資、零華威／遠雄資料。
 > - **追溯補齊（XS-90）**：整理自 `stage3-design-and-api-spec.md` 第一節（Stage 3A 已定視覺規格）、`client-proposal-plan-b-draft.md`、`stage1-audit-and-prd-draft.md`；無資料處標 `[待填]`。
 

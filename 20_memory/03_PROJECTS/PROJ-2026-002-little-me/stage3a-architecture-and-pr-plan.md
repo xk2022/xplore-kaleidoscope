@@ -6,7 +6,7 @@
 > **【R2 分流索引｜2026-12-11 22:27 董事長 D1–D7 定案】** 本檔**技術規格**（架構、骨架邊界、九卡拆卡基準）已分流移入專案倉 [`xk2022/xk-app-littleme`](https://github.com/xk2022/xk-app-littleme) 之 [`docs/architecture-and-pr-plan.md`](https://github.com/xk2022/xk-app-littleme/blob/main/docs/architecture-and-pr-plan.md)（v0.2：後端定案 **Spring Boot 4.2.x**、骨架改以 `xk-base@dev`／`xk-adm@dev`／單租戶 `xk-upms` 原始碼快照匯入、舊倉僅移植規則）與 [`docs/prd-draft.md`](https://github.com/xk2022/xk-app-littleme/blob/main/docs/prd-draft.md)；**以專案倉版本為準**。【XS-94｜2026-12-12】九卡已對齊 Stage 1–2 補件與 Figma 高保真檔（專案倉 `architecture-and-pr-plan.md` v0.3＋`stage4-card-alignment-baseline.md`，xk-app-littleme PR #7，待核准）；本檔 §三 之九卡與「預購不移植」等表述為歷史版本，預購到貨現列【待董事長裁示 C1】，不另改寫。本檔保留商務與歷史脈絡，下文 §二「三骨架倉僅 README」之背景事實已過時（`xk-base@dev`／`xk-adm@dev` 現已有工程；`xk-upms` 程式僅在工作分支），§六 之沿用 `xk-shop-little-me` 已被取代，不另改寫。
 
 - **工單／專案／簽核單**：`XKS-2026-0002` ／ `PROJ-2026-002-little-me` ／ `APR-2026-0002`（工單 `XS-61`）
-- **產出角色**：ARCHITECT（架構與抽象邊界）＋ DEVELOPER（拆卡與交底）；OPS 同步產出 `stage3a-quote-and-contract-draft.md`；GM（GROK GM）覆核
+- **產出角色**：ARCHITECT（架構與抽象邊界）＋ DEVELOPER（拆卡與交底）；OPS 同步產出 `stage3a-quote-and-contract-draft.md`；GM（策衡 Marcus｜XK SYSTEM 總經理）覆核
 - **版本／日期**：v0.1｜2026-12-11（Asia/Taipei）
 - **依據**：`stage1-audit-and-prd-draft.md`、`stage2-pricing-and-schedule.md`、`APR-2026-0002`、`XKS-2026-0002.yaml`、`DEC-2026-1211-05`（多 PR 九卡 SOP）、`DEC-2026-1211-04`（DEVELOPER 專屬 Codex 授權）、`DEC-2026-1211-02`（三骨架倉研發資產化）、`company-core-er-blueprint.md`；公司規範 `XK-DOC-0046` v1.11、`XK-DOC-0048` v1.2、`XK-DOC-0066` v1.2、`XK-DOC-0040`、`XK-DOC-0045`、`XK-DOC-0023` 方案 B
 - **紅線自檢**：零憑證、零真實個資、零穿搭照／素材、零華威／遠雄資料；本檔不含報價底價、內部工時計價參數與毛利數值。

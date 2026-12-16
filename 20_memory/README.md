@@ -1,6 +1,6 @@
 # XKSYSTEM 動態記憶與營運中心 (`20_memory/`)
 
-* **定位**：企業動態記憶區，由 GROK GM 依 `XK-DOC-0070 v1.1` 與 `XK-DOC-0046 v1.11` 授權直接讀寫維護。
+* **定位**：企業動態記憶區，由 策衡 Marcus｜XK SYSTEM 總經理 依 `XK-DOC-0070 v1.1` 與 `XK-DOC-0046 v1.11` 授權直接讀寫維護。
 * **靜態法典位置**：公司憲章、制度、角色骨架與微技能統一存放於 `xk2022/company-brain-docs`。
 * **資安紅線（`XK-DOC-0023` 方案 B）**：客戶真實姓名、專案名稱、金額可入庫；正式與 UAT 憑證、Token、金鑰、銀行帳號、報價底價及姓名以外之個人資料嚴禁寫入，UAT／正式憑證一律存於公司受控 Google Drive，本區僅留連結。
 
@@ -17,7 +17,7 @@
 | `02_TASKS/active/`、`blocked/`、`completed/` | 工單狀態機追蹤區（`XKS-YYYY-NNNN.yaml`） |
 | `02_TASKS/README.md`、`02_TASKS/legacy/` | 工單索引與歷史舊工單整併歸檔（`XS-N`，依專案分子資料夾；2026-12-11 XS-56） |
 | `03_PROJECTS/PROJECT_MASTER_STATUS.md` | 《XK SYSTEM 專案主狀態表》：全專案單一固定格式狀態總表，連結各專案主追蹤 Issue（草稿，待董事長核准） |
-| `03_PROJECTS/<專案>/INDEX.md`（搬遷後） | 依 [專案歷程記錄規範（方案 A）](../00_governance/project-lifecycle-record-standard.md)（`XK-DOC-0077`，草稿【待董事長核准後執行】）：Stage 3 開倉搬遷後，專案資料夾只保留 1 張極簡索引頁（專案代號、專案 repo 連結、搬遷日、里程碑狀態）；報價單與合約草稿仍留總部庫；總部庫僅於 4 里程碑節點登記 |
+| `03_PROJECTS/<專案>/INDEX.md`（搬遷後） | 依 [專案歷程記錄規範（方案 A）](../00_governance/project-lifecycle-record-standard.md)（`XK-DOC-0077`，已生效，董事長 2026-12-13 核定）：Stage 3 開倉搬遷後，專案資料夾只保留 1 張極簡索引頁（專案代號、專案 repo 連結、搬遷日、里程碑狀態）；報價單與合約草稿仍留總部庫；總部庫僅於 4 里程碑節點登記 |
 | `03_PROJECTS/_TEMPLATE_PROJ-YYYY-NNN-slug/` | 客戶專案記憶夾與環境／Drive 憑證連結範本 |
 | `05_APPROVALS/pending/`、`history/` | 董事長待簽核事項與歷史簽核憑證 |
 | `04_DAILY_LOG/` | 公司每日日誌（`YYYY-MM-DD.md`：日期、通話／對齊時段、拍板決策含 DEC 編號、派工與部門交接、進行中任務狀態、待辦事項；2026-12-11 XS-56 建立） |

@@ -1,7 +1,7 @@
 # 官網數位體質健檢與診斷報告模板（SALES Stage 1）
 
 > **狀態：草稿（DRAFT）｜【待董事長核准後對外提供】**
-> - **適用角色**：`SALES_AGENT`（覆核：`GROK GM`）
+> - **適用角色**：`SALES_AGENT`（覆核：`策衡 Marcus｜XK SYSTEM 總經理`）
 > - **依據規範**：`company-brain-docs/03_SKILLS/sales_marketing/website_audit.md`、`XK-DOC-0023`（方案 B）
 > - **合規紅線**：本報告僅可記錄**公開公司名稱與公開網址**；嚴禁將私人手機、個人 Email、業務名單本體、憑證或華威／遠雄資料寫入 Git 倉庫；嚴禁自行承諾報價或交期。
 

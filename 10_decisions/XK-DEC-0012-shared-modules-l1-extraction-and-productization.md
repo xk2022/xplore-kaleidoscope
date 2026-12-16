@@ -5,13 +5,16 @@ title: 共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回
 status: confirmed
 version: "1.0"
 source: "董事長 2026-12-13 對「Stage 4 共用模組拆解與公司化產品規劃」之 5/5 關鍵取捨拍板（經 XK SYSTEM 總經理轉達）；XK 系統架構部分析草案（Little Me `release/uat@de55f52`、御品園便當 `release/uat@d625127` 唯讀比對）"
-publication_status: candidate
+publication_status: effective
 recorded_at: "2026-12-13T11:23:27+08:00"
 effective_when: "doc/shared-modules-adr-and-final-plan PR 取得董事長核准並以標準雙父節點 --merge 實際合併 main、完成遠端讀回；以真實 merged_at（Asia/Taipei）記錄"
 related: [XK-DEC-0008, XK-DEC-0009, XK-DEC-0011, XK-DOC-0074, XK-DOC-0066, XK-DOC-0071, XK-DOC-0069, XK-DOC-0072, XK-DOC-0040, XK-DOC-0045, XK-DOC-0023, DEC-2026-1211-02]
 ---
 
 # XK-DEC-0012｜共用模組 L1 底座抽離、發佈模式、語意錯誤碼、舊案回填與多租戶預設
+
+> **生效狀態：已生效**｜董事長 2026-12-13 5/5 拍板，PR #90 留 CHAIRMAN-APPROVED 6df458d；[PR #90](https://github.com/xk2022/xplore-kaleidoscope/pull/90) 已於 2026-12-13 11:32（台北）以標準雙親合併 commit `f776049` 合入 main。原 `publication_status: candidate` 為起草時狀態。
+
 
 董事長於 **2026-12-13（Asia/Taipei）**就「Stage 4 共用模組拆解與公司化產品規劃」之 5 項關鍵取捨**全數拍板定案**（方案分別為 B、C、B、B、A，皆與首席軟體架構師推薦一致）。依 `XK-DEC-0009` R10「兩邊並記」，定案經 B 級 `doc/*` PR 寫入 `10_decisions/`。**本決議於本 PR 取得董事長核准並以標準雙父節點 `--merge` 實際合併 `main`、完成遠端讀回前，不視為已生效。**
 

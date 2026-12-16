@@ -35,7 +35,7 @@ related:
 
 - **適用對象**：所有 `xk-app-*` 新建專案一律強制套用；既有系統採漸進式導入（依 [2026-11-25 決議](../10_decisions/2026-11-25.md) `XK-DEC-0003` 執行）。
 - **核心技術棧**：
-  - **前端**：React + TypeScript + Vite（Tailwind CSS + shadcn/ui + Lucide）
+  - **前端**：依 [XK SYSTEM 前端技術治理政策 V1.0](architecture.md)（董事長 2026-12-16 核定）：React + TypeScript 為預設生態系；管理後台及操作型系統優先 React + Vite（Tailwind CSS + shadcn/ui + Lucide），公開網站、品牌官網、電商及 SEO 導向產品優先 Next.js；Vue 3 為核准例外技術，Angular 為指定型技術。
   - **後端**：Java 21 + **Spring Boot 4.2.x（Java 21，OSS 支援至 2027/12/31；2026-12-12 董事長裁示固定為後續所有專案標準版本，取代已於 2026/06/30 結束免費支援的 3.5.x）** + Maven（單一專案內以 Package 邏輯分層）
   - **資料庫與遷移**：PostgreSQL + Flyway（統一由後端維護唯一資料庫來源）
   - **版本基準**：沿用 [架構選擇與系統分工](architecture.md)（`XK-DOC-0045`），後端版本固定 Spring Boot 4.2.x，並於各案驗證通過後記錄實際採用版本。
@@ -80,7 +80,7 @@ xk-app-<topic>/
 - **文件必填項目**：`README.md` 必須完整記錄專案用途、環境需求、本機啟動、測試指令、部署方式與版本資訊。
 - **機密隔離**：`.env` 與任何真實憑證、金鑰嚴禁提交至版控（僅提供不含敏感值的 `.env.example`，遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
 - **前後端契約與風格一致**：API 端點與 JSON 回應格式嚴格遵循 [API 契約與資料變更 v1.1](api-and-data.md)（`XK-DOC-0040`）；命名與排版遵循 [前後端程式碼風格與命名規範 v1.1](code-style.md)（`XK-DOC-0065`）。
-- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.8](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）審查。以 GitHub 已保存來源開發；每次任務結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 工作分支及遠端 SHA／Tree 讀回，不逐案要求一般保存核准。符合 V8 適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋者，依持續授權 PR／標準 Merge Commit（`--merge`）至 dev；必要測試、安全及明確整合禁令不因此解除。日常保存與 DEV 整合不得觸發 CI/CD 或部署。
+- **協作與審查**：所有功能開發與修改一律依 [任務、分支與合併 v1.8](development-workflow.md)（`XK-DOC-0046`）透過 Pull Request（PR）審查。以 GitHub 已保存來源開發；每次任務結束、暫停、交接及重要里程碑前，強制安全 Commit／Push 工作分支及遠端 SHA／Tree 讀回，不逐案要求一般保存核准。符合 V8 適用本機 L0～L2、獨立覆核、固定 Base／Head／候選 Merge Tree 且無適用整合阻擋者，開 PR 至 dev，由總經理以標準 Merge Commit（`--merge`）合併；必要測試、安全及明確整合禁令不因此解除。日常保存與 DEV 整合不得觸發 CI/CD 或部署。
 
 ## 5. 開案與啟動驗收門檻（Kickoff Gate）
 

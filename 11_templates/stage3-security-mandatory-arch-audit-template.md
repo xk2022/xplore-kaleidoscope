@@ -40,7 +40,7 @@ governing_docs:
 | 編號 | 檢查項目 | 審查標準（依 `owasp_security_audit.md`） | 審查結果 (`PASS/FAIL/N/A`) | 審查說明與佐證 |
 | :---: | :--- | :--- | :---: | :--- |
 | **SEC-01** | **存取控制與認證（Broken Access Control）** | 確認 `/api/admin/**` 所有管理與敏感端點皆受 Spring Security（或本案授權框架）角色權限保護，無未授權存取（IDOR）漏洞。 | `[待填]` | `[填入架構圖／API 契約查核結果]` |
-| **SEC-02** | **注入與跨站攻擊（Injection & XSS）** | 確認後端設計全面採用參數化查詢、無原生字串拼接 SQL；前端（Angular／Next.js 等）無濫用 `bypassSecurityTrustHtml` 等不安全 HTML 注入導致 DOM XSS 風險。 | `[待填]` | `[填入查詢規範與前端消毒機制查核結果]` |
+| **SEC-02** | **注入與跨站攻擊（Injection & XSS）** | 確認後端設計全面採用參數化查詢、無原生字串拼接 SQL；前端（React／Next.js／Vue 3／Angular 等）無濫用 `bypassSecurityTrustHtml` 等不安全 HTML 注入導致 DOM XSS 風險。 | `[待填]` | `[填入查詢規範與前端消毒機制查核結果]` |
 | **SEC-03** | **CORS 與安全標頭** | 確認後端 CORS 僅允許指定正式網域（**禁止生產環境使用 `*`**），並於架構中明確配置 `CSP`、`X-Frame-Options` 等基本安全標頭。 | `[待填]` | `[填入網域白名單與標頭配置查核結果]` |
 | **SEC-04** | **檔案上傳限制** | 若系統具備圖片／型錄／附件上傳功能，架構必須明確驗證**副檔名白名單**、**MIME Type** 與**檔案大小上限**。 | `[待填]` | `[填入上傳防呆規格，若無上傳功能標註 N/A]` |
 

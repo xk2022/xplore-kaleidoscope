@@ -9,7 +9,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 
 # 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
 
-> **AI治理適用範圍修訂候選（XKS-2026-0011／Issue110）**：[DEC0016](10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)及[DOC0046 §1.3](06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)整合GROK_BOT／DIRECT_AI與五類行為授權。正式程序完成前維持pending，不以main位置認定生效；公司資安、工程、法律及資料管理在兩模式均適用。
+> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
 
 > **Explore Possibilities. Create Digital Value.**  
 > **Building Digital Solutions with Web, Java & AI.**
@@ -17,7 +17,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 本儲存庫為**探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）**之唯一正式規範庫（Single Source of Truth, SSOT）。所有 AI Agent（如 Codex）與協作者在本庫維護文件，或於其他程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）進行開發、設計與提案時，一律以本庫確認（`confirmed`）文件為最高執行準則。
 
 > **AI 進入本庫第一步（Mandatory First Step）**：  
-> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。[V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 已依 PR #43 實際合併並完整讀回生效，後續合併治理依 DEC0009；歷史候選文字與實證差異見 [DOC0072 Phase0](06_engineering/shared-module-inventory.md)。一般安全Commit／Push與符合L0～L2、獨立覆核、固定SHA／Merge Tree且無整合禁令的DEV PR／標準 Merge Commit（`--merge`）為持續授權；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
+> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。[V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 已依 PR #43 實際合併並完整讀回生效，後續合併治理依 DEC0009；歷史候選文字與實證差異見 [DOC0072 Phase0](06_engineering/shared-module-inventory.md)。一般安全 Commit／Push 為持續授權；dev、release/dev、sit、release/sit 只有總經理（策衡 Marcus｜XK SYSTEM 總經理）可以合併，工程開發部與品保與資安部沒有合併權；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
 
 ---
 
@@ -58,7 +58,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 ## 3. 核心協作紅線摘要
 
 1. **資料與隔離**：範例一律使用合成資料（`example.com`），真實客戶資料與憑證嚴禁進入本庫或公開 Repo（見 [資料保護](00_governance/security-policy.md)）。
-2. **歷史與原稿**：早期 M1／M2 原始中英文文件集中封存於 `doc/99_archive/`，僅供歷史溯源，AI 嚴禁直接引用作為現行規範；`12_data/` 與 `13_automation/` 保留為結構化參考資料。
+2. **歷史與原稿**：早期 M1／M2 原始中英文文件集中封存於 `doc/99_archive/`，僅供歷史溯源，AI 嚴禁直接引用作為現行規範；早期的 `12_data/` 與 `13_automation/` 已移除，不再保留於本庫。
 3. **事實誠實原則**：部署成功、展示預覽或本機測試通過，均不等於正式商業上線或全部驗收關閉；任何指標與狀態必須具備可核對之實測證據。
 
 ## V8／V9 治理沿革（下列為原候選過程）

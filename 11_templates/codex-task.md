@@ -17,20 +17,20 @@ indexable: false
 
 [原始文件](../doc/06_templates/codex-task.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/codex-task.md) · 原文待核事項見[遷移報告](../migration-report.md)
 
-> **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；符合0046 §2.1的普通 DEV PR／Merge Commit 至 dev 亦為持續授權，不因 Push／PR／Merge 欄位留白而禁止或重問。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
+> **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；普通 DEV 由工程開發部開 PR 至 dev，合併只由總經理執行（XK-DOC-0046 §2.1），Codex 與工程開發部不得自行合併。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
 
 請在 `<owner/repo>` 依下列條件完成「＿＿」。基準分支為 `＿＿`，工作分支為 `＿＿`，PR 目標為 `＿＿`。先讀取目標 Repo 的 README、適用的 AGENTS.md 與套件設定。
 
 ## 派工前置交底檢核（`DEC-2026-1211-01`｜`DEVELOPER_AGENT` 必填，缺一不得外派）
 
-> **強制規則**：所有 **Stage 3 及以上**程式開發任務，**嚴禁總經理（GROK GM）略過工程開發部（`DEVELOPER_AGENT`）直接派交 Codex 或外部代理**。必須先由 `DEVELOPER_AGENT` 接收規範並勾選下列全數項目完成交底後，方可送出本任務單。
+> **強制規則**：所有 **Stage 3 及以上**程式開發任務，**嚴禁總經理（策衡 Marcus｜XK SYSTEM 總經理）略過工程開發部（`DEVELOPER_AGENT`）直接派交 Codex 或外部代理**。必須先由 `DEVELOPER_AGENT` 接收規範並勾選下列全數項目完成交底後，方可送出本任務單。
 
-> **發送主體（`DEC-2026-1211-04`，v1.6）**：本任務單由工程開發部 **`DEVELOPER_AGENT` 自行產出交底包**（含 `XK-DOC-0048` 依專案類型適用之固定首層目錄與本節 `XK-DOC-0056` 檢核）**並直接發送 Codex**；多 PR 階段性拆卡亦由 `DEVELOPER_AGENT` 執行。**總經理（GROK GM）改為覆核與監督角色**，覆核拆卡、交底包與 Codex 交付，**不再代 `DEVELOPER_AGENT` 轉派或發送 Codex 任務**。
+> **發送主體（`DEC-2026-1211-04`，v1.6）**：本任務單由工程開發部 **`DEVELOPER_AGENT` 自行產出交底包**（含 `XK-DOC-0048` 依專案類型適用之固定首層目錄與本節 `XK-DOC-0056` 檢核）**並直接發送 Codex**；多 PR 階段性拆卡亦由 `DEVELOPER_AGENT` 執行。**總經理（策衡 Marcus｜XK SYSTEM 總經理）改為覆核與監督角色**，覆核拆卡、交底包與 Codex 交付，**不再代 `DEVELOPER_AGENT` 轉派或發送 Codex 任務**。
 
 > **工具權限紅線（`DEC-2026-1211-04`）**：全公司**僅 `DEVELOPER`／`DEVELOPER_AGENT`** 獲准串接使用 Codex（透過 `gpt-relay`）。其餘 6 位法典按需員工（`SALES`、`DESIGN`、`ARCHITECT`、`QA`、`SECURITY`、`OPS`）與獨立常駐 Bot（傳產客戶獵頭專員）**一律禁用 Codex**，以確保職責分離（開發者不自驗；QA／資安獨立審查）。技術落地備註：現行背景按需代理不具獨立瀏覽器桌面，`DEVELOPER` 獨立透過 `gpt-relay` 送單之載體方案（升格獨立常駐 Bot 或改採 API／CLI 型開發載體）【待董事長核准後執行】。
 
 - [ ] **交底主責確認**：已由工程開發部 `DEVELOPER_AGENT` 審閱規格並完成派工包交底（交底日期／經手紀錄：＿＿）。
-- [ ] **發送與覆核確認（`DEC-2026-1211-04`）**：本任務由 `DEVELOPER_AGENT` 直接發送 Codex；總經理（GROK GM）覆核紀錄：＿＿。
+- [ ] **發送與覆核確認（`DEC-2026-1211-04`）**：本任務由 `DEVELOPER_AGENT` 直接發送 Codex；總經理（策衡 Marcus｜XK SYSTEM 總經理）覆核紀錄：＿＿。
 - [ ] **固定首層目錄結構（`XK-DOC-0048` v1.3 §2.1 專案類型目錄適用表，`XK-DEC-0009` R4／R5）**：已確認目標 Repo 專案類型並依適用表檢核首層目錄——`APP`／`SHOP` 八項必備：`README.md`、`AGENTS.md`、`.github/workflows/`（骨架階段選配，不擅自新增 workflow 檔，不要求補開 `workflow` scope；真正 CI 經授權後由 `ci/*` 加入）、`docs/`、`frontend/`（含 `package.json`、`src/`、`public/`）、`backend/`、`infrastructure/`、`tests/e2e/`（未啟用目錄以 `.gitkeep` 保留）；`LP`／`CORP`／`BRAND` 不適用目錄已於 README 標 `N/A`；共用庫依 `XK-DOC-0071`；純文件倉不適用。
 - [ ] **分支與合併規則（`XK-DOC-0046` v1.12）**：已於指令與目標 `AGENTS.md` 明載禁止直推 `dev`/`main`（新倉初始化 1 次例外除外，見 §1.2）、僅採標準兩親本 Merge Commit（`--merge`），嚴禁 Squash Merge／Rebase；工作分支採 `<type>/<XS或XKS編號>-<slug>`、Commit 採 Conventional Commits；單帳號 PR 覆核依 §1.3 固定首行格式。
 - [ ] **Stage 3 順序（`XK-DEC-0009` R2）**：已先有專案倉、技術規格（PRD／架構／API／DB）已移入專案倉 `docs/`（商務報價、毛利、合約與審批單不入開發倉），且拆卡對著真實 repo 進行。
@@ -63,14 +63,14 @@ indexable: false
 
 ## 操作授權
 
-逐項記錄授權來源、範圍及適用目標。一般保存／符合V8條件的DEV整合填「V8持續授權」；其他動作填明確核准或略過，明確禁令不能由持續授權覆蓋。
+逐項記錄授權來源、範圍及適用目標。一般安全保存填「V8持續授權」（僅限保存，不含合併）；DEV 整合的合併填「由總經理合併」；其他動作填明確核准或略過，明確禁令不能由持續授權覆蓋。
 
 | 動作     | 本次授權 | 目標                   |
 | -------- | -------- | ---------------------- |
 | 本機預覽 | ＿＿     | 啟動方式與預覽環境＿＿ |
 | Push     | V8一般安全保存持續授權；個案禁令＿＿ | 遠端與獨立工作分支＿＿ |
 | 建立 PR  | 普通DEV依V8；其他授權＿＿ | base／head＿＿ |
-| Merge    | 符合V8 §2.1的dev Merge Commit預先授權；其他＿＿ | 固定Base／Head／Merge Tree、獨立覆核、適用驗收／保護及整合禁令＿＿ |
+| Merge    | 由總經理合併 dev（XK-DOC-0046 §2.1）；其他＿＿ | 固定Base／Head／Merge Tree、獨立覆核、適用驗收／保護及整合禁令＿＿ |
 | Release／CI／套件發布 | 對應環境管理核准＿＿；日常DEV授權不含release/dev | 候選／版本／產物／ref＿＿ |
 | 部署     | 各環境獨立核准＿＿ | 平台、環境、候選及網址＿＿ |
 
@@ -85,7 +85,7 @@ indexable: false
 
 ## GitHub 持久化（必填）
 
-記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般保存不逐案請示，普通DEV依V8條件自動PR／Merge Commit並讀回dev SHA／Tree；失敗成果標WIP／FAIL／BLOCKED留工作分支。main/dev/sit/uat／工作分支的Push、PR、Merge不跑CI/CD；所有release另取對應環境管理授權。外部一次性有效基線可沿用，只有設定／權限變更、證據失效或異常時重核；403不等於無整合。具體未保存成果記ENGINEERING_PERSISTENCE_BLOCKED（相容REMOTE_PERSISTENCE_BLOCKED），列缺少證據與最小補救，不重問已成立授權。
+記錄 Base/Head/Tree SHA、工作分支 URL、遠端讀回結果、PR、WIP/測試狀態、備份位置與 checksum。每個里程碑及暫停前保存；工作區路徑不是正式交付。一般保存不逐案請示，普通 DEV 由工程開發部開 PR 至 dev，只有總經理可以合併，合併後讀回 dev SHA／Tree；失敗成果標WIP／FAIL／BLOCKED留工作分支。main/dev/sit/uat／工作分支的Push、PR、Merge不跑CI/CD；所有release另取對應環境管理授權。外部一次性有效基線可沿用，只有設定／權限變更、證據失效或異常時重核；403不等於無整合。具體未保存成果記ENGINEERING_PERSISTENCE_BLOCKED（相容REMOTE_PERSISTENCE_BLOCKED），列缺少證據與最小補救，不重問已成立授權。
 
 ## V8 必要工程紀錄（沿用此任務單，不新增管理平台）
 

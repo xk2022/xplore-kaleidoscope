@@ -2,8 +2,8 @@
 id: XK-DEC-0016
 kind: decision
 title: AI運作模式、分級歸檔與直接授權治理
-status: pending
-publication_status: pending
+status: confirmed
+publication_status: effective
 version: "1.0"
 source: "董事長2026-12-15 AI治理適用範圍與分級合併制度改善正式裁示；XKS-2026-0011／Issue110"
 decision: [XK-DEC-0009, XK-DEC-0015]
@@ -13,9 +13,9 @@ effective_when: "固定修訂版本完成實質獨立覆核，董事長核准精
 
 # AI運作模式、分級歸檔與直接授權治理
 
-> 修訂候選；尚未正式生效。本輪董事長已核准長期調整方向及DIRECT_AI適用範圍；具體合併門檻替代、代理執行與正式生效仍按下列精確版本程序呈核。本決議不是PR108單案例外，不授權候選驗收自身，也不補認歷史覆核。
+> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
 
-文件責任：公司治理文件維護者；本輪由DIRECT_AI執行起草，不冒充GROK GM或律師。權威正文為[DOC0046 §1.3](../06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)，本決議保存核准來源、衝突、替代範圍及生效交接；PCS／CB只維護索引，不另建公司SSOT。
+文件責任：公司治理文件維護者；本輪由DIRECT_AI執行起草，不冒充策衡 Marcus｜XK SYSTEM 總經理或律師。權威正文為[DOC0046 §1.3](../06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)，本決議保存核准來源、衝突、替代範圍及生效交接；PCS／CB只維護索引，不另建公司SSOT。
 
 ## 1. 管理來源與適用模式
 

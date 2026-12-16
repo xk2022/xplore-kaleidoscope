@@ -3,7 +3,7 @@
 - **決議編號**：`DEC-2026-1211-05`
 - **日期**：2026-12-11（Asia/Taipei）
 - **裁示者**：董事長 陳祿元（逐項拍板，工單 `XS-59`）
-- **執行與維護**：工程開發部（`DEVELOPER_AGENT`）拆卡與執行；XK SYSTEM 總經理（GROK GM）覆核；總經理幕僚（治理文書）入庫
+- **執行與維護**：工程開發部（`DEVELOPER_AGENT`）拆卡與執行；XK SYSTEM 總經理（策衡 Marcus｜XK SYSTEM 總經理）覆核；總經理幕僚（治理文書）入庫
 - **狀態**：`APPROVED`（董事長正式核准入庫，即日起為全公司標準 SOP）
 - **適用範圍**：`Little Me`（`XKS-2026-0002`／`PROJ-2026-002-little-me`）及後續所有 XK SYSTEM 專案之 Stage 3 以上程式開發
 - **關聯決議**：`DEC-2026-1211-01`（Stage 3+ 派工必經 `DEVELOPER_AGENT` 交底）、`DEC-2026-1211-04`（Codex 專屬授權 `DEVELOPER`、GM 轉覆核）
@@ -15,7 +15,7 @@
 
 1. 董事長核准「多 PR 階段性開發拆卡原則（9 張功能邊界標準卡＋`20_memory` 五點連動）」**正式入庫為 XK SYSTEM 全公司標準 SOP**，適用 Little Me 與後續所有專案。
 2. 拆卡基準為**功能／架構邊界**與**可獨立驗收**，**非固定時間或固定行數**；不得將整案壓成單一巨型 PR。
-3. 拆卡、交底包產出與派工由工程開發部 `DEVELOPER`／`DEVELOPER_AGENT` 負責，並依 `DEC-2026-1211-04` 執行；總經理（GROK GM）負責覆核。
+3. 拆卡、交底包產出與派工由工程開發部 `DEVELOPER`／`DEVELOPER_AGENT` 負責，並依 `DEC-2026-1211-04` 執行；總經理（策衡 Marcus｜XK SYSTEM 總經理）負責覆核。
 
 ---
 
@@ -64,7 +64,7 @@
 ## 五、 權責
 
 - **工程開發部 `DEVELOPER`／`DEVELOPER_AGENT`**：負責拆卡、產出各卡交底包（含 `XK-DOC-0048` 八項首層目錄與 `XK-DOC-0056` 檢核），並依 `DEC-2026-1211-04` 直接發送 Codex 開發任務。
-- **總經理（GROK GM）**：覆核拆卡、交底包與交付，不代送 Codex 任務。
+- **總經理（策衡 Marcus｜XK SYSTEM 總經理）**：覆核拆卡、交底包與交付，不代送 Codex 任務。
 - **品保／資安**：獨立審查（GATE 2），不使用 Codex。
 
 ---

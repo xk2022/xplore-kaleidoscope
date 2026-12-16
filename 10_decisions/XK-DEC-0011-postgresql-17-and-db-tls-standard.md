@@ -5,13 +5,16 @@ title: 技術公版資料庫正式鎖定 PostgreSQL 17.x 與資料庫連線 TLS�
 status: confirmed
 version: "1.0"
 source: "董事長 2026-12-12 正式核准（[t508u]，回覆 [t507s2086] 總經理建議）；2026-12-11 董事長裁示 Spring Boot 4.2.x（Java 21）後端標準；Little Me／御品園 pgJDBC 42.7.15 風險接受單（SCA-EX-001）"
-publication_status: candidate
+publication_status: effective
 recorded_at: "2026-12-12T19:30:00+08:00"
 effective_when: "doc/lock-postgresql-17-and-db-tls-standard PR 取得董事長核准並以標準兩親 --merge 實際合併 main、完成遠端讀回；以真實 merged_at（Asia/Taipei）記錄"
 related: [XK-DEC-0002, XK-DEC-0009, XK-DOC-0045, XK-DOC-0023, XK-DOC-0046]
 ---
 
 # XK-DEC-0011｜技術公版資料庫正式鎖定 PostgreSQL 17.x 與資料庫連線 TLS／憑證安全標準
+
+> **生效狀態：已生效**｜董事長 2026-12-12 正式核准（t508u）；[PR #72](https://github.com/xk2022/xplore-kaleidoscope/pull/72) 已於 2026-12-12 22:47（台北）以標準雙親合併 commit `1054f2d` 合入 main。原 `publication_status: candidate` 為起草時狀態。
+
 
 董事長於 **2026-12-12（Asia/Taipei）正式核准**（`[t508u]`：「同意」）XK SYSTEM 技術公版正式鎖定 **PostgreSQL 17.x**，並同步對齊 **Spring Boot 4.2.x（Java 21）** 與資料庫連線 TLS／憑證安全規範。依 `XK-DEC-0009` R10「兩邊並記」，定案經 B 級 `doc/*` PR 寫入 `10_decisions/`。**本決議於本 PR 取得董事長核准並以標準兩親 `--merge` 實際合併 `main`、完成遠端讀回前，不視為已生效。**
 
