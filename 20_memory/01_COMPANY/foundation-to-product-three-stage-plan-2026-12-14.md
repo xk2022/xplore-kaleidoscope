@@ -19,7 +19,9 @@
 
 前三層是本企劃的三個資產發展階段；第四層是客戶套用與交付，不是第四個資產開發階段。Admin Shell 屬 Foundation，Food 產業功能屬 Product；客戶資料與個案設定留在交付層。御品園為參考案例，不代表已接上共用底座。工程範本（`xk-template-*`）是支援工具，不另算一層。
 
-2026-12-16：原 Base 倉庫已由董事長原地更名為 [`xk-foundation-core`](https://github.com/xk2022/xk-foundation-core)。GitHub 讀回倉庫 ID 仍為 `1478104529`，舊名稱導向同一倉庫，`dev` 與原工作分支皆保留。此次僅更名 GitHub 倉庫，未改 Maven、Java、npm 命名，未更名其他庫，也未晉升、部署或發布；既有全面命名計畫仍另案處理。
+2026-12-16：原 Base 倉庫已由董事長原地更名為 [`xk-foundation-core`](https://github.com/xk2022/xk-foundation-core)。GitHub 讀回倉庫 ID 仍為 `1478104529`，舊名稱導向同一倉庫，`dev` 與原工作分支皆保留。此次僅更名 GitHub 倉庫，未改 Maven、Java、npm 命名，也未晉升、部署或發布；既有全面命名計畫仍另案處理。
+
+同日，原 UPMS 倉庫由董事長原地更名為 [`xk-foundation-identity`](https://github.com/xk2022/xk-foundation-identity)。新舊名稱均讀回同一私有倉庫 ID `1478104996`；`dev`（`87ecc19`）及既有候選（`0fc5886`）保留。此更名未修改依賴設定，也未解除原有安全阻擋。
 
 ## 第一階段｜Foundation 技術底座標準化
 目標：建立可重複使用的 Java 21 / Spring Boot 4.2.x / PostgreSQL 17.x 與 React/TS/Vite 技術底座，公開前台依公司規範採 Next.js。
