@@ -5,6 +5,22 @@
 來源：董事長與 ChatGPT 本日共用底座、產業產品線及命名討論。
 已確認管理方向：V2.0 三庫重構、八分支 Library 語意、庫內統一跨庫獨立版本；完整能力目錄及16項優先評估；Foundation 命名與全面改名規劃（暫不執行）。六大底座與產業產品線為建議藍圖，待正式決策。
 
+## 四層架構：從共用底座到客戶交付
+
+```text
+第 4 層｜客戶交付（xk-app-*）：例如御品園，獨立部署與資料隔離
+    ↓ 套用版本化產業產品
+第 3 層｜產業產品（xk-product-*，候選）：Restaurant／XK Order Food 方向
+    ↓ 按需組裝
+第 2 層｜共用業務模組（xk-module-*，候選）：Commerce／Order、Notify、Report 等
+    ↓ 引用共用底座
+第 1 層｜XK Foundation：Core、Identity、Admin；長期另含 Storefront、Integration、Testing
+```
+
+前三層是本企劃的三個資產發展階段；第四層是客戶套用與交付，不是第四個資產開發階段。Admin Shell 屬 Foundation，Food 產業功能屬 Product；客戶資料與個案設定留在交付層。御品園為參考案例，不代表已接上共用底座。工程範本（`xk-template-*`）是支援工具，不另算一層。
+
+第一步僅為既有 Base 倉庫原地更名：`xk-base → xk-foundation-core`。保留倉庫 ID、歷史、分支與 PR。此步不改 Maven、Java、npm 命名，不更名其他庫，也不晉升、部署或發布；既有全面命名計畫仍另案處理。
+
 ## 第一階段｜Foundation 技術底座標準化
 目標：建立可重複使用的 Java 21 / Spring Boot 4.2.x / PostgreSQL 17.x 與 React/TS/Vite 技術底座，公開前台依公司規範採 Next.js。
 - 既有三庫目標映射：xk-base → xk-foundation-core；xk-upms → xk-foundation-identity；xk-adm → xk-foundation-admin。保留原庫 ID、歷史、分支、PR；不刪除重建。
