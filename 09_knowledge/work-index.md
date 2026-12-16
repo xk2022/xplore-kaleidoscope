@@ -2,7 +2,9 @@
 id: XK-DOC-0060
 kind: document
 title: 公司文件工作索引
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.3"
 source: "XK-DEC-0007 候選; doc/README.md"
 visibility: internal
@@ -11,7 +13,7 @@ indexable: true
 
 # 公司文件工作索引
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 > **主題正文查詢**：各主題的正式文件與狀態見 [公司文件總索引](../00_governance/DOCUMENT_INDEX.md)。
 
 ## AI治理模式與分級授權修訂（2026-12-15，已生效）
@@ -49,10 +51,10 @@ Shared Capability Catalog資料路由：[DOC0080](../06_engineering/shared-capab
 
 | 工作問題 | 唯一正文／狀態 |
 | --- | --- |
-| 公司長期方向、投資、商業模式與KPI | [DOC0078 主戰略](../04_products/product-development-strategy.md)，pending |
-| 五產業客群、功能與客製界線 | [DOC0079 產業路線](../04_products/industry-product-roadmap.md)，pending |
+| 公司長期方向、投資、商業模式與KPI | [DOC0078 主戰略](../04_products/product-development-strategy.md)，已生效 |
+| 五產業客群、功能與客製界線 | [DOC0079 產業路線](../04_products/industry-product-roadmap.md)，已生效 |
 | 六Foundation、Repo／Artifact／Java／npm映射與遷移 | [DOC0074 候選追加](../06_engineering/shared-modules-product-plan.md#三階段戰略技術設計候選2026-12-14) |
-| 逐項能力責任、重用證據與成熟度 | [DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，pending |
+| 逐項能力責任、重用證據與成熟度 | [DOC0080 Catalog](../06_engineering/shared-capability-catalog.md)，已生效 |
 | 原V2 Master／Enterprise／Golden Path與工程停止點 | [DOC0069 整合路線](../06_engineering/shared-module-roadmap.md) |
 | 真實merge／生效缺證、規範與腦庫差異 | [DOC0072 衝突矩陣](../06_engineering/shared-module-inventory.md#三階段戰略查核與規範衝突矩陣2026-12-14) |
 | 管理確認／戰略候選／工程另授權 | [ADR0014 候選](../10_decisions/XK-DEC-0014-three-stage-product-strategy.md)；不取代原Master ADR0013 |

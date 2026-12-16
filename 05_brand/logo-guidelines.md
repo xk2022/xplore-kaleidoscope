@@ -2,7 +2,9 @@
 id: XK-DOC-0034
 kind: document
 title: Logo V2.0 母稿與使用規範
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "2.0"
 source: "doc/99_archive/03_brand/logo-guidelines.md"
 decision: "2026-11-26.md"
@@ -12,7 +14,7 @@ indexable: true
 
 # Logo V2.0 母稿與使用規範
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 [原始文件](../doc/99_archive/03_brand/logo-guidelines.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/logo-guidelines.md)
 

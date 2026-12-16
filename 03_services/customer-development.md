@@ -2,7 +2,9 @@
 id: XK-DOC-0032
 kind: document
 title: 客戶開發與需求訪談
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.0"
 source: "doc/99_archive/02_services/customer-development.md"
 decision: "2026-11-20.md"
@@ -12,7 +14,7 @@ indexable: true
 
 # 客戶開發與需求訪談
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 [原始文件](../doc/99_archive/02_services/customer-development.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 

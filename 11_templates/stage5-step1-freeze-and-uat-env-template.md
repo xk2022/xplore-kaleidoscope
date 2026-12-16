@@ -5,7 +5,9 @@ title: Stage 5 第一步必做產出：整合凍結與 UAT 環境備妥模板
 stage: Stage 5（整合驗收、正式發布與交付結案 — 第一步）
 department: DEVELOPER + OPS (GM 核對驗收)
 mandatory: true
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "0.1"
 updated_at: 2026-12-12
 governing_docs:
@@ -18,7 +20,7 @@ governing_docs:
 
 # Stage 5 第一步：整合凍結與 UAT 環境備妥（唯讀母版）
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 > **【唯讀母版警告】**
 > - 本檔為標準唯讀母版，**嚴禁直接修改本母版填入個案資料**。

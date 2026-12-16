@@ -2,7 +2,9 @@
 id: XK-DOC-0080
 kind: document
 title: 共用技術能力目錄
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.1"
 management_decision_status: "2026-12-14 Q3=A：139項Capability統一由本Catalog管理；非工程／最終Head合併授權"
 source: "董事長2026-12-14 Q1=A／Q2=A／Q3=A／Q4=A及正式發布前驗收授權；原始備案 d297802；PR #103 固定 Head 70b580090ef21a49b9b569c19afd51f67e3cc9a0 DOC0074 §8"
@@ -13,7 +15,7 @@ indexable: true
 
 # Shared Capability Catalog｜共用技術能力目錄 V1.0（候選）
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 本文件為三階段戰略的能力資料配套候選；規範、技術架構與工程進度分別見 [DOC0066](shared-modules.md)、[DOC0071](shared-module-development-standard.md)、[DOC0074](shared-modules-product-plan.md)、[DOC0069](shared-module-roadmap.md)。完整規劃不授權新增實作、Artifact、Package、Repository、第三方依賴或外部服務。本次新增現金支出 NT$0，僅文件與必要唯讀查核；所有 Build、Consumer Test、安全實測及套件發布均未於本文件起草中執行。
 

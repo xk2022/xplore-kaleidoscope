@@ -2,7 +2,9 @@
 id: XK-DOC-0079
 kind: document
 title: 五大產業標準產品線規劃
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.0"
 source: "董事長 2026-12-14 三階段戰略文件規劃授權；XK-DOC-0078；原始備案 d29780231e9a497edd69f0d1bc73e33a69ed84bc"
 related: [XK-DOC-0078, XK-DOC-0074, XK-DOC-0080, XK-PRJ-0002, XK-PRJ-0003, XK-DEC-0014]
@@ -12,7 +14,7 @@ indexable: true
 
 # 五大產業標準產品線規劃
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 
 三階段戰略方向已依2026-12-14 Q1核准；五條產品線的產品化／立項均維持規劃候選，不代表核准新 Repository、立即開發、正式售價或已商業上線。依[公司主戰略](product-development-strategy.md)投資與交付順序執行；既有 App 的交付、驗收、安全、合約與資料隔離優先。
 

@@ -5,7 +5,9 @@ title: Stage 3 架構部必做產出：系統架構與資料庫設計規格書�
 department: ARCHITECTURE (ARCHITECT_AGENT)
 stage: Stage 3（系統架構與 UI/UX 設計）
 mandatory: true
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 governing_docs:
   - XK-DOC-0045（架構選擇與系統分工）
   - XK-DOC-0040（API 契約與資料變更）
@@ -15,7 +17,7 @@ governing_docs:
 
 # 系統架構與資料庫設計規格書（Stage 3 架構部必做模板）
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）
 > **指標**：技術公版與前端政策以 [architecture.md](../06_engineering/architecture.md) 為準，本檔不另定規則。
 
 > **【Stage 3 必須製作（必做產出）】**
