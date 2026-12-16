@@ -25,6 +25,7 @@ effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並
 
 - xk2022 帳號下的私有倉庫，在 GitHub 免費方案無法啟用分支保護與 rulesets。2026-12-16 唯讀查詢 \`repos/xk2022/xplore-kaleidoscope/branches/{main,uat,release/uat,release/prod,dev}/protection\` 與 \`rulesets\`，均回 HTTP 403，訊息為「Upgrade to GitHub Pro or make this repository public to enable this feature.」。
 - 2026-12-16 合併 [PR #112](https://github.com/xk2022/xplore-kaleidoscope/pull/112) 進 \`main\` 時，XK SYSTEM 總經理在 PR 留下[「分支保護替代紀錄」](https://github.com/xk2022/xplore-kaleidoscope/pull/112#issuecomment-7762151148)，作為平台保護缺位時的逐筆合併留痕。本檔將此做法正式納入分支治理。
+- **平台現況：依董事長 2026-12-16 15:43 裁示（經 XK SYSTEM 總經理轉達）維持 GitHub 免費方案，不升級 Pro、不轉組織；人工替代紀錄為現行正式做法。**
 - 替代紀錄是**人工流程紀錄**，不是平台強制保護。依 XK-DOC-0046 §1.1 第 12 項，不得宣稱等同平台強制保護。
 
 ## 2. 何時必留
@@ -152,8 +153,9 @@ GM-REVIEW｜分支保護替代紀錄（XK SYSTEM 總經理）
 1. \`dev\`、\`sit\`、\`release/dev\`、\`release/sit\` 在無法啟用平台保護時，是否同樣必留替代紀錄（本檔暫列「建議比照」）。
 2. \`uat\` 列入必留範圍，是否與 XK-DOC-0046 §1「dev/sit/uat 不強制平台保護」的表述需要同步註記。
 3. 本檔文件編號 \`XK-DOC-0081\` 為依現有最大編號順延的暫定值，待確認。
-4. 是否維持免費方案＋替代紀錄，或升級 GitHub 方案取得原生保護：見同 PR 評估報告 [GitHub 方案與分支保護評估](github-plan-branch-protection-assessment-2026-12-16.md)。
+4. ~~是否維持免費方案＋替代紀錄，或升級 GitHub 方案取得原生保護~~：**已裁示：暫不採用升級**（董事長 2026-12-16 15:43 裁示維持免費方案，不升級 Pro、不轉組織，繼續採人工替代紀錄）。見同 PR 評估報告 [GitHub 方案與分支保護評估](github-plan-branch-protection-assessment-2026-12-16.md)。
 
 ## 版本修訂紀錄
 
 - v0.1（2026-12-16）：XK 系統架構部依董事長 2026-12-16 15:35 裁示起草；草稿候選，未生效。
+- v0.1 修訂（2026-12-16）：補記董事長 2026-12-16 15:43 裁示（維持免費方案，人工替代紀錄為現行正式做法）；其餘待決項未動。
