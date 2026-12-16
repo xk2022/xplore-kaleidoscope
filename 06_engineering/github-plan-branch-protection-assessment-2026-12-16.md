@@ -5,20 +5,20 @@
 
 > **結論（董事長 2026-12-16 15:43 裁示，經 XK SYSTEM 總經理轉達）：維持 GitHub 免費方案，不升級 Pro、不轉組織，繼續採合併前人工替代紀錄。** 升級 Pro 與轉 Organization＋Team 均為「暫不採用」。以下原分析保留，供日後參考。
 - 查詢日期：2026-12-16（Asia/Taipei）。匯率：1 USD = 33.165 TWD；所有金額**稅另計**。
-- 方法：全部唯讀（\`gh api\` GET、\`gh repo list\`、官方網頁讀取）；未升級方案、未變更任何設定。
+- 方法：全部唯讀（`gh api` GET、`gh repo list`、官方網頁讀取）；未升級方案、未變更任何設定。
 - 關聯規範：[分支保護替代紀錄規範（草稿）](branch-protection-substitute-record.md)
 
 ## 1. 現況盤點（唯讀）
 
 | 項目 | 結果 | 依據 |
 | --- | --- | --- |
-| 帳號 | \`xk2022\`，個人帳號（\`type: User\`） | \`gh api user\` |
-| 所屬組織 | 0 個（\`gh api user/orgs\` 回空陣列） | \`gh api user/orgs\` |
-| 目前方案 | API 未回傳 \`plan\` 欄位（權杖無對應讀取範圍）；分支保護 API 回「Upgrade to GitHub Pro or make this repository public to enable this feature.」，**推定為 GitHub Free**（未由帳號設定頁直接確認） | \`gh api user\`；分支保護 API |
-| 私有倉庫 | **52** 個（其中 1 個已封存） | \`gh repo list xk2022 --visibility private\` |
-| 公開倉庫 | 11 個 | \`gh repo list xk2022\` |
-| 分支保護／rulesets | \`xplore-kaleidoscope\` 的 main、uat、release/uat、release/prod、dev 保護查詢及 rulesets 查詢皆 HTTP 403 | \`repos/.../branches/<branch>/protection\`、\`repos/.../rulesets\` |
-| 外部協作者 | 3 個私有倉庫有外部協作者（共 5 個不重複帳號） | \`repos/xk2022/<repo>/collaborators?affiliation=outside\` |
+| 帳號 | `xk2022`，個人帳號（`type: User`） | `gh api user` |
+| 所屬組織 | 0 個（`gh api user/orgs` 回空陣列） | `gh api user/orgs` |
+| 目前方案 | API 未回傳 `plan` 欄位（權杖無對應讀取範圍）；分支保護 API 回「Upgrade to GitHub Pro or make this repository public to enable this feature.」，**推定為 GitHub Free**（未由帳號設定頁直接確認） | `gh api user`；分支保護 API |
+| 私有倉庫 | **52** 個（其中 1 個已封存） | `gh repo list xk2022 --visibility private` |
+| 公開倉庫 | 11 個 | `gh repo list xk2022` |
+| 分支保護／rulesets | `xplore-kaleidoscope` 的 main、uat、release/uat、release/prod、dev 保護查詢及 rulesets 查詢皆 HTTP 403 | `repos/.../branches/<branch>/protection`、`repos/.../rulesets` |
+| 外部協作者 | 3 個私有倉庫有外部協作者（共 5 個不重複帳號） | `repos/xk2022/<repo>/collaborators?affiliation=outside` |
 
 ## 2. 官方價格與功能
 
@@ -49,7 +49,7 @@
 | --- | --- | --- | --- |
 | 禁止 Force Push／刪除分支 | 僅靠流程與紀錄 | 平台強制（預設禁止） | 平台強制 |
 | 要求經 PR 合併 | 流程要求 | 可設定（rulesets／保護規則） | 可設定 |
-| Required reviews | 以 PR COMMENT 覆核替代 | 可設定；但**PR 作者不能核准自己的 PR**，單一帳號 \`xk2022\` 下若所有 PR 皆由同一帳號開立，將無法取得他人核准而卡住合併 | 可用團隊審查者，但仍需另一個具寫入權的帳號審查 |
+| Required reviews | 以 PR COMMENT 覆核替代 | 可設定；但**PR 作者不能核准自己的 PR**，單一帳號 `xk2022` 下若所有 PR 皆由同一帳號開立，將無法取得他人核准而卡住合併 | 可用團隊審查者，但仍需另一個具寫入權的帳號審查 |
 | Required status checks | 無平台強制 | 可設定；需有實際 CI 檢查，公司文件庫 main 禁止 CI | 同左 |
 | Code owners | 無 | 可用 | 可用 |
 | 管理員繞過 | 不適用 | 預設管理員可繞過，需勾選「Do not allow bypassing」才套用到管理員；個人帳號的繞過清單限制見官方文件 | 可設定繞過角色／團隊 |
@@ -60,7 +60,7 @@
 
 ## 5. 人工替代紀錄的風險
 
-1. **無技術強制**：替代紀錄是事後留痕，平台不會阻擋直接 Push、Force Push 或刪除分支；所有助理共用 \`xk2022\` 帳號，技術上都能寫入。
+1. **無技術強制**：替代紀錄是事後留痕，平台不會阻擋直接 Push、Force Push 或刪除分支；所有助理共用 `xk2022` 帳號，技術上都能寫入。
 2. **人為疏失**：漏留、欄位缺漏、Head 變動後未重留、SHA 抄錯或沿用舊紀錄。
 3. **稽核性**：需逐張 PR 人工比對留言時間、SHA 與合併時間；留言可被編輯，完整性不如平台設定與稽核紀錄。
 4. **單帳號限制**：所有角色使用同一 GitHub 帳號，「誰留、誰合併」只能靠留言內容辨識。
@@ -88,8 +88,8 @@
 ## 7. 架構部建議
 
 0. **董事長裁示（2026-12-16 15:43）**：維持 GitHub 免費方案，不升級 Pro、不轉組織，繼續採合併前人工替代紀錄。
-1. **升級 GitHub Pro（個人帳號）：暫不採用（董事長 12/16 15:43 裁示維持免費方案）**。原架構部建議（保留供日後參考）：升級 Pro，在各私有倉庫的 \`main\`、\`release/*\`（及董事長指定的 \`uat\`）啟用原生保護：禁止 Force Push、禁止刪除分支、要求經 PR 合併，並勾選套用到管理員。費用約 USD 4／月（約 TWD 132.66，稅另計；現行價格待確認），不必搬移倉庫。
-2. **Required reviews 暫不啟用**：單一帳號下 PR 作者不能核准自己的 PR，啟用會卡住合併；維持現行 PR COMMENT 覆核與 \`CHAIRMAN-APPROVED <SHA>\`。
+1. **升級 GitHub Pro（個人帳號）：暫不採用（董事長 12/16 15:43 裁示維持免費方案）**。原架構部建議（保留供日後參考）：升級 Pro，在各私有倉庫的 `main`、`release/*`（及董事長指定的 `uat`）啟用原生保護：禁止 Force Push、禁止刪除分支、要求經 PR 合併，並勾選套用到管理員。費用約 USD 4／月（約 TWD 132.66，稅另計；現行價格待確認），不必搬移倉庫。
+2. **Required reviews 暫不啟用**：單一帳號下 PR 作者不能核准自己的 PR，啟用會卡住合併；維持現行 PR COMMENT 覆核與 `CHAIRMAN-APPROVED <SHA>`。
 3. **人工替代紀錄為現行做法**：依上述裁示繼續採合併前人工替代紀錄。原建議（保留供日後參考）：升級前及升級後尚未逐倉完成設定前續用替代紀錄；原生保護啟用並驗收後，依 XK-DOC-0046 §1.1 停止沿用補償。
 4. **轉 Organization＋Team：暫不採用（董事長 12/16 15:43 裁示維持免費方案）**。原架構部分析（保留供日後參考）：不建議現階段轉組織，保護能力與 Pro 相近，但需搬移倉庫、重設權限與整合，成本與風險較高；待需要多人帳號分權、團隊審查或組織層級管理時再評估。
 5. 原生保護**不能取代**董事長逐次核准與合併權限規定；平台保護與公司流程並行。
@@ -97,10 +97,10 @@
 ## 8. 需董事長拍板
 
 1. 是否升級 GitHub Pro：**已裁示：暫不採用**（董事長 2026-12-16 15:43 裁示維持免費方案）。
-2. 啟用原生保護的倉庫範圍（全部 52 個私有倉庫，或先套用主要公司庫與進行中專案倉）與分支範圍（\`main\`、\`release/*\`，是否含 \`uat\`）。
+2. 啟用原生保護的倉庫範圍（全部 52 個私有倉庫，或先套用主要公司庫與進行中專案倉）與分支範圍（`main`、`release/*`，是否含 `uat`）。
 3. 是否勾選「套用到管理員」（建議勾選，否則管理員仍可繞過）。
 4. 是否考慮 Organization＋Team：**已裁示：暫不採用**（董事長 2026-12-16 15:43 裁示維持免費方案、不轉組織）。
-5. 過渡期間替代紀錄的適用分支範圍（見規範草稿 §11）。
+5. ~~過渡期間替代紀錄的適用分支範圍~~：**已依 12/16 15:51 新規範定案**（dev、sit、uat、release/*、main 合併前皆留；填寫人依分支區分，見[分支保護替代紀錄規範](branch-protection-substitute-record.md) §2、§3、§9，合併權限正文引用 PR #116）。
 
 ## 9. 未確認項目
 
