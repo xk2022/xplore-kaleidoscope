@@ -37,19 +37,19 @@ source: "XK-DEC-0009 候選; XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
 
 ## XK-KS-M5（歷史封存架構）
 
-加入[混合檢索與唯讀 Agent](13_automation/rag/README.md)、增量向量索引及[37 題驗收](13_automation/rag/acceptance.md)。
+加入[混合檢索與唯讀 Agent](https://github.com/xk2022/xplore-kaleidoscope/blob/d8accb21f8e1be1f6ce88c7c1c5cc6c8a3e06d11/13_automation/rag/README.md)、增量向量索引及[37 題驗收](https://github.com/xk2022/xplore-kaleidoscope/blob/d8accb21f8e1be1f6ce88c7c1c5cc6c8a3e06d11/13_automation/rag/acceptance.md)。
 
 ## XK-KS-M4（歷史封存架構）
 
-建立[本地知識搜尋](13_automation/knowledge/README.md)、可重建的 SQLite FTS5 索引及原文引用驗證。[驗收報告](13_automation/knowledge/acceptance.md)記錄搜尋題目與結果。
+建立[本地知識搜尋](https://github.com/xk2022/xplore-kaleidoscope/blob/d8accb21f8e1be1f6ce88c7c1c5cc6c8a3e06d11/13_automation/knowledge/README.md)、可重建的 SQLite FTS5 索引及原文引用驗證。[驗收報告](https://github.com/xk2022/xplore-kaleidoscope/blob/d8accb21f8e1be1f6ce88c7c1c5cc6c8a3e06d11/13_automation/knowledge/acceptance.md)記錄搜尋題目與結果。
 
 ## XK-KS-M3（歷史封存架構）
 
-新增文件、引用、錨點與索引品質檢查，並在 push 和 PR 執行。參閱[操作說明](13_automation/README.md)與[品質報告](13_automation/quality-report.md)。
+新增文件、引用、錨點與索引品質檢查，並在 push 和 PR 執行。參閱[操作說明](https://github.com/xk2022/xplore-kaleidoscope/blob/d8accb21f8e1be1f6ce88c7c1c5cc6c8a3e06d11/13_automation/README.md)與[品質報告](https://github.com/xk2022/xplore-kaleidoscope/blob/d8accb21f8e1be1f6ce88c7c1c5cc6c8a3e06d11/13_automation/quality-report.md)。
 
 ## XK-KS-M2
 
-建立 43 份可追溯的新版文件，校正 31 處舊連結。參閱[工作索引](09_knowledge/work-index.md)、[逐筆對照表](migration-map.csv)與[驗證及待確認事項](99_archive/migration-report.md)。
+建立 43 份可追溯的新版文件，校正 31 處舊連結。參閱[工作索引](09_knowledge/work-index.md)、[逐筆對照表](https://github.com/xk2022/xplore-kaleidoscope/blob/b0590a1ed1be31fd2e4d998ec4968426538e3aaf/migration-map.csv)與[驗證及待確認事項](99_archive/migration-report.md)。
 
 ## XK-KS-M1
 

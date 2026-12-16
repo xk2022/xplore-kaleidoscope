@@ -28,7 +28,7 @@ related:
 
 > **長期 B 索引候選｜publication_status: pending。** 既有 [main v1.6](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/10_decisions/README.md) 的正式效力與歷史紀錄保留。PR #105 長期 B 索引部分僅新增 XK-DEC-0015 索引及來源，不回改其他決議之生效事實；新決議待獨立 B 級程序完成，不以 PR #104 的 C 例外驗收。
 
-[原始文件](../doc/99_archive/98_decisions/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/98_decisions/README.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/98_decisions/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/98_decisions/README.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 本目錄保存探索萬象科技（XK SYSTEM）之正式經營、架構、工程與品牌決議（`kind: decision`）。
 

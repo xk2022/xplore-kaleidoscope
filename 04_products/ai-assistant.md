@@ -19,7 +19,7 @@ indexable: true
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/05_projects/products/ai-assistant.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/05_projects/products/ai-assistant.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/05_projects/products/ai-assistant.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/05_projects/products/ai-assistant.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 狀態判讀與對外揭露紅線**：
 >

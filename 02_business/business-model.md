@@ -14,7 +14,7 @@ indexable: true
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/01_company/business-model.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/01_company/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/01_company/business-model.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E8%88%87%E7%87%9F%E6%94%B6%E7%9B%AE%E6%A8%99.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 嚴格禁止紅線**：
 >
@@ -43,4 +43,4 @@ XK 初期以網站建置、Java 開發、系統整合及 AI 顧問專案取得�
 ## 關聯與原稿依據
 
 - 正式報價與維護費率：[定價策略](../03_services/pricing.md)
-- 決議與歷史原稿（僅供溯源，勿直接引用）：[經營決議](../10_decisions/2026-11-19.md) · [中文營收模型](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/04_revenue-model-zh-tw.md) · [英文營收模型](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/04_revenue-model.md)
+- 決議與歷史原稿（僅供溯源，勿直接引用）：[經營決議](../10_decisions/2026-11-19.md) · [中文營收模型](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model-zh-tw.md) · [英文營收模型](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/04_revenue-model.md)

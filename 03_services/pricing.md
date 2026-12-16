@@ -15,7 +15,7 @@ authority_for: ["合約報價範本（定價原則）"]
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/02_services/pricing.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md)
+[原始文件](../doc/99_archive/02_services/pricing.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%9A%E5%83%B9%E7%AD%96%E7%95%A5.md)
 
 > **AI 報價與保密最高紅線**：
 >
@@ -200,4 +200,4 @@ Explore Possibilities. Create Digital Value.
 
 ## 原始依據（僅供歷史溯源，勿直接引用）
 
-[03_pricing-strategy-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/03_pricing-strategy-zh-tw.md) · [03_pricing-strategy.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/03_pricing-strategy.md)
+[03_pricing-strategy-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy-zh-tw.md) · [03_pricing-strategy.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/03_pricing-strategy.md)

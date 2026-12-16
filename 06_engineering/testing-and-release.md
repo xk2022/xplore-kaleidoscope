@@ -29,7 +29,7 @@ authority_for: ["交付與驗收", "品牌／頁尾／產品命名（頁尾）"]
 
 > V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 精確取代範圍見 [XK-DEC-0007](../10_decisions/2026-12-08-infra-002-v9.md)。
 
-[原始文件](../doc/99_archive/04_engineering/testing-and-release.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/testing-and-release.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/04_engineering/testing-and-release.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/testing-and-release.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 測試、署名與發布最高紅線**：
 >

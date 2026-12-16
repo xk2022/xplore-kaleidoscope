@@ -1,3 +1,8 @@
+---
+status: 已生效
+approved_on: "2026-12-12"
+approval_evidence: "董事長 2026-12-12 核准 GM 接案強制 SOP 方案 A；[PR #66](https://github.com/xk2022/xplore-kaleidoscope/pull/66)"
+---
 # 新案件立項評估檔（GM 初始評估模板）
 
 > **狀態：已生效**｜核准日：2026-12-12｜證據：董事長 2026-12-12 核准 GM 接案強制 SOP 方案 A；[PR #66](https://github.com/xk2022/xplore-kaleidoscope/pull/66)

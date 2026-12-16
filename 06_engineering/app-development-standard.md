@@ -23,7 +23,7 @@ related:
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 > **指標**：技術公版以 [architecture.md](architecture.md) 為準，本檔不另定規則。
 
-[原始文件](../doc/99_archive/04_engineering/app-development-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/app-development-standard.md)
+[原始文件](../doc/99_archive/04_engineering/app-development-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-development-standard.md)
 
 > **AI 架構與開發最高紅線**：
 >
