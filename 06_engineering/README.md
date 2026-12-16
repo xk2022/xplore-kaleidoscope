@@ -82,6 +82,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 - [共用模組 Repository 盤點 v1.1](shared-module-inventory.md)（`XK-DOC-0072`，SM-002）
 - [L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖](xk-l1-foundation-module-blueprint.md)（`XK-DOC-0075`，草稿候選，對齊 XK-DOC-0074／XK-DEC-0012）
 - [L1 公司底座首批開倉前置作業規格包 v1.1](l1-bootstrap-initiation-pack.md)（`XK-DOC-0076`，草稿候選，含 SEC-MED-1／QA-MED-1／7 LOW 修補與四倉開倉實證）
+- [分支保護替代紀錄規範（草稿 v0.1）](branch-protection-substitute-record.md)（XK-DOC-0081 暫定，草稿候選【待董事長核准後執行】，補充 XK-DOC-0046 §1.1）；附[GitHub 方案與分支保護評估報告（2026-12-16）](github-plan-branch-protection-assessment-2026-12-16.md)
 
 ## 關聯決議與歷史依據
 
