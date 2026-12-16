@@ -2,9 +2,9 @@
 id: XK-DOC-0039
 kind: document
 title: 文件問答整合與驗收
-status: confirmed
+status: 待核准
 version: "1.0"
-source: "doc/04_engineering/ai-integration.md"
+source: "doc/99_archive/04_engineering/ai-integration.md"
 decision: "2026-11-19.md"
 related:
   - XK-PRJ-0002
@@ -15,7 +15,9 @@ indexable: true
 
 # 文件問答整合與驗收
 
-[原始文件](../doc/04_engineering/ai-integration.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/ai-integration.md) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/04_engineering/ai-integration.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/ai-integration.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 開發與防幻覺工程紅線**：
 >

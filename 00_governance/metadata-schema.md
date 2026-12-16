@@ -2,12 +2,14 @@
 id: XK-DOC-0021
 kind: document
 title: 文件欄位
-status: confirmed
+status: 待核准
 version: "1.1"
 source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 ---
 
 # 文件欄位
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 所有新版 Markdown 檔首必須使用 YAML front matter。擴充欄位直接記於文件；服務代碼與文件 ID 分開。
 
@@ -18,7 +20,7 @@ source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 | **`id`**      | `string`          | 必填                           | 固定識別碼，格式為 `XK-{類型}-{四位流水號}`（如 `XK-DOC-0021`）。                                                                                               |
 | **`title`**   | `string`          | 必填                           | 繁體中文標題。                                                                                                                                                  |
 | **`kind`**    | `string`          | 必填                           | 僅限 `document`、`decision`、`service`、`project`。若同時提供 `type`，兩者值**必須一致**。                                                                      |
-| **`status`**  | `string`          | 必填                           | 現行有效：`reference`（參考）、`pending`（待確認）、`confirmed`（已確認）。<br>排除檢索：`superseded`（已取代）、`deprecated`（已棄用）、`archived`（已歸檔）。 |
+| **`status`**  | `string`          | 必填                           | 只允許三種：`已生效`、`待核准`、`已封存`（董事長 2026-12-16 核定整理方案第 5 題方案 A）。舊寫法對照：`confirmed`、`effective`、`active` → 依核准證據判定為 `已生效` 或 `待核准`；`pending`、`draft`、`reference` → `待核准`（歷史參考文件亦可為 `已封存`）；`superseded`、`deprecated`、`archived` → `已封存`。 |
 | **`version`** | `string`          | 新正式文件必填                 | 必須為字串格式（如 `"1.0"`）。歷史文件缺版本時標記 legacy，核對 Git 歷史，不猜測版本。                                                |
 | **`source`**  | `string` / `list` | **`status: confirmed` 時必填** | 標明確認依據之原始文件 ID、決議或外部來源。                                                                                                                     |
 
@@ -41,3 +43,24 @@ source: "XK-DOC-0002 文件治理與 M1–M4 驗證規範"
 | **`indexable`**  | `boolean`      | 選用。明確指定是否可納入現行知識檢索，不要求維護向量索引。           |
 
 純文件治理不要求 Python、Registry、RAG 或 CI。可使用暫時性檢查工具，但須保存實際檢查範圍、結果及 SHA。既有特殊 ID、缺少來源或版本的歷史文件保留並標記待確認，不偽造依據。
+
+## 4. 狀態標記規範（董事長 2026-12-16 核定）
+
+| 欄位 | 類型 | 說明 |
+| :-- | :-- | :-- |
+| **`approved_on`** | `string` | `status: 已生效` 時填董事長核准日（`YYYY-MM-DD`，台北）。 |
+| **`approval_evidence`** | `string` / `list` | `status: 已生效` 時填核准證據連結（`CHAIRMAN-APPROVED <SHA>` 留言、核准合併的 PR，或董事長裁示紀錄）。沒有核准證據不得標 `已生效`。 |
+| **`topic_authority`** | `boolean` | 本檔是否為某一主題的唯一正文。 |
+| **`authority_for`** | `list` | `topic_authority: true` 時填本檔負責的主題名稱（主題清單見[公司文件總索引](DOCUMENT_INDEX.md)）。 |
+| **`points_to`** | `string` | 指標檔填其主題正文的路徑；指標檔不另定規則。 |
+
+停用 `publication_status`（`candidate`／`pending`／`effective` 等）與 `effective_when`；起草時的候選說明保留在正文，不作狀態判定依據。
+
+檔首標題下方固定一行狀態列：
+
+- `> **狀態：已生效**｜核准日：YYYY-MM-DD｜證據：[說明](連結)`
+- `> **狀態：待核准**【待董事長核准後執行】｜說明`
+- `> **狀態：已封存**｜僅供溯源，不作現行規範。`
+- 指標檔另加：`> **指標頁**：本主題以 [正文](路徑) 為準，本頁不另定規則。`
+
+適用範圍：本庫正式文件（根目錄、`00_governance/`～`11_templates/`、`99_archive/`）。`20_memory/` 的專案、工單、日誌與核准紀錄屬營運紀錄，沿用各自的流程狀態，不套用本節。

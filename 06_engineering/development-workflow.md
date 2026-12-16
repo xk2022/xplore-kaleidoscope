@@ -2,8 +2,7 @@
 id: XK-DOC-0046
 kind: document
 title: 任務、分支與合併
-status: confirmed
-publication_status: effective
+status: 已生效
 version: "1.15"
 source: "XK-DEC-0016 本次治理修訂候選（待生效）; XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）; 2026-12-15 董事長 AI治理適用範圍與分級合併制度改善裁示"
 decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0009, XK-DEC-0015, XK-DEC-0016]
@@ -17,10 +16,15 @@ related:
   - XK-DOC-0049
   - XK-DOC-0068
   - XK-DOC-0071
-effective_when: "本次AI模式／分級合併修訂依§1.3明示替代條文、過渡授權、必要獨立覆核、董事長精確版本核准、標準雙親Merge Commit及遠端讀回後生效；不能自驗。原XKS-2026-0009 Library候選之獨立QA及Security覆核、精確Head核准及其他未完成條件各自保留，不因本次歸檔或發布自動生效；不得提前執行工程"
+approved_on: "2026-12-15"
+approval_evidence: "[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)；§2.1 合併權限規範依董事長 2026-12-16 15:51／15:55 裁示，[PR #116](https://github.com/xk2022/xplore-kaleidoscope/pull/116)"
+topic_authority: true
+authority_for: ["分支與合併治理"]
 ---
 
 # 任務、分支與合併｜INFRA-002 V9
+
+> **狀態：已生效**｜核准日：2026-12-15｜證據：[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)；§2.1 合併權限規範依董事長 2026-12-16 15:51／15:55 裁示，[PR #116](https://github.com/xk2022/xplore-kaleidoscope/pull/116)
 
 > **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。原 v1.14 長期 B（XK-DEC-0015）與 V2 Library 候選仍各自保留 pending，不因本次標示生效。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
 

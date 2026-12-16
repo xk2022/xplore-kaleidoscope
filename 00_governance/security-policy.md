@@ -2,14 +2,18 @@
 id: XK-DOC-0023
 kind: document
 title: 資料保護
-status: confirmed
+status: 待核准
 version: "1.0"
 source: "XK-DOC-0002 文件治理規範"
 related:
   - XK-DOC-0017
+topic_authority: true
+authority_for: ["資安"]
 ---
 
 # 資料保護
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本規範定義知識庫內容之資訊安全邊界、提交前檢查標準與憑證外洩應變程序。所有維護者與 AI Agent 必須嚴格遵守。
 

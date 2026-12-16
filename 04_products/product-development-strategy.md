@@ -2,9 +2,8 @@
 id: XK-DOC-0078
 kind: document
 title: XK SYSTEM 技術資產與產業產品化發展戰略 V1.0
-status: pending
+status: 待核准
 version: "1.0"
-publication_status: candidate
 management_decision_status: confirmed
 management_decision_date: "2026-12-14"
 publication_approval_status: awaiting_final_head_approval
@@ -15,6 +14,8 @@ indexable: true
 ---
 
 # XK SYSTEM 技術資產與產業產品化發展戰略 V1.0
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本文件記錄已核准的三階段公司戰略，文件發布仍為候選：由客戶委託開發，逐步累積可版本化技術資產、可組裝領域能力及可重複銷售的產業標準產品。三階段代表成熟度與投資門檻，可在不同能力上交錯進行，不是同時啟動的建庫清單或承諾時程。
 

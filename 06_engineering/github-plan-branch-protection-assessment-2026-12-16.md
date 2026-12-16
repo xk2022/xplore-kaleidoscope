@@ -1,12 +1,14 @@
 # GitHub 方案與分支保護評估報告（2026-12-16）
 
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 15:43 裁示維持免費方案；[PR #115 CHAIRMAN-APPROVED 3aadf0b](https://github.com/xk2022/xplore-kaleidoscope/pull/115#issuecomment-7763628349)
+
 - 撰寫：XK 系統架構部（ARCHITECT_AGENT）｜派工：XK SYSTEM 總經理 Marcus（董事長 2026-12-16 15:35 裁示）
-- 狀態：評估草稿；**不構成升級、遷移或任何支出授權**。
+- 狀態：已生效（結論依董事長 2026-12-16 15:43 裁示，PR #115 核准合併）；**不構成升級、遷移或任何支出授權**。
 
 > **結論（董事長 2026-12-16 15:43 裁示，經 XK SYSTEM 總經理轉達）：維持 GitHub 免費方案，不升級 Pro、不轉組織，繼續採合併前人工替代紀錄。** 升級 Pro 與轉 Organization＋Team 均為「暫不採用」。以下原分析保留，供日後參考。
 - 查詢日期：2026-12-16（Asia/Taipei）。匯率：1 USD = 33.165 TWD；所有金額**稅另計**。
 - 方法：全部唯讀（`gh api` GET、`gh repo list`、官方網頁讀取）；未升級方案、未變更任何設定。
-- 關聯規範：[分支保護替代紀錄規範（草稿）](branch-protection-substitute-record.md)
+- 關聯規範：[分支保護替代紀錄規範](branch-protection-substitute-record.md)
 
 ## 1. 現況盤點（唯讀）
 

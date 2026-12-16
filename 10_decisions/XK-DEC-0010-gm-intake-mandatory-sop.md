@@ -2,18 +2,18 @@
 id: XK-DEC-0010
 kind: decision
 title: GM 接案強制 SOP 條文（新專案資料夾＋新案件立項評估檔）
-status: confirmed
+status: 已生效
 version: "1.0"
 source: "董事長 2026-12-12 正式核准 GM 接案強制 SOP 條文（方案 A）；草稿 10_decisions/draft-gm-intake-mandatory-sop.md（doc/process-optimization）"
-publication_status: effective
 recorded_at: "2026-12-12T14:05:00+08:00"
-effective_when: "doc/XS-75-gm-intake-mandatory-sop PR 取得董事長核准並以標準兩親 --merge 實際合併 main、完成遠端讀回；以真實 merged_at（Asia/Taipei）記錄"
 related: [XK-DEC-0009, XK-DOC-0046, XK-DOC-0023, XK-DOC-0073]
+approved_on: "2026-12-12"
+approval_evidence: "董事長 2026-12-12 核准方案 A；[PR #66](https://github.com/xk2022/xplore-kaleidoscope/pull/66) 合併 4f21cf6"
 ---
 
 # XK-DEC-0010｜GM 接案強制 SOP 條文（方案 A）
 
-> **生效狀態：已生效**｜董事長 2026-12-12 正式核准方案 A；[PR #66](https://github.com/xk2022/xplore-kaleidoscope/pull/66) 已於 2026-12-12 14:08（台北）以標準雙親合併 commit `4f21cf6` 合入 main。原 `publication_status: candidate` 為起草時狀態。
+> **狀態：已生效**｜核准日：2026-12-12｜證據：董事長 2026-12-12 核准方案 A；[PR #66](https://github.com/xk2022/xplore-kaleidoscope/pull/66) 合併 4f21cf6
 
 
 董事長於 **2026-12-12（Asia/Taipei）正式核准「GM 接案強制 SOP 條文（方案 A）」**。本檔由草稿 [draft-gm-intake-mandatory-sop.md](draft-gm-intake-mandatory-sop.md) 定稿為正式決議；依 `XK-DEC-0009` R10「兩邊並記」，定案後經 B 級 `doc/*` PR 寫入 `10_decisions/`。**本決議於本 PR 取得董事長核准並以標準兩親 `--merge` 實際合併 `main`、完成遠端讀回前，不視為已生效。**

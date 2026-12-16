@@ -1,5 +1,7 @@
 # AI Digital Company
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 整合型 AI 網路公司｜創業藍圖與技術開發總部
 
 Building Digital Solutions with Web, Java & AI.

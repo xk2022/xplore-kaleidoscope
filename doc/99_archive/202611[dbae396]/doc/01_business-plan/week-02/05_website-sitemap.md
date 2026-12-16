@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — 官方網站資訊架構與網站地圖
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 本文是公司規劃文件。官網程式、專案根目錄與實際部署設定以 [xk2022/xk-website](https://github.com/xk2022/xk-website) 為準。 官網分兩階段託管：階段一以 GitHub Actions 發布 GitHub Pages 靜態站，階段二正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。GitHub Pages 為靜態匯出，無 SSR 與 API routes。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 URL 狀態標記：已在 xk-website 實作的 URL 為正式 URL；尚無實作依據的 URL 一律標示 **TODO：尚未實作**。目前 xk-website 的 `/services` 與 `/solutions` 皆為單頁，沒有服務明細頁。

@@ -2,9 +2,9 @@
 id: XK-DOC-0051
 kind: document
 title: 作品集與展示證據
-status: confirmed
+status: 待核准
 version: "1.1"
-source: "doc/05_projects/case-studies/README.md"
+source: "doc/99_archive/05_projects/case-studies/README.md"
 decision: "2026-11-19.md"
 related:
   - XK-DOC-0050
@@ -15,7 +15,9 @@ indexable: true
 
 # 作品集與展示證據
 
-[原始文件](../../doc/05_projects/case-studies/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/05_projects/case-studies/README.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../../doc/99_archive/05_projects/case-studies/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/05_projects/case-studies/README.md)
 
 > **AI 案例引用與交付狀態紅線**：
 >
@@ -26,9 +28,9 @@ indexable: true
 
 | 技術案例                  | 展示焦點與最新狀態                                                                                                                                                | 規格原稿與驗收依據                                                                                                                                                                        |
 | :------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Case 01 企業形象網站**  | 服務呈現、響應式頁面與訪客導覽（可搭配官網 `xk-website` 或 Showcase `CORP` 展示）。                                                                               | [案例規格原稿](../../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-04/02_case-01-corporate-website.md)                                                                     |
-| **Case 02 Java 企業系統** | 以 **Rotaract（扶青萬花筒 v2.0）** 展示社籍申請、審核名冊、幹部任命、年度交接與服務履歷（[開啟離線互動展示](https://xplorekaleidoscope.com)，CSP 隔離不連後端）。 | [案例規格原稿](../../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-04/03_case-02-java-enterprise-system.md) · [工程驗證與使用者驗收入口](../../10_decisions/2026-11-19.md) |
-| **Case 03 API 整合平台**  | 跨系統介面契約與資料整合架構（可搭配 `XK Logistics` 合成協作流程或 `AI Business Assistant` 連線驗證說明）。                                                       | [案例規格原稿](../../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-04/04_case-03-api-integration-platform.md)                                                              |
+| **Case 01 企業形象網站**  | 服務呈現、響應式頁面與訪客導覽（可搭配官網 `xk-website` 或 Showcase `CORP` 展示）。                                                                               | [案例規格原稿](../../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-04/02_case-01-corporate-website.md)                                                                     |
+| **Case 02 Java 企業系統** | 以 **Rotaract（扶青萬花筒 v2.0）** 展示社籍申請、審核名冊、幹部任命、年度交接與服務履歷（[開啟離線互動展示](https://xplorekaleidoscope.com)，CSP 隔離不連後端）。 | [案例規格原稿](../../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-04/03_case-02-java-enterprise-system.md) · [工程驗證與使用者驗收入口](../../10_decisions/2026-11-19.md) |
+| **Case 03 API 整合平台**  | 跨系統介面契約與資料整合架構（可搭配 `XK Logistics` 合成協作流程或 `AI Business Assistant` 連線驗證說明）。                                                       | [案例規格原稿](../../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-04/04_case-03-api-integration-platform.md)                                                              |
 
 ## 依客戶需求選作品
 

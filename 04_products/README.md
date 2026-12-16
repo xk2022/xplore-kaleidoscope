@@ -2,17 +2,21 @@
 id: XK-DOC-0006
 kind: document
 title: 自有產品
-status: confirmed
+status: 待核准
 version: "1.1"
-source: "doc/05_projects/products/README.md"
+source: "doc/99_archive/05_projects/products/README.md"
 related:
   - XK-PRJ-0002
   - XK-PRJ-0003
+topic_authority: true
+authority_for: ["品牌／頁尾／產品命名（產品線命名）"]
 ---
 
 # 自有產品
 
-[原始文件](../doc/05_projects/products/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/05_projects/products/README.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/05_projects/products/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/05_projects/products/README.md)
 
 本目錄維護探索萬象科技（XK SYSTEM）自有產品線的規劃、實作儲存庫對應與驗收狀態。
 

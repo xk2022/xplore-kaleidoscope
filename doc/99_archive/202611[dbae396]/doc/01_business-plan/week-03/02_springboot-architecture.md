@@ -1,5 +1,7 @@
 # Spring Boot Architecture
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 ## Xplore Kaleidoscope 後端技術架構規劃
 
 - Project: Xplore Kaleidoscope

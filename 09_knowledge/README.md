@@ -2,7 +2,7 @@
 id: XK-DOC-0011
 kind: document
 title: 知識條目
-status: confirmed
+status: 待核准
 version: "1.1"
 source: "XK-DEC-0007 候選; XK-DOC-0001 探索萬象科技公司知識庫"
 visibility: internal
@@ -10,6 +10,8 @@ indexable: true
 ---
 
 # 知識條目
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本目錄為探索萬象科技（XK SYSTEM）知識庫的日常任務導航與檢索入口，協助維護者與 AI Agent 依實際工作場景快速定位單一正式來源（SSOT）。
 

@@ -1,5 +1,7 @@
 # Week 04 — Website & Java System Portfolio Development
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 Case 02 保留通用 Java 企業系統方案，第一個展示案例採用 Rotaract。兩年度版本合為同一案例，驗收證據見 [Case 02](03_case-02-java-enterprise-system.md)。 [2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
 
 > **Xplore Kaleidoscope (XK)**  

@@ -288,7 +288,7 @@ visibility: internal
 
 ### 系統線客戶訪談題（吸收 `cm-003` §5；**經董事長核准後方可聯繫客戶**，草稿【待董事長核准後執行】）
 
-> 來源：`xplore-kaleidoscope` `doc/05_projects/cm-003-logistics-commercial-delivery.md` §5「客戶訪談待確認」。已去除商務／金額相關題目，商務條件一律由 OPS 計算並經董事長核准，本檔不列。
+> 來源：`xplore-kaleidoscope` `doc/99_archive/05_projects/cm-003-logistics-commercial-delivery.md` §5「客戶訪談待確認」。已去除商務／金額相關題目，商務條件一律由 OPS 計算並經董事長核准，本檔不列。
 
 | # | 訪談題 | 對應既有缺口 |
 | :-: | :-- | :-- |

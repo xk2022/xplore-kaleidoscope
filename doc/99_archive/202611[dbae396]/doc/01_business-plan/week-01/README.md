@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope｜第 1 週商業企劃書
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 Week 01 — Business Foundation
 
 本週主題：公司定位、品牌名稱、服務分類、價格規劃

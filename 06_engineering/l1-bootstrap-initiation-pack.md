@@ -2,7 +2,7 @@
 id: XK-DOC-0076
 kind: document
 title: L1 公司底座首批開倉前置作業規格包
-status: draft
+status: 已生效
 version: "1.1"
 source: "XK 系統架構部（兼首席軟體架構師）2026-12-13 撰寫；依據 XK-DOC-0075（main@8659e4c）、董事長 P1–P5 定案與 t701s2985 方案 A 核准，並落實品保與資安部 SEC-MED-1／QA-MED-1／LOW-1～7 修補"
 decision:
@@ -15,14 +15,16 @@ related:
   - XK-DOC-0048
   - XK-DOC-0046
   - XK-DOC-0023
-publication_status: candidate
 recorded_at: "2026-12-13T22:15:00+08:00"
-effective_when: "doc/l1-bootstrap-initiation-pack PR 經品保與資安部獨立複驗、董事長核准，並以標準雙父節點 --merge 實際合併 main、完成遠端讀回後生效；以真實 merged_at（Asia/Taipei）記錄"
 visibility: internal
 indexable: true
+approved_on: "2026-12-13"
+approval_evidence: "[PR #101 CHAIRMAN-APPROVED 73c5368](https://github.com/xk2022/xplore-kaleidoscope/pull/101)"
 ---
 
 # L1 公司底座首批開倉前置作業規格包
+
+> **狀態：已生效**｜核准日：2026-12-13｜證據：[PR #101 CHAIRMAN-APPROVED 73c5368](https://github.com/xk2022/xplore-kaleidoscope/pull/101)
 
 > **文件性質**：首席軟體架構師（XK 系統架構部）依 XK-DOC-0075 與董事長 P1–P5 定案產出之「開倉／初始化前置作業規格包」，供總經理呈董事長核准、交工程開發部排定細卡。
 > **撰寫單位**：XK 系統架構部（兼首席軟體架構師）｜**日期**：2026-12-13（Asia/Taipei）｜**版本**：v1.1（2026-12-13 修訂：落實品保與資安部覆核報告 `SEC-MED-1`、`QA-MED-1` 與 `LOW-1`～`LOW-7`，並附四倉開倉／標準化執行回執）｜**文件編號**：XK-DOC-0076｜**狀態**：董事長 `t701s2985` 方案 A 已核准 A1、B1～B3、C1～C6；本修訂版待品保與資安部複驗（ARCHITECT 不自審、不自留 PASS）

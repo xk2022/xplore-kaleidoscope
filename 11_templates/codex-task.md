@@ -2,9 +2,9 @@
 id: XK-DOC-0056
 kind: document
 title: Codex 任務單
-status: confirmed
+status: 待核准
 version: "1.7"
-source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; DEC-2026-1211-01; DEC-2026-1211-04; doc/06_templates/codex-task.md"
+source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; DEC-2026-1211-01; DEC-2026-1211-04; doc/99_archive/06_templates/codex-task.md"
 related:
   - XK-DOC-0017
   - XK-DOC-0046
@@ -15,7 +15,10 @@ indexable: false
 
 # Codex 任務單
 
-[原始文件](../doc/06_templates/codex-task.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/codex-task.md) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：分支與合併治理以 [development-workflow.md](../06_engineering/development-workflow.md) 為準，本檔不另定規則。
+
+[原始文件](../doc/99_archive/06_templates/codex-task.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/06_templates/codex-task.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 使用提示**：本文件為唯讀派工母版，禁止填入個案實例。依 [INFRA-002 V8／XK-DEC-0006](../10_decisions/2026-12-08-infra-002-v8.md)，一般安全保存為持續授權且強制執行；普通 DEV 由工程開發部開 PR 至 dev，經 GATE 1 後由工程開發部合併；release/* 及 main 只由總經理合併（XK-DOC-0046 §2.1 合併權限規範），Codex 不得自行合併。明確個案禁止或略過 DEV 整合的指令仍優先；其餘 main／sit／uat／release 合併、Release／CI／部署／採購欄位留白不推定授權。安全基線未核實或實際整合阻擋按原因停止受影響動作，不冒稱通過。
 

@@ -5,7 +5,7 @@ title: Stage 3 資安部必做產出：架構資安審查與敏感資料掃描�
 department: QA_SECURITY (SECURITY_AGENT)
 stage: Stage 3（系統架構與 UI/UX 設計 — 架構安檢）
 mandatory: true
-status: draft
+status: 待核准
 governing_docs:
   - XK-DEPT-006（QA_SECURITY.md）
   - owasp_security_audit.md（資安部技能切片）
@@ -14,6 +14,8 @@ governing_docs:
 ---
 
 # Stage 3 架構資安稽核報告（資安部必做模板）
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **【Stage 3 必須製作（必做產出）】**
 > - 本模板為 `SECURITY_AGENT` 於 Stage 3 針對系統架構設計書（`ARCHITECT`）與 UI/UX 規格書（`DESIGN`）執行架構安檢之**必須製作**標準母版。

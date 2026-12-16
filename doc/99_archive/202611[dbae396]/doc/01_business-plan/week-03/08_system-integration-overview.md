@@ -1,5 +1,7 @@
 # System Integration Overview
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 # Xplore Kaleidoscope 系統整合總覽
 
 - Project: Xplore Kaleidoscope

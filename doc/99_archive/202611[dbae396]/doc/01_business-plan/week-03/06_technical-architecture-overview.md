@@ -1,5 +1,7 @@
 # Technical Architecture Overview
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 ## Xplore Kaleidoscope 整體技術架構總覽
 
 - Project: Xplore Kaleidoscope

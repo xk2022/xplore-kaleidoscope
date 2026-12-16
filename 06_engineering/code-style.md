@@ -2,7 +2,7 @@
 id: XK-DOC-0065
 kind: document
 title: 前後端程式碼風格與命名規範
-status: confirmed
+status: 待核准
 version: "1.1"
 related:
   - XK-DOC-0008
@@ -11,6 +11,9 @@ related:
 ---
 
 # 前後端程式碼風格與命名規範
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：技術公版以 [architecture.md](architecture.md) 為準，本檔不另定規則。
 
 本文件定義探索萬象科技（XK SYSTEM）所有前端與後端專案之統一程式碼風格、命名慣例與自動化排版基準，以降低跨專案維護成本並減少無意義的 Git Diff 雜訊。
 

@@ -2,18 +2,18 @@
 id: XK-DEC-0013
 kind: decision
 title: Shared Foundation V2.0 Master與Enterprise Capability治理
-status: confirmed
+status: 待核准
 version: "1.2"
-publication_status: candidate
 source: "董事長本次XK-SM-V2-MASTER交辦；Q1 B／Q2 A／Q3 A／Q4 B；延續交辦擴充Q1 C及16項優先實證；XKS-2026-0009；董事長2026-12-14三階段戰略Q1=A／Q2=A／Q3=A／Q4=A候選協調與發布前驗收交辦"
 recorded_at: "2026-12-14"
-effective_when: "本主庫整合候選取得適用獨立QA及Security覆核、董事長最終精確Head核准，由有權人以標準雙親Merge Commit合併main並遠端讀回SHA／Tree與適用條件；實際必要跨庫依賴須先完成；腦庫僅引用的非必要更新獨立待辦；AI不得自行合併"
 related: [XK-DEC-0007, XK-DEC-0008, XK-DEC-0009, XK-DEC-0011, XK-DEC-0012, XK-DOC-0040, XK-DOC-0045, XK-DOC-0046, XK-DOC-0048, XK-DOC-0066, XK-DOC-0068, XK-DOC-0069, XK-DOC-0070, XK-DOC-0071, XK-DOC-0072, XK-DOC-0074, XK-DOC-0075, XK-DOC-0078, XK-DOC-0079, XK-DOC-0080, XK-DEC-0014]
 visibility: internal
 indexable: true
 ---
 
 # XK-DEC-0013｜Shared Foundation V2.0 Master＋Enterprise Capability Extension
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本文件記錄已核准的管理方案；`status: confirmed` 表示決策來源已確認，`publication_status: candidate` 表示本次規範修訂尚未正式發布。兩者不可混用。任務 `XKS-2026-0009`（暫稱 XK-SM-V2-MASTER）關聯既有 L1 主追蹤 [Issue #99](https://github.com/xk2022/xplore-kaleidoscope/issues/99)，不另建平行專案。
 

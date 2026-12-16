@@ -2,9 +2,9 @@
 id: XK-DOC-0035
 kind: document
 title: 品牌色票與介面用途
-status: confirmed
+status: 待核准
 version: "2.0"
-source: "doc/03_brand/color-palette.md"
+source: "doc/99_archive/03_brand/color-palette.md"
 decision: "2026-11-26.md"
 visibility: public
 indexable: true
@@ -12,7 +12,9 @@ indexable: true
 
 # 品牌色票與介面用途
 
-[原始文件](../doc/03_brand/color-palette.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/03_brand/color-palette.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/03_brand/%E5%93%81%E7%89%8C%E8%89%B2%E7%A5%A8%E8%88%87%E4%BB%8B%E9%9D%A2%E7%94%A8%E9%80%94.md)
 
 > **AI 色彩選用規則**：
 >
@@ -46,4 +48,4 @@ indexable: true
 
 ## 歷史依據（僅供溯源，勿直接引用）
 
-- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/03_color-palette.md)
+- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-02/03_color-palette.md)

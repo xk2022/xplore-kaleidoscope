@@ -2,8 +2,7 @@
 id: XK-DEC-0015
 kind: decision
 title: 純文件獨立覆核載體與實質隔離
-status: pending
-publication_status: pending
+status: 待核准
 version: "0.1"
 source:
   - "https://github.com/xk2022/xplore-kaleidoscope/pull/104#issuecomment-7706240387（本輪 B／C 管理指令之執行者轉錄，非董事長精確 Head SHA 核准）"
@@ -19,6 +18,8 @@ related:
 ---
 
 # 純文件獨立覆核載體與實質隔離｜長期 B 候選
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **2026-12-15後續修訂候選**：[DEC0016](2026-12-15-ai-governance-modes-and-authorization.md)擬整合兩種AI模式、行為授權及工具中立覆核。本DEC0015仍為原pending沿革；其載體、實質獨立及證據要求由新候選逐項處理，PCS／CB專屬角色工具限制不因本文件外溢為DIRECT_AI通用限制。新候選須完成自身過渡程序，不據此補認本文件已生效。
 

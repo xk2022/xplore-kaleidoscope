@@ -2,9 +2,9 @@
 id: XK-DOC-0045
 kind: document
 title: 架構選擇與系統分工
-status: confirmed
+status: 已生效
 version: "1.4"
-source: "doc/04_engineering/architecture.md"
+source: "doc/99_archive/04_engineering/architecture.md"
 decision:
   - "2026-11-20.md"
   - "2026-11-25.md"
@@ -16,13 +16,17 @@ related:
   - XK-DOC-0071
 visibility: internal
 indexable: true
-publication_status: candidate
-effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 核准 [PR #116](https://github.com/xk2022/xplore-kaleidoscope/pull/116)（前端技術治理政策 V1.0）；PostgreSQL 17.x 依 [XK-DEC-0011](../10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md)"
+topic_authority: true
+authority_for: ["開發規範／技術公版", "前端政策"]
 ---
 
 # 架構選擇與系統分工
 
-[原始文件](../doc/04_engineering/architecture.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/architecture.md) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 核准 [PR #116](https://github.com/xk2022/xplore-kaleidoscope/pull/116)（前端技術治理政策 V1.0）；PostgreSQL 17.x 依 [XK-DEC-0011](../10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md)
+
+[原始文件](../doc/99_archive/04_engineering/architecture.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/architecture.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 架構選型與權限最高紅線**：
 >
@@ -64,7 +68,9 @@ effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董�
 
 - **職責邊界**：前端負責畫面呈現與輸入即時回饋；後端負責請求參數驗證、業務規則執行與資料庫操作；**所有第三方服務憑證（API Key）一律由服務端環境變數提供**，嚴禁暴露於前端程式碼中（遵循 [資料保護](../00_governance/security-policy.md) `XK-DOC-0023`）。
 
-## 3. 技術棧決策狀態基準
+## 3. 技術公版（技術棧決策狀態基準）
+
+> 本節是「開發規範／技術公版」主題的正文：後端 Spring Boot 4.2.x（Java 21）、資料庫 PostgreSQL 17.x、DB TLS（`sslmode=verify-full`、`channelBinding=require`）。其他文件只放連結。
 
 | 決策狀態                         | 工程基準與限制                                                                                                                                                                                           |
 | :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

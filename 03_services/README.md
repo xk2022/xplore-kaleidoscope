@@ -2,9 +2,9 @@
 id: XK-DOC-0005
 kind: document
 title: 服務目錄
-status: confirmed
+status: 待核准
 version: "1.1"
-source: "doc/02_services/README.md"
+source: "doc/99_archive/02_services/README.md"
 decision: XK-DEC-0002
 related:
   - XK-DOC-0031
@@ -14,9 +14,11 @@ related:
 
 # 服務目錄
 
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
 > Explore Possibilities. Create Digital Value.
 
-[原始文件](../doc/02_services/README.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../migration-report.md)
+[原始文件](../doc/99_archive/02_services/README.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 檢索與引用規則**：
 >
@@ -93,4 +95,4 @@ related:
 
 ## 原始依據（僅供歷史溯源，勿直接引用）
 
-- [02_service-catalog-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/02_service-catalog-zh-tw.md) · [02_service-catalog.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/02_service-catalog.md) · [05_customer-development-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_customer-development-zh-tw.md) · [2026-11-20.md](../doc/99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)
+- [02_service-catalog-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/02_service-catalog-zh-tw.md) · [02_service-catalog.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/02_service-catalog.md) · [05_customer-development-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/05_customer-development-zh-tw.md) · [2026-11-20.md](../doc/99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)

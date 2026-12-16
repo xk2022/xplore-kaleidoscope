@@ -2,9 +2,9 @@
 id: XK-DOC-0032
 kind: document
 title: 客戶開發與需求訪談
-status: confirmed
+status: 待核准
 version: "1.0"
-source: "doc/02_services/customer-development.md"
+source: "doc/99_archive/02_services/customer-development.md"
 decision: "2026-11-20.md"
 visibility: internal
 indexable: true
@@ -12,7 +12,9 @@ indexable: true
 
 # 客戶開發與需求訪談
 
-[原始文件](../doc/02_services/customer-development.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/02_services/customer-development.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/02_services/%E5%AE%A2%E6%88%B6%E9%96%8B%E7%99%BC%E8%88%87%E9%9C%80%E6%B1%82%E8%A8%AA%E8%AB%87.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 協作指引**：當業務或負責人提供一段「客戶初步詢問紀錄」要求協助整理時，請自動套用下表「訪談到報價」的對應階段，產出**待釐清問題清單**、**商機優先級評分（滿分 25 分）**以及**標準紀錄摘要**。
 
@@ -47,5 +49,5 @@ indexable: true
 
 ## 原始依據與關聯決議
 
-- [客戶開發原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_customer-development-zh-tw.md)（僅供歷史溯源，勿直接引用）
+- [客戶開發原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/05_customer-development-zh-tw.md)（僅供歷史溯源，勿直接引用）
 - [開發目標決議](../10_decisions/2026-11-20.md)

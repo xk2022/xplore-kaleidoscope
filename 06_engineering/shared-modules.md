@@ -2,7 +2,7 @@
 id: XK-DOC-0066
 kind: document
 title: 共用技術資產與底座規範
-status: confirmed
+status: 待核准
 version: "2.0"
 source:
   - "XK-DEC-0008：既有已確認底座責任與 Library／資料隔離方向"
@@ -19,11 +19,12 @@ related:
   - XK-DOC-0072
 decision:
   - XK-DEC-0008
-publication_status: candidate
-effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # 共用技術資產與底座規範
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：技術公版以 [architecture.md](architecture.md) 為準，本檔不另定規則。
 
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 

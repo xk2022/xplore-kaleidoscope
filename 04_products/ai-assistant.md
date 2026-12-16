@@ -2,9 +2,9 @@
 id: XK-PRJ-0002
 kind: project
 title: XK AI Business Assistant｜首次試用
-status: confirmed
+status: 待核准
 version: "1.0"
-source: "doc/05_projects/products/ai-assistant.md"
+source: "doc/99_archive/05_projects/products/ai-assistant.md"
 project_source: "https://github.com/xk2022/xk-ai-business-assistant"
 decision: "2026-11-19.md"
 related:
@@ -17,7 +17,9 @@ indexable: true
 
 # XK AI Business Assistant｜首次試用
 
-[原始文件](../doc/05_projects/products/ai-assistant.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/05_projects/products/ai-assistant.md) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/05_projects/products/ai-assistant.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/05_projects/products/ai-assistant.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 狀態判讀與對外揭露紅線**：
 >

@@ -2,12 +2,14 @@
 id: XK-DOC-0018
 kind: document
 title: 知識庫變更紀錄
-status: confirmed
+status: 待核准
 version: "2.2"
 source: "XK-DEC-0009 候選; XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
 ---
 
 # 知識庫變更紀錄
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本文件記錄探索萬象科技（XK SYSTEM）知識庫之重大架構演進與版本里程碑。
 
@@ -47,7 +49,7 @@ source: "XK-DEC-0009 候選; XK-DEC-0007 候選; XK-DOC-0018 既有歷史紀錄"
 
 ## XK-KS-M2
 
-建立 43 份可追溯的新版文件，校正 31 處舊連結。參閱[工作索引](09_knowledge/work-index.md)、[逐筆對照表](migration-map.csv)與[驗證及待確認事項](migration-report.md)。
+建立 43 份可追溯的新版文件，校正 31 處舊連結。參閱[工作索引](09_knowledge/work-index.md)、[逐筆對照表](migration-map.csv)與[驗證及待確認事項](99_archive/migration-report.md)。
 
 ## XK-KS-M1
 

@@ -45,7 +45,7 @@ Person／Account 分離；Membership（active／ended／void＋結束原因）�
 | 公司 | `Rotaract Kaleido 扶青萬花筒`（1UlSPje-…） | 簡報／2024-11-22 | 非官方扶青資訊網站定位（18–30 歲青年）；三大功能 BizMap／Kalendar／RotarNews 與 Rotaract Admin 個人化後台；痛點為職業探索、活動管道、增加成員 | 扶青地圖＝BizMap（MAP）；Kalendar＝WF-10 |
 | 個人 | `Rotaract萬花筒-協助簡報流程`（文件＋純文字版，1aD6wkms-…、1u_Ja_Uz-…） | 文件／2024-12 與 2025-04 | 對各社推廣之簡述：整合全台各社行事曆、職業整合為地圖顯示（附近商家企業、異業合作）、公開予民眾、後續擴充社務管理；說明地區／社帳號登入後之內容管理操作 | WF-10、MAP；**內含示範登入帳密，未轉錄，見第六節風險 R-3** |
 | 公司／個人 | `（、）扶青職業網`（1zNUIaGP-…，兩 Drive 同檔） | 文件／2025-06-26 | 平台營運構想：團隊分工、營收模式類別（會員訂閱、商家地圖展示、廣告、活動贊助、聯名、課程）、推力／拉力推廣策略；**含營收試算與人員名單，一律不轉錄** | MAP 商業模式（僅類別，Phase 2＋；不入 PRD 金額） |
-| 公司 | `CM-002_Rotaract扶青`（1oxMxbPt-…） | 資料夾／2026-12-12 | 客戶交付資料夾（依《XK SYSTEM 客戶交付文件總表》對應 `doc/05_projects/cm-002-rotaract-pilot.md`）；API 列示子項為空 | 交付結構參考 |
+| 公司 | `CM-002_Rotaract扶青`（1oxMxbPt-…） | 資料夾／2026-12-12 | 客戶交付資料夾（依《XK SYSTEM 客戶交付文件總表》對應 `doc/99_archive/05_projects/cm-002-rotaract-pilot.md`）；API 列示子項為空 | 交付結構參考 |
 | 公司 | `XK SYSTEM 客戶交付文件總表`（1R9hkUmk-…） | 文件／2026-12-12 | 交付資料夾命名與對應文件索引 | 交付索引 |
 | 公司 | `UPMS`（18jVddel-…） | 文件／2024-12-16 | 共用權限模組說明（舊） | 共用模組評估參考 |
 | 公司 | `xkRotaract.war` 與 `YYYYMMDDxkRotaract.war` 共約 25 個建置檔 | zip／2024-08～2024-12 | 舊版歷次部署封裝檔（二進位；**未開啟、未下載**） | 舊版產物索引；封存／清理處置見 N-5 |
@@ -115,7 +115,7 @@ Person／Account 分離；Membership（active／ended／void＋結束原因）�
 ## 七、來源索引
 - **GitHub**：`xk-app-rotaract@dev:doc/01_product/mvp-scope.md、doc/02_requirements/*、doc/03_domain/*、doc/05_database/logical-data-model.md、doc/07_ui-ux/mvp-sitemap.md、doc/12_migration/legacy-requirement-mapping.md、doc/12_migration/legacy-asset-inventory.md`；`codex-xk-rotaract@main:docs/2027/00、04、05、06、07、11、12、13、14、15、35、36、39、40、41、REQUIREMENTS_MASTER.csv`；`xkRotaract@main:src/main/java/com/xk/ui/controller/web/IndexMapController.java、com/xk/cms/model/po/*、templates/bizmap、templates/calendar、static/js/basic_map.js`。
 - **Drive**：第二節表列檔名與 ID 前 8 碼（雙 Drive 唯讀）。
-- **本庫**：`doc/05_projects/cm-002-rotaract-pilot.md`、`06_engineering/shared-module-inventory.md`。
+- **本庫**：`doc/99_archive/05_projects/cm-002-rotaract-pilot.md`、`06_engineering/shared-module-inventory.md`。
 
 ## 八、阻塞／盤點註記
 - 兩個 Google Drive 連線皆正常；公司 Drive 之 `CM-002_Rotaract扶青` 資料夾經 API 列示為空（可能為空資料夾或權限／索引限制，未能確認）。

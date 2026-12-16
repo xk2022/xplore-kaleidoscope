@@ -2,11 +2,9 @@
 id: XK-DOC-0071
 kind: document
 title: 共用模組開發規範
-status: confirmed
+status: 待核准
 version: "2.1"
 source: "既有 XK-DOC-0071 v1.2；XK-DEC-0012；XKS-2026-0009（暫稱 XK-SM-V2-MASTER）董事長 Q1=B／Q2=A／Q3=A／Q4=B 管理決策"
-publication_status: candidate
-effective_when: "XK-DEC-0013 與相關 B 級治理修訂取得精確 Head 董事長核准，以標準 Merge Commit 實際合併公司 main，遠端 SHA／Tree 讀回及生效條件確認完成且取得對應工程啟動授權後，才可啟動三庫 V2 工程"
 decision:
   - XK-DEC-0008
   - XK-DEC-0009
@@ -25,6 +23,8 @@ related:
 ---
 
 # 共用模組開發規範 V2.0（治理修訂候選）
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **本輪發布前驗收限定**：2026-12-14戰略A/A/A/A僅核內容與候選協調，本次只文件，不執行工程／Build／本機封裝／固定快照交付。下列Phase工程條文為前輪V2設計及未來經相應啟動授權階段的規範，不是本輪完成聲明；文件生效也不等於此次工程開工令。正式QA／Security與最終Head核准仍待適用角色與董事長。
 

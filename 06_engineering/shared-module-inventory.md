@@ -2,9 +2,8 @@
 id: XK-DOC-0072
 kind: document
 title: 共用模組 Repository 盤點
-status: confirmed
+status: 待核准
 version: "1.4"
-publication_status: candidate_update
 publication_approval_status: awaiting_final_head_approval
 source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 編號重編與整併（SM-002）"
 decision:
@@ -16,6 +15,8 @@ related:
 ---
 
 # 共用模組 Repository 盤點
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **沿革**：原編號 `XK-DOC-0068` 與 [工程持久化與證據保存](engineering-persistence.md) 撞號，2026-12-11 重編為 `XK-DOC-0072`；內容不變，僅補充快照說明與連結。
 

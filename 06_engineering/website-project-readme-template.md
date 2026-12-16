@@ -2,9 +2,9 @@
 id: XK-DOC-0048
 kind: document
 title: XK SYSTEM 網站專案 README 範本
-status: confirmed
+status: 待核准
 version: "1.4"
-source: "XK-DEC-0009; doc/04_engineering/website-project-readme-template.md"
+source: "XK-DEC-0009; doc/99_archive/04_engineering/website-project-readme-template.md"
 decision: [XK-DEC-0009]
 related:
   - XK-DOC-0023
@@ -14,13 +14,13 @@ related:
   - XK-DOC-0071
 visibility: internal
 indexable: true
-publication_status: candidate
-effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # XK SYSTEM 網站專案 README 範本
 
-[原始文件](../doc/04_engineering/website-project-readme-template.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/website-project-readme-template.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/04_engineering/website-project-readme-template.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/website-project-readme-template.md)
 
 > **AI 網站初始化與 Showcase Hub 規範紅線**：
 >

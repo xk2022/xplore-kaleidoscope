@@ -2,9 +2,9 @@
 id: XK-DOC-0008
 kind: document
 title: 工程規範
-status: confirmed
+status: 待核准
 version: "1.11"
-source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; XK-DEC-0005 未取代部分; doc/04_engineering/README.md"
+source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; XK-DEC-0005 未取代部分; doc/99_archive/04_engineering/README.md"
 decision:
   - XK-DEC-0002
   - XK-DEC-0003
@@ -16,9 +16,12 @@ decision:
 
 # 工程規範
 
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：分支與合併治理以 [development-workflow.md](development-workflow.md) 為準，本檔不另定規則。
+
 V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。
 
-[原始文件](../doc/04_engineering/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/README.md) · 原文待核事項見[遷移報告](../migration-report.md)
+[原始文件](../doc/99_archive/04_engineering/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/README.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 本目錄為探索萬象科技（XK SYSTEM）所有程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）之最高技術與開發準則。**所有 AI Agent（如 Codex）在執行開發、重構、CI 設定或發布任務前，必須依下方順序與路由讀取對應規範並嚴格遵守。**
 
@@ -82,12 +85,12 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 - [共用模組 Repository 盤點 v1.1](shared-module-inventory.md)（`XK-DOC-0072`，SM-002）
 - [L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖](xk-l1-foundation-module-blueprint.md)（`XK-DOC-0075`，草稿候選，對齊 XK-DOC-0074／XK-DEC-0012）
 - [L1 公司底座首批開倉前置作業規格包 v1.1](l1-bootstrap-initiation-pack.md)（`XK-DOC-0076`，草稿候選，含 SEC-MED-1／QA-MED-1／7 LOW 修補與四倉開倉實證）
-- [分支保護替代紀錄規範（草稿 v0.1）](branch-protection-substitute-record.md)（XK-DOC-0081 暫定，草稿候選【待董事長核准後執行】，補充 XK-DOC-0046 §1.1）；附[GitHub 方案與分支保護評估報告（2026-12-16）](github-plan-branch-protection-assessment-2026-12-16.md)
+- [分支保護替代紀錄規範](branch-protection-substitute-record.md)（XK-DOC-0081，已生效，董事長 2026-12-16 核准 PR #115，補充 XK-DOC-0046 §1.1）；附[GitHub 方案與分支保護評估報告（2026-12-16）](github-plan-branch-protection-assessment-2026-12-16.md)
 
 ## 關聯決議與歷史依據
 
 - **現行技術決議**：[2026-11-20 文件對齊決議](../10_decisions/2026-11-20.md)（`XK-DEC-0002`） · [2026-11-25 APP 工程規範決議](../10_decisions/2026-11-25.md)（`XK-DEC-0003`） · [2026-12-06 INFRA 與工程持久化決議](../10_decisions/2026-12-06.md)（`XK-DEC-0005`） · [2026-11-30 共用模組架構決議](../10_decisions/2026-11-30-shared-modules.md)（`XK-DEC-0008`）
-- **歷史原稿（僅供溯源，勿直接引用）**：[Week 03 技術原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-03)
+- **歷史原稿（僅供溯源，勿直接引用）**：[Week 03 技術原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-03)
 
 產品 main 僅在 release/dev、release/sit、release/uat、release/prod 發布里程碑完成後同步必要文件；日常異動留原分支，不合併程式分支、不觸發 CI/CD。公司及純文件庫仍依授權文件 PR 更新。
 

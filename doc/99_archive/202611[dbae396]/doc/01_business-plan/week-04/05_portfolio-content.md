@@ -1,5 +1,7 @@
 # Portfolio Content Strategy
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 Xplore Kaleidoscope (XK)
 
 **Brand Slogan:** Explore Possibilities. Create Digital Value.

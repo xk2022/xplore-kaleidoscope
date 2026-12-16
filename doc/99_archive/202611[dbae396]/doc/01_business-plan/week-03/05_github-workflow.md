@@ -1,5 +1,7 @@
 # GitHub 開發、測試與發布流程
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 ## 儲存庫與責任
 
 公司庫保存規劃、決議與品牌資產。官網沿用 [xk-website 的 CI 與 Pages 流程](https://github.com/xk2022/xk-website/blob/main/.github/workflows/ci.yml)。本章的雙工作範例供 AI 產品庫採用，目前屬規格範例。

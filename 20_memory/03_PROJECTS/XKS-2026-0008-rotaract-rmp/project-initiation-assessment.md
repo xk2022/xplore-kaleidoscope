@@ -32,7 +32,7 @@ visibility: internal
 - **既有資產／關聯**：
   - 三個舊倉（均**保留當歷史參考、不硬改、不遷移程式與資料**；本次僅唯讀盤點）：`xk-app-rotaract`（2026 新版，Private；MVP 含活動發布及報名；商家／地圖／廣告列 V2.x 延後）、`codex-xk-rotaract`（2026，**Public**；「扶青工作流程」需求基準 B01～B13 與「扶青地圖」規格 `06-business-map.md` 之主要來源；前端假資料 UI）、`xkRotaract`（pre 2024，Private；BizMap／Kalendar／Admin BETA 原型）。
   - 雲端硬碟（雙 Drive）：查無名為「扶青地圖」「扶青工作流程」之專檔；相關為《Rotaract Kaleido 扶青萬花筒》簡報、簡報流程說明與地區年度文件交接／群組定義等作業文件（僅列檔名與功能摘要，見盤點摘要第二節）。
-  - 同庫既有規劃文件 `doc/05_projects/cm-002-rotaract-pilot.md`（2026-11-30，試營運規劃，僅作歷史參考；其候選環境與預算口徑**不沿用**，以本案董事長定案為準）。
+  - 同庫既有規劃文件 `doc/99_archive/05_projects/cm-002-rotaract-pilot.md`（2026-11-30，試營運規劃，僅作歷史參考；其候選環境與預算口徑**不沿用**，以本案董事長定案為準）。
   - XK 共用模組（`BASE／UPMS／ADM`）：按需引入；現況與相容性證據見 `06_engineering/shared-module-inventory.md`，由架構部於 PRD 第五節評估。
   - 無參考官網；新倉從零對齊公司最新標準。
 - **商機判讀**：非營利社團組織數位營運需求明確（組織分散、年度交接斷層、活動行政重複）；策略價值在於以 3502 為首個免費驗證場域，驗證多地區 SaaS 模式與 XK 共用底座複用性；無外部急迫期限，採持續推進。

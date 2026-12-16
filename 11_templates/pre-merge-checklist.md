@@ -1,7 +1,7 @@
 ---
 kind: template
 title: 合併前檢查清單（分支保護替代）
-status: draft
+status: 已生效
 version: "0.1"
 drafted_by: XK 品保與資安部
 drafted_at: "2026-12-16"
@@ -13,11 +13,16 @@ governing_docs:
   - XK-DEC-0011（PostgreSQL 17.x 與 DB TLS 標準）
   - DEC-2026-1211-04（外部 AI 開發工具使用權限）
   - 董事長 2026-12-16 15:51《XK SYSTEM 分支合併權限規範》（頁尾定案；testing-and-release.md 舊寫法由 PR #116 修正）
+approved_on: "2026-12-16"
+approval_evidence: "[PR #114 CHAIRMAN-APPROVED 763bd66](https://github.com/xk2022/xplore-kaleidoscope/pull/114#issuecomment-7763634190)"
 ---
 
-# 合併前檢查清單（分支保護替代）｜草稿 v0.1
+# 合併前檢查清單（分支保護替代） v0.1
 
-> **狀態**：本草稿由 XK 品保與資安部依董事長 2026-12-16 15:35 裁示、總經理派工草擬，**尚未生效**；本文件 PR 不由品保資安部合併。文件編號尚未指派（待確認文件編號）。生效前不得當作正式規範引用。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：[PR #114 CHAIRMAN-APPROVED 763bd66](https://github.com/xk2022/xplore-kaleidoscope/pull/114#issuecomment-7763634190)
+> **指標**：品保 GATE 以 [QUALITY_GATES.md](../06_engineering/QUALITY_GATES.md) 為準；頁尾以 [testing-and-release.md](../06_engineering/testing-and-release.md) 為準，本檔不另定規則。
+
+> **起草說明（歷史）**：本草稿由 XK 品保與資安部依董事長 2026-12-16 15:35 裁示、總經理派工草擬，**尚未生效**；本文件 PR 不由品保資安部合併。文件編號尚未指派（待確認文件編號）。生效前不得當作正式規範引用。
 
 ## 1. 目的
 

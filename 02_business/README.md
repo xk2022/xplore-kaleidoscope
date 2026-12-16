@@ -2,13 +2,15 @@
 id: XK-DOC-0004
 kind: document
 title: 經營與商業模式
-status: confirmed
+status: 待核准
 version: "1.0"
 source: "XK-DOC-0001 探索萬象科技公司知識庫"
 visibility: internal
 ---
 
 # 經營與商業模式
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本目錄維護探索萬象科技（XK SYSTEM）的內部商業模式、營收試算模型與客戶狀態分類標準。**本目錄所有文件均屬內部營運資訊，嚴禁對外公開或作為客戶報價依據。**
 

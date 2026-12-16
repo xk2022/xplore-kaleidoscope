@@ -2,16 +2,18 @@
 id: XK-DOC-0052
 kind: document
 title: 一頁式作品展示對照表
-status: confirmed
+status: 待核准
 version: "1.1"
-source: "doc/05_projects/case-studies/landing-pages.md"
+source: "doc/99_archive/05_projects/case-studies/landing-pages.md"
 visibility: internal
 indexable: true
 ---
 
 # 一頁式作品展示對照表
 
-[原始文件](../../doc/05_projects/case-studies/landing-pages.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/05_projects/case-studies/landing-pages.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../../doc/99_archive/05_projects/case-studies/landing-pages.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/05_projects/case-studies/landing-pages.md)
 
 > **AI 提案選品與誠實揭露紅線**：
 >
