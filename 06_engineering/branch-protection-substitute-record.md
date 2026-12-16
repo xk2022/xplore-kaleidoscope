@@ -1,0 +1,159 @@
+---
+id: XK-DOC-0081
+kind: document
+title: 分支保護替代紀錄規範
+status: draft
+publication_status: candidate
+version: "0.1"
+source: "董事長 2026-12-16 15:35 裁示（經 XK SYSTEM 總經理 Marcus 派工）；PR #112 分支保護替代紀錄範本（issuecomment-7762151148）；XK-DOC-0046 §1.1；company-brain-docs XK-CHARTER-002（董事長 12/12 合併權限裁示）"
+related:
+  - XK-DOC-0046
+  - XK-DOC-0047
+  - XK-DOC-0068
+  - XK-DOC-0023
+visibility: internal
+indexable: true
+effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並以標準雙父節點 --merge 合併 main、完成遠端讀回後生效；本檔作者不得自驗"
+---
+
+# 分支保護替代紀錄規範（草稿 v0.1）
+
+> **狀態：草稿候選，【待董事長核准後執行】。** 本檔在合併生效前不是正式規則。
+> **定位：** 本檔是 [XK-DOC-0046 §1.1 免費私有庫平台保護補償](development-workflow.md#11-免費私有庫平台保護補償本次新方案-b) 的**執行紀錄格式**補充，不取代、不修改 §1.1 的 13 項控制，也不降低任何既有門檻。兩者衝突時，以 XK-DOC-0046 §1.1 為準。
+
+## 1. 目的與背景
+
+- xk2022 帳號下的私有倉庫，在 GitHub 免費方案無法啟用分支保護與 rulesets。2026-12-16 唯讀查詢 \`repos/xk2022/xplore-kaleidoscope/branches/{main,uat,release/uat,release/prod,dev}/protection\` 與 \`rulesets\`，均回 HTTP 403，訊息為「Upgrade to GitHub Pro or make this repository public to enable this feature.」。
+- 2026-12-16 合併 [PR #112](https://github.com/xk2022/xplore-kaleidoscope/pull/112) 進 \`main\` 時，XK SYSTEM 總經理在 PR 留下[「分支保護替代紀錄」](https://github.com/xk2022/xplore-kaleidoscope/pull/112#issuecomment-7762151148)，作為平台保護缺位時的逐筆合併留痕。本檔將此做法正式納入分支治理。
+- 替代紀錄是**人工流程紀錄**，不是平台強制保護。依 XK-DOC-0046 §1.1 第 12 項，不得宣稱等同平台強制保護。
+
+## 2. 何時必留
+
+同時符合下列條件時，**合併前**必須在該 PR 留下「分支保護替代紀錄」：
+
+1. 目標分支屬於下列受保護或須董事長逐次核准的分支：
+   - \`main\`
+   - \`uat\`
+   - \`release/*\`（含 \`release/dev\`、\`release/sit\`、\`release/uat\`、\`release/prod\`）
+2. 該倉庫因平台方案限制，無法對目標分支啟用原生分支保護或 rulesets。
+
+補充說明：
+
+- XK-DOC-0046 §1 規定「main 與 release/* 在平台支援強制分支保護時必須啟用」；\`dev\`／\`sit\`／\`uat\` 依核准方案不強制平台保護。本檔將 \`uat\` 列入必留範圍，是因為 \`uat\` 屬董事長逐次核准的合併目標（見 §6），屬紀錄留痕要求，不改變 XK-DOC-0046 對 \`uat\` 平台保護的規定。
+- \`dev\`、\`sit\`、\`release/dev\`、\`release/sit\` 由總經理依權責合併；若該倉庫同樣無法啟用平台保護，建議比照留存，是否列為必留待董事長確認（見 §11）。
+- 平台已可啟用原生保護時，必須依 XK-DOC-0046 §1.1 第 1 項啟用保護，不得為了沿用替代紀錄而關閉、略過或延後可用的平台保護。
+
+## 3. 誰留
+
+- 由 **XK SYSTEM 總經理**在合併前留在該 PR 的留言（PR COMMENT）。
+- 其他部門（工程開發部、品保與資安部、系統架構部等）不得代留或代簽。總經理委託他人執行合併時，替代紀錄仍須由總經理本人留存或確認。
+- 替代紀錄的留言者、時間與內容須可追溯；轉錄他人意見時須標示來源。
+
+## 4. 必填欄位
+
+| # | 欄位 | 內容要求 | 對應 §1.1 控制 |
+| --- | --- | --- | --- |
+| F1 | 紀錄標題 | 首行固定 \`GM-REVIEW｜分支保護替代紀錄（XK SYSTEM 總經理）\` | 第 3 項 |
+| F2 | 原因與平台限制證據 | 倉庫名稱與可見性（private）、無法啟用保護的 API 回應（如 HTTP 403 與訊息）及查詢時間；一般 403、未登入或權限不足不能單獨當作方案限制 | 第 2、3 項 |
+| F3 | Repository | \`owner/repo\` | 第 3 項 |
+| F4 | PR 編號 | 單一 PR 編號 | 第 5 項 |
+| F5 | 來源分支 → 目標分支 | 工作分支與受保護目標分支名稱 | 第 3、4 項 |
+| F6 | Base SHA | 合併前目標分支完整 SHA | 第 6 項 |
+| F7 | Head SHA | PR 完整 Head SHA（40 碼） | 第 6 項 |
+| F8 | 候選 Merge Tree | 候選合併結果 Tree SHA | 第 6 項 |
+| F9 | 變更檔案清單 | 本次 PR 變更的檔案路徑與數量 | 第 6 項 |
+| F10 | 範圍限該次 | 明寫「僅限本 PR、本 Head SHA、本次合併有效」 | 第 3 項 |
+| F11 | 合併前驗收結果 | 逐項列出：Head SHA 與檔案清單一致、無衝突可合併、獨立覆核結果、敏感資料檢查、合併前檢查清單結果（§8） | 第 7、13 項 |
+| F12 | 獨立覆核 | 覆核者、首行 \`Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離\` 與留言連結；未執行者記 NOT_RUN，不得補成 PASS | 第 7 項 |
+| F13 | 核准依據 | 合併權限來源：總經理權責合併，或董事長當次核准（董事長核准訊息來源、時間，及 \`CHAIRMAN-APPROVED <完整 Head SHA>\` 留言連結）；轉錄須標示轉錄身分 | 第 7 項 |
+| F14 | 合併方式 | 標準雙父節點 \`--merge\`；禁用 Squash／Rebase／Force Push；保留工作分支；不部署（除非另有核准） | 第 9 項 |
+| F15 | 合併後讀回（合併後補記） | 合併後遠端目標分支 Commit／Tree、雙親順序、工作分支保留確認；可另留「合併後讀回」留言 | 第 8 項 |
+
+缺少任一必填欄位，或 F11～F13 任一項未通過、未取得時，不得合併。
+
+## 5. 失效條件
+
+1. **Head SHA 變動即失效**：留下紀錄後 PR Head 有任何新提交，該紀錄失效，須重新覆核並重留。
+2. **只限該次合併**：一次合併一份紀錄；同一 PR 若需再次合併（例如重新開啟），須重新留存。
+3. **不可沿用**：不得沿用到其他 PR、其他目標分支或其他倉庫。
+4. **Base SHA 或候選 Merge Tree 變動**：須依 XK-DOC-0046 §1.1 重新驗收並核對授權。
+5. **平台恢復支援**：平台可啟用原生保護時，停止沿用替代紀錄，啟用保護並重新驗收。
+6. **例外期限**：沿用 XK-DOC-0046 §1.1 的補償期限與複核條件（一般例外核准後 30 日內且到期前複核，不得自動續期）。
+
+## 6. 與 \`CHAIRMAN-APPROVED <SHA>\` 的關係
+
+- \`CHAIRMAN-APPROVED <完整 Head SHA>\` 是董事長對精確版本的正式核准紀錄（XK-DOC-0046 §1.3）；替代紀錄是總經理對合併前條件的驗收留痕。**兩者用途不同，替代紀錄不取代董事長核准。**
+- 需要董事長核准的合併（\`uat\`、\`release/uat\`、\`main\`、\`release/prod\`），替代紀錄 F13 所引用的 \`CHAIRMAN-APPROVED\` SHA 必須與 F7 Head SHA、合併當下 PR Head 三者完全一致。
+- 任一 SHA 不一致，或 Head 在核准後變動：核准與替代紀錄同時失效，須重新取得董事長對新 Head 的核准並重留紀錄。
+- 執行者轉錄董事長核准時，須標示來源、時間與轉錄身分，不得冒稱董事長親自留言（XK-DOC-0046 §1.3）。
+- 替代紀錄本身不構成 \`COMPENSATING_CONTROL_PASS\`、CI_PASS、L3／L4、客戶 UAT 或發布通過。
+
+## 7. 對齊 XK-DOC-0046 §1.1 補償控制
+
+本紀錄是 §1.1「每筆 PR 的 Base／Head／候選 Merge Tree、獨立覆核、授權」可稽核紀錄的標準格式，逐項對應如下（條文以 [XK-DOC-0046 §1.1](development-workflow.md#11-免費私有庫平台保護補償本次新方案-b) 原文為準，本檔不重寫）：
+
+| §1.1 控制 | 替代紀錄對應欄位 |
+| --- | --- |
+| 第 2、3 項：方案限制、保存證據、範圍、責任人、期限、複核條件 | F2、F3、F5、F10 |
+| 第 4、5 項：禁止直接 Push main／release/*，一律 PR 合併 | F4、F5 |
+| 第 6 項：固定 Base SHA、Head SHA、候選 Merge Tree | F6、F7、F8、F9 |
+| 第 7 項：合併前獨立覆核及管理授權確認 | F11、F12、F13 |
+| 第 8 項：合併後遠端 SHA/Tree 讀回 | F15 |
+| 第 9 項：禁止 Force Push、刪除歷史、移動 Tag | F14 |
+| 第 10 項：依 XK-DOC-0068 保存必要證據 | 紀錄留在 PR 留言，隨 PR 保存 |
+| 第 11 項：非預期變更立即停止合併及發布 | §5 失效條件 |
+| 第 12 項：不得宣稱平台強制保護 | §1 定位 |
+| 第 13 項：不降低產品安全、L0～L4、CI、發布驗收要求 | F11、§8 |
+
+前後驗收都通過才成立 \`COMPENSATING_CONTROL_PASS\`；未執行、證據不足或任一不符不得先填 PASS。
+
+## 8. 合併前檢查清單
+
+- 合併前驗收（F11）依品保與資安部提供的「合併前檢查清單」逐項勾選。
+- 路徑：\`11_templates/pre-merge-checklist.md\`（品保與資安部草稿 v0.1，見 [PR #114](https://github.com/xk2022/xplore-kaleidoscope/pull/114)，尚未合併、未生效；文件編號待確認）。若最終路徑或編號變更，以合併後 main 上的正式版本為準。
+- 該清單生效前，F11 仍須依 XK-DOC-0046 §1.1 與 §1.3 的既有合併前驗收項目逐項記錄。
+
+## 9. 現行合併權限（董事長 12/12 裁示）
+
+依 company-brain-docs [XK-CHARTER-002 權力結構、授權邊界與核准制度](https://github.com/xk2022/company-brain-docs/blob/main/00_CHARTER/AUTHORITY_AND_APPROVAL.md)：
+
+| 目標分支 | 合併權限 | 董事長核准 |
+| --- | --- | --- |
+| \`dev\`、\`release/dev\`、\`sit\`、\`release/sit\` | 只有總經理可合併 | 不需逐次核准（無卡點時由總經理直接執行） |
+| \`uat\`、\`release/uat\`、\`main\`、\`release/prod\` | 董事長核准後由總經理執行 | 董事長逐次核准，PR 留言 \`CHAIRMAN-APPROVED <SHA>\` |
+
+所有合併一律標準雙父節點 \`--merge\`，禁 Squash／Rebase，保留分支。工程開發部、品保與資安部及其他部門沒有合併權。
+
+## 10. 可複製留言範本
+
+\`\`\`markdown
+GM-REVIEW｜分支保護替代紀錄（XK SYSTEM 總經理）
+
+1. 原因與平台限制證據：<owner/repo> 為私有倉庫，GitHub <方案> 無法啟用 <目標分支> 分支保護（<API 路徑> 回 HTTP 403：<訊息>；查詢時間 <YYYY-MM-DD HH:MM> Asia/Taipei），以本紀錄替代。
+2. 適用範圍：僅限本 PR #<編號>（<來源分支> → <目標分支>）
+   - Base SHA：<完整 Base SHA>
+   - Head SHA：<完整 Head SHA>
+   - 候選 Merge Tree：<完整 Tree SHA>
+   - 變更檔案（<N> 檔）：<路徑清單>
+3. 期限：僅本次合併有效；Head SHA 若再變動，本紀錄失效，須重新覆核並重留；不得沿用到其他 PR、分支或倉庫。
+4. 合併前驗收：
+   - [ ] Head SHA、Base SHA、候選 Merge Tree 與上列一致，檔案清單只有上列 <N> 檔
+   - [ ] 無衝突、可合併
+   - [ ] 獨立覆核：<Reviewer 首行與留言連結／NOT_RUN＋理由>
+   - [ ] 無密碼、權杖、金鑰、連線字串等敏資
+   - [ ] 合併前檢查清單：<連結與結果／清單未生效時列既有驗收項目>
+5. 核准依據：<總經理權責合併（dev／release/dev／sit／release/sit）／董事長當次核准：CHAIRMAN-APPROVED <完整 Head SHA> 留言連結，來源與時間；轉錄須註明轉錄身分>。核准 SHA 須與第 2 點 Head SHA 一致。
+6. 合併方式：標準雙父節點 --merge，禁用 Squash／Rebase／Force Push，保留工作分支；<部署說明>。
+7. 合併後讀回：合併後另留遠端 Commit／Tree、雙親順序與分支保留確認。
+\`\`\`
+
+## 11. 待董事長確認事項
+
+1. \`dev\`、\`sit\`、\`release/dev\`、\`release/sit\` 在無法啟用平台保護時，是否同樣必留替代紀錄（本檔暫列「建議比照」）。
+2. \`uat\` 列入必留範圍，是否與 XK-DOC-0046 §1「dev/sit/uat 不強制平台保護」的表述需要同步註記。
+3. 本檔文件編號 \`XK-DOC-0081\` 為依現有最大編號順延的暫定值，待確認。
+4. 是否維持免費方案＋替代紀錄，或升級 GitHub 方案取得原生保護：見同 PR 評估報告 [GitHub 方案與分支保護評估](github-plan-branch-protection-assessment-2026-12-16.md)。
+
+## 版本修訂紀錄
+
+- v0.1（2026-12-16）：XK 系統架構部依董事長 2026-12-16 15:35 裁示起草；草稿候選，未生效。
