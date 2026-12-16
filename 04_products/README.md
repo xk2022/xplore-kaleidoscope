@@ -38,6 +38,7 @@ authority_for: ["品牌／頁尾／產品命名（產品線命名）"]
 
 - 在地商家數位開店包採**同一個品牌**，依產業分為兩條產品線：**XK Order Food**（餐飲）與 **XK Order Fashion**（服飾）。
 - 對外使用前須先完成商標查核；查核完成前，名稱僅供內部規劃使用。
+- 董事長 2026-12-16 確認 V1.1「在地商家精品數位開店」：以 **XK Order** 為核心產品，下分 XK Order Food 與 XK Order Fashion，採 **S0～S4 共用五階商品制度**；決策與價目表保存於研究庫 [XK Order V1.1](https://github.com/xk2022/some-AI-talking-at-offline/blob/doc/xk-order-v1.1-20261216/20261216_XK-Order-V1.1/05_XK-ORDER-V1.1-DECISION-AND-PRICE-LIST.md)，本頁不列價格。
 
 ## 長期產品化候選（不代表已開發／可售）
 
