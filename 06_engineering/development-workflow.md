@@ -33,7 +33,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | 被取代的現行解讀 | V8 執行規則 |
 | --- | --- |
 | 每次工程 Push 都要人工核准 | 一般工程安全 Commit／工作分支 Push 為持續授權且強制執行；具體安全或明確個案禁令仍須處理。 |
-| 一般 DEV PR／Merge 逐案請示，任務單 Merge 空白即禁止 | 普通 DEV 整合由工程開發部完成 GATE 1 後開 PR 至 dev，**只有總經理可以合併**（董事長 2026-12-12 裁示取代 V8 預先授權自動合併）。 |
+| 一般 DEV PR／Merge 逐案請示，任務單 Merge 空白即禁止 | 普通 DEV 整合由工程開發部完成 GATE 1 後開 PR 至 dev，並依 §2.1 由**工程開發部合併**（董事長 2026-12-16 15:51 規範；V8 預先授權自動合併已取代）。 |
 | DEV／SIT 只要環境啟用且 CI 通過就可由日常開發自動晉升 | 所有 release 晉升及 CI/CD 須先取得對應環境管理授權；日常 DEV 授權不含 release/dev。 |
 | 每輪重新查全部外部整合 | 依 §3.1 建一次性管理基線；已確認、未變更且有效的證據沿用。 |
 | 本機路徑或即將到期 Artifact 可作唯一交付 | GitHub 保存並讀回 SHA／Tree及 URL，必要紀錄持久保存；依 DOC0068 保留必要範圍。 |
@@ -90,7 +90,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | --- | --- | --- | --- |
 | **A 級** | `xplore-kaleidoscope` 的 `20_memory/**` 動態記憶區 | 授權 GM 直推 `main` | 僅限 `20_memory/**`；Commit 採 Conventional Commits；不得夾帶任何 B 級檔案；既有凍結範圍（如 `02_TASKS/legacy/`）非董事長另行裁示不得修改；零憑證、零個資、零華威／遠雄資料 |
 | **B 級** | 本庫 `20_memory/**` 以外全部文件（含正式規範、pending／candidate 與 `10_decisions/`）、`company-brain-docs` 全庫、其他純文件庫 | 一律 `doc/<XS或XKS編號>-<slug>` 分支 → PR → `main` | 依 §1.3 區分候選歸檔與正式制度生效，取得該行為核准、適用覆核及合併執行授權，以標準雙親 Merge Commit（`--merge`）合併；禁止直推、Force Push |
-| **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（由總經理依 §2.1 合併） | 符合 §2.1；禁止直推 `dev`／`main`；`main` 維持純文件，release 另依 §2 與環境管理授權 |
+| **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（由工程開發部依 §2.1 合併） | 符合 §2.1；禁止直推 `dev`／`main`；`main` 維持純文件，release 另依 §2 與環境管理授權 |
 
 **追認**：2026-12-11 當日 9 筆 B 級直推（`xplore-kaleidoscope`：`a27bc1d`、`208c61d`；`company-brain-docs`：`1bc6046`、`6f5628a`、`3a4bc76`、`175d2c2`、`ad6dfa6`、`0c486cf`、`ace7d98`）由董事長於本輪補追認（後 3 筆於 22:05 追加），明細見 [XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；自本版生效後 B 級不再有直推例外。
 
@@ -119,7 +119,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | **工程版本正式發布** | 沿用既有 L0～L4、測試、安全、環境晉升、CI/CD、產物、備份及回滾要求，取得該次環境／版本／操作核准。 | 文件歸檔或制度核准不能替代實際工程驗收。 |
 | **法律文件正式對外使用** | 保留台灣執業律師審閱及個案正式核准；簽署主體、權限及對外簽署授權須另行確認。 | 候選歸檔及商務政策核准不構成法律審閱、客戶同意或簽署授權。 |
 
-既有工作分支保存持續授權不含合併；dev 合併依 §2.1 由總經理執行。任務須記錄實際取得的是保存、候選歸檔、正式生效、工程發布或對外簽署的哪一種授權；範圍不足的操作維持待核准，不能互相替代。明確的合併執行授權可交由有權人員或受託工具執行；未取得該行為執行授權者不得自行合併。
+既有工作分支保存持續授權不含合併；dev 合併依 §2.1 由工程開發部執行。任務須記錄實際取得的是保存、候選歸檔、正式生效、工程發布或對外簽署的哪一種授權；範圍不足的操作維持待核准，不能互相替代。明確的合併執行授權可交由有權人員或受託工具執行；未取得該行為執行授權者不得自行合併。
 
 #### Main 純文件候選歸檔
 
@@ -181,19 +181,54 @@ Stage 3 以後依序：**① 先開專案倉**（既有倉沿用；Little Me 新
 
 ## 2. 版本晉升與修復
 
-分支路徑是版本模型，不是 Release 授權。一般 DEV 整合只涵蓋工作分支到 dev，且由總經理合併；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
+分支路徑是版本模型，不是 Release 授權。一般 DEV 整合只涵蓋工作分支到 dev，合併權依 §2.1（工程開發部合併 dev）；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
 
-正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
+正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。各段合併者依 §2.1：feat/* → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部合併 sit → 總經理合併 release/sit →（董事長核准）工程開發部合併 uat／總經理合併 release/uat → 維運商務部部署。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
 
-### 2.1 一般 DEV 整合：合併權專屬總經理
+### 2.1 XK SYSTEM 分支合併權限規範（董事長 2026-12-16 15:51 裁示）
 
-> **合併權（董事長 2026-12-12 裁示，2026-12-16 再次確認）**：dev、release/dev、sit、release/sit 只有總經理（策衡 Marcus｜XK SYSTEM 總經理）可以合併，一律標準雙父節點 `--merge`，禁用 Squash／Rebase，保留分支；工程開發部、品保與資安部及其他部門沒有合併權。uat、release/uat、main、release/prod 的合併，以及正式部署、費用支出、對外寄信、中高風險資安例外，每次都須董事長核准，並在 PR 留言 `CHAIRMAN-APPROVED <SHA>`。
+> **生效狀態：已生效**｜生效日期 2026-12-16｜依據：董事長 2026-12-16 15:51 對話裁示。本節為分支合併權限的正式依據；2026-12-12「dev、release/dev、sit、release/sit 只有總經理可以合併」的裁示**已由 2026-12-16 規範取代**（歷史不刪除）。
 
-工作分支的安全 Commit／Push 仍為持續授權，不逐案請示；工作分支 Push、開 PR 不等於合併授權。原 V8「一般 DEV PR／Merge 預先授權、自動合併」已由董事長 2026-12-12 裁示取代。執行條件與順序：
+XK SYSTEM 分支合併權限規範
+
+一、工程整合分支
+
+dev、sit、uat 的合併權授予 XK 工程開發部。
+
+工程開發部負責日常開發整合、PR 合併及整合分支維護，並須遵守 GATE、SHA 核對、檔案清單檢查及標準 Merge Commit 規範。
+
+uat 的合併不代表使用者驗收通過，也不代表取得正式發布授權。
+
+二、發布治理分支
+
+release/dev、release/sit、release/uat、release/prod 及 main 的合併權唯一授予 XK SYSTEM 總經理。
+
+總經理負責版本晉升、發布資格覆核、PR 稽核及合併紀錄管理。
+
+三、權限隔離
+
+1. 工程開發部不得合併任何 release/* 分支及 main。
+2. 總經理不得以發布治理權限取代工程開發部的 GATE 1 或品保與資安部的 GATE 2。
+3. 品保與資安部負責獨立品質及資安驗收，不因驗收權取得分支合併權。
+4. 所有合併使用標準 Merge Commit，禁止 Squash、Rebase 與 force-push。
+
+四、董事長核准
+
+涉及 uat、release/uat、main、release/prod 的既有董事長核准條件維持不變。
+
+任何超出既定授權範圍的合併，須先取得董事長核准。
+
+五、平台執行
+
+在 GitHub 原生分支保護尚未啟用前，依 PR 替代紀錄制度執行，並定期核對實際帳號權限與制度是否一致。
+
+> **整合與發布流程（依上述規範整理）**：feat/* 開 PR → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部合併 sit → 總經理合併 release/sit →（董事長核准）工程開發部合併 uat／總經理合併 release/uat → 維運商務部部署。
+
+工作分支的安全 Commit／Push 仍為持續授權，不逐案請示；工作分支 Push、開 PR 不等於合併授權。合併權依本節 2026-12-16 規範。原 V8「一般 DEV PR／Merge 預先授權、自動合併」已由董事長 2026-12-12 裁示取代。執行條件與順序：
 
 1. 明確任務、Repository、修改範圍及工作分支；完成全部適用本機 L0～L2及必要安全檢查，保存實際命令、環境、結果與原失敗／有效重測。
 2. 完成獨立覆核（單帳號格式見 §1.3），固定最新 dev Base SHA、工作分支 Head SHA 及實際候選 Merge Tree；核對相依、變更範圍、適用保護／有效補償及外部安全基線，沒有合併衝突或明確整合禁令。
-3. 工程開發部自動 Commit、受控 Push 獨立工作分支並讀回；完成 GATE 1 自檢後建立 PR 至 dev 並回報總經理。核對必要 checks 與 GATE 1 結果後，**由總經理**以標準雙父節點 Merge Commit 合併至 dev；工程開發部、品保與資安部不得自行合併。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。
+3. 工程開發部自動 Commit、受控 Push 獨立工作分支並讀回；完成 GATE 1 自檢後建立 PR 至 dev 並回報總經理。核對必要 checks 與 GATE 1 結果後，依本節規範由**工程開發部**以標準雙父節點 Merge Commit 合併至 dev；品保與資安部沒有合併權，工程開發部不得合併 release/* 及 main。禁止直接 Push dev、Force Push、改寫歷史或刪除工作分支。
 4. 合併後讀回遠端 dev Commit／Tree，確認 Tree 與核定候選一致，記錄原 Head、PR／Merge Commit、獨立覆核、驗收及回滾方式。Base、Head 或候選 Tree 變動時，先重核合併結果與受影響驗收，不套用過時核准結果。
 
 未通過適用驗收的成果仍依 §3 安全保存於工作分支，標 WIP／FAIL／BLOCKED，不稱 DEV 整合通過。產品安全、法律、合約及發布阻擋與 DEV 整合分別判定：發布 hold 不自動等於 DEV 整合禁令，也不因 DEV 合併自動解除；若 finding 實際影響本次整合安全或存在明確整合禁令，禁止合併，保留原因與最小補救。不得以標籤重新分類掩蓋安全問題。
@@ -275,7 +310,7 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
 
 每次任務必須保存 Task ID、需求與修改範圍、主要修改及原因、Base／Head／Tree、工作分支及 Commit URL、實際測試命令／環境／結果、原始失敗／修正／有效重測、獨立覆核、PR／Merge 紀錄、Artifact Hash（適用時）、阻擋／未執行／後續工作及回滾方式。必要紀錄不得只存在對話、工作區或即將到期 Artifact；依 DOC0068 必要範圍，不無差別永久保存重複日誌。
 
-保存、DEV 整合、其他合併、Release／CI／部署仍為不同授權；一般保存依 V8 持續授權直接執行；DEV 整合由總經理依 §2.1 合併，其餘取得適用明確授權後才執行。公司文件 PR 不跑 CI/CD，僅驗收規範衝突與遠端保存／讀回；公司 main 仍需公司文件合併授權；V8 原發布授權不延伸為本次 V9 main 合併授權，V9 須另取得正式發布核准。既有庫遷移不刪歷史、不改寫 Git、不自動解除產品阻擋。
+保存、DEV 整合、其他合併、Release／CI／部署仍為不同授權；一般保存依 V8 持續授權直接執行；DEV 整合依 §2.1 由工程開發部合併，其餘取得適用明確授權後才執行。公司文件 PR 不跑 CI/CD，僅驗收規範衝突與遠端保存／讀回；公司 main 仍需公司文件合併授權；V8 原發布授權不延伸為本次 V9 main 合併授權，V9 須另取得正式發布核准。既有庫遷移不刪歷史、不改寫 Git、不自動解除產品阻擋。
 
 相關：[工程入口](README.md)、[部署](app-deployment-standard.md)、[測試發布](testing-and-release.md)、[雲端候選](cloud-hosting-standard.md)、[AGENTS](../AGENTS.md)。
 

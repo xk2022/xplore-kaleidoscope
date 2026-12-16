@@ -17,7 +17,7 @@ source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
 本儲存庫為**探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）**之唯一正式規範庫（Single Source of Truth, SSOT）。所有 AI Agent（如 Codex）與協作者在本庫維護文件，或於其他程式碼儲存庫（`xk-website`、`xk-website-showcase`、`xk-app-*` 等）進行開發、設計與提案時，一律以本庫確認（`confirmed`）文件為最高執行準則。
 
 > **AI 進入本庫第一步（Mandatory First Step）**：  
-> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。[V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 已依 PR #43 實際合併並完整讀回生效，後續合併治理依 DEC0009；歷史候選文字與實證差異見 [DOC0072 Phase0](06_engineering/shared-module-inventory.md)。一般安全 Commit／Push 為持續授權；dev、release/dev、sit、release/sit 只有總經理（策衡 Marcus｜XK SYSTEM 總經理）可以合併，工程開發部與品保與資安部沒有合併權；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
+> 執行任何任務前，請先閱讀根目錄的 **[AGENTS.md（AI 跨庫開發與文件維護最高準則）](AGENTS.md)**（`XK-DOC-0017`），並依下方導航表精準讀取對應領域規範。[V8 已依 PR #42 正式生效](https://github.com/xk2022/xplore-kaleidoscope/pull/42)。[V9／XK-DEC-0007](10_decisions/2026-12-08-infra-002-v9.md) 已依 PR #43 實際合併並完整讀回生效，後續合併治理依 DEC0009；歷史候選文字與實證差異見 [DOC0072 Phase0](06_engineering/shared-module-inventory.md)。一般安全 Commit／Push 為持續授權；合併權依 [XK SYSTEM 分支合併權限規範](06_engineering/development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)（董事長 2026-12-16 15:51 裁示，已生效）：dev、sit、uat 由 XK 工程開發部合併；release/dev、release/sit、release/uat、release/prod 及 main 只由總經理合併；品保與資安部沒有合併權；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）；所有Release／CI／部署仍另核准。歷史衝突指令不作現行執行依據。
 
 ---
 
