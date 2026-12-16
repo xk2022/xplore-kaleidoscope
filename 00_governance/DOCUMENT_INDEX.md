@@ -2,7 +2,9 @@
 id: XK-DOC-0082
 kind: document
 title: 公司文件總索引
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:20（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "1.0"
 source: "董事長 2026-12-16 核定公司文件整理方案（第 1～5 題）與〈11｜Bot 協作協定與公司派工規則〉"
 related:
@@ -18,7 +20,7 @@ authority_for:
 
 # 公司文件總索引
 
-> **狀態：待核准**【待董事長核准後執行】｜本頁已隨 PR #117（合併 commit `9ca678d`，董事長核准合併）進入 main，但索引內容本身尚未經董事長另行核定為規範，故維持待核准。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:20（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）
 > **用途**：每個主題一行，回答「這個主題的正式文件在哪裡、生效了沒」。本頁只列連結與狀態，不寫規則內容；規則以各主題正文為準。狀態寫法依 [XK-DOC-0021 §4](metadata-schema.md)。
 
 ## 倉庫分工（董事長 2026-12-16 核定）
@@ -35,12 +37,12 @@ authority_for:
 | 2 | 分支與合併治理 | [06_engineering/development-workflow.md §2.1](../06_engineering/development-workflow.md)（XK-DOC-0046） | 已生效（2026-12-16，PR #116） | 附屬規範：[分支保護替代紀錄規範](../06_engineering/branch-protection-substitute-record.md)（已生效，PR #115）；執行表單見第 5 列 |
 | 3 | 開發規範／技術公版 | [06_engineering/architecture.md §3 技術公版](../06_engineering/architecture.md)（XK-DOC-0045）；依據 [XK-DEC-0011](../10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md) | 已生效（2026-12-16，PR #116） | 其他工程文件、CB `ENGINEERING_STANDARDS.md` |
 | 4 | 前端政策 | [06_engineering/architecture.md「XK SYSTEM 前端技術治理政策 V1.0」](../06_engineering/architecture.md) | 已生效（2026-12-16，PR #116） | CB 前端技能切片 |
-| 5 | 品保 GATE 與檢查清單 | [06_engineering/QUALITY_GATES.md](../06_engineering/QUALITY_GATES.md)（XK-DOC-0083 暫定） | 待核准（已隨 PR #117 合併進 main，但 GATE 正文內容尚未經董事長另行核定為規範） | 執行表單：[11_templates/pre-merge-checklist.md](../11_templates/pre-merge-checklist.md)（已生效，PR #114）；CB `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md` 已改為指標頁並標已封存（CB PR #35） |
-| 6 | 資安 | [00_governance/security-policy.md](security-policy.md)（XK-DOC-0023） | 待核准 | CB `SECURITY_AND_PRIVACY.md`、PCS `permission-matrix.md` |
-| 7 | 交付與驗收 | [06_engineering/testing-and-release.md](../06_engineering/testing-and-release.md)（XK-DOC-0047）；交付表單 [11_templates/project-delivery-matrix.md](../11_templates/project-delivery-matrix.md)（已生效）、[11_templates/acceptance-and-handoff.md](../11_templates/acceptance-and-handoff.md) | 待核准 | CB `delivery_handover.md`、合約範本驗收條款 |
+| 5 | 品保 GATE 與檢查清單 | [06_engineering/QUALITY_GATES.md](../06_engineering/QUALITY_GATES.md)（XK-DOC-0083 暫定） | 已生效（董事長 2026-12-16 17:20 核准） | 執行表單：[11_templates/pre-merge-checklist.md](../11_templates/pre-merge-checklist.md)（已生效，PR #114）；CB `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md` 已改為指標頁並標已封存（CB PR #35） |
+| 6 | 資安 | [00_governance/security-policy.md](security-policy.md)（XK-DOC-0023） | 已生效（董事長 2026-12-16 17:08 核准） | CB `SECURITY_AND_PRIVACY.md`、PCS `permission-matrix.md` |
+| 7 | 交付與驗收 | [06_engineering/testing-and-release.md](../06_engineering/testing-and-release.md)（XK-DOC-0047）；交付表單 [11_templates/project-delivery-matrix.md](../11_templates/project-delivery-matrix.md)（已生效）、[11_templates/acceptance-and-handoff.md](../11_templates/acceptance-and-handoff.md) | 已生效（XK-DOC-0047 董事長 2026-12-16 17:11 核准） | CB `delivery_handover.md`、合約範本驗收條款 |
 | 8 | 合約報價範本 | 合約 [11_templates/stage2-ops-mandatory-contract-template.md](../11_templates/stage2-ops-mandatory-contract-template.md)；報價 [11_templates/proposal-and-quotation.md](../11_templates/proposal-and-quotation.md)；定價原則 [03_services/pricing.md](../03_services/pricing.md) | 合約：待核准；報價、定價：待核准 | [11_templates/README.md](../11_templates/README.md)、CB 合約與定價審閱文件；V1.1 價目表待入庫 |
 | 9 | 專案狀態 | 狀態資料 [20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md](../20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md)（PR #100）；存放規則 [00_governance/project-lifecycle-record-standard.md](project-lifecycle-record-standard.md)（已生效，PR #102） | 主狀態表：已生效（PR #100）；存放規則：已生效 | [20_memory/01_COMPANY/operating-status.md](../20_memory/01_COMPANY/operating-status.md)（公司層級摘要，連到主狀態表） |
-| 10 | 品牌／頁尾／產品命名 | 品牌視覺 [05_brand/brand-identity.md](../05_brand/brand-identity.md)；頁尾 [06_engineering/testing-and-release.md §2](../06_engineering/testing-and-release.md)；產品線命名 [04_products/README.md](../04_products/README.md) | 待核准 | CB、PCS 頁尾提及；[QUALITY_GATES.md §4](../06_engineering/QUALITY_GATES.md) |
+| 10 | 品牌／頁尾／產品命名 | 品牌視覺 [05_brand/brand-identity.md](../05_brand/brand-identity.md)；頁尾 [06_engineering/testing-and-release.md §2](../06_engineering/testing-and-release.md)；產品線命名 [04_products/README.md](../04_products/README.md) | 品牌視覺、頁尾：已生效（董事長 2026-12-16 17:19／17:11 核准）；產品線命名 04_products/README.md：待核准 | CB、PCS 頁尾提及；[QUALITY_GATES.md §4](../06_engineering/QUALITY_GATES.md) |
 | 11 | Bot 協作協定 | 全體 Bot 通用協作協定：PCS [protocols/communication.md](https://github.com/xk2022/personal-chief-of-staff/blob/main/protocols/communication.md)；XK SYSTEM 公司專屬管理規則：CB [01_EXECUTIVE/GM_ROUTING_MANUAL.md](https://github.com/xk2022/company-brain-docs/blob/main/01_EXECUTIVE/GM_ROUTING_MANUAL.md) | CB `GM_ROUTING_MANUAL.md`：已生效（CB PR #35）；PCS `protocols/communication.md`：已生效（2026-12-16，PCS PR #36，合併 commit `255cd00`；依據 V3.0 commit `93440fc`，董事長 2026-12-16 確認） | 其他文件與角色卡只放連結。衝突時：通用協作格式依 PCS，公司管理要求依 CB（董事長 2026-12-16〈11〉） |
 | 12 | 排程狀態 | 規則 PCS [protocols/routine-core.md](https://github.com/xk2022/personal-chief-of-staff/blob/main/protocols/routine-core.md)；資料 PCS `state/bots/<slug>.json` | 已生效（2026-12-16，PCS PR #36，合併 commit `255cd00`；依據 V3.0 commit `93440fc`，董事長 2026-12-16 確認） | PCS `bots/ROUTINES.md`（彙整快照，以 JSON 為準） |
 

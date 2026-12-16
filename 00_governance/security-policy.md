@@ -2,7 +2,9 @@
 id: XK-DOC-0023
 kind: document
 title: 資料保護
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:08（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "1.0"
 source: "XK-DOC-0002 文件治理規範"
 related:
@@ -13,7 +15,7 @@ authority_for: ["資安"]
 
 # 資料保護
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:08（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）
 
 本規範定義知識庫內容之資訊安全邊界、提交前檢查標準與憑證外洩應變程序。所有維護者與 AI Agent 必須嚴格遵守。
 
