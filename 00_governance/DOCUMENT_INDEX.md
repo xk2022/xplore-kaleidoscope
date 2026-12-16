@@ -41,14 +41,14 @@ authority_for:
 | 8 | 合約報價範本 | 合約 [11_templates/stage2-ops-mandatory-contract-template.md](../11_templates/stage2-ops-mandatory-contract-template.md)；報價 [11_templates/proposal-and-quotation.md](../11_templates/proposal-and-quotation.md)；定價原則 [03_services/pricing.md](../03_services/pricing.md) | 合約：待核准；報價、定價：待核准 | [11_templates/README.md](../11_templates/README.md)、CB 合約與定價審閱文件；V1.1 價目表待入庫 |
 | 9 | 專案狀態 | 狀態資料 [20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md](../20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md)（PR #100）；存放規則 [00_governance/project-lifecycle-record-standard.md](project-lifecycle-record-standard.md)（已生效，PR #102） | 主狀態表：已生效（PR #100）；存放規則：已生效 | [20_memory/01_COMPANY/operating-status.md](../20_memory/01_COMPANY/operating-status.md)（公司層級摘要，連到主狀態表） |
 | 10 | 品牌／頁尾／產品命名 | 品牌視覺 [05_brand/brand-identity.md](../05_brand/brand-identity.md)；頁尾 [06_engineering/testing-and-release.md §2](../06_engineering/testing-and-release.md)；產品線命名 [04_products/README.md](../04_products/README.md) | 待核准 | CB、PCS 頁尾提及；[QUALITY_GATES.md §4](../06_engineering/QUALITY_GATES.md) |
-| 11 | Bot 協作協定 | 全體 Bot 通用協作協定：PCS [protocols/communication.md](https://github.com/xk2022/personal-chief-of-staff/blob/main/protocols/communication.md)；XK SYSTEM 公司專屬管理規則：CB [01_EXECUTIVE/GM_ROUTING_MANUAL.md](https://github.com/xk2022/company-brain-docs/blob/main/01_EXECUTIVE/GM_ROUTING_MANUAL.md) | CB `GM_ROUTING_MANUAL.md`：已生效（CB PR #35）；PCS `protocols/communication.md`：待 PCS PR #36 合併（尚未合併） | 其他文件與角色卡只放連結。衝突時：通用協作格式依 PCS，公司管理要求依 CB（董事長 2026-12-16〈11〉） |
-| 12 | 排程狀態 | 規則 PCS [protocols/routine-core.md](https://github.com/xk2022/personal-chief-of-staff/blob/main/protocols/routine-core.md)；資料 PCS `state/bots/<slug>.json` | 待核准（PCS 維護；PCS PR #36 尚未合併） | PCS `bots/ROUTINES.md`（彙整快照，以 JSON 為準） |
+| 11 | Bot 協作協定 | 全體 Bot 通用協作協定：PCS [protocols/communication.md](https://github.com/xk2022/personal-chief-of-staff/blob/main/protocols/communication.md)；XK SYSTEM 公司專屬管理規則：CB [01_EXECUTIVE/GM_ROUTING_MANUAL.md](https://github.com/xk2022/company-brain-docs/blob/main/01_EXECUTIVE/GM_ROUTING_MANUAL.md) | CB `GM_ROUTING_MANUAL.md`：已生效（CB PR #35）；PCS `protocols/communication.md`：已生效（2026-12-16，PCS PR #36，合併 commit `255cd00`；依據 V3.0 commit `93440fc`，董事長 2026-12-16 確認） | 其他文件與角色卡只放連結。衝突時：通用協作格式依 PCS，公司管理要求依 CB（董事長 2026-12-16〈11〉） |
+| 12 | 排程狀態 | 規則 PCS [protocols/routine-core.md](https://github.com/xk2022/personal-chief-of-staff/blob/main/protocols/routine-core.md)；資料 PCS `state/bots/<slug>.json` | 已生效（2026-12-16，PCS PR #36，合併 commit `255cd00`；依據 V3.0 commit `93440fc`，董事長 2026-12-16 確認） | PCS `bots/ROUTINES.md`（彙整快照，以 JSON 為準） |
 
 ## 整理進度（2026-12-16）
 
 - 總部庫 PR #117 已合併進 main（合併 commit `9ca678d`）。
 - company-brain-docs PR #35 已合併進 main（合併 commit `60a49c6`）。
-- personal-chief-of-staff PR #36（步驟 15）尚未合併。
+- personal-chief-of-staff PR #36（步驟 15）已合併進 main（合併 commit `255cd00`）。
 
 ## 狀態判定說明
 
