@@ -2,7 +2,9 @@
 id: XK-DOC-0036
 kind: document
 title: 品牌識別
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:19（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "2.0"
 source: "doc/99_archive/03_brand/brand-identity.md"
 decision: "2026-11-26.md"
@@ -17,7 +19,7 @@ authority_for: ["品牌／頁尾／產品命名（品牌視覺）"]
 
 # 品牌識別
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:19（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）
 
 [原始文件](../doc/99_archive/03_brand/brand-identity.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%AD%98%E5%88%A5.md)
 

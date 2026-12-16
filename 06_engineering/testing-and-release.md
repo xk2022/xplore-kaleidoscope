@@ -2,7 +2,9 @@
 id: XK-DOC-0047
 kind: document
 title: 測試、交付與發布
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:11（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "1.6"
 source: "XK-DEC-0007 INFRA-002 V9; XK-DEC-0006; XK-DEC-0005; doc/99_archive/04_engineering/testing-and-release.md"
 decision:
@@ -25,7 +27,7 @@ authority_for: ["交付與驗收", "品牌／頁尾／產品命名（頁尾）"]
 
 # 測試、交付與發布
 
-> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:11（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）
 
 > V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 精確取代範圍見 [XK-DEC-0007](../10_decisions/2026-12-08-infra-002-v9.md)。
 

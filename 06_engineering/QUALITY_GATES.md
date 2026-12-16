@@ -2,7 +2,9 @@
 id: XK-DOC-0083
 kind: document
 title: 品保關卡（GATE 1／GATE 2／GATE 3）
-status: 待核准
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 17:20（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "1.0"
 source: "董事長 2026-12-16 核定公司文件整理方案第 2 題方案 B：品保關卡正文放總部庫，company-brain-docs 只放連結；整合 company-brain-docs 05_DELIVERY_AND_QUALITY/QUALITY_GATES.md、XK-DOC-0046、XK-DOC-0047 既有內容"
 related:
@@ -20,7 +22,7 @@ authority_for:
 
 # 品保關卡（GATE 1／GATE 2／GATE 3）
 
-> **狀態：待核准**【待董事長核准後執行】｜本檔已隨 PR #117（合併 commit `9ca678d`，董事長核准合併）進入 main，但 GATE 正文內容尚未經董事長另行核定為規範，故維持待核准。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 17:20（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）
 > **定位**：本檔是「品保 GATE 與檢查清單」主題的唯一正文（董事長 2026-12-16 核定）。company-brain-docs `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md` 已改為指向本檔的指標頁並標已封存（CB PR #35）。合併權與分支流程以 [XK-DOC-0046 §2.1](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示) 為準，本檔不另定合併權。
 
 ## 1. 核心品保鐵律
