@@ -1,13 +1,13 @@
 ---
 kind: template
 title: 專案交付矩陣與 README 同步
-status: pending
+status: effective
 version: "0.1"
 ---
 
-# 專案交付矩陣與 README 同步｜候選母版
+# 專案交付矩陣與 README 同步｜正式母版
 
-本母版預定於 `xk2022/xplore-kaleidoscope/11_templates/project-delivery-matrix.md` 維護。本版在完成正式發布與驗收前仍為候選，不改現行部門門檻、工程發布或對外交付要求。
+本母版 v0.1 經董事長於 2026-12-16 核准，**以本次生效文件 PR 合併並讀回為發布完成**。規格沿用[固定版 `5faee1f`](https://github.com/xk2022/xplore-kaleidoscope/blob/5faee1fbdd194d704999166f797e89234a4328cf/11_templates/project-delivery-matrix.md)，該快照的 `pending` 是歷史狀態；[核准原句轉錄](https://github.com/xk2022/xplore-kaleidoscope/pull/112#issuecomment-7762244202)。首輪適用 Little Me、御品園、隆通及扶青 RMP；不變更現行部門門檻、工程發布或對外交付要求。
 
 ## 母版、README 與原紀錄各管什麼
 
