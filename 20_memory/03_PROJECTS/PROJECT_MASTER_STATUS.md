@@ -53,6 +53,7 @@ related:
 | 青雲商店（`XKS-2026-0004`） | 已立案，立項評估檔與基礎方案報價草稿已備；報價草稿未核定 | 總經理（GM） | 總部庫 [`PROJ-2026-004-qingyun-packaging`](./PROJ-2026-004-qingyun-packaging/)；工單紀錄之立案 PR 狀態為送審中 | 2027/01/31 前內部備料 → 2027/02/20 後正式訪談與開工 | 是：立案 PR 與報價草稿待董事長核准 | 2026-12-13 21:35 |
 | 太陽國際物流（`XKS-2026-0005`） | 立案文件已備，待董事長審閱；未對外聯繫、未報價、未部署 | 總經理（GM） | 總部庫 [`PROJ-2026-005-taiyang-logistics`](./PROJ-2026-005-taiyang-logistics/) | 2027/01/31 前僅內部備料 → 2027/02/20 後正式訪談與開工【待董事長核准後執行】 | 是：立案 PR 待董事長核准合併 | 2026-12-13 21:35 |
 | 廣海軟體（`XKS-2026-0007`） | 官網委製線正式立案；立項評估檔與報價草稿已備；策略軌延後 | 總經理（GM） | 總部庫 [`XKS-2026-0007-guanghai-software`](./XKS-2026-0007-guanghai-software/) | 2027/01/31 前內部備料 → 2027/02/20 後官網正式訪談與策略軌洽談 | 是：立案 PR 與報價草稿待董事長核准 | 2026-12-13 21:35 |
+| XK Order V1.1 商業產品化（`XKS-2026-0012`，暫編） | `COMMERCIAL_POLICY_APPROVED_PENDING_VALIDATION`；目標 `COMMERCIAL_PRODUCT_CANDIDATE_READY` | 總經理統籌 | 研究庫 [決策與價目表](https://github.com/xk2022/some-AI-talking-at-offline/blob/doc/xk-order-v1.1-20261216/20261216_XK-Order-V1.1/05_XK-ORDER-V1.1-DECISION-AND-PRICE-LIST.md)；任務頁 [`XK-ORDER-V1.1-commercialization`](./XK-ORDER-V1.1-commercialization/task-brief.md) | 盤點可重用能力、成本驗證、功能矩陣、法務稅務審閱、市場驗證，形成唯一價目表候選呈董事長 | 是：唯一正式價目表候選與發布須董事長核准 | 2026-12-16 |
 
 > 已封存：永盛精密（`XKS-2026-0001`，合成測試案）——2026-12-12 董事長裁示封存，以後不再更新，不列入上表。
 > 青雲、太陽、廣海三案之工單 YAML 最後更新為 2026-12-12，立案 PR 現行合併狀態未於本次逐一重查，以上僅轉載工單與專案資料夾之紀錄。

@@ -1,0 +1,22 @@
+task_id: XKS-2026-0012
+project_id: null
+created_at: '2026-12-16'
+updated_at: '2026-12-16'
+source: 董事長 2026-12-16 17:54（Asia/Taipei）交辦｜XK Order V1.1 商業產品化
+task:
+  title: XK Order V1.1 商業產品化
+  type: 內部商業產品化任務；非客戶專案
+  status: COMMERCIAL_POLICY_APPROVED_PENDING_VALIDATION
+  target_status: COMMERCIAL_PRODUCT_CANDIDATE_READY
+assignment:
+  coordinator: XK SYSTEM 總經理
+id_note: 暫編，待總經理確認配號
+records:
+  task_brief: 20_memory/03_PROJECTS/XK-ORDER-V1.1-commercialization/task-brief.md
+  research_decision: https://github.com/xk2022/some-AI-talking-at-offline/pull/2
+budget_and_cost:
+  authorized_new_cash_twd: 0
+restrictions:
+- 不對外發布價格、不修改既有合約、不擅自報價
+- 不部署、不採購、不重新開發既有產品
+- 價格只保存於私有研究庫，本工單不列金額
