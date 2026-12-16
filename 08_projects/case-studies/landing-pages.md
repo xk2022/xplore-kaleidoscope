@@ -13,7 +13,7 @@ indexable: true
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../../doc/99_archive/05_projects/case-studies/landing-pages.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/05_projects/case-studies/landing-pages.md)
+[原始文件](../../doc/99_archive/05_projects/case-studies/landing-pages.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/05_projects/case-studies/landing-pages.md)
 
 > **AI 提案選品與誠實揭露紅線**：
 >

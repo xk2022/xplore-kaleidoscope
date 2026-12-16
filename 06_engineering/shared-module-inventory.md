@@ -1272,9 +1272,9 @@ brain PR #32 原外部基線 UNKNOWN，本次未取得完整管理確認，不�
 | V2.0 Master、Enterprise Capability Extension、Golden Path 與停止點 | `06_engineering/shared-module-roadmap.md`（XK-DOC-0069） | 工程規則仍依既有 `ENGINEERING_STANDARDS.md` 指向之公司 confirmed 規範；既有阻擋與客戶交付順序保留。 |
 | 管理決策、候選與生效查核 | [公司決議索引](https://github.com/xk2022/xplore-kaleidoscope/blob/main/10_decisions/README.md) | 核對實際合併 PR、merged_at、Commit 與生效條件，不僅憑 `status: confirmed` 字樣判斷。 |
 
-角色與審查沿用 [ORG_AND_RACI](../02_ORGANIZATION/ORG_AND_RACI.md)、[GM 派工路由](../01_EXECUTIVE/GM_ROUTING_MANUAL.md) 及 [品質關卡](../05_DELIVERY_AND_QUALITY/QUALITY_GATES.md)。本次任務中的 CTO、首席架構師或產品策略顧問稱呼，僅表達本次規劃視角，不建立新員工編制或權限；正式組織中未列獨立 CTO／產品經理角色。B 級文件仍依既有隔離覆核與董事長核准流程；技術評閱不得冒稱正式 QA／Security Gate 通過。
+角色與審查沿用 [ORG_AND_RACI](https://github.com/xk2022/company-brain-docs/blob/main/02_ORGANIZATION/ORG_AND_RACI.md)、[GM 派工路由](https://github.com/xk2022/company-brain-docs/blob/main/01_EXECUTIVE/GM_ROUTING_MANUAL.md) 及 [品質關卡](QUALITY_GATES.md)。本次任務中的 CTO、首席架構師或產品策略顧問稱呼，僅表達本次規劃視角，不建立新員工編制或權限；正式組織中未列獨立 CTO／產品經理角色。B 級文件仍依既有隔離覆核與董事長核准流程；技術評閱不得冒稱正式 QA／Security Gate 通過。
 
-財務與合約仍依 [報價與毛利指引](PRICING_AND_PROFITABILITY.md)、[合約與維運](CONTRACT_AND_SUPPORT.md) 及其所引公司正式規範。戰略中的授權、維運、模組、SaaS 與原始碼買斷僅為收入模式規劃，不自行更改現行報價、請款、保固、智慧財產權或既有合約；不得將主觀重用率、預估工時或毛利觀察線寫成實際營運成果。
+財務與合約仍依 [報價與毛利指引](https://github.com/xk2022/company-brain-docs/blob/main/04_BUSINESS/PRICING_AND_PROFITABILITY.md)、[合約與維運](https://github.com/xk2022/company-brain-docs/blob/main/04_BUSINESS/CONTRACT_AND_SUPPORT.md) 及其所引公司正式規範。戰略中的授權、維運、模組、SaaS 與原始碼買斷僅為收入模式規劃，不自行更改現行報價、請款、保固、智慧財產權或既有合約；不得將主觀重用率、預估工時或毛利觀察線寫成實際營運成果。
 ```
 
 ## 本次配號與文件驗收範圍

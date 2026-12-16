@@ -23,7 +23,7 @@ indexable: true
 
 ## 系統定位與規劃
 
-涵蓋商品規格、庫存、購物車、訂單、金物流與後台的電商系統規劃，細節請參照[原始產品與架構筆記](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/02_fashion%20commerce%20core/preface.md)（僅供溯源）。
+涵蓋商品規格、庫存、購物車、訂單、金物流與後台的電商系統規劃，細節請參照[原始產品與架構筆記](../doc/99_archive/202611%5Bdbae396%5D/doc/02_fashion%20commerce%20core/preface.md)（僅供溯源）。
 
 ## MVP 進度對照
 

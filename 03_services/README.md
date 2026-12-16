@@ -95,4 +95,4 @@ related:
 
 ## 原始依據（僅供歷史溯源，勿直接引用）
 
-- [02_service-catalog-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/02_service-catalog-zh-tw.md) · [02_service-catalog.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/02_service-catalog.md) · [05_customer-development-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/05_customer-development-zh-tw.md) · [2026-11-20.md](../doc/99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)
+- [02_service-catalog-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/02_service-catalog-zh-tw.md) · [02_service-catalog.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/02_service-catalog.md) · [05_customer-development-zh-tw.md](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/05_customer-development-zh-tw.md) · [2026-11-20.md](../doc/99_archive/202611%5Bdbae396%5D/doc/decisions/2026-11-20.md)

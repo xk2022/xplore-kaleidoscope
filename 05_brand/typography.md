@@ -16,7 +16,7 @@ indexable: true
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/03_brand/typography.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md)
+[原始文件](../doc/99_archive/03_brand/typography.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%AD%97%E9%AB%94%E8%88%87%E6%8E%92%E7%89%88.md)
 
 > **AI 前端與排版開發規範**：
 >
@@ -50,4 +50,4 @@ indexable: true
 
 ## 歷史依據（僅供溯源，勿直接引用）
 
-- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-02/04_typography.md)
+- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/04_typography.md)

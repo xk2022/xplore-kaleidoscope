@@ -26,7 +26,7 @@ authority_for: ["開發規範／技術公版", "前端政策"]
 
 > **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 核准 [PR #116](https://github.com/xk2022/xplore-kaleidoscope/pull/116)（前端技術治理政策 V1.0）；PostgreSQL 17.x 依 [XK-DEC-0011](../10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md)
 
-[原始文件](../doc/99_archive/04_engineering/architecture.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/architecture.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/04_engineering/architecture.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/architecture.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 架構選型與權限最高紅線**：
 >

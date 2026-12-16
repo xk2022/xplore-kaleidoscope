@@ -18,7 +18,7 @@ authority_for: ["合約報價範本（報價）"]
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/06_templates/proposal-and-quotation.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/06_templates/proposal-and-quotation.md)
+[原始文件](../doc/99_archive/06_templates/proposal-and-quotation.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/proposal-and-quotation.md)
 
 > **AI 協作與報價紅線**：本文件為標準唯讀母版，**嚴禁直接修改本檔案填入真實客戶報價**（遵循 `XK-DOC-0023`）。協助起草提案時，價格區間與預設條款一律依[定價策略](../03_services/pricing.md)（`XK-DOC-0031`，預設有效期限 **14 天**、預設付款比例 **50% 訂金／40% 階段交付／10% 驗收**），**嚴禁在文件中揭露內部工時成本或最低接案底價**。
 

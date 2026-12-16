@@ -1,3 +1,8 @@
+---
+status: 已生效
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 15:43 裁示維持免費方案；[PR #115 CHAIRMAN-APPROVED 3aadf0b](https://github.com/xk2022/xplore-kaleidoscope/pull/115#issuecomment-7763628349)"
+---
 # GitHub 方案與分支保護評估報告（2026-12-16）
 
 > **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 15:43 裁示維持免費方案；[PR #115 CHAIRMAN-APPROVED 3aadf0b](https://github.com/xk2022/xplore-kaleidoscope/pull/115#issuecomment-7763628349)

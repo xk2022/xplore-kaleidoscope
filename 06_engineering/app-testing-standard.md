@@ -26,7 +26,7 @@ indexable: true
 
 > **V9 候選**：公司文件 PR 實際合併 main 並遠端讀回後才生效；本輪未取得 main 合併或產品發布授權，未生效前繼續遵守 V8。見 [XK-DEC-0007](../10_decisions/2026-12-08-infra-002-v9.md)。
 
-[原始文件](../doc/99_archive/04_engineering/app-testing-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/app-testing-standard.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/04_engineering/app-testing-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-testing-standard.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 測試與品質門檻最高紅線**：
 >

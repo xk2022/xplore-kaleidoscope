@@ -16,7 +16,7 @@ indexable: false
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/06_templates/website-brief.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/06_templates/website-brief.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
+[原始文件](../doc/99_archive/06_templates/website-brief.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/06_templates/website-brief.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 使用提示**：本文件為標準唯讀訪談母版，**嚴禁直接修改本檔案填入真實客戶需求**（遵循 `XK-DOC-0023`）。協助整理客戶需求時，必須明確區分「展示摘要 vs. 真實收件」與「外部賣場 vs. 站內結帳」（見 `XK-SVC-0001`），未確認的細節一律列入「待確認內容」，嚴禁自行腦補。
 

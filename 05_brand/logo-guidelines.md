@@ -14,7 +14,7 @@ indexable: true
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/03_brand/logo-guidelines.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/03_brand/logo-guidelines.md)
+[原始文件](../doc/99_archive/03_brand/logo-guidelines.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/logo-guidelines.md)
 
 > **AI 資產引用最高紅線**：
 >
@@ -74,4 +74,4 @@ indexable: true
 
 ## 歷史依據（僅供溯源，勿直接引用）
 
-- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-02/02_logo-guidelines.md)
+- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/02_logo-guidelines.md)

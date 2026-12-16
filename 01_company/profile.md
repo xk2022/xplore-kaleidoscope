@@ -13,7 +13,7 @@ indexable: true
 
 > **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
-[原始文件](../doc/99_archive/01_company/profile.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md)
+[原始文件](../doc/99_archive/01_company/profile.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B.md)
 
 > **AI 使用提示**：本文件為探索萬象科技對外介紹之**單一正式來源（SSOT）**。協助撰寫官網 `/about/`、客戶提案前言或業務開發信時，請直接引用以下定位與文案，保留務實、重驗證的溝通風格。
 
@@ -37,5 +37,5 @@ indexable: true
 
 ## 關聯與原稿
 
-- [公司介紹原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-01/00_company-profile-zh-tw.md)（歷史快照，僅供溯源，勿直接作為現行文案）
+- [公司介紹原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-01/00_company-profile-zh-tw.md)（歷史快照，僅供溯源，勿直接作為現行文案）
 - [服務目錄](../03_services/README.md) · [品牌與素材](../05_brand/README.md)

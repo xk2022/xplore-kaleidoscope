@@ -20,8 +20,8 @@ authority_for:
 
 # 品保關卡（GATE 1／GATE 2／GATE 3）
 
-> **狀態：待核准**【待董事長核准後執行】｜本檔隨 `doc/doc-restructure-hq-20261216` PR 送審，經董事長核准並以標準雙父節點 `--merge` 合併 `main` 後生效。
-> **定位**：本檔是「品保 GATE 與檢查清單」主題的唯一正文（董事長 2026-12-16 核定）。company-brain-docs `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md` 之後只保留指向本檔的連結（另案處理）。合併權與分支流程以 [XK-DOC-0046 §2.1](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示) 為準，本檔不另定合併權。
+> **狀態：待核准**【待董事長核准後執行】｜本檔已隨 PR #117（合併 commit `9ca678d`，董事長核准合併）進入 main，但 GATE 正文內容尚未經董事長另行核定為規範，故維持待核准。
+> **定位**：本檔是「品保 GATE 與檢查清單」主題的唯一正文（董事長 2026-12-16 核定）。company-brain-docs `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md` 已改為指向本檔的指標頁並標已封存（CB PR #35）。合併權與分支流程以 [XK-DOC-0046 §2.1](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示) 為準，本檔不另定合併權。
 
 ## 1. 核心品保鐵律
 
