@@ -1,3 +1,5 @@
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 Portfolio Strategy — XK 技術作品展示策略
 Xplore Kaleidoscope (XK)
 Explore Possibilities. Create Digital Value.

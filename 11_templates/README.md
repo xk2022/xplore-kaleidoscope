@@ -2,9 +2,9 @@
 id: XK-DOC-0013
 kind: document
 title: 工作範本
-status: pending
+status: 待核准
 version: "1.5"
-source: "doc/06_templates/README.md"
+source: "doc/99_archive/06_templates/README.md"
 related:
   - XK-DOC-0055
   - XK-DOC-0056
@@ -16,7 +16,10 @@ related:
 
 # 工作範本
 
-[原始文件](../doc/06_templates/README.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：合約範本正文為 [stage2-ops-mandatory-contract-template.md](stage2-ops-mandatory-contract-template.md)；報價範本正文為 [proposal-and-quotation.md](proposal-and-quotation.md)；定價原則以 [pricing.md](../03_services/pricing.md) 為準。本目錄其他檔案為執行用範本，不另定合約、報價或定價規則。
+
+[原始文件](../doc/99_archive/06_templates/README.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 本目錄維護探索萬象科技（XK SYSTEM）從需求訪談、AI 工時評估、商業報價、AI 任務派工到最終驗收交接之標準文件母版。挑選符合本次工作的範本，**複製到獨立個案庫（Client Repo `docs/`）後填寫**（內部估算 Prompt 則直接複製執行），並以「專案名稱」與「版本號」串起需求、報價、任務和驗收紀錄（內部展示案可從需求單直接建立 Codex 任務）。
 

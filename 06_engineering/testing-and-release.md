@@ -2,9 +2,9 @@
 id: XK-DOC-0047
 kind: document
 title: 測試、交付與發布
-status: confirmed
+status: 待核准
 version: "1.6"
-source: "XK-DEC-0007 INFRA-002 V9; XK-DEC-0006; XK-DEC-0005; doc/04_engineering/testing-and-release.md"
+source: "XK-DEC-0007 INFRA-002 V9; XK-DEC-0006; XK-DEC-0005; doc/99_archive/04_engineering/testing-and-release.md"
 decision:
   - XK-DEC-0002
   - XK-DEC-0003
@@ -19,13 +19,17 @@ related:
   - XK-DOC-0068
 visibility: internal
 indexable: true
+topic_authority: true
+authority_for: ["交付與驗收", "品牌／頁尾／產品命名（頁尾）"]
 ---
 
 # 測試、交付與發布
 
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
 > V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。 精確取代範圍見 [XK-DEC-0007](../10_decisions/2026-12-08-infra-002-v9.md)。
 
-[原始文件](../doc/04_engineering/testing-and-release.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/testing-and-release.md) · 原文待核事項見[遷移報告](../migration-report.md)
+[原始文件](../doc/99_archive/04_engineering/testing-and-release.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/testing-and-release.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 測試、署名與發布最高紅線**：
 >

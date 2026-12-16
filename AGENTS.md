@@ -2,15 +2,18 @@
 id: XK-DOC-0017
 kind: document
 title: AI 跨庫開發與文件維護最高準則
-status: confirmed
-publication_status: effective
+status: 已生效
 version: "1.9"
 source: "XK-DEC-0016 本次治理修訂候選（待生效）; XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）; 2026-12-15 董事長 AI治理適用範圍與分級合併制度改善裁示"
+approved_on: "2026-12-15"
+approval_evidence: "[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)"
 ---
 
 # AGENTS.md｜XK SYSTEM AI 協作與開發最高準則
 
-> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
+> **狀態：已生效**｜核准日：2026-12-15｜證據：[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)
+> **指標**：分支與合併治理以 [development-workflow.md](06_engineering/development-workflow.md) 為準；技術公版與前端政策以 [architecture.md](06_engineering/architecture.md) 為準，本檔不另定規則。
+> **主題正文查詢**：各主題的正式文件與狀態見 [公司文件總索引](00_governance/DOCUMENT_INDEX.md)；company-brain-docs 為組織運作手冊，公司規範以本庫正文為準。
 
 本儲存庫為探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）之唯一正式規範庫（SSOT）。所有 AI Agent（如 Codex）在本庫維護文件，或於其他儲存庫（`xk-website`、`xk-app-*` 等）開發程式時，必須嚴格遵守以下規則。
 

@@ -2,7 +2,7 @@
 id: XK-DOC-0064
 kind: document
 title: AI 接案功能複雜度與 WBS 工時評估範本
-status: confirmed
+status: 待核准
 version: "1.0"
 related:
   - XK-DOC-0005
@@ -12,6 +12,8 @@ related:
 ---
 
 # AI 接案功能複雜度與 WBS 工時評估範本
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本文件提供探索萬象科技（XK SYSTEM）內部報價評估專用的標準 AI Prompt 模板，將客戶訪談紀錄轉化為結構化的**功能複雜度分級（低／中／高）**、**工作分解結構（WBS）**與**工時／報價區間建議**。
 

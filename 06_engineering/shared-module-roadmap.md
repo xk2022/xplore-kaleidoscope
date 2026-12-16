@@ -2,7 +2,7 @@
 id: XK-DOC-0069
 kind: document
 title: 共用模組 SM 任務卡
-status: confirmed
+status: 待核准
 version: "1.3"
 source: "2026-11-30 專案負責人核准共用模組規範；2026-12-01 查核；2026-12-11 索引與狀態整併"
 decision:
@@ -11,11 +11,11 @@ related:
   - XK-DOC-0066
   - XK-DOC-0071
   - XK-DOC-0072
-publication_status: candidate
-effective_when: "本主庫整合候選取得適用獨立QA及Security覆核、董事長最終精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；實際必要相依另按協調矩陣，未合併生效不得執行工程"
 ---
 
 # SM 任務卡
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 保留前輪 V2 Master B／A／A／B；本輪戰略 A／A／A／A 依 DEC0014 分列；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 

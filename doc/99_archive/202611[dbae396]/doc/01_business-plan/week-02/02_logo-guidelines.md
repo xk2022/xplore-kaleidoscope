@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — Logo 設計與使用規範
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 品牌定名為探索萬象科技（Xplore Kaleidoscope），使用[正式 Logo 03](../../../assets/brand/logo/)。官網程式與發布紀錄由 [xk2022/xk-website](https://github.com/xk2022/xk-website) 管理。 官網現階段以 GitHub Actions 發布 GitHub Pages 靜態站，正式上線採用 Vercel，詳見 [2026-11-20 決議](../../decisions/2026-11-20.md)。本文件中的 Vercel 設定屬正式上線階段的規劃。
 
 - **文件名稱：** Logo 設計與使用規範（Logo Guidelines）

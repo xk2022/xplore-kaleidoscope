@@ -1,5 +1,7 @@
 # Case 01 — XK Corporate Website Showcase
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 > **Xplore Kaleidoscope (XK)**  
 > Explore Possibilities. Create Digital Value.
 >

@@ -1,5 +1,7 @@
 # Implementation Roadmap
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 # Xplore Kaleidoscope 技術實作路線圖
 
 - Project: Xplore Kaleidoscope

@@ -2,22 +2,22 @@
 id: XK-DOC-0040
 kind: document
 title: API 契約與資料變更
-status: confirmed
+status: 待核准
 version: "1.2"
-source: "doc/04_engineering/api-and-data.md"
+source: "doc/99_archive/04_engineering/api-and-data.md"
 decision: XK-DEC-0002
 related:
   - XK-DOC-0039
   - XK-DOC-0023
-publication_status: candidate
-effective_when: "XKS-2026-0009 B級候選取得獨立QA及Security覆核、董事長精確Head核准，以標準雙親Merge Commit合併main並遠端讀回；不得提前執行工程"
 ---
 
 # API 契約與資料變更
 
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 
-[原始文件](../doc/04_engineering/api-and-data.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/api-and-data.md)
+[原始文件](../doc/99_archive/04_engineering/api-and-data.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/api-and-data.md)
 
 > **AI 後端開發與資料安全最高紅線**：
 >

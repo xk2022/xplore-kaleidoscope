@@ -2,7 +2,11 @@
 id: XK-DOC-BOARD-001
 kind: document
 title: XK SYSTEM 專案主狀態表
-status: confirmed
+status: 已生效
+approved_on: "2026-12-13"
+approval_evidence: "[PR #100 CHAIRMAN-APPROVED e1509aa](https://github.com/xk2022/xplore-kaleidoscope/pull/100#issuecomment-7673706636)"
+topic_authority: true
+authority_for: ["專案狀態（狀態資料）"]
 version: "1.4"
 source: "XK SYSTEM 總經理派工（董事長透過 Grok Bot 交辦之專案管理優化第 1 項）；XK 維運商務部（OPS_AGENT）2026-12-13 彙整"
 related:
@@ -12,6 +16,8 @@ related:
 ---
 
 # XK SYSTEM 專案主狀態表（PROJECT_MASTER_STATUS）
+
+> **狀態：已生效**｜核准日：2026-12-13｜證據：[PR #100 CHAIRMAN-APPROVED e1509aa](https://github.com/xk2022/xplore-kaleidoscope/pull/100#issuecomment-7673706636)｜分工：本表是各專案狀態的唯一狀態資料來源；[operating-status.md](../01_COMPANY/operating-status.md) 只放公司層級摘要。
 
 ## 公司AI治理修訂增量（2026-12-15）
 

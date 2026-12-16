@@ -2,20 +2,24 @@
 id: XK-DOC-0036
 kind: document
 title: 品牌識別
-status: confirmed
+status: 待核准
 version: "2.0"
-source: "doc/03_brand/brand-identity.md"
+source: "doc/99_archive/03_brand/brand-identity.md"
 decision: "2026-11-26.md"
 related:
   - XK-DOC-0026
   - XK-DOC-0034
 visibility: public
 indexable: true
+topic_authority: true
+authority_for: ["品牌／頁尾／產品命名（品牌視覺）"]
 ---
 
 # 品牌識別
 
-[原始文件](../doc/03_brand/brand-identity.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/%E5%93%81%E7%89%8C%E8%AD%98%E5%88%A5.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/03_brand/brand-identity.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/03_brand/%E5%93%81%E7%89%8C%E8%AD%98%E5%88%A5.md)
 
 > **AI 文案與品牌命名強制規範**：
 >
@@ -39,4 +43,4 @@ indexable: true
 
 ## 歷史依據（僅供溯源，勿直接引用）
 
-- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-02/01_brand-identity.md)
+- [Week 02 原始規範](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/01_business-plan/week-02/01_brand-identity.md)

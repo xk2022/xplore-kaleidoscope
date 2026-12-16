@@ -2,9 +2,9 @@
 id: XK-DOC-0049
 kind: document
 title: XK SYSTEM 網站專案 Repo 命名規範
-status: confirmed
+status: 待核准
 version: "1.1"
-source: "XK-DEC-0009; doc/04_engineering/website-repository-naming.md"
+source: "XK-DEC-0009; doc/99_archive/04_engineering/website-repository-naming.md"
 decision: [XK-DEC-0009]
 related:
   - XK-DOC-0045
@@ -17,7 +17,9 @@ indexable: true
 
 # XK SYSTEM 網站專案 Repo 命名規範
 
-[原始文件](../doc/04_engineering/website-repository-naming.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/website-repository-naming.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/04_engineering/website-repository-naming.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/website-repository-naming.md)
 
 > **AI 開案與儲存庫命名最高紅線**：
 >

@@ -2,9 +2,9 @@
 id: XK-DOC-0041
 kind: document
 title: APP 部署規範 v1.4
-status: confirmed
+status: 待核准
 version: "1.4"
-source: "XK-DEC-0007; XK-DEC-0006; doc/04_engineering/app-deployment-standard.md"
+source: "XK-DEC-0007; XK-DEC-0006; doc/99_archive/04_engineering/app-deployment-standard.md"
 decision:
   - XK-DEC-0003
   - XK-DEC-0006
@@ -19,7 +19,10 @@ indexable: true
 
 # APP 部署規範 v1.4
 
-[原始文件](../doc/04_engineering/app-deployment-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-deployment-standard.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：交付與驗收以 [testing-and-release.md](testing-and-release.md) 為準，本檔不另定規則。
+
+[原始文件](../doc/99_archive/04_engineering/app-deployment-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/app-deployment-standard.md)
 
 > **AI 部署與環境隔離最高紅線**：
 >

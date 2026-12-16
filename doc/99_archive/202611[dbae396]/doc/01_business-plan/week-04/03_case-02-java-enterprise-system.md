@@ -1,5 +1,7 @@
 # Case 02 — XK Enterprise Management System
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 Xplore Kaleidoscope (XK)
 
 Explore Possibilities. Create Digital Value.

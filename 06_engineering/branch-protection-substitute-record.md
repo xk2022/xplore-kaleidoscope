@@ -2,8 +2,7 @@
 id: XK-DOC-0081
 kind: document
 title: 分支保護替代紀錄規範
-status: draft
-publication_status: candidate
+status: 已生效
 version: "0.1"
 source: "董事長 2026-12-16 15:35 裁示（經 XK SYSTEM 總經理 Marcus 派工）；PR #112 分支保護替代紀錄範本（issuecomment-7762151148）；XK-DOC-0046 §1.1；董事長 2026-12-16 15:51《XK SYSTEM 分支合併權限規範》（取代 12/12 合併權限；正文見 PR #116 development-workflow.md）"
 related:
@@ -13,12 +12,13 @@ related:
   - XK-DOC-0023
 visibility: internal
 indexable: true
-effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並以標準雙父節點 --merge 合併 main、完成遠端讀回後生效；本檔作者不得自驗"
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 16:03 替代紀錄責任裁示；[PR #115 CHAIRMAN-APPROVED 3aadf0b](https://github.com/xk2022/xplore-kaleidoscope/pull/115#issuecomment-7763628349)"
 ---
 
-# 分支保護替代紀錄規範（草稿 v0.1）
+# 分支保護替代紀錄規範 v0.1
 
-> **狀態：草稿候選，【待董事長核准後執行】。** 本檔在合併生效前不是正式規則。
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 16:03 替代紀錄責任裁示；[PR #115 CHAIRMAN-APPROVED 3aadf0b](https://github.com/xk2022/xplore-kaleidoscope/pull/115#issuecomment-7763628349)
 > **定位：** 本檔是 [XK-DOC-0046 §1.1 免費私有庫平台保護補償](development-workflow.md#11-免費私有庫平台保護補償本次新方案-b) 的**執行紀錄格式**補充，不取代、不修改 §1.1 的 13 項控制，也不降低任何既有門檻。兩者衝突時，以 XK-DOC-0046 §1.1 為準。
 
 ## 1. 目的與背景
@@ -61,7 +61,7 @@ effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並
 8. 總經理負責制度維護、抽查及例外升級，不取代各授權合併者的紀錄責任。
 ```
 
-> 註：第 4 點所稱 QUALITY_GATES.md 指總部庫品保關卡正文（QUALITY_GATES.md），依董事長 2026-12-16 15:56 裁示；company-brain-docs 僅留連結。
+> 註：第 4 點所稱 QUALITY_GATES.md 指總部庫品保關卡正文（QUALITY_GATES.md），依董事長 2026-12-16 核定整理方案第 2 題方案 B；company-brain-docs 僅留連結。路徑：[06_engineering/QUALITY_GATES.md](QUALITY_GATES.md)（XK-DOC-0083 暫定）。
 
 ### 3.1 執行補充
 
@@ -132,9 +132,8 @@ effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並
 ## 8. 合併前檢查（總部庫品保關卡正文）
 
 - 依 §3 第 4 點，XK 品保與資安部依總部庫品保關卡正文（QUALITY_GATES.md）執行必要檢查，並留下檢查結果；合併前驗收（F11）引用該檢查結果。
-- 路徑：總部庫品保關卡正文（QUALITY_GATES.md）——**路徑待品保與資安部提供**。2026-12-16 查核：總部庫 `xplore-kaleidoscope` 尚無 `QUALITY_GATES.md`；現有同名檔位於 company-brain-docs `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md`（XK-DEL-003）。
-- 原引用之 `11_templates/pre-merge-checklist.md`（品保與資安部草稿，[PR #114](https://github.com/xk2022/xplore-kaleidoscope/pull/114)）改以總部庫品保關卡正文（QUALITY_GATES.md）為準；兩者關係待品保與資安部確認。
-- 總部庫品保關卡正文提供前，F11 仍須依 XK-DOC-0046 §1.1 與 §1.3 的既有合併前驗收項目逐項記錄。
+- 路徑：[06_engineering/QUALITY_GATES.md](QUALITY_GATES.md)（XK-DOC-0083 暫定，隨 `doc/doc-restructure-hq-20261216` PR 送審，待董事長核准）。company-brain-docs `05_DELIVERY_AND_QUALITY/QUALITY_GATES.md`（XK-DEL-003）之後只保留指向本庫正文的連結（另案處理）。
+- 兩者關係：[06_engineering/QUALITY_GATES.md](QUALITY_GATES.md) 是品保關卡的正文；[11_templates/pre-merge-checklist.md](../11_templates/pre-merge-checklist.md)（[PR #114](https://github.com/xk2022/xplore-kaleidoscope/pull/114) 已合併）是每次合併前逐項填寫的執行表單，檢查項目依關卡正文。
 
 ## 9. 現行合併權限（董事長 2026-12-16 15:51《XK SYSTEM 分支合併權限規範》）
 
@@ -164,7 +163,7 @@ effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並
    - [ ] 無衝突、可合併
    - [ ] 獨立覆核：<Reviewer 首行與留言連結／NOT_RUN＋理由>
    - [ ] 無密碼、權杖、金鑰、連線字串等敏資
-   - [ ] 品保與資安部依總部庫品保關卡正文（QUALITY_GATES.md）之檢查結果：<連結與結果／尚未提供時列既有驗收項目>
+   - [ ] 品保與資安部依總部庫品保關卡正文（[QUALITY_GATES.md](QUALITY_GATES.md)）之檢查結果：<連結與結果>
 5. 核准依據：<權責部門依 2026-12-16 15:51 合併權限規範合併（責任人須為目標分支的授權合併者）／董事長當次核准（uat、release/uat、main、release/prod）：CHAIRMAN-APPROVED <完整 Head SHA> 留言連結，來源與時間；轉錄須註明轉錄身分>。核准 SHA 須與第 2 點 Head SHA 一致。
 6. 合併方式：標準雙父節點 --merge，禁用 Squash／Rebase／Force Push，保留工作分支；<部署說明>。
 7. 合併後讀回：合併後另留遠端 Commit／Tree、雙親順序與分支保留確認。
@@ -177,7 +176,7 @@ effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並
 3. 本檔文件編號 `XK-DOC-0081` 為依現有最大編號順延的暫定值，待確認。
 4. ~~是否維持免費方案＋替代紀錄，或升級 GitHub 方案取得原生保護~~：**已裁示：暫不採用升級**（董事長 2026-12-16 15:43 裁示維持免費方案，不升級 Pro、不轉組織，繼續採人工替代紀錄）。見同 PR 評估報告 [GitHub 方案與分支保護評估](github-plan-branch-protection-assessment-2026-12-16.md)。
 5. §3 第 3 點「release/dev、release/sit、release/uat 及更高層級分支」是否即指 release/prod 與 main（本檔 §3.1 暫如此解讀）。
-6. 總部庫品保關卡正文（QUALITY_GATES.md）的路徑，以及與 PR #114 `11_templates/pre-merge-checklist.md` 的關係。
+6. ~~總部庫品保關卡正文（QUALITY_GATES.md）的路徑，以及與 PR #114 `11_templates/pre-merge-checklist.md` 的關係。~~ **已處理（2026-12-16）**：路徑為 [06_engineering/QUALITY_GATES.md](QUALITY_GATES.md)；檢查清單為其執行表單（見 §8）。
 
 ## 版本修訂紀錄
 
@@ -185,3 +184,4 @@ effective_when: "本 doc/* PR 經獨立覆核、董事長核准精確 Head，並
 - v0.1 修訂（2026-12-16）：補記董事長 2026-12-16 15:43 裁示（維持免費方案，人工替代紀錄為現行正式做法）；其餘待決項未動。
 - v0.1 修訂（2026-12-16）：依董事長 2026-12-16 15:51《XK SYSTEM 分支合併權限規範》調整適用範圍（dev、sit、uat、release/*、main）、填寫人依分支區分、範本與 F1／F13；§9 改引用 PR #116 正文；§11 第 1 項標為已定案。
 - v0.1 修訂（2026-12-16）：依董事長 2026-12-16 16:03「分支保護替代紀錄責任」逐字取代 §3，新增 §3.1 執行補充；§4 增列「對應 16:03 第 5 點必載」欄並調整 F1、F4、F5、F10、F11 名稱；§8 與範本改稱總部庫品保關卡正文（QUALITY_GATES.md）；§10 範本同步。
+- v0.1 修訂（2026-12-16）：依董事長核定之整理方案第 2 題方案 B，§3 註、§8、§10 範本與 §11 第 6 項改指總部庫品保關卡正文 [06_engineering/QUALITY_GATES.md](QUALITY_GATES.md)；§3 逐字條文未改。

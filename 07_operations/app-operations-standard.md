@@ -2,9 +2,9 @@
 id: XK-DOC-0043
 kind: document
 title: APP 維運規範 v1.0
-status: confirmed
+status: 待核准
 version: "1.0"
-source: "doc/04_engineering/app-operations-standard.md"
+source: "doc/99_archive/04_engineering/app-operations-standard.md"
 decision: "2026-11-25.md"
 related:
   - XK-DOC-0023
@@ -17,7 +17,10 @@ indexable: true
 
 # APP 維運規範 v1.0
 
-[原始文件](../doc/04_engineering/app-operations-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/04_engineering/app-operations-standard.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **指標**：交付與驗收以 [testing-and-release.md](../06_engineering/testing-and-release.md) 為準，本檔不另定規則。
+
+[原始文件](../doc/99_archive/04_engineering/app-operations-standard.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/04_engineering/app-operations-standard.md)
 
 > **AI 維運與災難復原最高紅線**：
 >

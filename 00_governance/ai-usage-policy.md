@@ -2,12 +2,14 @@
 id: XK-DOC-0022
 kind: document
 title: AI 使用
-status: confirmed
+status: 待核准
 version: "1.1"
 source: "XK-DOC-0002 文件治理規範"
 ---
 
 # AI 使用
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 ## 1. 引用與溯源強制規範
 

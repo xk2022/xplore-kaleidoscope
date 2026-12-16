@@ -2,7 +2,7 @@
 id: XK-DOC-0075
 kind: document
 title: XK SYSTEM L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖
-status: draft
+status: 待核准
 version: "0.2"
 source: "XK 系統架構部（兼首席軟體架構師）2026-12-13 撰寫；依據 XK-DEC-0012、XK-DOC-0074 定案版，以及 xk2022/xk-app-rmp release/dev@05cbf0b（S4-01）唯讀實地檢視"
 decision:
@@ -19,14 +19,14 @@ related:
   - XK-DOC-0046
   - XK-DOC-0040
   - XK-DOC-0023
-publication_status: candidate
 recorded_at: "2026-12-13T19:40:00+08:00"
-effective_when: "doc/xk-l1-foundation-blueprint-spec PR 經品保與資安部獨立覆核、董事長核准，並以標準雙父節點 --merge 實際合併 main、完成遠端讀回後生效；以真實 merged_at（Asia/Taipei）記錄"
 visibility: internal
 indexable: true
 ---
 
 # XK SYSTEM L1 公司底座模組邊界、倉庫結構與從扶青 RMP 抽出藍圖
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **V2.0 修訂候選**（`XKS-2026-0009`）：依 [XK-DEC-0013](../10_decisions/XK-DEC-0013-shared-modules-v2.md) 記錄本次 B／A／A／B；本 PR 合併、遠端讀回及生效條件確認前，新條文不作工程執行依據。
 

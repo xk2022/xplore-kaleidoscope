@@ -1,11 +1,15 @@
 ---
 kind: template
 title: 專案交付矩陣與 README 同步
-status: effective
+status: 已生效
 version: "0.1"
+approved_on: "2026-12-16"
+approval_evidence: "董事長 2026-12-16 核准 v0.1；[PR #112 CHAIRMAN-APPROVED 92392ee](https://github.com/xk2022/xplore-kaleidoscope/pull/112)；[PR #113](https://github.com/xk2022/xplore-kaleidoscope/pull/113) 正式發布"
 ---
 
 # 專案交付矩陣與 README 同步｜正式母版
+
+> **狀態：已生效**｜核准日：2026-12-16｜證據：董事長 2026-12-16 核准 v0.1；[PR #112 CHAIRMAN-APPROVED 92392ee](https://github.com/xk2022/xplore-kaleidoscope/pull/112)；[PR #113](https://github.com/xk2022/xplore-kaleidoscope/pull/113) 正式發布
 
 本母版 v0.1 經董事長於 2026-12-16 核准，**以本次生效文件 PR 合併並讀回為發布完成**。規格沿用[固定版 `5faee1f`](https://github.com/xk2022/xplore-kaleidoscope/blob/5faee1fbdd194d704999166f797e89234a4328cf/11_templates/project-delivery-matrix.md)，該快照的 `pending` 是歷史狀態；[核准原句轉錄](https://github.com/xk2022/xplore-kaleidoscope/pull/112#issuecomment-7762244202)。首輪適用 Little Me、御品園、隆通及扶青 RMP；不變更現行部門門檻、工程發布或對外交付要求。
 

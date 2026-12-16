@@ -1,5 +1,7 @@
 # XKSYSTEM 公司即時營運狀態快照 (operating-status.md)
 
+> **分工**：本檔只放公司層級營運摘要與交接備忘；各專案狀態以 [專案主狀態表](../03_PROJECTS/PROJECT_MASTER_STATUS.md) 為準。
+
 ## 2026-12-15｜治理正式生效與法律候選歸檔（當前事實）
 
 - **公司AI治理：EFFECTIVE**。PR111核准Head `26bbf42427d5313d3397f12ae3d1772ed59e98a2` 以Merge Commit `2ccc6776e8c8ea98c58b2681bd8676ebf7f63f2c` 合併，Tree `1c2c1f703fe91b0b1e4285b1c19a46d2aa5d49af`、雙親、16檔全文/Blob、來源Head可達性及永久分支均已讀回。實際正式生效時間 **2026-12-15T17:36:09+08:00**，不是僅依main位置或merged_at推定。[正式生效證據](../02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)。

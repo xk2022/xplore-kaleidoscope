@@ -1,6 +1,6 @@
 # 流程優化規範條文草稿：SALES 業務部 Stage 1 強制工作項目（四項必製交付物）
 
-> **狀態：草稿（DRAFT）｜【待董事長核准後執行】**
+> **狀態：已封存**｜僅供溯源，不作現行規範。
 > - 分支：`doc/process-optimization`（B 級 `doc/*` 分支，尚未開 PR、尚未合併 `main`）
 > - 建立日期：2026-12-12（Asia/Taipei）
 > - 適用角色：`SALES` 業務開發部（`SALES_AGENT`）｜覆核：`ARCHITECT_AGENT`＋`策衡 Marcus｜XK SYSTEM 總經理`

@@ -2,7 +2,7 @@
 id: XK-DOC-0020
 kind: document
 title: 命名與編號
-status: confirmed
+status: 待核准
 version: "1.1"
 source: "XK-DOC-0002 文件治理規範"
 related:
@@ -10,6 +10,8 @@ related:
 ---
 
 # 命名與編號
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本規範定義知識庫的目錄層級、檔案命名與唯一識別碼（ID）配發規則。所有新增或搬移操作必須嚴格遵守。
 

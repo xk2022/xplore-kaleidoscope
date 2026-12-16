@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 一人負責產品決策及驗收，工作依實際可投入工時排定。[2026-11-19 決議](../../../doc/decisions/2026-11-19.md)。
 
 ## Company Profile

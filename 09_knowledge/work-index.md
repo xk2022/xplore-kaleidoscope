@@ -2,7 +2,7 @@
 id: XK-DOC-0060
 kind: document
 title: 公司文件工作索引
-status: confirmed
+status: 待核准
 version: "1.3"
 source: "XK-DEC-0007 候選; doc/README.md"
 visibility: internal
@@ -11,11 +11,14 @@ indexable: true
 
 # 公司文件工作索引
 
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+> **主題正文查詢**：各主題的正式文件與狀態見 [公司文件總索引](../00_governance/DOCUMENT_INDEX.md)。
+
 ## AI治理模式與分級授權修訂（2026-12-15，已生效）
 
 [XKS-2026-0011／Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110)起草兩模式與五類行為授權；[DEC0016](../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)保存衝突矩陣、過渡呈核及逐庫基線，操作正文仍[DOC0046 §1.3](../06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)。PCS／CB索引按各自安全條件保存，UNKNOWN不推送。新治理正式生效後才重評PR108固定候選；不先改Master或自動解除既有阻擋。
 
-[原始文件](../doc/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/README.md) · 原文待核事項見[遷移報告](../migration-report.md)
+[原始文件](../doc/99_archive/legacy-doc-index.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/README.md) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 任務導航與維護準則**：
 >

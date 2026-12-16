@@ -2,14 +2,18 @@
 id: XK-DOC-0001
 kind: document
 title: 探索萬象科技公司知識庫
-status: confirmed
+status: 已生效
 version: "2.4"
 source: "XK-DEC-0007 候選; XK-DEC-0006; XK-DEC-0005 未被取代部分"
+approved_on: "2026-12-15"
+approval_evidence: "[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)"
 ---
 
 # 探索萬象科技公司知識庫（XK SYSTEM Knowledge Base）
 
-> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
+> **狀態：已生效**｜核准日：2026-12-15｜證據：[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)
+> **指標**：分支與合併治理以 [development-workflow.md](06_engineering/development-workflow.md) 為準，本檔不另定規則。
+> **主題正文查詢**：各主題的正式文件與狀態見 [公司文件總索引](00_governance/DOCUMENT_INDEX.md)。
 
 > **Explore Possibilities. Create Digital Value.**  
 > **Building Digital Solutions with Web, Java & AI.**

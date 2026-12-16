@@ -1,5 +1,7 @@
 # Xplore Kaleidoscope — 定價策略
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 > Explore Possibilities. Create Digital Value.
 
 ## 1. 定價原則

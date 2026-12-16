@@ -2,7 +2,7 @@
 id: XK-DOC-0009
 kind: document
 title: 營運作業
-status: confirmed
+status: 待核准
 version: "1.0"
 source: "XK-DOC-0001 探索萬象科技公司知識庫"
 visibility: internal
@@ -10,6 +10,8 @@ indexable: true
 ---
 
 # 營運作業
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本目錄定義探索萬象科技（XK SYSTEM）上線系統之日常維運、監控告警、資料備份還原與異常應變標準。**所有涉及 `STG` 或 `PRD` 環境設定、維運腳本編寫及服務維護（`R05`）的任務必須嚴格遵守。**
 

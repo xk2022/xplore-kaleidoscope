@@ -2,7 +2,7 @@
 id: XK-DOC-0067
 kind: document
 title: 雲端主機與部署平台規範候選
-status: pending
+status: 待核准
 version: "0.1"
 source: "INFRA-002 文件專屬例外與 Cloud First 規劃方向"
 related:
@@ -15,6 +15,8 @@ indexable: true
 ---
 
 # INFRA-002｜雲端主機與部署平台規範候選
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本文件記錄負責人核准的 **Cloud First、免費優先規劃方向**及待驗證候選，不是平台商用合規、免費額度或部署許可的證明。既有 [APP 部署規範](app-deployment-standard.md) 與 [APP 決議](../10_decisions/2026-11-25.md) 繼續有效；APP PROD 仍以 VPS + Docker Compose 為既定方向，任何取代或例外須另依治理核准。公司官網及其他產品既有決議不受改變。INFRA-002 V7 方案 C 解除通用 NO_REMOTE；既有 BLOCKED_CI、產品安全、驗收與發布限制維持。平台候選不構成部署或採購授權。
 
@@ -52,4 +54,4 @@ indexable: true
 
 ## Little Me 優先雲端 UAT 候選
 
-規劃先評估商城、管理端、Spring Boot API、獨立 PostgreSQL 與持久圖片儲存，依上述平台與成本門檻確認技術、商用資格及零支出可行性。7 天期限、兩個 UAT 主機名稱及零支出是規劃約束，不是部署授權或驗收結論；付費另核准。啟動前須解除適用阻擋並取得明確執行授權，鎖定受測雙庫 SHA，確認環境隔離、合成資料、存取控制、成本、停止與回滾方案。UAT 須留存版本、日期、測試者、結果及失敗重測證據，未測不得標記通過；不代表正式上線或客戶驗收。商業與交付狀態見 [CM-001](../doc/05_projects/cm-001-little-me-commercial-delivery.md)。
+規劃先評估商城、管理端、Spring Boot API、獨立 PostgreSQL 與持久圖片儲存，依上述平台與成本門檻確認技術、商用資格及零支出可行性。7 天期限、兩個 UAT 主機名稱及零支出是規劃約束，不是部署授權或驗收結論；付費另核准。啟動前須解除適用阻擋並取得明確執行授權，鎖定受測雙庫 SHA，確認環境隔離、合成資料、存取控制、成本、停止與回滾方案。UAT 須留存版本、日期、測試者、結果及失敗重測證據，未測不得標記通過；不代表正式上線或客戶驗收。商業與交付狀態見 [CM-001](../doc/99_archive/05_projects/cm-001-little-me-commercial-delivery.md)。

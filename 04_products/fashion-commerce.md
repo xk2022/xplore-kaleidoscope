@@ -2,9 +2,9 @@
 id: XK-PRJ-0003
 kind: project
 title: 服飾電商核心｜產品規劃
-status: confirmed
+status: 待核准
 version: "1.0"
-source: "doc/05_projects/products/fashion-commerce.md"
+source: "doc/99_archive/05_projects/products/fashion-commerce.md"
 project_source: "https://github.com/xk2022/codex-xk-apparel-store"
 visibility: internal
 indexable: true
@@ -12,7 +12,9 @@ indexable: true
 
 # 服飾電商核心｜產品規劃
 
-[原始文件](../doc/05_projects/products/fashion-commerce.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../migration-report.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/05_projects/products/fashion-commerce.md) · [遷移時版本](https://github.com) · 原文待核事項見[遷移報告](../99_archive/migration-report.md)
 
 > **AI 狀態判讀與展示紅線**：
 >
@@ -21,7 +23,7 @@ indexable: true
 
 ## 系統定位與規劃
 
-涵蓋商品規格、庫存、購物車、訂單、金物流與後台的電商系統規劃，細節請參照[原始產品與架構筆記](../doc/99_archive/202611%5Bdbae396%5D/doc/02_fashion%20commerce%20core/preface.md)（僅供溯源）。
+涵蓋商品規格、庫存、購物車、訂單、金物流與後台的電商系統規劃，細節請參照[原始產品與架構筆記](../doc/99_archive/202611%5Bdbae396%5D/doc/99_archive/02_fashion%20commerce%20core/preface.md)（僅供溯源）。
 
 ## MVP 進度對照
 

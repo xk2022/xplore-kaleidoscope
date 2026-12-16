@@ -2,7 +2,7 @@
 id: XK-DOC-0074
 kind: document
 title: 共用模組拆解與公司化產品規劃（定案版）
-status: confirmed
+status: 已生效
 version: "1.3"
 source: "XK 系統架構部 2026-12-13 草案（Stage 4 專案前後端共用模組拆解）；董事長 2026-12-13 5/5 關鍵取捨拍板（經 XK SYSTEM 總經理轉達）"
 decision:
@@ -21,16 +21,18 @@ related:
   - XK-DOC-0045
   - XK-DOC-0040
   - XK-DOC-0023
-publication_status: candidate
 revision_status: pending
 management_decision_status: "2026-12-14 Q1=A／Q2=A／Q3=A／Q4=A 已確認；非最終Head合併核准"
 recorded_at: "2026-12-13T11:23:27+08:00"
-effective_when: "本次沿用XKS-2026-0009之PR104整合候選取得適用獨立QA/Security、董事長最終精確Head核准、標準雙父節點Merge Commit合併main與遠端SHA/Tree讀回後方生效；不預設PR103/brain32須全部合併；歷史PR90缺證不補認"
 visibility: internal
 indexable: true
+approved_on: "2026-12-13"
+approval_evidence: "董事長 2026-12-13 5/5 拍板；[PR #90 CHAIRMAN-APPROVED 6df458d](https://github.com/xk2022/xplore-kaleidoscope/pull/90#issuecomment-7665203537)"
 ---
 
 # 共用模組拆解與公司化產品規劃（定案版）
+
+> **狀態：已生效**｜核准日：2026-12-13｜證據：董事長 2026-12-13 5/5 拍板；[PR #90 CHAIRMAN-APPROVED 6df458d](https://github.com/xk2022/xplore-kaleidoscope/pull/90#issuecomment-7665203537)
 
 > **本次管理確認與發布界線（2026-12-14）**：董事長Q1＝A核准Foundation → Module → Product；Q2＝A核准長期Core／Identity／Admin／Storefront／Integration／Testing六大Foundation、現階段維持三核心Repo，全面改名另案；Q3＝A核准139項能力唯一由DOC0080管理；Q4＝A核准協調PR #104／#103／brain #32、保留有效成果且不重複建設。上述是戰略內容及候選協調授權，**不是最終Head SHA合併核准，不含工程、改名或發布操作**。本輪只做文件與架構安全覆核、候選整合及遠端保存，不自行合併任何公司main，新增現金支出NT$0。
 >
@@ -43,7 +45,7 @@ indexable: true
 > **DEC-0012 生效證據**：PR #90 已核准並實際合併，但 publication_status 仍 candidate，歷史 QA／Security 與讀回時刻缺證；本次只如實登記（見 DOC0072 Phase0），不追認其Gate，也不將本文件自動改為 effective。
 
 > **文件性質**：首席軟體架構師（Chief Software Architect）規劃書**定案版**，已納入董事長 2026-12-13 的 5/5 拍板（第 5 章）；決策依據與取捨詳見正式 ADR [XK-DEC-0012](../10_decisions/XK-DEC-0012-shared-modules-l1-extraction-and-productization.md)。
-> **撰寫單位**：XK 系統架構部｜**定案日期**：2026-12-13（Asia/Taipei）｜**狀態**：候選（待董事長核准並合併 main 後生效）
+> **撰寫單位**：XK 系統架構部｜**定案日期**：2026-12-13（Asia/Taipei）｜**起草時狀態**：候選（其後經 PR #90 核准合併生效，見檔首狀態列）
 > **邊界**：僅設計與規劃；不含實作程式碼、不代拆開發卡；撰寫者（ARCHITECT）不自審、不自留 PASS，須由品保與資安部獨立覆核。
 > **與現行規範關係**：本文為 [XK-DOC-0066](shared-modules.md)／[XK-DOC-0071](shared-module-development-standard.md) 的**實作路線與邊界補充**；生效後，與本文及 XK-DEC-0012 衝突之條文以後者為準，並以後續 `doc/*` PR 修訂原文（見第 7 章）。
 

@@ -2,9 +2,9 @@
 id: XK-DOC-0007
 kind: document
 title: 品牌資產
-status: confirmed
+status: 待核准
 version: "2.0"
-source: "doc/03_brand/README.md"
+source: "doc/99_archive/03_brand/README.md"
 related:
   - XK-DOC-0034
   - XK-DOC-0035
@@ -14,7 +14,9 @@ related:
 
 # 品牌資產
 
-[原始文件](../doc/03_brand/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/03_brand/README.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/03_brand/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/03_brand/README.md)
 
 本目錄維護探索萬象科技（Xplore Kaleidoscope / XK SYSTEM）之 V2.0 正式品牌識別、色彩系統、字體排版與設計資產路徑。**所有對外文件（簡報、報價單、合約書）與自有官網前端開發必須嚴格遵守。**
 

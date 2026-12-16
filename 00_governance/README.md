@@ -2,12 +2,14 @@
 id: XK-DOC-0002
 kind: document
 title: 文件治理
-status: confirmed
+status: 待核准
 version: "1.1"
 source: "XK-DEC-0005"
 ---
 
 # 文件治理
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 本目錄定義探索萬象科技（XK SYSTEM）知識庫的維護標準、Metadata 結構與 AI 操作邊界。**所有 AI Agent 與維護者在新增或修改文件前，必須遵循以下子文件規範。**
 
@@ -26,7 +28,7 @@ source: "XK-DEC-0005"
 ## 導覽與遷移對照
 
 - **日常工作查找**：請從[公司文件工作索引](../09_knowledge/work-index.md)進入（若為遷移前舊路徑，請參照根目錄索引對應）。
-- **來源與遷移狀態**：歷史資料來源、版本盤點與待確認事項，統一見 [M2 遷移報告](../migration-report.md)。
+- **來源與遷移狀態**：歷史資料來源、版本盤點與待確認事項，統一見 [M2 遷移報告](../99_archive/migration-report.md)。
 
 ## 純文件治理
 

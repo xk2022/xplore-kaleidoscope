@@ -2,20 +2,20 @@
 id: XK-DEC-0014
 kind: decision
 title: 技術資產與產業產品化三階段戰略及 Foundation 命名遷移規劃
-status: pending
+status: 待核准
 version: "1.0"
-publication_status: candidate
 management_decision_status: confirmed
 management_decision_date: "2026-12-14"
 publication_approval_status: awaiting_final_head_approval
 recorded_at: "2026-12-14"
-effective_when: "本候選完成適用獨立覆核、董事長精確 Head 核准、標準雙父節點 Merge Commit 合併 main 與遠端 SHA／Tree 讀回；工程與發布另按原授權判定"
 source: "董事長 2026-12-14 本次交辦；原始備案 d29780231e9a497edd69f0d1bc73e33a69ed84bc；V2 Master PR #103 固定 Head 70b580090ef21a49b9b569c19afd51f67e3cc9a0"
 related: [XK-DEC-0008, XK-DEC-0009, XK-DEC-0011, XK-DEC-0012, XK-DEC-0013, XK-DOC-0078, XK-DOC-0079, XK-DOC-0080, XK-DOC-0074, XK-DOC-0069]
 visibility: internal
 ---
 
 # XK-DEC-0014｜三階段戰略與命名遷移規劃（ADR 候選）
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 ## 背景與問題
 

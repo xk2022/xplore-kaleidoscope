@@ -2,21 +2,23 @@
 id: XK-TPL-OPS-STAGE2-CONTRACT
 kind: document
 title: XK SYSTEM 合約與法律合規體系 V1.0 Master（律師審閱候選）
-status: pending
+status: 待核准
 version: "1.1"
 source: "董事長2026-12-15八項原政策及本輪D01～D16正式商務決策；XKS-2026-0010／Issue107／PR108；前版固定Head888729aa36b24f6748ffab8209793801bdd42975"
 owner: "GM 統籌；OPS 維護候選；實際責任人待指派"
 review_status: "董事長D01～D16商務政策已核准；正式QA／Security待合規獨立覆核；台灣執業律師審閱待完成"
-publication_status: candidate
-effective_when: "正式獨立覆核、法律審閱及個案待填確認完成，涉及商務政策變更另核，董事長就固定版本核准，依 B 級 PR 合併讀回；對外契約仍須另經合法主體有效簽署"
 legal_sources: "本文件『法規來源與適用性矩陣』；簽用前須重查現行法及實際適用性"
 related: [XK-DOC-0021, XK-DOC-0022, XK-DOC-0023, XK-DOC-0031, XK-DOC-0043, XK-DOC-0046, XK-DOC-0068, XK-DOC-0070]
 visibility: internal
 indexable: true
 legacy_id_note: "沿用原公版特殊 ID，不重配號；原 kind: template／status: draft 轉為現行 schema document／pending；LEG 僅責任章節候選"
+topic_authority: true
+authority_for: ["合約報價範本（合約）"]
 ---
 
 # XK SYSTEM｜合約與法律合規體系 V1.0 Master
+
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
 
 > **起草候選，待台灣執業律師審閱；不得對外寄送、簽署或宣稱生效。** 本文件不是律師法律意見。八項原政策與D01～D16商務政策已由董事長明確核准；法律效力、具體個案事實、特殊責任及尚待法律確認項目仍未完成審閱。公司文件發布、商務報價核准及個案契約簽署是不同程序。所有方括號與待選欄必須在受控個案副本填妥並審閱；未填不產生預設答案。
 

@@ -2,12 +2,10 @@
 id: XK-DOC-0068
 kind: document
 title: INFRA-002 工程持久化與證據保存
-status: confirmed
-publication_status: effective
+status: 已生效
 version: "1.4"
 source: "XK-DEC-0007 INFRA-002 V9；XK-DEC-0005 工程持久化簡化補充核准；XK-DEC-0006 INFRA-002 V8 強制 GitHub 持久化與 DEV 持續整合核准"
 decision: [XK-DEC-0006, XK-DEC-0007, XK-DEC-0016]
-effective_when: "本次v1.4補充依XK-DEC-0016精確Head、獨立覆核、正式核准、過渡授權、Merge Commit及遠端讀回後生效；原v1.3/V9效力保留"
 related:
   - XK-DEC-0005
   - XK-DEC-0006
@@ -18,11 +16,14 @@ related:
   - XK-DOC-0044
   - XK-DOC-0046
   - XK-DOC-0047
+approved_on: "2026-12-15"
+approval_evidence: "[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)"
 ---
 
 # INFRA-002｜工程持久化與證據保存
 
-> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
+> **狀態：已生效**｜核准日：2026-12-15｜證據：[PR #111 CHAIRMAN-APPROVED 26bbf42](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)
+> **指標**：分支與合併治理以 [development-workflow.md](development-workflow.md) 為準，本檔不另定規則。
 
 V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 2026-12-08 14:42:39（Asia/Taipei）正式合併生效。既有 GitHub 強制保存、一般 DEV 整合（dev 由工程開發部合併）、安全、品質、合約與發布限制保留；本案不是產品發布許可或歷史證據補認。
 

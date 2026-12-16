@@ -2,15 +2,17 @@
 id: XK-DOC-0029
 kind: document
 title: 經營里程碑
-status: confirmed
+status: 待核准
 version: "1.0"
-source: "doc/01_company/roadmap.md"
+source: "doc/99_archive/01_company/roadmap.md"
 decision: "2026-11-20.md"
 ---
 
 # 經營里程碑
 
-[原始文件](../doc/01_company/roadmap.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/01_company/roadmap.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/01_company/%E7%B6%93%E7%87%9F%E9%87%8C%E7%A8%8B%E7%A2%91.md)
 
 > **AI 狀態判讀紅線**：本表僅定義各階段之「目標與完成條件（Definition of Done）」，**不代表實際交付狀態**。AI 嚴禁僅憑本表宣稱某階段已完成；查詢實際進度或對外說明狀態時，必須回查[專案總覽](../08_projects/README.md)的驗收紀錄。
 

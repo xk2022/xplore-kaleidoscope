@@ -4,6 +4,8 @@
 
 # Xplore Kaleidoscope 正式建置技術決策如下：
 
+> **狀態：已封存**｜僅供溯源，不作現行規範。
+
 - 部署：Vercel + Cloud VPS
 - 前端：Next.js + Tailwind CSS + shadcn/ui
 - Java AI：Spring AI

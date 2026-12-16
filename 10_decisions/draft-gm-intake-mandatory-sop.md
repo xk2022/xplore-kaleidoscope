@@ -1,6 +1,6 @@
 # 流程優化規範條文草稿：GM 新案件接案強制 SOP（立項雙製作項目）
 
-> **狀態：草稿（DRAFT）｜【待董事長核准後執行】**
+> **狀態：已封存**｜僅供溯源，不作現行規範。 正式條文以 [XK-DEC-0010](XK-DEC-0010-gm-intake-mandatory-sop.md) 為準。
 > - 分支：`doc/process-optimization`（B 級 `doc/*` 分支，尚未開 PR、尚未合併 `main`）
 > - 建立日期：2026-12-12（Asia/Taipei）
 > - 適用對象：XK SYSTEM 總經理（策衡 Marcus｜XK SYSTEM 總經理）及後續全案接案流程

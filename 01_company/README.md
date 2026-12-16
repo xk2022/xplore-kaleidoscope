@@ -2,9 +2,9 @@
 id: XK-DOC-0003
 kind: document
 title: 公司資料
-status: confirmed
+status: 待核准
 version: "1.1"
-source: "doc/01_company/README.md"
+source: "doc/99_archive/01_company/README.md"
 related:
   - XK-DOC-0026
   - XK-DOC-0029
@@ -12,7 +12,9 @@ related:
 
 # 公司資料
 
-[原始文件](../doc/01_company/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/01_company/README.md)
+> **狀態：待核准**【待董事長核准後執行】｜尚無董事長核准證據；待董事長確認或補登核准證據。
+
+[原始文件](../doc/99_archive/01_company/README.md) · [遷移時版本](https://github.com/xk2022/xplore-kaleidoscope/blob/2f901ab8875d3b7993836b82d9eb967c2abc078d/doc/99_archive/01_company/README.md)
 
 探索萬象科技（Xplore Kaleidoscope，簡稱 XK / XK SYSTEM）協助企業建置網站、改善內部系統，並評估 AI 在日常工作中的用途。本目錄維護公司之核心定位、對外標準簡介與階段發展規劃。
 
