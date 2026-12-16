@@ -10,7 +10,7 @@
 
 
 * **最後更新時間**：2026-12-11 18:29 (Asia/Taipei)
-* **更新者**：GROK GM
+* **更新者**：策衡 Marcus｜XK SYSTEM 總經理
 * **系統狀態**：🟢 雙庫重構完成，正式進入營運就緒狀態（Ready for Production Tasks）
 
 ---

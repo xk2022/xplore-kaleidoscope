@@ -2,7 +2,7 @@
 id: XK-DOC-0077
 kind: document
 title: 專案歷程記錄規範（方案 A）
-status: draft
+status: confirmed
 version: "1.0"
 source: "董事長 2026-12-13 核定「專案歷程記錄規範」方案 A；XK SYSTEM 總經理派工；XK 維運商務部（OPS_AGENT）撰寫"
 related:
@@ -16,7 +16,7 @@ visibility: internal
 
 # 專案歷程記錄規範（方案 A）
 
-> **狀態**：草稿【待董事長核准後執行】——本檔隨 `doc/project-lifecycle-record-plan-a` PR 送審，經總經理覆核、董事長核准並以標準 `--merge` 合併 `main` 後生效。
+> **狀態：已生效**｜董事長 2026-12-13 核定方案 A，並於 2026-12-13 22:17（台北）核准合併 [PR #102](https://github.com/xk2022/xplore-kaleidoscope/pull/102)（`CHAIRMAN-APPROVED 30eeedc`，合併 commit `66486f1`）。
 > **依據**：董事長 2026-12-13 核定之「專案歷程記錄規範」**方案 A**（共 6 項規則）。
 > **目的**：釐清總部庫 `xk2022/xplore-kaleidoscope` 與各專案 repo 之專案文件存放位置，避免為進行中紀錄反覆修改總部庫，同時維持總部庫單一正式來源（SSOT）之薄指標。
 > **資安紅線（`XK-DOC-0023` 方案 B）**：本規範與依本規範產出之文件，零憑證、零金鑰、零報價底價、零姓名以外個資、零華威／遠雄資料。

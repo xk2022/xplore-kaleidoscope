@@ -201,7 +201,7 @@ xk-<類型>-<主題>
 | **文件庫** | 公司規範、AI 派工與記憶、純文件 | `xplore-kaleidoscope`、`company-brain-docs` | 沿用既有名稱；僅 `main` + `doc/*`、無 CI/CD；寫入分級依 [XK-DOC-0046](development-workflow.md) §1.2；目錄適用見 [XK-DOC-0048](website-project-readme-template.md) §2.1（純文件倉不適用） |
 
 - 以上類別不得用於規避第 2 節網站／應用專案倉命名；新建網站或應用專案仍須先完成第 7 節八步驟。
-- 沿用既有倉的專案（例如 Little Me 新案 `XKS-2026-0002` 沿用既有 `xk-shop-little-me`）不因本節或第 9 節觸發改名。
+- 沿用既有倉的專案不因本節或第 9 節觸發改名。Little Me 新案 `XKS-2026-0002` 原擬沿用 `xk-shop-little-me`，已由董事長 2026-12-11 22:27 拍板改為新建單倉 `xk-app-littleme`；舊倉保留不動作參考。
 
 ## AI 交付前自檢清單（Repo & README Checklist）
 

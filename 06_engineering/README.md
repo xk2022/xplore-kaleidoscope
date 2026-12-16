@@ -26,7 +26,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 >
 > 1. **先讀目標庫環境**：動手寫程式前，**必須先讀取目標儲存庫（Target Repo）根目錄的 `README.md` 與 `AGENTS.md`**，確認啟動指令、技術棧版本、分支保護規則與本地驗證指令。
 > 2. **GitHub 強制持久化**：依 [XK-DOC-0046 v1.12](development-workflow.md) 與 [XK-DOC-0068 v1.3](engineering-persistence.md) 安全檢查後受控 Push 並讀回；日常不強制 Mirror／Bundle／ZIP／Google Drive 雙重備份或永久保存全部歷史 CI Artifact。保存必要結果、失敗與重測、版本及驗收摘要；可選歷史封存不阻擋一般工程。保存與發布分別判定，完整品質、安全、營運備份及回滾門檻不變。
-> 3. **DEV與Release分權**：普通DEV在V8條件通過後自動PR／Merge Commit至dev，不逐案核准；所有release晉升及CI/CD另取對應管理授權，日常DEV不自動進入release/dev。main/dev/sit/uat／工作分支Push、PR、Merge與Draft不執行CI/CD；禁止schedule，CI取消過時執行、CD不取消。
+> 3. **DEV與Release分權**：合併權依 [XK SYSTEM 分支合併權限規範](06_engineering/development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)（董事長 2026-12-16 15:51 裁示，已生效）：dev、sit、uat 由 XK 工程開發部合併；release/dev、release/sit、release/uat、release/prod 及 main 只由總經理合併；所有release晉升及CI/CD另取對應管理授權，日常DEV不自動進入release/dev。main/dev/sit/uat／工作分支Push、PR、Merge與Draft不執行CI/CD；禁止schedule，CI取消過時執行、CD不取消。
 > 4. **依賴凍結原則**：除任務單明確指定外，**嚴禁修改 `package.json` 或 `pom.xml` 新增或升級第三方依賴**，安裝套件一律使用鎖定檔指令（如 `npm ci`）。
 > 5. **單一目的與規模上限**：一個工作分支與 PR 僅處理單一功能或缺陷，**嚴禁順手格式化或重構無關檔案**；若修改範圍需超過 **10 個程式碼檔案**或觸及全站共用核心，必須先暫停並回報請求確認。
 > 6. **三次錯誤熔斷機制**：在本地修復同一個編譯、型別或測試錯誤時，**最多連續嘗試修正 3 次**；若第 3 次仍未通過，必須立即停止修改、還原無效變更並回報錯誤日誌請求人工介入。

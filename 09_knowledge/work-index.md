@@ -2,7 +2,7 @@
 id: XK-DOC-0060
 kind: document
 title: 公司文件工作索引
-status: pending
+status: confirmed
 version: "1.3"
 source: "XK-DEC-0007 候選; doc/README.md"
 visibility: internal
@@ -11,7 +11,7 @@ indexable: true
 
 # 公司文件工作索引
 
-## AI治理模式與分級授權修訂（2026-12-15候選）
+## AI治理模式與分級授權修訂（2026-12-15，已生效）
 
 [XKS-2026-0011／Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110)起草兩模式與五類行為授權；[DEC0016](../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)保存衝突矩陣、過渡呈核及逐庫基線，操作正文仍[DOC0046 §1.3](../06_engineering/development-workflow.md#13-單帳號-pr-覆核格式xk-dec-0009-r3)。PCS／CB索引按各自安全條件保存，UNKNOWN不推送。新治理正式生效後才重評PR108固定候選；不先改Master或自動解除既有阻擋。
 

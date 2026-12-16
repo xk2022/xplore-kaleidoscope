@@ -18,20 +18,25 @@ governing_docs:
 
 > **管理定位**：本藍圖置於 `xk2022/xplore-kaleidoscope` 總部庫 `11_templates/`（由 `doc/process-optimization` 分支管理），與 Stage 2、Stage 3 必做模板及流程圖同層級維護。
 
+> **流程對齊（董事長 2026-12-16 15:51「XK SYSTEM 分支合併權限規範」及 15:55 來源分支裁示）**：合併權依 [XK-DOC-0046 §2.1](../06_engineering/development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)。feat/* 開 PR → GATE 1 → 工程開發部合併 dev；GATE 2 由品保與資安部在 release/dev 上進行，不在 dev PR 上做。sit 從 release/dev 合進來，uat 從 release/sit 合進來。
+
 ```mermaid
 flowchart TD
-    S4_Start(["Stage 3 規格凍結與 GM 覆核通過<br/>（角色：GM ＋ DEVELOPER）"]) --> S4_Dev["1. 逐卡寫碼與 GATE 1 自測<br/>依九卡 SOP 切工作分支（C 級程式倉）<br/>採 Conventional Commits、透過 gpt-relay 直送 Codex<br/>完成 lint／build／test 硬證據並提 PR 進 dev<br/>【角色：DEVELOPER】"]
+    S4_Start(["Stage 3 規格凍結與 GM 覆核通過<br/>（角色：GM ＋ DEVELOPER）"]) --> S4_Dev["1. 逐卡寫碼與 GATE 1 自測<br/>依九卡 SOP 從 dev 切 feat/* 工作分支（C 級程式倉）<br/>採 Conventional Commits，送 Codex 開發<br/>完成 lint／build／test 硬證據並開 PR 進 dev<br/>【角色：DEVELOPER】"]
 
-    S4_Dev --> S4_Gate2["2. GATE 2 獨立雙審查<br/>功能／RWD 驗收 ＋ OWASP／敏感資料掃描<br/>固定首行 PR COMMENT：<br/>Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離<br/>【角色：QA ＋ SECURITY】"]
+    S4_Dev --> S4_Gate1{"GATE 1 自檢<br/>SHA 核對、檔案清單<br/>【角色：DEVELOPER】"}
 
-    S4_Gate2 -- "任一 FAIL（rework < 2）" --> S4_Dev
-    S4_Gate2 -- "rework >= 2 熔斷" --> S4_Block(["BLOCKED 升級裁決<br/>【角色：GM ➔ 董事長】"])
+    S4_Gate1 -- "FAIL" --> S4_Dev
+    S4_Gate1 -- "PASS" --> S4_MergeDev["2. 工程開發部合併 dev<br/>標準雙親 Merge Commit（--merge）<br/>嚴禁 Squash／Rebase／force-push、保留原分支<br/>【角色：DEVELOPER】"]
 
-    S4_Gate2 -- "QA ＋ SECURITY 雙 PASS" --> S4_Chair["3. 呈董事長核准<br/>於 PR 留固定核准字樣：<br/>CHAIRMAN-APPROVED &lt;SHA&gt;<br/>【角色：董事長】"]
+    S4_MergeDev --> S4_RelDev["3. 總經理合併 release/dev<br/>版本晉升、發布資格覆核<br/>【角色：GM】"]
 
-    S4_Chair --> S4_Merge["4. 標準雙親合併（--merge）<br/>依核准執行 two-parent merge commit 合入目標分支<br/>嚴禁 Squash／Rebase、保留原分支<br/>【角色：GM 或 DEVELOPER】"]
+    S4_RelDev --> S4_Gate2{"4. GATE 2 獨立雙審查（審查標的：release/dev）<br/>功能／RWD 驗收 ＋ OWASP／敏感資料掃描<br/>固定首行 PR COMMENT：<br/>Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離<br/>【角色：QA ＋ SECURITY】"}
 
-    S4_Merge --> S4_Mem["5. 20_memory 五點連動更新<br/>① 任務卡 YAML ② 專案進度檔 ③ QA／資安審查報告（自動填入董事長核准時間 ISO 8601）<br/>④ 每日日誌 ⑤ 05_APPROVALS（僅階段驗收／核准點）<br/>【角色：DEVELOPER ＋ GM】"]
+    S4_Gate2 -- "任一 FAIL" --> S4_Dev
+    S4_Gate2 -- "QA ＋ SECURITY 雙 PASS" --> S4_Next["5. 工程開發部將 release/dev 合併進 sit<br/>後續依 XK-DOC-0046 §2.1 流程<br/>【角色：DEVELOPER】"]
+
+    S4_Next --> S4_Mem["6. 20_memory 五點連動更新<br/>① 任務卡 YAML ② 專案進度檔 ③ QA／資安審查報告<br/>④ 每日日誌 ⑤ 05_APPROVALS（僅階段驗收／核准點）<br/>【角色：DEVELOPER ＋ GM】"]
 ```
 
 ### 五點連動：董事長核准時間戳回填規範（2026-12-12 新增）

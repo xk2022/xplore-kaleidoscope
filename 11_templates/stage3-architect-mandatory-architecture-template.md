@@ -18,7 +18,7 @@ governing_docs:
 > **【Stage 3 必須製作（必做產出）】**
 > - 本模板為 `ARCHITECT_AGENT` 於 Stage 3 必須製作之標準規格母版。
 > - **R2 檔案落點規範**：填寫完成之專案實作規格書，必須放置於該專案獨立程式倉的 `docs/` 目錄下（總部庫 `xplore-kaleidoscope` 僅留索引，不雙頭維護；本檔嚴禁寫入報價金額、毛利試算或任何帳密憑證）。
-> - **過關門檻**：完成後須通過 `SECURITY_AGENT` 架構安檢與 `GROK GM` 對齊凍結版 PRD 審查，始得交付 `DEVELOPER_AGENT` 進行九卡拆卡與交底。
+> - **過關門檻**：完成後須通過 `SECURITY_AGENT` 架構安檢與 `策衡 Marcus｜XK SYSTEM 總經理` 對齊凍結版 PRD 審查，始得交付 `DEVELOPER_AGENT` 進行九卡拆卡與交底。
 
 ---
 
@@ -39,7 +39,7 @@ governing_docs:
 | 評估項目 | 定案內容 |
 | :--- | :--- |
 | **專案商業類型** | `[企業官網 / B2B 產品型錄 / 純互動 Web APP / 企業指定系統]` |
-| **選定前端技術棧** | `[Next.js (SSR/SSG) / React + Vite (SPA) / Angular (Standalone)]` |
+| **選定前端技術棧** | `[依「XK SYSTEM 前端技術治理政策 V1.0」：Next.js（公開網站／官網／電商／SEO，優先）/ React + Vite（管理後台及操作型系統，優先）/ Vue 3（核准例外）/ Angular（指定型）]` |
 | **下游 `DEVELOPER` 掛載技能切片** | `[engineering/frontend_nextjs.md / engineering/frontend_angular.md]` |
 | **選型理由與 SEO／效能考量** | `[簡述決策依據]` |
 
@@ -103,7 +103,7 @@ stateDiagram-v2
 ```mermaid
 sequenceDiagram
     actor User as 使用者
-    participant FE as 前端 (Next.js / React / Angular)
+    participant FE as 前端 (Next.js / React + Vite / Vue 3 / Angular)
     participant API as Spring Boot 4.2.x API
     participant DB as PostgreSQL
 
@@ -193,4 +193,4 @@ sequenceDiagram
 - [ ] API 已落實統一回傳格式、`public`／`admin` 路徑隔離、Spring Security + JWT 與公開表單限流＋驗證碼。
 - [ ] 嚴格遵循 `XK-DOC-0023` 方案 B（零憑證、零帳密、零真實客戶個資、零華威／遠雄資料）。
 - [ ] **資安部 `SECURITY_AGENT` 架構安檢狀態**：`[待檢 / PASS / 退回修正]`
-- [ ] **總經理 `GROK GM` 對齊凍結版 PRD 審查狀態**：`[待審 / PASS / 退回修正]`
+- [ ] **總經理 `策衡 Marcus｜XK SYSTEM 總經理` 對齊凍結版 PRD 審查狀態**：`[待審 / PASS / 退回修正]`

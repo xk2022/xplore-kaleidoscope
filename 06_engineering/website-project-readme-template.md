@@ -123,7 +123,7 @@ _(僅列出本專案實際使用的技術，不適用之項目請刪除)_
 
 | 項目                      | 技術或服務                             |
 | ------------------------- | -------------------------------------- |
-| Frontend                  | Next.js / React + Vite / 純靜態 HTML   |
+| Frontend                  | Next.js / React + Vite / 純靜態 HTML（依前端技術治理政策 V1.0；例外 Vue 3／Angular） |
 | Backend                   | Spring Boot / 不適用                   |
 | Database                  | PostgreSQL / 不適用                    |
 | Styling                   | Tailwind CSS / CSS                     |

@@ -4,7 +4,7 @@
 
 [XKS-2026-0011](active/XKS-2026-0011.yaml)／[Issue110](https://github.com/xk2022/xplore-kaleidoscope/issues/110)：總部治理核准範圍已正式生效，PR108候選歸檔完成；[生效/讀回證據](evidence/XKS-2026-0011/publication-2026-12-15.json)固定時間與Merge/Tree。CB/PCS基線UNKNOWN、目標索引未推送，分列後續；本輪不再待T01～T03核准，不冒認所有三庫工作已完成。
 
-- **維護者**：XK SYSTEM 總經理（GROK GM）、營運與專案管理部（PM／文書）
+- **維護者**：XK SYSTEM 總經理（策衡 Marcus｜XK SYSTEM 總經理）、營運與專案管理部（PM／文書）
 - **資安**：依 `XK-DOC-0023` 方案 B，零憑證、零底價、零姓名以外個資、零華威／遠雄資料。
 
 ## 目錄結構與命名慣例

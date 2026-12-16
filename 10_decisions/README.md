@@ -2,8 +2,8 @@
 id: XK-DOC-0012
 kind: document
 title: 決議紀錄
-status: pending
-publication_status: pending
+status: confirmed
+publication_status: effective
 version: "1.10"
 source: "XK-DEC-0009; XK-DEC-0007 候選; doc/98_decisions/README.md; XK-DEC-0015 長期 B 候選（未生效）"
 related:
@@ -21,9 +21,9 @@ related:
 
 # 決議紀錄
 
-## 2026-12-15治理修訂候選索引
+## 2026-12-15治理修訂索引（XK-DEC-0016 已於 2026-12-15 17:36 生效）
 
-[XK-DEC-0016｜AI運作模式、分級歸檔與直接授權](2026-12-15-ai-governance-modes-and-authorization.md)（XKS-2026-0011／Issue110）：董事長已核准兩模式及長期調整方向；具體條文替代、獨立覆核、精確Head／過渡執行及生效驗收待完成。此為候選增量，不回改下列歷史決議效力；未以候選條文驗收自身。完整衝突／替代矩陣與逐庫待辦見該決議，正文唯一DOC0046。
+[XK-DEC-0016｜AI運作模式、分級歸檔與直接授權](2026-12-15-ai-governance-modes-and-authorization.md)（XKS-2026-0011／Issue110）：董事長已核准兩模式及長期調整方向；已依 PR #111 董事長精確核准、標準雙親合併及遠端讀回，於 2026-12-15 17:36（台北）正式生效（見[生效證據](../20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)）。此為候選增量，不回改下列歷史決議效力；未以候選條文驗收自身。完整衝突／替代矩陣與逐庫待辦見該決議，正文唯一DOC0046。
 
 > **長期 B 索引候選｜publication_status: pending。** 既有 [main v1.6](https://github.com/xk2022/xplore-kaleidoscope/blob/d29780231e9a497edd69f0d1bc73e33a69ed84bc/10_decisions/README.md) 的正式效力與歷史紀錄保留。PR #105 長期 B 索引部分僅新增 XK-DEC-0015 索引及來源，不回改其他決議之生效事實；新決議待獨立 B 級程序完成，不以 PR #104 的 C 例外驗收。
 
@@ -47,7 +47,7 @@ related:
 | **`XK-DEC-0003`** | [2026-11-25 APP 工程規範決議](2026-11-25.md)   | APP 架構、技術棧、展示／正式部署（修正並定案 APP PRD 採 VPS Docker）、測試與維運 |
 | **`XK-DEC-0004`** | [2026-11-26 Logo V2.0 母稿決議](2026-11-26.md) | XK Logo V2.0 母稿、色彩（黑／金／藍）、字標及數位尺寸（取代 V1.0）               |
 | **`XK-DEC-0005`** | [2026-12-06 INFRA-002 V7](2026-12-06.md) | 八分支、方案C、純文件與補償控制；衝突授權部分由V8後決議取代 |
-| **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 已依 PR #42 生效；強制GitHub保存、一般DEV持續整合預授權、Release各自核准、有效基線復用 |
+| **`XK-DEC-0006`** | [INFRA-002 V8（2026-12-08記錄）](2026-12-08-infra-002-v8.md) | 已依 PR #42 生效；強制GitHub保存、一般DEV持續整合預授權（合併授權部分其後歷經裁示調整；2026-12-12 裁示已由 2026-12-16 規範取代，現行依 XK-DOC-0046 §2.1：dev、sit、uat 由工程開發部合併，release/* 及 main 只由總經理合併）、Release各自核准、有效基線復用 |
 | **`XK-DEC-0007`** | [INFRA-002 V9](2026-12-08-infra-002-v9.md) | PR #43 已於2026-12-08T06:42:39Z合併並有完整讀回；工具無關L3、停止獨立AQG；歷史候選過程保留 |
 | **`XK-DEC-0008`** | [2026-11-30 共用模組架構決議](2026-11-30-shared-modules.md) | 共用模組沿用 BASE／UPMS／ADM、版本化 Library、產品獨立部署與資料隔離、LeadFlow 首案驗證、SSO 暫緩（SM-001／SM-002；原誤編 `XK-DEC-0005`，2026-12-11 重編） |
 | **`XK-DEC-0009`** | [2026-12-11 GitHub 與分支治理修訂](2026-12-11-git-governance-fixes.md) | 三級寫入矩陣、Stage 3 順序、單帳號覆核格式、骨架 workflows 選配、目錄適用表、九卡 SOP 邊界、三庫關閉 Squash／Rebase、分支與 Commit 命名統一、兩邊並記；追認當日 9 筆 B 級直推；索引並轉正 DEC-2026-1211-01～05；R8 跳過未改；PR #52與brain #17已合併讀回，原覆核限制保留 |

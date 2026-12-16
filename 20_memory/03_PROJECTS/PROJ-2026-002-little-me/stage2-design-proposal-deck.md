@@ -13,7 +13,7 @@ visibility: internal
 # 視覺提案簡報（DESIGN Stage 2）— Little Me
 
 > **狀態：草稿（DRAFT）｜追溯補件｜【草稿待董事長核准後執行】**
-> - **適用角色**：`DESIGN_AGENT`（覆核：GROK GM；**對外寄出前須經董事長核准**；本檔尚未寄出）
+> - **適用角色**：`DESIGN_AGENT`（覆核：策衡 Marcus｜XK SYSTEM 總經理；**對外寄出前須經董事長核准**；本檔尚未寄出）
 > - **依據**：`11_templates/stage2-design-mandatory-proposal-deck-template.md`、XK-DOC-0023（方案 B）、董事長 2026-12-12 視覺基準裁示、兩舊倉 `dev` 原始碼。
 > - **合規**：不揭露未公開客戶資料；零憑證、零個資、零華威／遠雄資料；不含穿搭照或商品原始照片。
 > - **取代關係**：新倉 `docs/ui-ux-design-spec.md`（2026-12-12，炭暖灰＋焦糖陶土、Inter、3:4、圓角）與兩舊倉**明顯偏離**，**依本簡報 §0 之董事長裁示，該規格書不得直接作為 Figma 基準**，須先改回舊倉基準後再審；本 PR 不修改該檔。

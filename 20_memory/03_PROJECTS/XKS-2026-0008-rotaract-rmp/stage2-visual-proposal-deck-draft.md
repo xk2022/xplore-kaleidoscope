@@ -16,7 +16,7 @@ visibility: internal
 # 視覺提案簡報草稿（DESIGN Stage 2）— 扶青管理與活動系統（RMP）
 
 > **狀態：草稿（DRAFT）｜【草稿待董事長核准後執行】｜內部文件，嚴禁對外寄送**
-> - **適用角色**：`DESIGN_AGENT`（覆核：`GROK GM`；**對外使用前須經董事長核准**）
+> - **適用角色**：`DESIGN_AGENT`（覆核：`策衡 Marcus｜XK SYSTEM 總經理`；**對外使用前須經董事長核准**）
 > - **依據規範**：`company-brain-docs/03_SKILLS/design/proposal_deck.md`、`02_ORGANIZATION/prompts/DESIGNER_AGENT.md`、`XK-DOC-0023`（方案 B）、`XK-DOC-0035`（品牌色票）、`XK-DOC-0037`（字體與排版）
 > - **上游基準**：同資料夾 `stage1-intake-6plus3-form.md`（v1.1 定稿）、`stage1-audit-and-prd-draft.md`（v0.2，DRAFT 未凍結；含 §5 ARCHITECT `PASS（附條件）`）、`project-initiation-assessment.md`。
 > - **合規紅線**：未經核准不得對外寄出、不得承諾報價或交期；零憑證、零個資、零真實姓名、零華威／遠雄資料。
@@ -205,7 +205,7 @@ flowchart LR
 - [x] 生圖提示詞已含「no text, no watermark、高解析商業攝影質感」規範，並加註無真實人臉、無國際扶輪標誌。
 - [x] N-5：品牌概念、文案、版面全數原創，未複製或引用任何舊倉／舊簡報素材；範例皆為合成資料。
 - [x] 試點地區／扶青社名稱對外揭露須經該地區（試點組織）同意。
-- [ ] 尚未對外寄出；交由 `GROK GM` 彙整後呈報董事長核准（設計／PRD 開放題見同批 Stage 3 規格第五章）。
+- [ ] 尚未對外寄出；交由 `策衡 Marcus｜XK SYSTEM 總經理` 彙整後呈報董事長核准（設計／PRD 開放題見同批 Stage 3 規格第五章）。
 
 ## 修訂紀錄
 | 版本 | 日期 | 變更 | 作者 |

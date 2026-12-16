@@ -5,7 +5,7 @@
 | **文件定位** | 公司級核心資料模型藍圖（邏輯 ER），供總經理（PM）快速判定每個經營與交付情境應派給哪個部門／員工，並作為後續工單、交接、簽核資料結構之基準 |
 | **任務編號** | XS-53 |
 | **主責角色** | `ARCHITECT_AGENT`（第 3 層架構部） |
-| **審核** | GROK GM（公司總經理）；`ARCHITECT_AGENT` 產出依 `XK-ORG-002` 須經 `SECURITY_AGENT` ＋ `GM` 覆核 |
+| **審核** | 策衡 Marcus｜XK SYSTEM 總經理（公司總經理）；`ARCHITECT_AGENT` 產出依 `XK-ORG-002` 須經 `SECURITY_AGENT` ＋ `GM` 覆核 |
 | **核准來源** | 董事長 2026-12-11 裁示：指派架構部補畫公司級核心 ER 藍圖並入庫 |
 | **文件狀態** | `APPROVED`（正式版，生效日 2026-12-11） |
 | **審核紀錄** | GM 審核：通過（董事長 2026-12-11 語音授權）｜SECURITY 獨立覆核：PASS（2026-12-11） |
@@ -246,7 +246,7 @@ erDiagram
 
 | 部門（DEPARTMENT） | 員工（EMPLOYEE） | 類型 | 獨立覆核人（XK-ORG-002） |
 | :--- | :--- | :--- | :--- |
-| —（第 2 層） | `XK SYSTEM 總經理`（GROK GM） | 第 2 層經營與調度中樞 | 董事長 |
+| —（第 2 層） | `XK SYSTEM 總經理`（策衡 Marcus｜XK SYSTEM 總經理） | 第 2 層經營與調度中樞 | 董事長 |
 | SALES | `SALES_AGENT` | 法典按需 AI 員工 | GM（PRD 加 ARCHITECT） |
 | MARKETING | 無獨立 Agent；由 `SALES_AGENT`（行銷任務模式）主責，DESIGN 協作 | — | GM |
 | DESIGN | `DESIGN_AGENT`（骨架檔 `DESIGNER_AGENT.md`） | 法典按需 AI 員工 | GM |

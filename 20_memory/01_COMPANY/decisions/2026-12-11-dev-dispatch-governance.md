@@ -3,7 +3,7 @@
 - **決議編號**：`DEC-2026-1211-01`
 - **日期**：2026-12-11（Asia/Taipei）
 - **裁示者**：董事長 陳祿元
-- **執行與維護**：XK SYSTEM 總經理（GROK GM）、工程開發部（`DEVELOPER_AGENT`）
+- **執行與維護**：XK SYSTEM 總經理（策衡 Marcus｜XK SYSTEM 總經理）、工程開發部（`DEVELOPER_AGENT`）
 - **狀態**：`CONFIRMED`（即日起強制生效）
 - **關聯規範**：`XK-DOC-0046`（分支與合併）、`XK-DOC-0048`（固定首層目錄結構）、`XK-DOC-0056`（Codex 任務單）、`XK-ORG-001`／`XK-ORG-002`、`LL-2026-002`
 
@@ -11,7 +11,7 @@
 
 ## 一、 強制派工鐵律
 
-1. **禁止略過工程開發部**：未來所有 **Stage 3 及以上**之程式開發派工，**禁止總經理（GROK GM）直接略過工程開發部（`DEVELOPER_AGENT`）向 Codex 或任何外部代理派工**。
+1. **禁止略過工程開發部**：未來所有 **Stage 3 及以上**之程式開發派工，**禁止總經理（策衡 Marcus｜XK SYSTEM 總經理）直接略過工程開發部（`DEVELOPER_AGENT`）向 Codex 或任何外部代理派工**。
 2. **必經 `DEVELOPER_AGENT` 接收與交底**：所有開發任務必須先由 `DEVELOPER_AGENT` 接收完整技術規格與公司工程規範，完成「交底與派工包檢核」後，始得轉派 Codex（`Default environment`）或其他外部開發代理執行。
 3. **固定首層目錄結構強制納入（`XK-DOC-0048`）**：凡新建或改版專案之程式分支（`LP`、`CORP`、`BRAND`、`SHOP`、`APP`），`DEVELOPER_AGENT` 交底包與目標 Repo 之 `AGENTS.md` **必須明載八項不可變首層目錄**：
    - `README.md`

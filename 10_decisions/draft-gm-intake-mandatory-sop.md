@@ -3,7 +3,7 @@
 > **狀態：草稿（DRAFT）｜【待董事長核准後執行】**
 > - 分支：`doc/process-optimization`（B 級 `doc/*` 分支，尚未開 PR、尚未合併 `main`）
 > - 建立日期：2026-12-12（Asia/Taipei）
-> - 適用對象：XK SYSTEM 總經理（GROK GM）及後續全案接案流程
+> - 適用對象：XK SYSTEM 總經理（策衡 Marcus｜XK SYSTEM 總經理）及後續全案接案流程
 
 ---
 

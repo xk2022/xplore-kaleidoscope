@@ -1,6 +1,6 @@
 # XKSYSTEM 跨專案經驗沉澱與缺陷根因復盤庫 (lessons-learned.md)
 
-* **維護者**：GROK GM（於專案結案或觸發 `REWORK` / `FAILED` 熔斷時更新）
+* **維護者**：策衡 Marcus｜XK SYSTEM 總經理（於專案結案或觸發 `REWORK` / `FAILED` 熔斷時更新）
 * **用途**：將實戰踩坑經驗轉化為組織記憶，作為日後起草 PR 優化 `company-brain-docs/03_SKILLS/` 之依據。
 
 ---

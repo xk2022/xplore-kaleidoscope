@@ -2,8 +2,8 @@
 id: XK-DOC-0070
 kind: document
 title: 公司文件存放分工（company-brain-docs 與 xplore-kaleidoscope）
-status: pending
-publication_status: pending
+status: confirmed
+publication_status: effective
 version: "1.1"
 source: "董事長陳祿元 2026-12-11 指示"
 effective_when: "本次v1.1補充依XK-DEC-0016精確版本核准及正式程序生效；原v1.0已生效分工保留"
@@ -18,7 +18,7 @@ visibility: internal
 
 # 公司文件存放分工
 
-> v1.1為[DEC0016](../10_decisions/2026-12-15-ai-governance-modes-and-authorization.md)範圍補充候選，尚未正式生效；以下2026-12-11生效紀錄屬原v1.0。公司規範權威仍在本庫，索引同步不等於制度生效。
+> **生效狀態：已生效**｜生效時間 2026-12-15 17:36（台北）。依據：董事長核准 [PR #111](https://github.com/xk2022/xplore-kaleidoscope/pull/111)（[`CHAIRMAN-APPROVED 26bbf42`](https://github.com/xk2022/xplore-kaleidoscope/pull/111#issuecomment-7730185772)），合併 commit `2ccc677`，[正式生效證據](https://github.com/xk2022/xplore-kaleidoscope/blob/4358857f2dc478a91133df38011662f675c39c15/20_memory/02_TASKS/evidence/XKS-2026-0011/publication-2026-12-15.json)，[Issue #110](https://github.com/xk2022/xplore-kaleidoscope/issues/110) 記錄總部治理 EFFECTIVE。原「候選／pending」字樣為起草時狀態，屬歷史文字。董事長 2026-12-16 裁示：已核定文件一律標示已生效並註明核定日。
 
 > **生效日期**：2026-12-11（Asia/Taipei）｜**核准人**：董事長陳祿元
 > 本文件記錄董事長 2026-12-11 指示：AI 部門團隊的派工與日常文件，以 [xk2022/company-brain-docs](https://github.com/xk2022/company-brain-docs) 為準；所有開發準則與公司規範，以 xk2022/xplore-kaleidoscope（本庫）為準。

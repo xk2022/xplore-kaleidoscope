@@ -1,7 +1,7 @@
 # XKSYSTEM 經營儀表板與專案損益追蹤總表 (ceo-dashboard.md)
 
 * **檔案路徑**：`xplore-kaleidoscope/20_memory/01_COMPANY/ceo-dashboard.md`
-* **維護者**：GROK GM（每次專案階段推進、請款確認或結案時即時更新）
+* **維護者**：策衡 Marcus｜XK SYSTEM 總經理（每次專案階段推進、請款確認或結案時即時更新）
 * **依據規範**：`XK-DOC-0031`（現行有效時薪與 50/40/10 請款基準）、`DEC-08`（毛利率 ≥ 75% 並行觀察）、`XK-DOC-0023` 方案 B（嚴禁寫入報價底價）。
 
 ---

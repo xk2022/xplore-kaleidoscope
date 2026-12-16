@@ -52,7 +52,7 @@ indexable: true
 
 ## 3. 標準發布與驗收流程（Release Gate）
 
-1. **發布證據、CI 與分支觸發**：依 [XK-DOC-0046 v1.9](development-workflow.md)／INFRA-002 V9，L3 為正式發布證據驗收，依適用證據及獨立覆核判定，不以 GitHub Actions 或 AQG Publisher 為通用必要工具。平台實際強制 Required Checks 仍須通過，不得關閉、刪除、繞過或偽造；無法滿足時保留具體阻擋並另提管理決策。main、dev、sit、uat 與一般工作分支的 Push／PR／Merge 不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格；每次晉升、實際執行遠端 CI/CD、套件發布與部署，須有對應環境的獨立管理授權並鎖定候選 SHA／Tree／適用 Digest。一般 DEV 持續整合授權及環境已啟用不代表 release/dev 或其他 release 授權；UAT／PROD 必須分別人工核准。核准範圍內才可自動化執行，main 不部署。本條保留 V8 對 V7 自動晉升推定的修正，原文及歷史授權由 Git 保留；V9 補正僅於公司文件 PR 實際合併 main 並遠端讀回後生效，之前繼續遵守 V8。
+1. **發布證據、CI 與分支觸發**：依 [XK-DOC-0046 v1.9](development-workflow.md)／INFRA-002 V9，L3 為正式發布證據驗收，依適用證據及獨立覆核判定，不以 GitHub Actions 或 AQG Publisher 為通用必要工具。平台實際強制 Required Checks 仍須通過，不得關閉、刪除、繞過或偽造；無法滿足時保留具體阻擋並另提管理決策。main、dev、sit、uat 與一般工作分支的 Push／PR／Merge 不得觸發 CI/CD。僅 release/dev、release/sit、release/uat、release/prod 具 CI/CD 資格；每次晉升、實際執行遠端 CI/CD、套件發布與部署，須有對應環境的獨立管理授權並鎖定候選 SHA／Tree／適用 Digest。一般 DEV 整合（dev 由工程開發部合併，見 XK-DOC-0046 §2.1 合併權限規範）及環境已啟用不代表 release/dev 或其他 release 授權；UAT／PROD 必須分別人工核准。核准範圍內才可自動化執行，main 不部署。本條保留 V8 對 V7 自動晉升推定的修正，原文及歷史授權由 Git 保留；V9 補正僅於公司文件 PR 實際合併 main 並遠端讀回後生效，之前繼續遵守 V8。
 2. **容器與網路隔離**：容器映像鎖定 `commit SHA` 或 `digest`；`PROD` 採用 Docker Compose，由反向代理統一處理 HTTPS 與路由，應用與資料庫置於內部私有網路（**資料庫嚴禁對公網開放**）。
 3. **機密管理**：各環境獨立設定檔與機密，連線字串及 API 金鑰一律透過平台機密管理（Secrets）注入，嚴禁寫入程式碼庫。
 4. **發布前檢查與發布後驗證**：發布前須先確認備份狀態、Flyway Migration 相容性與 Rollback 回復方案；發布後必須依序執行 `/actuator/health`、`/api/v1/status` 及核心業務流程 Smoke Test。

@@ -5,13 +5,16 @@ title: GitHub 與分支治理修訂（R1–R7、R9–R10、延伸確認 1–2）
 status: confirmed
 version: "1.0"
 source: "董事長 2026-12-11 逐題拍板（R1–R5、R6、R7、R9、R10、延伸確認 1–2）；2026-12-11 22:05 追認 company-brain-docs ad6dfa6／0c486cf／ace7d98 共 3 筆；20_memory DEC-2026-1211-06 討論過程"
-publication_status: candidate
+publication_status: effective
 recorded_at: "2026-12-11T21:00:00+08:00"
 effective_when: "doc/XS-62-git-governance-fixes PR 取得董事長 CHAIRMAN-APPROVED <SHA> 並以 --merge 實際合併 main、完成遠端讀回；以真實 merged_at（Asia/Taipei）記錄"
 related: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0008, XK-DOC-0046, XK-DOC-0048, XK-DOC-0049, XK-DOC-0056, XK-DOC-0042, XK-DOC-0071, XK-DOC-0017, XK-DOC-0023]
 ---
 
 # XK-DEC-0009｜GitHub 與分支治理修訂
+
+> **生效狀態：已生效**｜董事長 2026-12-11 拍板 R1–R7、R9–R10；[PR #52](https://github.com/xk2022/xplore-kaleidoscope/pull/52) 已於 2026-12-11 23:05（台北）以標準雙親合併 commit `80a68f6` 合入 main。原 `publication_status: candidate` 為起草時狀態。
+
 
 董事長陳祿元於 2026-12-11 20:30（Asia/Taipei）前後，針對「雙庫 GitHub 與分支規範實務盤點與調整提案」逐題拍板。**R8（補償控制 [XK-DEC-0005](2026-12-06.md) 2027-01-05 到期複核）董事長本輪跳過，本決議及同 PR 不改動 XK-DEC-0005 與 [XK-DOC-0046](../06_engineering/development-workflow.md) §1.1 補償控制條文。** 日常討論過程記於 `20_memory`（[DEC-2026-1211-06](../20_memory/01_COMPANY/decisions/2026-12-11-github-governance-r1-r10.md)），依 R10「兩邊並記」，定案後以本檔經 PR 寫入。**本決議於上列 PR 取得董事長核准並實際合併讀回前，維持現行 v1.11 版文件，不視為已生效。**
 
