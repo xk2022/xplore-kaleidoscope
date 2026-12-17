@@ -1,0 +1,124 @@
+# XKSYSTEM 任務工單 — XKS-2026-0008（扶青 RMP｜工單補建候選｜CANDIDATE）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0008.yaml
+# 狀態聲明：本檔為「既有專案治理紀錄修復」之候選工單，不是新專案立項、不是新配號。
+#   待獨立覆核、董事長審閱，並由總經理依 XK-DOC-0046 §2.1 以標準雙親 Merge Commit 合併後才生效；合併前不得引用為已生效工單。
+# 授權來源：董事長 D1-SUPPLEMENT-02 D1-S02-Q06（2026-12-18）「核准補建既有 XKS-2026-0008 的工單候選及必要索引」。
+# 資安（XK-DOC-0023 方案 B）：零憑證、零金鑰、零 Token、零連線字串、零底價、零客戶合約金額、零銀行資料、零姓名以外個資、零華威／遠雄資料。
+
+task_id: "XKS-2026-0008"
+record_type: "BACKFILL_CANDIDATE"          # 既有編號之工單補建；非新立項
+id_status: "CANDIDATE_PENDING_INDEPENDENT_REVIEW_AND_CHAIRMAN_REVIEW"
+id_note: "XKS-2026-0008 已於 2026-12-13 由董事長核准 RMP 正式立項時配發（見 original_assignment），僅缺工單 YAML 與索引列；本檔沿用既有編號，不建立重複編號、不重用、不改號。"
+project_id: "XKS-2026-0008-rotaract-rmp"  # 既有資料夾識別；未另配 PROJ- 編號
+created_at: "2026-12-18T01:45:00+08:00"    # 據實記補建日，不倒填原配號日
+updated_at: "2026-12-18T01:45:00+08:00"
+synthetic_test_case: false
+
+original_assignment:
+  assigned_on: "2026-12-13"
+  source: "董事長核准「扶青管理與活動系統（RMP）6+3 需求表單定稿並正式立項（方案 A）」，由總經理 2026-12-13 轉達並交辦 Stage 1 建檔"
+  evidence:
+    - path: "20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/project-initiation-assessment.md"
+      note: "§1 記載 0008 配號防撞檢查（origin/main@e29d459）；§6 記載「工單檔 20_memory/02_TASKS/active/XKS-2026-0008.yaml 依本次派工範圍未於本 PR 建立，建議由總經理於本 PR 合併後另行補建」"
+    - pr: "https://github.com/xk2022/xplore-kaleidoscope/pull/85"
+      note: "docs(xks-2026-0008): RMP 正式立項與 Stage 1（MERGED）"
+  gap: "工單 YAML 自配號起從未建立（main、Git 全歷史、全部遠端分支均查無），屬 RECORD_GAP；本檔為補建候選。"
+
+source:
+  channel: "direct"
+  requester: "chairman"
+  intake_note: "D1-SUPPLEMENT-01 D1-Q07 第 6 項指出 0008 工單及索引缺口；D1-SUPPLEMENT-02 D1-S02-Q06 核准補建候選。前置盤點見 PR #130 證據對照表 C6（候選，未合併）。"
+
+nature:
+  type: "XK SYSTEM 內部自研產品（多地區 SaaS）；非外部客戶委製案"
+  external_customer_contract: "無（內部自研）"
+
+task:
+  title: "扶青管理與活動系統（Rotaract Management Platform, RMP）"
+  level: "T3"
+  status: "BUDGET_HOLD"
+  hold_flags:
+    - "BUDGET_HOLD"
+    - "ENGINEERING_HOLD"
+  hold_source: "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md v1.4（2026-12-16）：「預算暫停；暫停前為 Stage 4 開發中，S4-03 已進 release/sit」；D1-SUPPLEMENT-02 §12：「隆通與 RMP 工程預算暫停」"
+  hold_decision_original: "UNVERIFIED（預算暫停裁示原文於總部庫 main 內未見，待董事長補件）"
+  pre_pause_stage: "Stage 4 開發中；S4-03 已進 release/sit"
+  formal_effect: "NOT_EFFECTIVE（候選；待獨立覆核與董事長審閱合併）"
+  resume_authorized: false
+
+delivery_lines:
+  formal_delivery_line:
+    repo: "xk2022/xk-app-rmp"
+    role: "RMP 正式交付線（2026-12-13 初始化之全新私有單倉）"
+    default_branch: "dev"
+    branches_readonly_2026_12_18:
+      main: "27baea631696fe580e7a0333cdb94bde93585fb7"         # 純文件：交付矩陣 v0.1（PR #5，2026-12-16）
+      dev: "6d180d5863cf3e444033531f19e4c8dcb57aeb47"
+      release_dev: "63f0698b001ab23caf1705a86fb0a71f0a760a3c"
+      sit: "ad85d7c181133ab86ddbb5cb662b17bd97358a1a"
+      release_sit: "2b80eb123965d76ce582c09dd5314cfaf33e7cc0" # 與主狀態表 v1.4 一致；S4-03 GATE 2 FULL PASS
+      uat: "648d1a26166dc976e1e57012cc1316116eebd6d7"
+      release_uat: "648d1a26166dc976e1e57012cc1316116eebd6d7"
+      release_prod: "648d1a26166dc976e1e57012cc1316116eebd6d7"
+    last_push_observed: "2026-12-16T15:15:18+08:00（main 文件合併）"
+    open_prs: "無（PR #1～#5 皆已合併）"
+  historical_product_line:
+    repo: "xk2022/xk-app-rotaract"
+    role: "歷史產品線（扶青萬花筒 v2.0）；僅作業務規格與資料模型歷史參考，不沿用程式、不遷移資料、不作交付線"
+    default_branch: "main"
+    branches_readonly_2026_12_18:
+      main: "54b079aee0cefa3c64c5ac5e04e743d66dbefa6f"
+      dev: "60acfccb9b7a890d8bca79be7425d27b98f440f0"
+      release_sit: "9c2c40dadbedee9bd3a23f16e6d1639e65d73632"
+    relationship: "與 xk-app-rmp 無共同 Git 歷史（各自獨立 root commit）；關聯僅為規格參考，見 stage1-source-audit-summary.md"
+    other_historical_refs:
+      - "xk2022/codex-xk-rotaract（歷史參考）"
+      - "xk2022/xkRotaract（pre 2024 歷史參考）"
+
+assignment:
+  owner_role: "GM"
+  coordinator: "XK SYSTEM 總經理"
+  engineering: "XK 工程開發部（暫停中）"
+  design: "XK 設計部（Figma；暫停中）"
+  author: "Grok Bot 工程文件執行員（D1-S02-Q06 起草者；不得兼任本候選之獨立 Reviewer）"
+  independent_review: "NOT_RUN"
+
+tracking:
+  issue: "https://github.com/xk2022/xplore-kaleidoscope/issues/98"
+  issue_observed: "OPEN；標籤「進行中」「專案主追蹤」；最後更新 2026-12-13 22:05（Asia/Taipei）；內文仍為「Stage 4 開發中」「是否待董事長拍板：否」。Issue 更新屬 D1-S02-Q05，由該項另行處理，本 PR 不修改 Issue。"
+  project_master_status: "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md（v1.4；PR #130 候選加註 D1 狀態矛盾修正，未合併）"
+  project_folder: "20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/"
+  related_prs:
+    - "https://github.com/xk2022/xplore-kaleidoscope/pull/130（C6：0008 工單及索引缺口證據；OPEN 候選）"
+    - "https://github.com/xk2022/xplore-kaleidoscope/pull/129（XKS-2026-0013 配號候選；OPEN 候選）"
+
+index_status:
+  tasks_readme: "20_memory/02_TASKS/README.md 未列 0008。該檔不在 B-04 凍結範圍，但 PR #129 已修改同一檔，為避免並行 PR 撞行，本 PR 不修改；索引補列候選見 evidence 檔。"
+  document_index: "00_governance/DOCUMENT_INDEX.md 受 XK-DOC-0084 B-04 凍結（2026-12-17～2026-12-31）；本 PR 不修改。"
+  project_master_status: "PR #130 已提出候選註記；本 PR 不修改，避免重複或衝突。"
+
+budget_and_cost:
+  authorized_new_cash_twd: 0
+  budget_status: "BUDGET_HOLD"
+
+restrictions:
+  - "BUDGET_HOLD：預算暫停，恢復與否待董事長決定"
+  - "ENGINEERING_HOLD：暫停期間不推進 RMP 工程、不修改產品程式、不合併、不部署"
+  - "本檔為治理紀錄補建候選，不構成工程或預算恢復授權"
+  - "不得宣告 RMP 已恢復開發"
+  - "不得以 xk-app-rotaract 歷史產品線取代 xk-app-rmp 正式交付線"
+  - "不對任何外部對象承諾時程或交付"
+
+pending_items:
+  - "RMP 預算暫停裁示原文與範圍（董事長補件）"
+  - "工單索引補列（待 PR #129 處理後由總經理統一補齊，或凍結期後依治理處理）"
+  - "Issue #98 狀態更新（D1-S02-Q05）"
+  - "獨立覆核（NOT_RUN）與董事長審閱"
+
+working_memory_summary:
+  current_state_desc: "RMP 既有編號 XKS-2026-0008 缺工單 YAML；本檔為 D1-S02-Q06 補建候選，維持 BUDGET_HOLD／ENGINEERING_HOLD。"
+  next_step: "非起草者之獨立覆核 → 董事長審閱 → 總經理依治理合併（本輪不授權自行合併）"
+  related_files:
+    - "20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/project-initiation-assessment.md"
+    - "20_memory/03_PROJECTS/XKS-2026-0008-rotaract-rmp/stage1-source-audit-summary.md"
+    - "20_memory/02_TASKS/evidence/XKS-2026-0008/backfill-candidate-2026-12-18.md"
