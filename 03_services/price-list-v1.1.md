@@ -1,5 +1,5 @@
 ---
-id: XK-DOC-0085
+id: XK-DOC-0085  # 索引待凍結期後登錄（2027-01-01 後補）
 kind: document
 title: XK SYSTEM 價目表 V1.1
 status: 待核准
