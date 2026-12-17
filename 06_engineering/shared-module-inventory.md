@@ -430,6 +430,7 @@ SM004另記錄46個packaged smoke斷言、89個OpenAPI靜態檢查、5個unique 
 
 1. **BLOCKED_SECURITY保持**：既有官方JDBC42.7.15實體內含SCRAM client/common3.2，GHSA-p9jg-fcr6-3mhf／CVE-2026-53712，HIGH、兩元件同一漏洞。2026-12-14 fresh GET再次確認[官方latest](https://github.com/pgjdbc/pgjdbc/releases/latest)仍REL42.7.15；[tag source:138](https://github.com/pgjdbc/pgjdbc/blob/REL42.7.15/pgjdbc/build.gradle.kts#L138)仍shaded3.2；[advisory](https://github.com/advisories/GHSA-p9jg-fcr6-3mhf)仍HIGH、未withdrawn、<=3.2、fixed3.3。這是當前metadata/source查證，非新binary/SCA結果，也非可達性豁免。
 2. 正常TLS、既有42.7.14→15更新、BASE／UPMS重構、PoC使用3.4，均不自動解除官方候選HIGH。其他專案SCA風險接受單不自動適用本庫。原失敗／無效修補／scanner metadata失敗必須保留。
+   - **後續裁示（候選，待董事長核准）**：第 1～2 項所述 pgJDBC 42.7.15 內嵌 SCRAM 3.2（CVE-2026-53712）HIGH，即 SEC-01，依董事長 2026-12-17 09:09（Asia/Taipei）裁示改為全公司風險接受，全部專案（含本盤點所列共用模組庫）略過此項阻擋，正文見 [QUALITY_GATES.md §8 RA-2026-001](QUALITY_GATES.md#8-sec-01-全公司風險接受條文ra-2026-001)。SCA 結果標記為「已風險接受」，不得改成 PASS；歷史失敗與阻擋紀錄保留。第 3～5 項法律、分發及其他阻擋不受影響。本條生效前 SEC-01 維持阻擋。
 3. LICENSE只允許已授權XK內研；`LICENSE_REVIEW_PENDING`、external redistribution `NOT_GRANTED`。SM004精確metadata normalization／derived SBOM通過不等於法律分發核准。第三方wrapper、PoC patch原LICENSE/NOTICE不可刪改。
 4. 正式MFA、NAT／正式proxy、正式環境、備份還原、管理驗收尚待；StepUp是密碼再驗證不是MFA。Dictionary Provider與完整GUI auth UX仍CONTRACT_PENDING／未完成；不得虛構API。
 5. 不授權集中SSO、獨立身分服務、微服務部署、registry、remote package/tag/release、產品改碼。
