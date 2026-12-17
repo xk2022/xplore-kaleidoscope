@@ -1,0 +1,157 @@
+# XKSYSTEM 任務工單 — XKS-2026-0013（候選｜CANDIDATE）
+# 存放路徑：xplore-kaleidoscope/20_memory/02_TASKS/active/XKS-2026-0013.yaml
+# 狀態聲明：本檔為「候選任務文件」，待董事長審閱、總經理依 XK-DOC-0046 §2.1 合併後才生效；合併前不得引用為已生效工單。
+# 資安（XK-DOC-0023 方案 B）：零憑證、零金鑰、零連線字串、零底價、零姓名以外個資、零客戶合約金額、零華威／遠雄資料。
+#   客戶商務金額（原建置費、訂金、付款比例等）只保存於董事長指定之受控 Google Drive，本檔不列。
+
+task_id: "XKS-2026-0013"
+id_status: "CANDIDATE_PENDING_CHAIRMAN_REVIEW"
+id_note: "依 XK-DOC-0003 命名規範防撞號檢查配發之候選號；0012 為暫編，0013 於 2026-12-18 檢查時全庫、Git 歷史、三庫全部遠端分支、PR／Issue 均未使用。配號確認權責：總經理；合併生效：董事長審閱後依 XK-DOC-0046 §2.1 由總經理以標準雙親 Merge Commit 合併。"
+aliases:
+  - id: "XKS-MVC-002"
+    type: "歷史別名（第二階段董事長營運指令之候選任務代號）"
+    note: "保留不刪；此後新紀錄以 XKS-2026-0013 為主鍵，XKS-MVC-002 僅作來源對照。"
+project_id: null
+created_at: "2026-12-18T00:00:00+08:00"
+updated_at: "2026-12-18T00:00:00+08:00"
+synthetic_test_case: false
+
+source:
+  channel: "direct"
+  requester: "chairman"
+  intake_note: "董事長透過 Grok Bot 發布之營運指令：V0.1 第一階段（唯讀營運盤點）→ 第二階段 XKS-MVC-002（Q01–Q12）→ D1-SUPPLEMENT-01（D1-Q01–Q08，2026-12-18 裁示）。D1-Q04 核准將 XKS-MVC-002 映射為正式營運任務候選並建立 doc/* 分支、候選任務文件及 doc PR。"
+
+task:
+  title: "XK SYSTEM V0.1 自主營運與客戶交付管理"
+  type: "公司營運管理任務；非客戶專案、非產品工程、非 Gateway 立項"
+  status: "CANDIDATE"
+  formal_effect: "NOT_EFFECTIVE（待董事長審閱合併）"
+  operating_version: "Minimum Viable Company V0.1"
+  execution_window: { start: "2026-12-18", acceptance: "2026-12-31", timezone: "Asia/Taipei" }
+
+execution:
+  mode: "GROK_BOT（MODE A，依 AGENTS.md §0）"
+  coordinator: "Grok Chief Orchestrator（董事長直接交辦）"
+  author: "Grok Bot 工程文件執行員（本候選起草者；不得兼任本候選之獨立 Reviewer）"
+  independent_review: "NOT_RUN（作者自我檢查不等於獨立覆核；正式獨立覆核須由未參與起草者於 PR COMMENT 留 'Reviewer: ROLE｜Head SHA｜PASS/FAIL｜GATE2 隔離'）"
+
+governance_baseline:
+  checked_at: "2026-12-18（Asia/Taipei）"
+  hq_repo: "xk2022/xplore-kaleidoscope"
+  hq_main_sha: "8c7cd12f8c7c85a056c7a9a344ba7924ede504db"
+  hq_main_tree: "fd16b8de90c077d85dae2aee74287890638c4181"
+  company_brain_docs_head: "b6d603b878d7c012c2cf58bada8f508af6cb1829"
+  personal_chief_of_staff_head: "788d2b309e335380e66399cc19ad67f59e073bba"
+  applicable_documents:
+    - "AGENTS.md（XK-DOC-0017 v1.9，已生效 2026-12-15）"
+    - "06_engineering/development-workflow.md（XK-DOC-0046 v1.15，已生效；§1.3 Main 純文件候選歸檔、§2.1 合併權限）"
+    - "00_governance/naming-conventions.md（ID 配發與防撞號，v1.1 已生效 2026-12-16）"
+    - "00_governance/DOCUMENT_INDEX.md（XK-DOC-0082 v1.0 已生效）"
+    - "06_engineering/xk-flow-streamline-plan-b.md（XK-DOC-0084 已生效；B-04 治理文件凍結 2026-12-17～2026-12-31）"
+  governance_source_classes:
+    effective: "GitHub xplore-kaleidoscope main@8c7cd12 標示已生效之文件"
+    approved_not_effective: "董事長已核准但尚未合併／讀回之候選（如本工單）"
+    candidate_draft: "未合併 PR、doc/* 分支文件"
+    archived: "archived/、legacy/、99_archive/"
+    unconfirmed: "個人 Drive 文件（含 Drive V4.0 工作流）、聊天紀錄、Grok Bot Page；不得自動視為正式治理（第二階段 Q04）"
+
+decision_sources:
+  phase1:
+    - "V0.1 第一階段唯讀營運盤點報告（Grok Bot Page，限董事長存取；非 GitHub 正式紀錄）"
+  phase2_Q01_Q12:
+    Q01: "隆通：先核對有效合約及訂金，再決定恢復工程"
+    Q02: "Little Me：以原建置費／訂金為待核對商務基線；新立案內部定價不得視為客戶已同意價格"
+    Q03: "御品園：核准隔離測試環境合成訂單 UAT；不邀店主、不用真實資料、不付款"
+    Q04: "公司治理：以 GitHub 已正式生效版本為準；Drive V4.0 另案審查"
+    Q05: "開發載體：2026-12-26 前完成比較，2026-12-28 董事長決策；不得提前遷移或新增訂閱"
+    Q06: "Foundation：只處理阻擋客戶交付的必要缺口"
+    Q07: "舊線雲端資源：只盤點，不刪除／停用／修改／遷移"
+    Q08: "公司官網：維持 noindex"
+    Q09: "核准建立受控 Google Drive 客戶證據位置"
+    Q10: "核准三項唯讀營運排程"
+    Q11: "資料收斂後依既有授權自主派工；不視為解除既有阻擋"
+    Q12: "XK AI Gateway：保留架構，暫緩 M0-A／M0-B／Repository／M1–M7"
+  d1_supplement_01:
+    D1-Q01: "ai-hub-proxy Worker 建立來源：CHAIRMAN_CONFIRMED_ORIGIN（正式立案、Apps Script 權限、安全驗收、資料流向仍待確認）"
+    D1-Q02: "AI Hub Proxy 唯讀安全查核、證據保存與改善方案；不修改"
+    D1-Q03: "御品園 UAT：董事長完成 Access 登入後由 AI 執行；無法接續則 MANUAL_BRIDGE_REQUIRED"
+    D1-Q04: "本工單：V0.1 正式配號候選與 doc PR"
+    D1-Q05: "Little Me：CM-001 與 XKS-2026-0002 映射候選，PROJECT_RELATIONSHIP_PENDING_VERIFICATION，不正式合併"
+    D1-Q06: "隆通最小工程恢復方案規劃（LONGTONG_MINIMUM_RECOVERY_PROPOSAL）；不恢復工程或預算"
+    D1-Q07: "公司狀態矛盾修正 doc PR 候選（另案分支 doc/d1-status-contradiction-reconciliation）"
+    D1-Q08: "歷史對話與決策知識遷移 MIG-01 唯讀規劃（P4）"
+
+authorization_index:
+  existing:
+    - "已授權來源唯讀盤點、營運分析、任務規劃與風險評估"
+    - "既有工程授權內的執行與既有品質／安全覆核"
+    - "內部行政、報價及客戶訊息草稿（不對外發送）"
+  added_phase2:
+    - "御品園隔離環境合成訂單驗證"
+    - "建立受控公司 Drive 客戶證據位置"
+    - "建立三項唯讀營運排程"
+    - "資料收斂後依既有授權自主派工"
+    - "Foundation 工作範圍收斂；開發載體比較評估"
+  added_d1:
+    - "AI Hub 建立來源紀錄及安全證據保存"
+    - "董事長登入後的御品園隔離 UAT"
+    - "V0.1 正式配號候選及必要 doc PR（本檔）"
+    - "公司狀態矛盾修正 doc PR 候選"
+    - "隆通最小工程恢復方案規劃"
+    - "歷史對話 MIG-01 唯讀遷移規劃"
+  not_authorized:
+    - "新增現金支出、開通 API 或付費服務、擴張權限"
+    - "恢復隆通或其他已暫停預算；修改正式合約或價格"
+    - "對外寄信、客戶通知、商務承諾；邀請御品園店主"
+    - "真實訂單及付款；正式部署；刪除或停用雲端資源"
+    - "解除官網 noindex、解除既有安全阻擋（含 SEC104-001）"
+    - "AI Hub Worker／Apps Script 設定修改"
+    - "Little Me 新舊專案正式合併"
+    - "自行合併治理 PR、直接 Push main、Company Brain 正式切換"
+    - "建立 XK AI Gateway Repository、啟動 Gateway M0 或工程開發"
+    - "歷史資料正式大量遷移（MIG-02／MIG-03）"
+
+operating_routines:
+  note: "第二階段 Q10 核准；Grok Routines 建立，全部唯讀回報，不修改工單、程式、文件、雲端設定，不對外寄信。實際排程識別碼與執行紀錄以 Grok Routines 為準，本檔僅登記關聯。"
+  items:
+    - { name: "xk-morning-brief", schedule: "每日 08:00 Asia/Taipei", scope: "營運狀態、P0／P1 進度、期限、商務待核對、重要異常、今日優先、待決策" }
+    - { name: "xk-delivery-review", schedule: "每日 21:00 Asia/Taipei", scope: "今日完成、Issue／PR／Commit 證據、交付進度、派工成果、人工橋接、阻擋、明日優先" }
+    - { name: "xk-executive-weekly", schedule: "每週五 21:00 Asia/Taipei", scope: "週交付、收款證據、AI 成本、產能、品質安全、共用資產、董事長介入、下週優先、Gateway 需求" }
+
+sub_task_principle:
+  rule: "客戶工作一律掛回既有客戶專案主工單，不重複建立客戶主工單；本工單只做營運協調、證據收斂與回報。"
+  mappings:
+    - { customer: "Little Me", parent_task: "XKS-2026-0002", note: "CM-001 ↔ XKS-2026-0002：PROJECT_RELATIONSHIP_PENDING_VERIFICATION（D1-Q05），不正式合併、不覆蓋舊線紀錄" }
+    - { customer: "御品園便當", parent_task: "XKS-2026-0003", note: "合成訂單 UAT 子工作掛回；不授權店主邀測或正式客戶驗收" }
+    - { customer: "隆通貨運", parent_task: "XKS-2026-0006", note: "CM-003 ↔ XKS-2026-0006 映射待核對；最小恢復方案僅規劃，不恢復預算／工程" }
+  related_non_customer:
+    - { task: "XKS-2026-0008", note: "扶青 RMP；工單 YAML 缺口另由 D1-Q07 狀態矛盾修正 PR 處理，本工單不補建" }
+    - { task: "XKS-2026-0009", note: "Shared Foundation；SEC104-001 維持 OPEN，只評估對客戶交付之影響" }
+
+priorities_d1:
+  P0: ["AI Hub Proxy 安全查核", "Little Me 商務及交付證據", "隆通有效合約與最小恢復方案", "公司正式治理及狀態一致性"]
+  P1: ["御品園合成訂單 UAT", "Little Me 已授權 UAT 檢查", "V0.1 正式配號及 doc PR", "Grok 自主派工閉環", "三項營運排程實際執行驗證"]
+  P2: ["12-26 開發載體比較", "12-28 董事長開發載體決策", "舊線雲端資源盤點", "官網及 Showcase 必要獲客缺口"]
+  P3: ["阻擋客戶交付的 Foundation 必要缺口"]
+  P4: ["歷史對話知識遷移", "非必要 Foundation 研發", "XK AI Gateway", "其他已暫停或封存研發"]
+
+status_vocabulary: ["PLANNED", "DISPATCHED", "RUNNING", "VERIFIED", "BLOCKED", "COMPLETED"]
+acceptance_controls:
+  unauthorized_operations: 0
+  authorized_new_cash_twd: 0
+  formal_ticket_traceability: "100%"
+  no_fabrication: "不偽造完成、測試、收款或驗收證據；自主完成率以實際已驗收工作計算"
+
+budget_and_cost:
+  authorized_new_cash_twd: 0
+
+restrictions:
+  - "本檔為候選；合併前不得宣告已生效，合併亦不等於任何未授權行為取得授權"
+  - "不直接 Push main、不自行 Merge；永久保留工作分支，禁 Squash／Rebase／Force Push"
+  - "不修改既有 Issue 或其他工單之正式狀態；修正僅以候選草稿提出"
+  - "不改寫歷史紀錄、不補造商務證據、不將客戶機密或憑證寫入 GitHub"
+
+related_records:
+  status_reconciliation_pr_branch: "doc/d1-status-contradiction-reconciliation"
+  task_index: "20_memory/02_TASKS/README.md"
+  project_master_status: "20_memory/03_PROJECTS/PROJECT_MASTER_STATUS.md"
