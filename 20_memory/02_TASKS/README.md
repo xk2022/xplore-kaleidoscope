@@ -55,3 +55,11 @@
 本補充沿用工單索引；檔案原無metadata／版本，記為legacy，不新配公司文件ID。0010已依實際main、候選工單及Issue／分支防撞登記，非推估客戶專案號。
 
 本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。
+
+## V0.1 營運任務候選（2026-12-18｜CANDIDATE，待董事長審閱合併）
+
+| 工單 | 範圍 | 狀態／來源 |
+| --- | --- | --- |
+| [XKS-2026-0013](active/XKS-2026-0013.yaml)（歷史別名 `XKS-MVC-002`） | XK SYSTEM V0.1 自主營運與客戶交付管理；非客戶案、非 Gateway 立項 | **CANDIDATE／未生效**；董事長 D1-SUPPLEMENT-01 D1-Q04 核准建立候選與 doc PR。客戶子工作掛回 `XKS-2026-0002`（Little Me）、`XKS-2026-0003`（御品園）、`XKS-2026-0006`（隆通），不重複建立客戶主工單 |
+
+本列為候選索引；0013 於 2026-12-18 依命名規範防撞號檢查（`main@8c7cd12`、Git 全歷史、本庫／CB／PCS 全部遠端分支、PR／Issue）未被使用。未合併前不得引用為已生效工單；合併後亦不追認任何未授權行為。
