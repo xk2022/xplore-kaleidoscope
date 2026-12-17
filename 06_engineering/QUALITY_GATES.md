@@ -57,7 +57,7 @@ authority_for:
 
 1. **頁尾**：XK SYSTEM 交付的每一套系統（含後台與既有專案補齊），頁尾都須顯示「`Website design by XK SYSTEM`」並連至 `https://www.xplorekaleidoscope.com/`（董事長 2026-12-13 定案、2026-12-16 確認連結）。細則見 [XK-DOC-0047 §2](testing-and-release.md#2-正式客戶網站頁尾與署名規範)。
 2. **技術公版**：後端 Spring Boot 4.2.x（Java 21）、PostgreSQL 17.x、DB TLS（`sslmode=verify-full`、`channelBinding=require`、憑證限 RSA／ECDSA，禁用 Ed25519）。正文見 [XK-DOC-0045](architecture.md)。
-3. **資安**：零憑證、零金鑰、零連線字串入庫，客戶個資依 [XK-DOC-0023](../00_governance/security-policy.md) 處理。
+3. **資安**：零憑證、零金鑰、零連線字串入庫，客戶個資依 [XK-DOC-0023](../00_governance/security-policy.md) 處理。SEC-01（pgJDBC 42.7.15 內嵌 SCRAM 3.2，CVE-2026-53712）依本檔 [§8 RA-2026-001](#8-sec-01-全公司風險接受條文ra-2026-001) 全公司風險接受處理（候選，待董事長核准），SCA 結果標記為「已風險接受」，不得改成 PASS。
 4. **合併規範**：標準 Merge Commit、無 force-push、Head SHA 與檔案清單一致。
 
 ## 5. 獨立審查隔離規則
