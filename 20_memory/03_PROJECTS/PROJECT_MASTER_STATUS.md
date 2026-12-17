@@ -42,6 +42,8 @@ related:
 | 扶青 RMP（`XKS-2026-0008`）／[#98](https://github.com/xk2022/xplore-kaleidoscope/issues/98) | **預算暫停**；暫停前為 Stage 4 開發中，`S4-03` 已進 `release/sit` | XK 工程開發部；XK 設計部（Figma）；總經理統籌 | `xk-app-rmp` `release/sit@2b80eb1` | 待董事長決定是否恢復預算後再推進 | 是：恢復與否待董事長決定 | 2026-12-16 |
 | L1 公司共用底座／Shared Foundation V2（`XKS-2026-0009`）／[#99](https://github.com/xk2022/xplore-kaleidoscope/issues/99) | BC：B治理PR105候選；C已執行獨立雙覆核，戰略待發布 | 獨立QA／Security對原7beb Head均FAIL；作者補source與移除受限欄位，待新Head重測 | [PR104](https://github.com/xk2022/xplore-kaleidoscope/pull/104)保留正式Finding／新Head與動態重測；B105待覆核，不自解鎖 | 完成原角色重測、Owner資料事件評估／必要處置授權、平台證據及最終SHA核准；不啟工程 | 卡關：歷史資料殘留SEC104-001 OPEN、平台缺證及原工程hold；32非必要引用UNKNOWN | 2026-12-14（UTC；固定Hash與最新正式結果見Issue99／PR104） |
 
+> **D1 候選註記（2026-12-18，CANDIDATE／未生效）**：上表 Little Me、御品園、隆通、扶青 RMP 四列經唯讀查核存在 `EVIDENCE_CONFLICT`，原列保留不改；候選修正見下方〈D1 狀態矛盾修正候選〉及[證據對照表](../02_TASKS/evidence/XKS-2026-0013/d1-status-contradiction-reconciliation-2026-12-18.md)。
+
 ## 二、規劃中／暫停中專案與自有資產（依總部庫 `main@8659e4c` 實存紀錄）
 
 | 專案代號與名稱 | 目前階段 | 主責部門／助理 | 現行分支／版本 | 下一步 | 是否待董事長拍板／核准 | 最後更新時間（UTC+8） |
@@ -110,3 +112,16 @@ related:
 | v1.3 候選 | 2026-12-15（UTC+8） | 本次文件起草代理 | D01～D16商務政策整合與律師交接，正式覆核／法律審閱未完成 |
 
 本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。
+
+## D1 狀態矛盾修正候選（2026-12-18｜CANDIDATE，待董事長審閱合併）
+
+> 來源：董事長 `D1-SUPPLEMENT-01` D1-Q07；營運任務候選 `XKS-2026-0013`（歷史別名 `XKS-MVC-002`）。本節為**候選並列**，不取代、不刪改 v1.4 原列；合併前不生效。證據與每項之原始紀錄、衝突原因、未確認事項見[證據對照表](../02_TASKS/evidence/XKS-2026-0013/d1-status-contradiction-reconciliation-2026-12-18.md)。修正原則：已部署≠已交付；API 健康≠UAT 通過；管理回報≠收款憑證；候選≠生效；查無證據≠未發生。
+
+| 專案 | v1.4 原記載（保留） | D1 候選修正 | 證據（2026-12-18 唯讀） | 待董事長 |
+| :--- | :--- | :--- | :--- | :--- |
+| Little Me（`XKS-2026-0002`）／#95 | 已部署 UAT；客戶驗收中；報價已定案 | UAT 已部署（`release/uat@87282a1`）；客戶文件交付 `UNVERIFIED`；客戶驗收**未確認**；驗收起算日未確認，**不得宣告逾期**。內部定價已定案≠客戶同意價格；CM-001 ↔ XKS-2026-0002 `PROJECT_RELATIONSHIP_PENDING_VERIFICATION`（不合併） | `release/uat`=`87282a1daec7…`；`main` README 交付矩陣第 5／6 階段全 `?`；Git 內無送達證據；Issue #95 仍停 12-13 快照 | 是：受控 Drive 合約／收款／送達證據 |
+| 御品園便當（`XKS-2026-0003`）／#96 | 已部署 UAT；客戶驗收中 | 後端 UAT 已部署（`release/uat@1e4b924`）；前後台與 API 配對未核對；隔離合成訂單 UAT `PLANNED`（待董事長 Access 登入）；店主邀測與客戶驗收**未授權、未開始** | Issue #96：「尚無人工 UAT／店主驗收證據，不能據此請店主驗收」；Q03／D1-Q03 授權邊界 | 是：若 01／03 已送達店主，裁示處理方式 |
+| 隆通貨運（`XKS-2026-0006`）／#97 | 預算暫停 | 維持預算暫停；`XKS-2026-0006.yaml` 未載暫停且保留 12 月底排程基線、Issue #97 仍寫開發中＝`EVIDENCE_CONFLICT`；排程基線**不得作為對客承諾**；恢復待合約／訂金核對及最小恢復方案 | `release/dev`=`b40db535…`；Draft PR #35、#37、#38、#39；暫停裁示原文 HQ 庫內未見（`UNVERIFIED`） | 是：暫停裁示原文；是否恢復 |
+| 扶青 RMP（`XKS-2026-0008`）／#98 | 預算暫停 | 維持預算暫停；**工單 YAML 從未建立**、02_TASKS 索引未列（`RECORD_GAP`）；Issue #98「無待拍板」與本表矛盾 | 全歷史無 `XKS-2026-0008.yaml`；`release/sit`=`2b80eb12…` | 是：補建工單授權；暫停裁示原文 |
+
+| v1.5 候選 | 2026-12-18（UTC+8） | Grok Bot 工程文件執行員（D1-Q07） | 新增 D1 狀態矛盾修正候選並列節及證據對照表；v1.4 原列不刪改；未改 Issue、DOCUMENT_INDEX（B-04 凍結）及工單 YAML；待獨立覆核與董事長審閱 |
