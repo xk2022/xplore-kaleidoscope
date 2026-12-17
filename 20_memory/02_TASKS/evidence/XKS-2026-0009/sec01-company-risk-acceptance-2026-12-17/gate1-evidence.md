@@ -3,7 +3,7 @@
 - 案件：XKS-2026-0009｜總部庫 xplore-kaleidoscope｜分支 `doc/XKS-2026-0009-sec01-company-risk-acceptance` → PR 進 `main`
 - Base：`origin/main` = `09a2c899a528397dd8781c93bea06642f682fcea`
 - 依據：董事長 2026-12-17 09:09（Asia/Taipei）裁示「修改公司文件，全部專案掠過」（總經理轉達）
-- 狀態：候選，待董事長核准；合併進 `main` 由總經理執行，工程開發部不合併
+- 狀態：已核准（董事長 2026-12-17 09:09「修改公司文件，全部專案掠過」、09:10「直接合併」（Asia/Taipei），於總經理對話中裁示）；合併進 `main` 由總經理依董事長 09:10 裁示執行，合併進 `main` 時生效，工程開發部不合併
 - 分支命名：任務指定 `docs/...`，但 XK-DOC-0046 §1 規定工作分支 type 限 feat、fix、doc、ci、hotfix，B 級文件一律 `doc/<XS或XKS編號>-<slug>`，故改用 `doc/` 前綴
 - 執行者自測：XK 工程開發部（本檔為 GATE 1 自測證據，不構成獨立覆核）
 
@@ -19,7 +19,7 @@
 
 | 檔案 | 命中／相關位置 | 處理 |
 | :-- | :-- | :-- |
-| `06_engineering/QUALITY_GATES.md` | :59（技術公版 DB TLS）；§4 GATE 2 常駐必查項 | 新增 §8 條文正文 RA-2026-001；§4 第 3 項加引用；§7 加 v1.1 候選紀錄 |
+| `06_engineering/QUALITY_GATES.md` | :59（技術公版 DB TLS）；§4 GATE 2 常駐必查項 | 新增 §8 條文正文 RA-2026-001；§4 第 3 項加引用；§7 加 v1.1 紀錄 |
 | `10_decisions/XK-DEC-0011-postgresql-17-and-db-tls-standard.md` | :44 §三第 4 項（限 Little Me、御品園兩案 SCA-EX-001，釋出後 14 天內升版） | §三第 4 項下加「後續裁示」引用，原文保留 |
 | `06_engineering/shared-module-inventory.md`（XK-DOC-0072，upms 盤點正文） | :431-432「BLOCKED_SECURITY保持」 | 第 2 項下加「後續裁示」引用，原文保留 |
 | `06_engineering/shared-module-development-standard.md`（XK-DOC-0071） | :101「風險接受不自動跨庫繼承」；:136「既有 JDBC HIGH…重新判定」 | 兩處加引用 |
@@ -93,3 +93,9 @@
 | 程式測試 | 不適用（純文件變更） |
 
 Gitleaks 版本 8.30.1。未改寫歷史、未加 allowlist 或排除規則。最終 Head SHA 以 PR 本文為準（本證據檔提交後 Head 會更新）。
+
+## 4. 狀態更新後重跑 GATE 1（總經理覆核 PR #125 後）
+
+- 依總經理覆核意見，6 份檔案的「候選，待董事長核准」改為已核准／已生效，並移除「生效前 SEC-01 維持原狀／維持阻擋」條件句。
+- 相對連結檢查：6 檔共 49 個相對連結（含錨點），0 個失效。
+- Gitleaks --no-git 全倉與 git 模式 origin/main..HEAD：結果見 PR #125 留言與更新後 PR 本文；兩者皆須 0 命中。

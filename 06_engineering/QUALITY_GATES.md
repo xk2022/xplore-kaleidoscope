@@ -5,7 +5,7 @@ title: 品保關卡（GATE 1／GATE 2／GATE 3）
 status: 已生效
 approved_on: "2026-12-16"
 approval_evidence: "董事長 2026-12-16 17:20（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
-version: "1.0"
+version: "1.1"
 source: "董事長 2026-12-16 核定公司文件整理方案第 2 題方案 B：品保關卡正文放總部庫，company-brain-docs 只放連結；整合 company-brain-docs 05_DELIVERY_AND_QUALITY/QUALITY_GATES.md、XK-DOC-0046、XK-DOC-0047 既有內容"
 related:
   - XK-DOC-0044
@@ -57,7 +57,7 @@ authority_for:
 
 1. **頁尾**：XK SYSTEM 交付的每一套系統（含後台與既有專案補齊），頁尾都須顯示「`Website design by XK SYSTEM`」並連至 `https://www.xplorekaleidoscope.com/`（董事長 2026-12-13 定案、2026-12-16 確認連結）。細則見 [XK-DOC-0047 §2](testing-and-release.md#2-正式客戶網站頁尾與署名規範)。
 2. **技術公版**：後端 Spring Boot 4.2.x（Java 21）、PostgreSQL 17.x、DB TLS（`sslmode=verify-full`、`channelBinding=require`、憑證限 RSA／ECDSA，禁用 Ed25519）。正文見 [XK-DOC-0045](architecture.md)。
-3. **資安**：零憑證、零金鑰、零連線字串入庫，客戶個資依 [XK-DOC-0023](../00_governance/security-policy.md) 處理。SEC-01（pgJDBC 42.7.15 內嵌 SCRAM 3.2，CVE-2026-53712）依本檔 [§8 RA-2026-001](#8-sec-01-全公司風險接受條文ra-2026-001) 全公司風險接受處理（候選，待董事長核准），SCA 結果標記為「已風險接受」，不得改成 PASS。
+3. **資安**：零憑證、零金鑰、零連線字串入庫，客戶個資依 [XK-DOC-0023](../00_governance/security-policy.md) 處理。SEC-01（pgJDBC 42.7.15 內嵌 SCRAM 3.2，CVE-2026-53712）依本檔 [§8 RA-2026-001](#8-sec-01-全公司風險接受條文ra-2026-001) 全公司風險接受處理，SCA 結果標記為「已風險接受」，不得改成 PASS。
 4. **合併規範**：標準 Merge Commit、無 force-push、Head SHA 與檔案清單一致。
 
 ## 5. 獨立審查隔離規則
@@ -73,11 +73,11 @@ authority_for:
 ## 7. 版本修訂紀錄
 
 - v1.0（2026-12-16）：XK SYSTEM 總經理依董事長 2026-12-16 核定之整理方案建立；內容整合自 company-brain-docs `QUALITY_GATES.md`（XK-DEL-003）、XK-DOC-0046 §2.1、XK-DOC-0047 §2，並更新為 2026-12-16 合併權規範。文件編號 XK-DOC-0083 為順延暫定值。待董事長核准。
-- v1.1 候選（2026-12-17）：XK 工程開發部依董事長 2026-12-17 09:09（Asia/Taipei）裁示（總經理轉達）新增 §8 SEC-01 全公司風險接受條文 `RA-2026-001`。待董事長核准。
+- v1.1（2026-12-17）：XK 工程開發部依董事長 2026-12-17 09:09「修改公司文件，全部專案掠過」、09:10「直接合併」（Asia/Taipei），於總經理對話中裁示，新增 §8 SEC-01 全公司風險接受條文 `RA-2026-001`；本版於合併進 `main` 時生效。
 
 ## 8. SEC-01 全公司風險接受條文（RA-2026-001）
 
-> **狀態：候選，待董事長核准**｜本條文隨本 PR 經董事長核准、由總經理以標準雙親 Merge Commit 合併 `main` 並完成遠端讀回後生效；生效前 SEC-01 維持原狀。
+> **狀態：已生效**｜approved_on: 2026-12-17｜approval_evidence: 董事長 2026-12-17 09:09「修改公司文件，全部專案掠過」、09:10「直接合併」（Asia/Taipei），於總經理對話中裁示｜本條文於本 PR 由總經理以標準雙親 Merge Commit 合併進 `main` 時生效。
 
 | 欄位 | 內容 |
 | :-- | :-- |
