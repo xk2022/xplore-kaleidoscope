@@ -41,6 +41,20 @@ related:
 | **4. 準備開發實作**         | [Codex 任務單](codex-task.md)（`XK-DOC-0056`）                                    | 專案負責人             | Codex 或工程師依約定的修改範圍、驗收情境與 Git 操作授權執行（**未填授權項一律視為略過**）。                  |
 | **5. 交付與結案**           | [驗收與交接單](acceptance-and-handoff.md)（`XK-DOC-0055`）                        | 工程師記錄，驗收人確認 | 接手人取得受測 `commit SHA`、正式頁尾去展示化核對、CI 檢查與維運交接紀錄。                                   |
 
+## 技術與制度母版
+
+以下為待核准的空白母版。依工作需要複製至私有個案庫，內部成本與稽核紀錄限授權人員查閱。
+
+| 部門 | 母版 | 用途 |
+| --- | --- | --- |
+| PDC | [架構設計與工時估價](pdc-architecture-estimation-template.md) | 拆解工作、估算成本並核對報價條件 |
+| PDC | [資料庫與 API 技術規格](pdc-db-api-spec-template.md) | 定義資料結構、介面契約與遷移驗證方式 |
+| PDC | [QA 與 UAT 客戶驗收檢核](pdc-qa-uat-checklist-template.md) | 分別記錄內部測試、缺失複驗與客戶決定 |
+| PDC | [DevOps 部署與環境隔離](pdc-devops-deployment-template.md) | 核對環境隔離、部署授權、監控與復原 |
+| AIC | [AI 工作流與 Token 成本控管](aic-ai-workflow-token-cost-template.md) | 估算各步驟用量、比對帳單並設定超支處置 |
+| AIC | [開源授權與合規審查](aic-license-compliance-template.md) | 追溯元件來源、判讀授權義務並記錄處置 |
+| CGC | [資安與 API 權限稽核](cgc-security-api-permissions-template.md) | 比對必要權限與實際授權，追蹤撤權及改善證據 |
+
 ## 專案交付矩陣母版
 
 | 範本 | 用途 | 狀態 |
