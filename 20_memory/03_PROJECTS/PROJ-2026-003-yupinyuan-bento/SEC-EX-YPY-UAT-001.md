@@ -1,6 +1,6 @@
 # SEC-EX-YPY-UAT-001｜御品園便當 UAT 免費雲端公網資安例外與補償控制書（【董事長已核准簽署｜待首次部署核准後生效】）
 
-> **【草稿待董事長核准後執行】｜【嚴禁對外寄送】**（部署與對外動作仍須另行核准；本檔僅存總部庫，嚴禁寫入專案倉）
+> **【董事長已核准簽署｜待首次部署核准後生效】｜【嚴禁對外寄送】**（部署與對外動作仍須另行核准；本檔屬公司資安風險接受與簽核紀錄，依資安分流原則**永久留存總部庫**、不依 `XK-DOC-0077` 搬移至專案倉，專案倉僅以編號 `SEC-EX-YPY-UAT-001` 單向參照）
 > 狀態：**CHAIRMAN-APPROVED**（董事長 2026-12-13 於卡片 `t647s2718` 選擇方案 A 簽署；並於 `t663s2792` 方案 A 核准將綁定 Head 由 `357e018` 更新至 `c240f9e`，對應 `release/uat@b3083c8`）。本檔＝QA／SECURITY 草稿全文（逐字、未刪改，見下方「QA 草稿原文」）＋董事長簽核紀錄＋OPS 生效後作業限制。
 > 起草者（原文）：XK 品保與資安部｜OPS 彙整：XK 維運商務部（OPS_AGENT）｜彙整日期：2026-12-13（Asia/Taipei，UTC+8）
 
@@ -91,7 +91,7 @@ OPS 僅依總經理轉述之董事長簽核內容記錄；**未逐項明示者�
 2. 一律使用 `DEPLOY_STAGE=uat`、`SPRING_PROFILES_ACTIVE=uat`（恰為）、`UAT_PAAS_ENABLED=true`；`APP_MODE=FORMAL` 預檢須失敗。
 3. 不得為排障改用真實資料、放寬 `sslmode=verify-full／channelBinding=require／DatabaseHostnameVerifier`、改用 pooler 或信任代理標頭。
 4. bootstrap／seed 變數（`BOOTSTRAP_OWNER_*`、`UAT_SEED_ENABLED`）僅首次單實例維護窗口使用，驗證後移除並受控重啟。
-5. 簽核紀錄、金鑰、連線字串、帳密一律不入任何 Git 倉；本檔僅存總部庫。
+5. 簽核紀錄、金鑰、連線字串、帳密一律不入任何 Git 倉；本檔屬資安例外治理紀錄，永久留存總部庫（專案倉不複製正文）。
 
 ---
 
