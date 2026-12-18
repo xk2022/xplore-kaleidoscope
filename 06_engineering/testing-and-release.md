@@ -6,7 +6,7 @@ status: 已生效
 approved_on: "2026-12-16"
 approval_evidence: "董事長 2026-12-16 17:11（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "1.6"
-source: "XK-DEC-0007 INFRA-002 V9; XK-DEC-0006; XK-DEC-0005; doc/99_archive/04_engineering/testing-and-release.md"
+source: "CMD-2026-ENG-FASTTRACK-V3; XK-DEC-0007 INFRA-002 V9; XK-DEC-0006; XK-DEC-0005; doc/99_archive/04_engineering/testing-and-release.md"
 decision:
   - XK-DEC-0002
   - XK-DEC-0003
@@ -72,6 +72,17 @@ XK SYSTEM 交付的**每一套系統**（含客戶網站、電商、管理後台
 - **品保必查**：頁尾署名文字與連結列為品保與資安部 GATE 2 必查項；缺漏或文字、連結不符即不得通過 GATE 2。
 
 ## 3. 環境發布核對與紀錄要求
+
+**[T1 快速通道](development-workflow.md#t1-快速通道)（`CMD-2026-ENG-FASTTRACK-V3`，已生效）**
+
+依序核對下列項目，任一項未通過即停止晉升。
+
+- [ ] `dev` 自動化檢查確認核心流程正常、RWD 無破版、無 API Key 外洩。
+- [ ] `release/uat` 推送後已自動部署至獨立預覽測試網址（UAT URL）。客戶僅在該網址操作與驗收，嚴禁在正式環境測試。
+- [ ] 客戶已完成驗收並簽署驗收單，已確認 20% 尾款付清。待發布版本與驗收版本一致。
+- [ ] 總經理或董事長以 `--merge` 將 `release/uat` 合併至 `release/prod`，確認正式網域上線且運作穩定後，才將基準版本與核心文件同步至 `main`。
+
+**各類環境的發布要求**
 
 - **自有官網（`xk-website`）**：第一階段使用 GitHub Pages 靜態匯出，發布前確認專案路徑、深層網址重整（Reload）與靜態資產連結；Vercel 為正式上線方向，實際部署須取得環境與驗收證據；正式後端與資料庫託管目前仍為 **`TODO Pending`**。
 - **APP 新案（`xk-app-*`）**：依 [APP 部署規範](app-deployment-standard.md)（`XK-DOC-0041`）及 [2026-11-25 決議](../10_decisions/2026-11-25.md) 執行（`DEMO` 採 Vercel Hobby + Render Free + Neon Free 非商業技術驗證；客戶驗收 `UAT` 另用合規商業環境；`PROD` 採 VPS + Docker Compose，實際部署待首案驗證）。
