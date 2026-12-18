@@ -6,7 +6,7 @@ status: 已生效
 approved_on: "2026-12-16"
 approval_evidence: "董事長 2026-12-16 17:38（Asia/Taipei）授權總經理全權決定待核准文件，總經理依最新文件判定生效，登記於總部庫文件狀態整理 PR（doc/status-bulk-20261216）"
 version: "1.11"
-source: "XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; XK-DEC-0005 未取代部分; doc/99_archive/04_engineering/README.md"
+source: "CMD-2026-ENG-FASTTRACK-V3; XK-DEC-0009; XK-DEC-0007; XK-DEC-0006; XK-DEC-0005 未取代部分; doc/99_archive/04_engineering/README.md"
 decision:
   - XK-DEC-0002
   - XK-DEC-0003
@@ -31,7 +31,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 >
 > 1. **先讀目標庫環境**：動手寫程式前，**必須先讀取目標儲存庫（Target Repo）根目錄的 `README.md` 與 `AGENTS.md`**，確認啟動指令、技術棧版本、分支保護規則與本地驗證指令。
 > 2. **GitHub 強制持久化**：依 [XK-DOC-0046 v1.12](development-workflow.md) 與 [XK-DOC-0068 v1.3](engineering-persistence.md) 安全檢查後受控 Push 並讀回；日常不強制 Mirror／Bundle／ZIP／Google Drive 雙重備份或永久保存全部歷史 CI Artifact。保存必要結果、失敗與重測、版本及驗收摘要；可選歷史封存不阻擋一般工程。保存與發布分別判定，完整品質、安全、營運備份及回滾門檻不變。
-> 3. **DEV與Release分權**：合併權依 [XK SYSTEM 分支合併權限規範](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)（董事長 2026-12-16 15:51 裁示，已生效）：dev、sit、uat 由 XK 工程開發部合併；release/dev、release/sit、release/uat、release/prod 及 main 只由總經理合併；所有release晉升及CI/CD另取對應管理授權，日常DEV不自動進入release/dev。main/dev/sit/uat／工作分支Push、PR、Merge與Draft不執行CI/CD；禁止schedule，CI取消過時執行、CD不取消。
+> 3. **DEV 與發布分權**：T1 優先適用下列快速通道。一般流程的合併權依 [XK SYSTEM 分支合併權限規範](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)（董事長 2026-12-16 15:51 裁示，已生效）：dev、sit、uat 由 XK 工程開發部合併；release/dev、release/sit、release/uat、release/prod 及 main 只由總經理合併；所有release晉升及CI/CD另取對應管理授權，日常DEV不自動進入release/dev。main/dev/sit/uat／工作分支Push、PR、Merge與Draft不執行CI/CD；禁止schedule，CI取消過時執行、CD不取消。
 > 4. **依賴凍結原則**：除任務單明確指定外，**嚴禁修改 `package.json` 或 `pom.xml` 新增或升級第三方依賴**，安裝套件一律使用鎖定檔指令（如 `npm ci`）。
 > 5. **單一目的與規模上限**：一個工作分支與 PR 僅處理單一功能或缺陷，**嚴禁順手格式化或重構無關檔案**；若修改範圍需超過 **10 個程式碼檔案**或觸及全站共用核心，必須先暫停並回報請求確認。
 > 6. **三次錯誤熔斷機制**：在本地修復同一個編譯、型別或測試錯誤時，**最多連續嘗試修正 3 次**；若第 3 次仍未通過，必須立即停止修改、還原無效變更並回報錯誤日誌請求人工介入。
@@ -39,6 +39,12 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 > 8. **授權邊界與誠實證據**：通過本地測試或 CI **不等於授權合併或部署**；規範內標註 `Confirmed` 為核准依據，`TODO Pending` 為待驗證方向（嚴禁當成定案實作）；未實際執行並留存證據的項目嚴禁標記為通過。
 
 ---
+
+## 正式生效規則｜`CMD-2026-ENG-FASTTRACK-V3`
+
+**最高工具管制紅線（2026-12-18 生效）**：所有人類成員與各中心 AI 一律禁止使用 Cursor，包含 Cursor IDE、Cursor CloudAgent 及任何 Cursor 付費額度。所有開發與 PR 任務僅可使用 Codex Cloud 或 Claude Code 等已核准的零額外成本管道。此禁令適用所有專案及兩種 AI 運作模式。
+
+**[T1 快速通道](development-workflow.md#t1-快速通道)**：合約金額 NT$ 300,000 以下（含本數）的中小型專案採用 `dev` -> `release/uat` -> `release/prod` -> `main`。豁免 `sit`、`release/dev`、`release/sit` 及重型 GATE 1-3 紙本報告，無須另經 `uat` 分支。客戶僅在獨立 UAT 網址驗收。正式上線前須核對驗收結果、簽署的驗收單及 20% 尾款付清紀錄。
 
 ## 1. 依開發任務類型的強制閱讀順序（開案與全流程）
 
@@ -94,7 +100,7 @@ V9 已依 [PR #43](https://github.com/xk2022/xplore-kaleidoscope/pull/43) 於 20
 - **現行技術決議**：[2026-11-20 文件對齊決議](../10_decisions/2026-11-20.md)（`XK-DEC-0002`） · [2026-11-25 APP 工程規範決議](../10_decisions/2026-11-25.md)（`XK-DEC-0003`） · [2026-12-06 INFRA 與工程持久化決議](../10_decisions/2026-12-06.md)（`XK-DEC-0005`） · [2026-11-30 共用模組架構決議](../10_decisions/2026-11-30-shared-modules.md)（`XK-DEC-0008`）
 - **歷史原稿（僅供溯源，勿直接引用）**：[Week 03 技術原稿](../doc/99_archive/202611%5Bdbae396%5D/doc/01_business-plan/week-03)
 
-產品 main 僅在 release/dev、release/sit、release/uat、release/prod 發布里程碑完成後同步必要文件；日常異動留原分支，不合併程式分支、不觸發 CI/CD。公司及純文件庫仍依授權文件 PR 更新。
+非 T1 產品 main 僅在 release/dev、release/sit、release/uat、release/prod 發布里程碑完成後同步必要文件；日常異動留原分支，不合併程式分支、不觸發 CI/CD。公司及純文件庫仍依授權文件 PR 更新。
 
 ## INFRA-002 V8｜新決議優先
 

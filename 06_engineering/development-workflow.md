@@ -4,7 +4,7 @@ kind: document
 title: 任務、分支與合併
 status: 已生效
 version: "1.15"
-source: "XK-DEC-0016 本次治理修訂候選（待生效）; XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）; 2026-12-15 董事長 AI治理適用範圍與分級合併制度改善裁示"
+source: "CMD-2026-ENG-FASTTRACK-V3; XK-DEC-0016 本次治理修訂候選（待生效）; XK-DEC-0009; XK-DEC-0007; XK-DEC-0006 INFRA-002 V8; XK-DEC-0005 未取代部分; XK-DOC-0068 v1.3; XK-DEC-0015 長期 B 候選（未生效）; 2026-12-15 董事長 AI治理適用範圍與分級合併制度改善裁示"
 decision: [XK-DEC-0005, XK-DEC-0006, XK-DEC-0007, XK-DEC-0009, XK-DEC-0015, XK-DEC-0016]
 related:
   - XK-DOC-0008
@@ -42,7 +42,29 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | 每輪重新查全部外部整合 | 依 §3.1 建一次性管理基線；已確認、未變更且有效的證據沿用。 |
 | 本機路徑或即將到期 Artifact 可作唯一交付 | GitHub 保存並讀回 SHA／Tree及 URL，必要紀錄持久保存；依 DOC0068 保留必要範圍。 |
 
+## T1 快速通道
+
+**正式生效規則｜`CMD-2026-ENG-FASTTRACK-V3`**
+
+合約金額 NT$ 300,000 以下（含本數）的中小型專案採用 `dev` -> `release/uat` -> `release/prod` -> `main`。豁免 `sit`、`release/dev`、`release/sit` 及重型 GATE 1-3 紙本報告，無須另經 `uat` 分支。本節優先於下文的一般分支配置、晉升路徑、正式發布合併權與文件同步規定。其餘專案沿用原流程。
+
+| 分支與用途 | 執行方式與放行條件 |
+| --- | --- |
+| `dev`（AI 開發區） | Codex Cloud 或 Claude Code 完成開發後，執行基礎自動化檢查，確認核心流程正常、RWD 無破版、無 API Key 外洩。三項全數通過後，由總經理透過 PR 將 `dev` 直接合併至 `release/uat`。 |
+| `release/uat`（客戶驗收發布區） | 合併推送後自動部署至獨立預覽測試網址（UAT URL），專供客戶實際操作與驗收測試。嚴禁在正式環境進行客戶測試。 |
+| `release/prod`（正式上線發布區） | 客戶須在 `release/uat` 完成驗收並簽署驗收單。確認客戶已付清 20% 尾款後，方可由總經理或董事長執行 `--merge`，將驗收通過的版本從 `release/uat` 合併至 `release/prod`，觸發正式網域（Production）上線。 |
+| `main`（純淨基準與文件隔離） | 確認正式環境穩定後，僅同步 `release/prod` 已穩定上線的基準版本與核心文件。開發紀錄、未驗收變更及測試產物留在原分支。`main` 不觸發部署。 |
+
+各環境的既有核准須在合併前完成。自動部署由核准後的 PR 合併觸發，禁止直接推送至受保護分支。紙本豁免不影響實際檢查、獨立覆核、電子證據及客戶驗收單。
+
+## 開發與 PR 工具管制
+
+**最高工具管制紅線（2026-12-18 生效）**：所有人類成員與各中心 AI 一律禁止使用 Cursor，包含 Cursor IDE、Cursor CloudAgent 及任何 Cursor 付費額度。所有開發與 PR 任務僅可使用 Codex Cloud 或 Claude Code 等已核准的零額外成本管道。此禁令適用所有專案及兩種 AI 運作模式。
+
 ## 1. 分支與權限
+
+下表為一般流程。T1 專案依 [T1 快速通道](#t1-快速通道) 執行。
+
 | 分支 | 職責 | 遠端 CI | CD |
 | --- | --- | --- | --- |
 | main | 純文件管理、版本索引 | 禁止 | 禁止 |
@@ -94,7 +116,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 | --- | --- | --- | --- |
 | **A 級** | `xplore-kaleidoscope` 的 `20_memory/**` 動態記憶區 | 授權 GM 直推 `main` | 僅限 `20_memory/**`；Commit 採 Conventional Commits；不得夾帶任何 B 級檔案；既有凍結範圍（如 `02_TASKS/legacy/`）非董事長另行裁示不得修改；零憑證、零個資、零華威／遠雄資料 |
 | **B 級** | 本庫 `20_memory/**` 以外全部文件（含正式規範、pending／candidate 與 `10_decisions/`）、`company-brain-docs` 全庫、其他純文件庫 | 一律 `doc/<XS或XKS編號>-<slug>` 分支 → PR → `main` | 依 §1.3 區分候選歸檔與正式制度生效，取得該行為核准、適用覆核及合併執行授權，以標準雙親 Merge Commit（`--merge`）合併；禁止直推、Force Push |
-| **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（由工程開發部依 §2.1 合併） | 符合 §2.1；禁止直推 `dev`／`main`；`main` 維持純文件，release 另依 §2 與環境管理授權 |
+| **C 級** | 各案專案倉、共用庫等程式倉 | 工作分支 → PR → `dev`（由工程開發部依 §2.1 合併） | 符合 §2.1；禁止直推 `dev`／`main`；非 T1 專案的 `main` 維持純文件，release 另依 §2 與環境管理授權 |
 
 **追認**：2026-12-11 當日 9 筆 B 級直推（`xplore-kaleidoscope`：`a27bc1d`、`208c61d`；`company-brain-docs`：`1bc6046`、`6f5628a`、`3a4bc76`、`175d2c2`、`ad6dfa6`、`0c486cf`、`ace7d98`）由董事長於本輪補追認（後 3 筆於 22:05 追加），明細見 [XK-DEC-0009](../10_decisions/2026-12-11-git-governance-fixes.md)；自本版生效後 B 級不再有直推例外。
 
@@ -165,6 +187,7 @@ V9 只停止 AQG 獨立制度及通用 AQG Publisher／外部 Checks／Statuses 
 
 | 專案類型 | 預設分支集 | 說明 |
 | --- | --- | --- |
+| 符合 T1 的中小型專案 | `dev`、`release/uat`、`release/prod`、`main` ＋工作分支 | 優先適用 [T1 快速通道](#t1-快速通道)，不再套用下列類型的預設分支集 |
 | APP、SHOP、SAAS | 完整八分支（`main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod`）＋工作分支 | 依 §1、§2 版本晉升 |
 | LP、CORP、BRAND | 精簡版：`main` + `dev` + `feat/*`（工作分支，type 仍依 §1 之 `<type>/<編號>-<slug>`） | 無預設 sit／uat／release 分支；若需 CI/CD 發布，須另經管理授權補建對應 release 分支，不得由精簡版推定發布授權 |
 | BASE、UPMS、ADM 三共用庫（V2.0） | 完整八分支：`main`、`dev`、`sit`、`uat`、`release/dev`、`release/sit`、`release/uat`、`release/prod` ＋工作分支；不得建立 `develop` 系列 | Library 成熟度與消費端驗收，非四套獨立營運服務；詳 DOC-0071 |
@@ -187,7 +210,7 @@ Stage 3 以後依序：**① 先開專案倉**（既有倉沿用；Little Me 新
 
 分支路徑是版本模型，不是 Release 授權。一般 DEV 整合只涵蓋工作分支到 dev，合併權依 §2.1（工程開發部合併 dev）；從 dev 晉升 release/dev 必須先取得負責人當次決議，才能執行正式遠端 CI/CD 及核准 DEV 部署。release/sit、release/uat、release/prod 也須對應環境管理授權，不能由日常開發或 DEV 整合推定。所有套件發布、正式部署、採購與付費升級均另核准；建立可能觸發 CI 的 release PR 前就須確認授權。
 
-正常路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。各段合併者依 §2.1：feat/* → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部將 release/dev（品保審過的版本）合併進 sit → 總經理合併 release/sit →（董事長核准）工程開發部將 release/sit 合併進 uat／總經理合併 release/uat → 維運商務部部署。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
+非 T1 一般路徑：feat/fix → dev → release/dev → sit → release/sit → uat → release/uat → release/prod。各段合併者依 §2.1：feat/* → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部將 release/dev（品保審過的版本）合併進 sit → 總經理合併 release/sit →（董事長核准）工程開發部將 release/sit 合併進 uat／總經理合併 release/uat → 維運商務部部署。每次晉升須固定上一環境已驗收 SHA/Tree/產物，核對合併結果無額外變更；不直接晉升未驗收 HEAD。所有程式工作分支至 dev、sit、uat 及環境晉升採標準 Merge Commit（`--merge`，保留來源祖先關係）；全公司所有分支（含 `doc/*`）一律採用標準 Merge Commit（`--merge`），保留完整分支合併軌跡，禁用 Squash Merge 與 Rebase（依董事長 2026-12-11 裁示）。DEV/SIT/UAT 問題從對應候選基線建立 fix 分支，合併回 dev/sit/uat；不得帶入下一版本未驗收功能。SIT 修正回同步 dev，UAT 修正回同步 sit/dev，PROD Hotfix 回同步 uat/sit/dev，透過獨立 PR 或選擇性 Cherry-pick，不整支反向合併。修正後重新完成受影響前級等效驗證，UAT 重新核准。UAT 驗收期間鎖定候選 SHA，禁止任意覆蓋。每次部署序列化，禁止並行覆蓋。
 
 ### 2.1 XK SYSTEM 分支合併權限規範（董事長 2026-12-16 15:51 裁示）
 
@@ -205,7 +228,7 @@ uat 的合併不代表使用者驗收通過，也不代表取得正式發布授�
 
 二、發布治理分支
 
-release/dev、release/sit、release/uat、release/prod 及 main 的合併權唯一授予 XK SYSTEM 總經理。
+[T1 快速通道](#t1-快速通道) 的 `release/prod` 僅限總經理或董事長在放行條件全數成立後合併。除此例外，release/dev、release/sit、release/uat、release/prod 及 main 的合併權唯一授予 XK SYSTEM 總經理。
 
 總經理負責版本晉升、發布資格覆核、PR 稽核及合併紀錄管理。
 
@@ -226,7 +249,7 @@ release/dev、release/sit、release/uat、release/prod 及 main 的合併權唯�
 
 在 GitHub 原生分支保護尚未啟用前，依 PR 替代紀錄制度執行，並定期核對實際帳號權限與制度是否一致。
 
-> **整合與發布流程（依上述規範整理）**：feat/* 開 PR → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部將 release/dev（品保審過的版本）合併進 sit → 總經理合併 release/sit →（董事長核准）工程開發部將 release/sit 合併進 uat／總經理合併 release/uat → 維運商務部部署。
+> **非 T1 整合與發布流程（依上述規範整理）**：feat/* 開 PR → GATE 1 → 工程開發部合併 dev → 總經理合併 release/dev → 品保與資安部對 release/dev 進行 GATE 2 → 工程開發部將 release/dev（品保審過的版本）合併進 sit → 總經理合併 release/sit →（董事長核准）工程開發部將 release/sit 合併進 uat／總經理合併 release/uat → 維運商務部部署。
 
 > **補充說明（董事長 2026-12-16 15:55 裁示）**：
 > 1. 來源分支：sit 從 release/dev 合進來；uat 從 release/sit 合進來，讓品保與資安部審過的版本往下走。
@@ -323,6 +346,8 @@ GitHub Actions 為可選驗證方式，不是所有 Release 的通用強制工�
 相關：[工程入口](README.md)、[部署](app-deployment-standard.md)、[測試發布](testing-and-release.md)、[雲端候選](cloud-hosting-standard.md)、[AGENTS](../AGENTS.md)。
 
 ## 6. INFRA-002-DOC-SYNC｜Release-only 文件同步
+
+T1 專案依 [T1 快速通道](#t1-快速通道) 同步穩定基準與核心文件。以下產品文件同步限制適用於非 T1 專案。
 
 產品 main 為純文件管理中心，僅於 release/dev、release/sit、release/uat、release/prod 的發布里程碑完成後更新對應環境文件。dev、sit、uat 及其他工作分支的日常需求、設計、任務、測試與進度文件留在原程式分支，不因 Commit、任務完成、暫停或交接而同步 main；工程成果仍須依方案 C 安全保存 GitHub。
 

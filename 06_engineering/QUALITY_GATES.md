@@ -6,7 +6,7 @@ status: 已生效
 approved_on: "2026-12-16"
 approval_evidence: "董事長 2026-12-16 17:20（Asia/Taipei）逐份核准裁示，登記於總部庫文件狀態核准 PR（doc/status-ratify-20261216）"
 version: "1.1"
-source: "董事長 2026-12-16 核定公司文件整理方案第 2 題方案 B：品保關卡正文放總部庫，company-brain-docs 只放連結；整合 company-brain-docs 05_DELIVERY_AND_QUALITY/QUALITY_GATES.md、XK-DOC-0046、XK-DOC-0047 既有內容"
+source: "CMD-2026-ENG-FASTTRACK-V3; 董事長 2026-12-16 核定公司文件整理方案第 2 題方案 B：品保關卡正文放總部庫，company-brain-docs 只放連結；整合 company-brain-docs 05_DELIVERY_AND_QUALITY/QUALITY_GATES.md、XK-DOC-0046、XK-DOC-0047 既有內容"
 related:
   - XK-DOC-0044
   - XK-DOC-0046
@@ -41,7 +41,9 @@ authority_for:
 
 ## 3. GATE 與分支流程對應
 
-依董事長 2026-12-16 15:51《XK SYSTEM 分支合併權限規範》與 15:55 來源分支裁示（正文見 [XK-DOC-0046 §2.1](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)）：
+**[T1 快速通道](development-workflow.md#t1-快速通道)（`CMD-2026-ENG-FASTTRACK-V3`，已生效）**：免交重型 GATE 1-3 紙本報告。以電子紀錄保留受測版本、自動化檢查結果及獨立覆核證據。客戶仍須在獨立 UAT 網址完成驗收並簽署驗收單，確認付清 20% 尾款後才可合併至 `release/prod`。
+
+下表適用於非 T1 專案，依董事長 2026-12-16 15:51《XK SYSTEM 分支合併權限規範》與 15:55 來源分支裁示（正文見 [XK-DOC-0046 §2.1](development-workflow.md#21-xk-system-分支合併權限規範董事長-2026-12-16-1551-裁示)）：
 
 | 節點 | 執行 | 通過後 |
 | :-- | :-- | :-- |
