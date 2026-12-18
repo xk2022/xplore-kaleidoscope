@@ -94,6 +94,6 @@ V8／V9、DEC0009／0011／0012 等實際合併與本索引舊candidate敘述的
 
 ## 2026-12-15 合約體系八項管理政策（候選落文索引）
 
-董事長本次明確核准 MSA＋附件、開發50／40／10、90日保固、共用資產權利保留、AI分級去識別核准、確認通知條件後72小時初報、終止30日必要資料移轉、使用前台灣執業律師審閱。完整核准範圍與既約／法定優先邊界見[Master管理決策章](../11_templates/stage2-ops-mandatory-contract-template.md#decisions)（XK-TPL-OPS-STAGE2-CONTRACT／v1.1／pending）。本次不自行配新DEC號，不把完整細節或候選PR視為已核准生效；D01～D16商務已核；法律與個案事項仍依本輪核准整合矩陣。工單[XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)。
+董事長本次明確核准 MSA＋附件、開發分期安排、90日保固、共用資產權利保留、AI分級去識別核准、確認通知條件後72小時初報、終止30日必要資料移轉、使用前台灣執業律師審閱。完整核准範圍與既約／法定優先邊界見[Master管理決策章](../11_templates/stage2-ops-mandatory-contract-template.md#decisions)（XK-TPL-OPS-STAGE2-CONTRACT／v1.1／pending）。新案商業條件以[五大商業治理底線](../03_services/pricing.md#commercial-ssot)（XK-DOC-0031 v1.1）為準。本次不自行配新DEC號，不把完整細節或候選PR視為已核准生效；D01～D16商務已核；法律與個案事項仍依本輪核准整合矩陣。工單[XKS-2026-0010／#107](https://github.com/xk2022/xplore-kaleidoscope/issues/107)。
 
 本輪D01～D16董事長商務政策已核准／法律審閱待完成；唯一正文v1.1及[律師交接章](../11_templates/stage2-ops-mandatory-contract-template.md#lawyer-handoff)已準備，獨立匯出為固定版本審閱快照，不建平行Master。正式QA／Security待合規獨立Reviewer，個案實值待證、不可對外使用；沿用PR108及Issue107。
