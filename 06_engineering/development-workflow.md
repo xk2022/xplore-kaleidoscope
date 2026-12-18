@@ -6,7 +6,7 @@ status: 待董事長核准
 version: "2.0"
 draft_status: 草案／待董事長核准
 supersedes_when_approved: "XK-DOC-0046 v1.15（核准生效前 v1.15 仍為唯一有效版本）"
-source: "董事長 2026-12-18 18:36（UTC+8）指示：現行 XK-DOC-0046 仍針對舊 7 大部門設計，請針對現行四大中心 27 部門重新設計，並補齊文件整理、釘版與推回 main 標準機制"
+source: "董事長 2026-12-18 18:36（UTC+8）指示：現行 XK-DOC-0046 仍針對舊 7 大部門設計，請針對現行四大中心 27 部門重新設計，並補齊文件整理、釘版與推回 main 標準機制；董事長 2026-12-18 18:40（UTC+8）補充：由負責部署之角色於每次經過 release/* 時順手將文件回寫 main，非正式 release 須標明開發階段／分支基準，僅最終正式版去除階段標記落入 main 定版"
 related:
   - XK-ORG-001
   - XKSYS-SOP-APP-01
@@ -24,7 +24,7 @@ authority_for: ["分支與合併治理（核准生效後）"]
 
 # 任務、分支與合併｜XK-DOC-0046 v2.0（草案／待董事長核准）
 
-> **狀態：草案／待董事長核准**｜起草時間：2026-12-18（Asia/Taipei，UTC+8）｜起草依據：董事長 2026-12-18 18:36（UTC+8）指示。
+> **狀態：草案／待董事長核准**｜起草時間：2026-12-18（Asia/Taipei，UTC+8）｜起草依據：董事長 2026-12-18 18:36（UTC+8）指示；納入董事長 2026-12-18 18:40（UTC+8）設計補充（部署角色順手回寫 `main`、階段標記、PROD 去標定版）。
 >
 > **生效條件**：本草案須經非起草者獨立覆核，並由董事長於本 PR 留下 `CHAIRMAN-APPROVED <完整 Head SHA>`，再由總經理以標準 `--merge` 合併後始生效。核准生效前，**v1.15 仍為唯一有效版本**，本草稿不得作為執行依據。合併本 PR 不等於制度生效以外的任何發布授權。
 >
@@ -42,6 +42,9 @@ authority_for: ["分支與合併治理（核准生效後）"]
 | 分支 | 固定分支沿用 v1.15 與 PDC 維運與部署角色卡所定之**八個永久分支**；任務交辦所稱「九個分支」中的 `prod`，v1.15 明定「不建立 prod 異動分支」，且目前專案倉未見 `prod` 分支，列為 §10 待董事長確認事項。 |
 | 合併權 | 完全沿用 §2.1（2026-12-16 15:51）：`dev`／`sit`／`uat` 由原工程開發部承接單位（PDC 工程部門）合併；`release/*` 與 `main` 唯一由總經理合併；`uat`、`release/uat`、`release/prod`、`main` 之董事長核准條件不變。 |
 | 新增專章 | §6「文件整理、釘版（Tag）與推回 `main`」：4 個文件同步觸發時機、`doc/*` 作業規範、候選 Tag 與正式 Tag 規則、`main` 發布索引必填欄位。 |
+| 🆕 部署角色順手回寫 | **Release 文件回寫執行人＝PDC 維運與部署**（角色卡精確名稱：PDC 虛擬部門角色卡：維運與部署（DevOps），`PDC-DEPT-09`）。每次經過任一 `release/*`（`release/dev`、`release/sit`、`release/uat`、`release/prod`）完成進版／部署後，由 PDC 維運與部署順手整理純文件，自 `main` 開 `doc/*` PR 回寫 `main`；合併仍由總經理執行，規範類文件須董事長把關；絕不把程式碼帶入 `main`。 |
+| 🆕 階段標記 | 進版非正式 `release/*`（`release/dev`、`release/sit`、`release/uat`）前與回寫 `main` 時，文件標頭與版本索引**強制加註階段／分支標記**：`[DEV 開發整合階段｜release/dev@<SHA>]`、`[SIT 整合測試階段｜release/sit@<SHA>]`、`[UAT 客戶驗收階段｜release/uat@<SHA>]`，讓任何人打開 `main` 一眼辨識為該階段暫時基準。 |
+| 🆕 PROD 去標定版 | 唯有 `release/prod` 正式核准、完成正式部署與健康檢查驗收後，由 PDC 維運與部署移除階段／分支暫時標記，於 `release/prod` 釘上不可變正式 Tag `vX.Y.Z`，並將**不帶階段標記**的最終正式定版文件（`FINAL / 定版`）寫回 `main`。 |
 
 ## 1. 文件資訊、適用範圍與上位依據
 
@@ -94,7 +97,7 @@ authority_for: ["分支與合併治理（核准生效後）"]
 | PDC 產品與交付中心 | 後端工程 | 執行與整合 | 後端實作、JUnit 5 測試、GATE 1；同上可為整合分支合併執行單位。 |
 | PDC 產品與交付中心 | 資料庫工程 | 執行與整合 | PostgreSQL 17.x Schema 與 Flyway 遷移；同上可為整合分支合併執行單位。 |
 | PDC 產品與交付中心 | 品質保證 | GATE 2 功能面 | 正負向、邊界、RBAC 與回歸測試；以 `Reviewer: QA｜<Head SHA>｜PASS/FAIL｜GATE2 隔離` 簽署。 |
-| PDC 產品與交付中心 | 維運與部署 | 執行、整合與部署 | 建置、Gitleaks、環境隔離；`release/*` 部署執行；候選與正式 Tag 建立之執行單位；可為整合分支合併執行單位。 |
+| PDC 產品與交付中心 | 維運與部署 | 執行、整合、部署與 Release 文件回寫 | 建置、Gitleaks、環境隔離；`release/*` 部署執行；候選與正式 Tag 建立之執行單位；**Release 文件回寫執行人**：每次 `release/*` 進版／部署完成後整理純文件並以 `doc/*` PR 回寫 `main`，負責階段標記加註與 PROD 去標定版（§6.5）；可為整合分支合併執行單位。 |
 | PDC 產品與交付中心 | 客戶交付 | 驗收與交接 | UAT 引導、Bug 與 CR 分流、驗收單簽署確認、操作手冊與結案交接。 |
 | AIC 資產與創新中心 | AI 研發部 | 按需 | 含 AI 提示詞、工作流或模型路由之案件。 |
 | AIC 資產與創新中心 | 技術資產部 | 結案回饋 | 去客戶化模組沉澱與共用資產回饋。 |
@@ -142,7 +145,7 @@ v1.15 §1 與 §1.4、PDC 維運與部署角色卡均定義完整專案採**八�
 | `uat` | PDC 工程部門 | GATE 2 結果延續有效且無新增變更 | **董事長核准**（`uat` 既有核准條件） | PDC 工程部門 | 董事長核准紀錄、`release/sit` 固定 SHA |
 | `release/uat` | PDC 維運與部署 | GATE 2 結果＋CGC 內部稽核與風險管理部覆核 | **董事長核准** `CHAIRMAN-APPROVED <SHA>` | 總經理 | L3 證據、UAT 部署計畫、回滾方式 |
 | `release/prod` | PDC 維運與部署（由 PDC 客戶交付彙整 GATE 3 證據） | 客戶 UAT 簽收＋CGC 內部稽核與風險管理部 G07＋CGC 財務與會計部款項確認；GATE 3 總經理終審 | **董事長當次 PROD 發布核准** `CHAIRMAN-APPROVED <SHA>` | 總經理 | 客戶簽署驗收單、G07 紀錄、入帳證據、L4 發布驗收計畫、備份與回滾 |
-| `main` | `doc/*` 作者（任一受派部門，經 GM 派工） | 規範類文件須非起草者獨立覆核 | 規範類文件須董事長 `CHAIRMAN-APPROVED <SHA>` | 總經理 | 文件差異、Gitleaks、遠端讀回 |
+| `main` | Release 文件回寫：PDC 維運與部署（每次 `release/*` 完成後）；其他文件：`doc/*` 作者（任一受派部門，經 GM 派工） | 規範類文件須非起草者獨立覆核；階段標記正確性由非回寫執行者之覆核者核對 | 規範類文件須董事長 `CHAIRMAN-APPROVED <SHA>` | 總經理 | 文件差異、Gitleaks、遠端讀回、階段／分支標記或 `FINAL / 定版` 標記、來源 `release/*@<SHA>` |
 
 **權限隔離（沿用 §2.1）**：
 1. PDC 工程部門不得合併任何 `release/*` 分支及 `main`。
@@ -218,7 +221,9 @@ flowchart LR
 | 4 | 客戶 UAT 驗收 | PDC 客戶交付引導、CRO 客戶關係部協調 | 客戶完成驗收並簽署驗收單 |
 | 5 | 尾款確認 | CGC 財務與會計部 | 確認 20% 尾款實收入帳（`XKSYS-SOP-APP-01` 與 CGC 手冊寫「各期款項含尾款 100% 入帳」，見 §10 待確認） |
 | 6 | `release/uat` ➔ `release/prod` | 總經理或董事長以 `--merge` 合併 | 步驟 4、5 全數成立；待發布版本與驗收版本一致 |
-| 7 | 正式網域運作穩定後 ➔ `main` | 總經理同步 | 僅同步 `release/prod` 已穩定上線之基準版本與核心文件；`main` 不觸發部署 |
+| 7 | 正式網域運作穩定後 ➔ `main` | PDC 維運與部署整理並開 `doc/*` PR；總經理合併 | 僅同步 `release/prod` 已穩定上線之基準版本與核心文件；`main` 不觸發部署 |
+
+**T1 階段標記**：T1 之 `release/uat` 為客戶驗收階段，回寫 `main` 之文件同樣須標明 `[UAT 客戶驗收階段｜release/uat@<SHA>]`（T1 於 `release/uat` 里程碑是否回寫 `main` 見 §10 Q7）；正式網域穩定後由 PDC 維運與部署去除階段標記，釘正式 Tag `vX.Y.Z`，以 `FINAL / 定版` 寫回 `main`。
 
 ## 6. 文件整理、釘版（Tag）與推回 `main` 標準機制（v2.0 新增專章）
 
@@ -228,9 +233,9 @@ flowchart LR
 
 | 觸發時機 | 適用 | 同步內容 | 發起／合併 |
 | --- | --- | --- | --- |
-| (a) `release/dev`、`release/sit`、`release/uat` 任一發布里程碑完成後 | 非 T1 | 該次發布必要文件：需求、架構、API、測試、驗收、版本、來源 SHA／Tree、Digest（適用時）、部署與回滾 | 受派部門自 `main` 開 `doc/*`；總經理合併 |
-| (b) `release/prod` 正式上線並健康檢查通過後 | 非 T1 | 正式發布索引：版本、正式 Tag、來源 SHA、Digest、上線時間（UTC+8）、驗收證據、回滾方式 | 同上 |
-| (c) T1 正式網域上線且運作穩定後 | T1 | 已穩定上線之基準版本與核心文件 | 總經理同步 |
+| (a) `release/dev`、`release/sit`、`release/uat` 任一發布里程碑完成後 | 非 T1 | 該次發布必要文件：需求、架構、API、測試、驗收、版本、來源 SHA／Tree、Digest（適用時）、部署與回滾；**須帶階段／分支標記**（§6.5） | **PDC 維運與部署**（Release 文件回寫執行人）自 `main` 開 `doc/*`；總經理合併 |
+| (b) `release/prod` 正式上線並健康檢查通過後 | 非 T1 | 最終正式定版文件（**不帶階段標記**，標 `FINAL / 定版`）與正式發布索引：版本、正式 Tag、來源 SHA、Digest、上線時間（UTC+8）、驗收證據、回滾方式 | PDC 維運與部署；總經理合併 |
+| (c) T1 正式網域上線且運作穩定後 | T1 | 已穩定上線之基準版本與核心文件（不帶階段標記，標 `FINAL / 定版`） | PDC 維運與部署整理並開 `doc/*` PR；總經理合併 |
 | (d) 董事長個案授權之治理文件或專案指揮中心文件同步 | 個案 | 董事長指定範圍之純文件 | 依董事長個案授權；規範類文件須 `CHAIRMAN-APPROVED <SHA>` |
 
 ### 6.2 文件同步作業規範
@@ -276,6 +281,54 @@ PROD 成功後以 `doc/*` PR 更新 `main` 發布索引，至少記錄：
 | 回滾方式 | 上一個已驗收 Tag／Digest、Migration 相容性與備份還原方式 |
 | 文件同步 | 本次 `doc/*` PR 連結與合併 Commit |
 
+### 6.5 部署角色順手回寫、階段標記與 PROD 去標定版（董事長 2026-12-18 18:40 UTC+8 補充）
+
+#### 6.5.1 Release 文件回寫執行人
+
+1. **Release 文件回寫執行人**指定為 **PDC 維運與部署**（`company-brain-docs` 已生效角色卡：`02_ORGANIZATION/departments/PDC_DevOps.md`，`PDC-DEPT-09`，PDC 虛擬部門角色卡：維運與部署（DevOps）；對應舊維運商務部之環境、部署、備份與回滾職責）。
+2. 每次經過任何 `release/*` 分支（`release/dev`、`release/sit`、`release/uat`、`release/prod`）並完成進版／部署後，由 PDC 維運與部署**順手**執行純文件整理，自 `main` 建立 `doc/<任務編號>-<主題>` 分支，開 PR 回寫 `main`，避免文件與版本脫鉤。
+3. 回寫僅為 PR 發起與文件整理；**合併權仍唯一授予總經理**，規範類、治理類文件仍須董事長 `CHAIRMAN-APPROVED <SHA>`。PDC 維運與部署不得自行合併 `main`。
+4. 回寫內容僅限純文件；**絕不把程式碼、Workflow、憑證、客戶個資或建置產物帶入 `main`**，嚴禁整支 `release/*` 合入 `main`。
+5. 回寫未完成時，該次 `release/*` 里程碑之文件同步狀態記為待完成，不得以口頭宣稱已同步；但不因此推翻已完成之部署事實。
+6. 協作：AIC 知識管理部協助文件一致性；CGC 行政管理部協助受控 Google Drive 對應歸檔。
+
+#### 6.5.2 進版 `release/*` 前強制階段／分支標記
+
+進版非正式 `release/*`（`release/dev`、`release/sit`、`release/uat`）**之前**，以及該次里程碑回寫 `main` 時，文件標頭（README 或專案指揮中心首頁、版本索引、CHANGELOG 對應段落）**必須強制加註**明確的階段／分支標記：
+
+| 分支 | 強制階段標記格式 | 意義 |
+| --- | --- | --- |
+| `release/dev` | `[DEV 開發整合階段｜release/dev@<SHA>]` | DEV 開發整合階段之暫時基準，非正式上線版本 |
+| `release/sit` | `[SIT 整合測試階段｜release/sit@<SHA>]` | SIT 整合測試階段之暫時基準，非正式上線版本 |
+| `release/uat` | `[UAT 客戶驗收階段｜release/uat@<SHA>]` | UAT 客戶驗收階段之暫時基準，非正式上線版本 |
+| `release/prod`（定版後） | 不帶階段標記，標 `FINAL / 定版` 並附正式 Tag `vX.Y.Z` | 最終正式定版 |
+
+規則：
+1. `<SHA>` 為該次 `release/*` 進版／部署完成後之完整或至少 7 碼 Commit SHA，須與部署紀錄一致。
+2. 標記置於文件標頭顯著位置（標題下方第一段），版本索引每一筆亦須帶相同標記。
+3. 非正式階段文件不得標示為正式上線、已驗收或 `FINAL`；缺階段標記之非正式回寫 PR 不得合併。
+4. 後一階段回寫時，以新階段標記取代前一階段標記，並於異動紀錄保留前一階段紀錄；不得覆蓋已定版之 PROD 紀錄。
+
+#### 6.5.3 僅最終正式版去除階段標記並定版
+
+1. 唯有經過 `release/prod` 正式核准（董事長當次 PROD 發布核准 `CHAIRMAN-APPROVED <SHA>`）、完成正式部署與健康檢查驗收（L4_PASS）後，始得定版。
+2. 由同一部署角色 PDC 維運與部署：
+   - 移除文件上的階段／分支暫時標記；
+   - 於 `release/prod` 釘上不可變正式 Annotated Tag `vX.Y.Z`（§6.3）；
+   - 將**不帶分支階段標記**的最終正式定版文件，標示 `FINAL / 定版`，透過 `doc/*` PR 寫回 `main`，由總經理合併。
+3. 定版文件與 `main` 發布索引須記錄正式 Tag、`release/prod` 來源 SHA、Digest（適用時）、上線時間（UTC+8）、驗收證據與回滾方式（§6.4）。
+4. 正式 Hotfix 上線並驗收成功後，同樣由 PDC 維運與部署以不帶階段標記之 `FINAL / 定版` 更新 `main`，並記錄 Hotfix Tag。
+
+```mermaid
+flowchart LR
+    RD["release/dev 進版／部署完成"] --> M1["PDC 維運與部署回寫 main<br/>[DEV 開發整合階段｜release/dev@SHA]"]
+    RS["release/sit 進版／部署完成"] --> M2["PDC 維運與部署回寫 main<br/>[SIT 整合測試階段｜release/sit@SHA]"]
+    RU["release/uat 進版／部署完成"] --> M3["PDC 維運與部署回寫 main<br/>[UAT 客戶驗收階段｜release/uat@SHA]"]
+    RP["release/prod 正式部署＋健康檢查通過"] --> TAG["釘正式 Tag vX.Y.Z"]
+    TAG --> M4["去除階段標記<br/>FINAL / 定版 寫回 main"]
+    M1 & M2 & M3 & M4 --> GM["總經理以 --merge 合入 main"]
+```
+
 ## 7. 不可退讓硬紅線（全部保留）
 
 1. 全公司所有分支（含 `doc/*`）一律採用標準雙父節點 Merge Commit（`--merge`），禁用 Squash Merge、Rebase 與 force-push。
@@ -311,6 +364,7 @@ PROD 成功後以 `doc/*` PR 更新 `main` 發布索引，至少記錄：
 
 - 依董事長 2026-12-18 18:36（UTC+8）指示，將舊 7 大部門用語改寫為四大中心 27 部門，新增 §2 映射表與 27 部門分層參與表。
 - 新增 §6「文件整理、釘版（Tag）與推回 `main` 標準機制」，明確列出 4 個文件同步觸發時機、`doc/*` 作業規範、候選與正式 Tag 規則及 `main` 發布索引欄位。
+- 依董事長 2026-12-18 18:40（UTC+8）補充，新增 §6.5：指定 PDC 維運與部署為 Release 文件回寫執行人，每次 `release/*` 完成後順手以 `doc/*` PR 回寫 `main`；非正式 `release/*` 強制加註階段／分支標記；僅 `release/prod` 正式部署並驗收後去除標記、釘正式 Tag 並以 `FINAL / 定版` 寫回 `main`。同步更新 §0、§2.2、§3.2、§5、§6.1。
 - 分支模型、合併權、合併策略、T1 快速通道、品質與發布門檻均未變更；未新增合併權或放寬任何紅線。
 - 本草案為 B 級文件，須經非起草者獨立覆核、董事長 `CHAIRMAN-APPROVED <SHA>` 後由總經理以 `--merge` 合併始生效；起草者不得自行 PASS 或合併。
 
@@ -323,6 +377,7 @@ PROD 成功後以 `doc/*` PR 更新 `main` 發布索引，至少記錄：
 | Q3 | GATE 2 資安簽署單位 | `XK-DOC-0083` 與 CGC 手冊（待核准）載 GATE 2 由品保與資安部執行；`XKSYS-SOP-APP-01` Stage 5 列 PDC 品質保證、CGC 資訊安全及權限管理部、CGC 內部稽核與風險管理部 | 採 `XKSYS-SOP-APP-01` 三方組合，QA 與 SECURITY 分開簽署 |
 | Q4 | T1 上線前款項條件 | T1 快速通道與 `XK-DOC-0047`：20% 尾款付清；`XKSYS-SOP-APP-01` Stage 6 與 CGC 手冊：各期款項含尾款 100% 入帳 | 並列揭露，建議以「合約各期應收款項全數入帳」為準，請裁示 |
 | Q5 | T1 `dev` ➔ `release/uat` 是否須董事長核准 | T1 快速通道：總經理合併；`XKSYS-SOP-APP-01` Stage 5：先取得董事長核准再由 GM 合併 | 並列揭露，請裁示 |
+| Q7 | T1 於 `release/uat` 里程碑是否也由 PDC 維運與部署帶 `[UAT 客戶驗收階段｜release/uat@<SHA>]` 回寫 `main` | v1.15 T1 僅規定正式網域穩定後同步 `main` | 草案規定 T1 若回寫即須帶階段標記；是否強制於 `release/uat` 里程碑回寫請裁示 |
 | Q6 | 上位組織文件狀態 | `ORG_AND_RACI.md` 仍為舊 7 部門；中心手冊與 `XKSYS-SOP-APP-01` frontmatter 仍標待核准 | 本草案不修改該等文件，建議另案對齊 |
 
 ## 附錄 A｜XK-DOC-0046 v1.15 原文全文（逐字保留）
